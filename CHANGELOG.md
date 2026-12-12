@@ -28,6 +28,9 @@ Every release, newest first. Sites pick up a release within a week.
   ShareThis, Meta Pixel, Marketo, ShortPixel, WordPress.com, Mailchimp,
   HighLevel, Vimeo and Jetpack Stats. Mailchimp lists its three campaign
   cookies (#56).
+- Nine entries match script names they missed, because a path pattern only
+  matches up to a boundary: Datadog RUM, GetResponse, Google Calendar,
+  Juicer, Kuula, Loom, Rumble, Tripadvisor and VideoPress.
 - The new services have texts in German, Spanish, French, Italian, Dutch,
   Polish, Portuguese and Arabic.
 
