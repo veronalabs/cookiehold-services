@@ -3,6 +3,17 @@
     "purpose": "Mostra previsioni meteo incorporate.",
     "machine": true
   },
+  "a8-net": {
+    "purpose": "Traccia le vendite dai link di affiliazione.",
+    "cookies": {
+      "_a8_*": "Ricorda il clic di affiliazione per attribuire la vendita.",
+      "_A8Sales_": "Elenca i cookie di tracciamento delle affiliazioni.",
+      "_a8CookiePar_*": "Ricorda gli identificatori dei clic di affiliazione dopo una vendita.",
+      "_a8rp_*": "Evita di contare due volte lo stesso ordine.",
+      "A8_DELIVERY": "Trasmette il clic di affiliazione tra i domini."
+    },
+    "machine": true
+  },
   "ab-tasty": {
     "purpose": "Esegue test A/B e ne misura i risultati.",
     "cookies": {
@@ -57,12 +68,24 @@
     },
     "machine": true
   },
+  "addi": {
+    "purpose": "Permette di acquistare ora e pagare dopo.",
+    "machine": true
+  },
+  "addressfinder": {
+    "purpose": "Completa automaticamente e verifica i dati di contatto.",
+    "machine": true
+  },
   "addtoany": {
     "purpose": "Mostra pulsanti per condividere le pagine sui social network.",
     "cookies": {
       "page_services": "Ricorda i servizi di condivisione preferiti del visitatore.",
       "feed_services": "Ricorda i servizi di feed preferiti del visitatore."
     },
+    "machine": true
+  },
+  "adjust": {
+    "purpose": "Misura gli annunci e le conversioni.",
     "machine": true
   },
   "admitad": {
@@ -227,8 +250,19 @@
     "purpose": "Riproduce podcast ed episodi incorporati.",
     "machine": true
   },
+  "apple-sign-in": {
+    "purpose": "Consente l'accesso con un Apple Account.",
+    "machine": true
+  },
   "arcgis": {
     "purpose": "Mostra mappe incorporate.",
+    "machine": true
+  },
+  "arukereso": {
+    "purpose": "Misura le vendite e raccoglie recensioni sul negozio.",
+    "cookies": {
+      "hg_ocm_id": "Collega gli acquisti ai clic da Árukereső."
+    },
     "machine": true
   },
   "attentive": {
@@ -302,6 +336,16 @@
     "purpose": "Riproduce audio incorporati.",
     "machine": true
   },
+  "barion-pixel": {
+    "purpose": "Personalizza gli annunci in base all'attività di navigazione.",
+    "cookies": {
+      "ba_vid*": "Riconosce i visitatori per prevenire le frodi nei pagamenti.",
+      "ba_sid*": "Riconosce le sessioni per prevenire le frodi nei pagamenti.",
+      "BarionMarketingConsent.*": "Ricorda il consenso al marketing.",
+      "ba_test": "Verifica se è possibile memorizzare i cookie."
+    },
+    "machine": true
+  },
   "bazaarvoice": {
     "purpose": "Mostra recensioni e valutazioni dei clienti.",
     "cookies": {
@@ -315,12 +359,42 @@
     },
     "machine": true
   },
+  "bestprice": {
+    "purpose": "Misura le vendite e mostra i badge BestPrice.",
+    "cookies": {
+      "__bp-gid": "Riconosce il visitatore per gli ordini BestPrice.",
+      "__bp-orders": "Evita di inviare due volte lo stesso ordine.",
+      "__bp_click_token": "Collega un acquisto a un clic da BestPrice."
+    },
+    "machine": true
+  },
+  "biano": {
+    "purpose": "Personalizza gli annunci dei prodotti e misura gli acquisti.",
+    "cookies": {
+      "_biano": "Distingue i visitatori.",
+      "_biano_clid": "Registra le visite dagli annunci di prodotti Biano.",
+      "_biano_probe": "Verifica quale dominio del sito può memorizzare i cookie."
+    },
+    "machine": true
+  },
   "birdeye": {
     "purpose": "Mostra recensioni dei clienti e offre una chat.",
     "machine": true
   },
+  "bitrix24": {
+    "purpose": "Mostra moduli di contatto e widget di chat.",
+    "cookies": {
+      "b24_crm_guest_utm": "Ricorda la campagna da cui proviene la visita.",
+      "b24_sitebutton_hello": "Ricorda la chiusura del messaggio di saluto della chat."
+    },
+    "machine": true
+  },
   "bluesky": {
     "purpose": "Mostra post incorporati.",
+    "machine": true
+  },
+  "bold": {
+    "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
   "bookeo": {
@@ -344,6 +418,10 @@
   },
   "botpress": {
     "purpose": "Offre un chatbot IA.",
+    "machine": true
+  },
+  "box-now": {
+    "purpose": "Permette di scegliere un armadietto per la consegna dei pacchi.",
     "machine": true
   },
   "braintree": {
@@ -370,6 +448,14 @@
     "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
+  "bugherd": {
+    "purpose": "Raccoglie opinioni sul sito e segnalazioni di errori.",
+    "machine": true
+  },
+  "bugsnag": {
+    "purpose": "Traccia gli errori e le prestazioni del sito.",
+    "machine": true
+  },
   "bunny-fonts": {
     "purpose": "Carica i font del sito da bunny.net.",
     "machine": true
@@ -382,6 +468,14 @@
     "purpose": "Conta le visite a questo sito.",
     "cookies": {
       "burst_uid": "Distingue i visitatori."
+    },
+    "machine": true
+  },
+  "buttonizer": {
+    "purpose": "Mostra pulsanti di contatto e menu mobili.",
+    "cookies": {
+      "buttonizer_live_groups_opened": "Ricorda quali menu mobili sono aperti.",
+      "buttonizer-first-visit": "Limita l'apertura programmata del menu a una volta per sessione."
     },
     "machine": true
   },
@@ -433,12 +527,33 @@
     "purpose": "Mostra progetti grafici incorporati.",
     "machine": true
   },
+  "captivate": {
+    "purpose": "Riproduce podcast incorporati.",
+    "machine": true
+  },
   "carto": {
     "purpose": "Mostra riquadri di mappe.",
     "machine": true
   },
+  "cashfree": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
   "cdnjs": {
     "purpose": "Fornisce le librerie di codice usate dal sito.",
+    "machine": true
+  },
+  "ceros": {
+    "purpose": "Mostra contenuti interattivi incorporati.",
+    "machine": true
+  },
+  "channel-talk": {
+    "purpose": "Offre assistenza tramite chat dal vivo.",
+    "cookies": {
+      "ch-veil-id": "Riconosce i visitatori di ritorno della chat.",
+      "ch-session-*": "Mantiene la sessione della chat del visitatore.",
+      "ch-x-*": "Mantiene l'accesso alle app collegate alla chat."
+    },
     "machine": true
   },
   "chaport": {
@@ -480,6 +595,26 @@
     "cookies": {
       "Chatra.*": "Ricorda i visitatori e lo stato della chat."
     },
+    "machine": true
+  },
+  "chatway": {
+    "purpose": "Offre assistenza tramite chat dal vivo.",
+    "cookies": {
+      "ch_cw_*": "Ricorda la tua chat e i tuoi dati di contatto."
+    },
+    "machine": true
+  },
+  "chatwoot": {
+    "purpose": "Permette ai visitatori di chattare con l'assistenza.",
+    "cookies": {
+      "cw_conversation": "Conserva la conversazione tra pagine e visite.",
+      "cw_user_*": "Ricorda il visitatore identificato della chat.",
+      "cw_snooze_campaigns_till": "Sospende i messaggi ripetuti delle campagne in chat."
+    },
+    "machine": true
+  },
+  "checkfront": {
+    "purpose": "Consente ai visitatori di prenotare online.",
     "machine": true
   },
   "checkout-com": {
@@ -543,6 +678,13 @@
     },
     "machine": true
   },
+  "clickcease": {
+    "purpose": "Rileva i clic fraudolenti sugli annunci.",
+    "cookies": {
+      "_cheq_rti_en": "Aiuta a rilevare bot e visite fraudolente."
+    },
+    "machine": true
+  },
   "clickpay": {
     "purpose": "Elabora i pagamenti online.",
     "machine": true
@@ -577,12 +719,20 @@
     "purpose": "Misura le visite senza cookie.",
     "machine": true
   },
+  "cloudinary": {
+    "purpose": "Fornisce immagini e mostra gallerie di prodotti.",
+    "machine": true
+  },
   "cloudpano": {
     "purpose": "Mostra tour virtuali a 360° incorporati.",
     "machine": true
   },
   "cloudup": {
     "purpose": "Mostra file e contenuti multimediali incorporati.",
+    "machine": true
+  },
+  "coccoc-ads": {
+    "purpose": "Misura le visite dagli annunci e le conversioni.",
     "machine": true
   },
   "codepen": {
@@ -597,8 +747,27 @@
     "purpose": "Mostra moduli incorporati.",
     "machine": true
   },
+  "collect-chat": {
+    "purpose": "Offre chatbot e moduli in forma di conversazione.",
+    "cookies": {
+      "collect_chat_*": "Ricorda le visite e le interazioni con il chatbot."
+    },
+    "machine": true
+  },
   "comm100": {
     "purpose": "Chat dal vivo con l’assistenza.",
+    "machine": true
+  },
+  "commission-factory": {
+    "purpose": "Traccia le vendite dai link di affiliazione.",
+    "cookies": {
+      "cfjump-tag-click": "Ricorda il clic di affiliazione per attribuire la vendita.",
+      "cfjump-tag-gclid": "Collega un clic su un annuncio a una vendita."
+    },
+    "machine": true
+  },
+  "conekta": {
+    "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
   "connectif": {
@@ -673,6 +842,10 @@
     },
     "machine": true
   },
+  "curator-io": {
+    "purpose": "Mostra feed dei social media incorporati.",
+    "machine": true
+  },
   "customer-alliance": {
     "purpose": "Mostra recensioni e valutazioni dei clienti.",
     "machine": true
@@ -681,6 +854,21 @@
     "purpose": "Traccia le visite per il marketing automatico via email.",
     "cookies": {
       "_cio*": "Ricorda l’identità del visitatore per il marketing via email."
+    },
+    "machine": true
+  },
+  "cux": {
+    "purpose": "Registra le visite e crea mappe di calore.",
+    "cookies": {
+      "_cux_pv*": "Identifica le visualizzazioni di pagina e i relativi orari.",
+      "_cux_ref": "Ricorda la pagina di provenienza.",
+      "_cux_s": "Identifica la sessione corrente.",
+      "_cux_u": "Distingue i visitatori.",
+      "_cux_v*": "Identifica le visite e i relativi orari.",
+      "_cux_e*": "Ricorda le visite escluse dall'analisi e i relativi orari.",
+      "_cux_lrid": "Collega una visita a Google Analytics.",
+      "_cux_n*": "Identifica le connessioni CUX e i relativi orari.",
+      "_cux_pr": "Aiuta a misurare gli aggiornamenti delle pagine."
     },
     "machine": true
   },
@@ -710,6 +898,10 @@
       "dd_site_test_*": "Verifica quale dominio può memorizzare cookie.",
       "dd_cookie_test_*": "Verifica che i cookie funzionino."
     },
+    "machine": true
+  },
+  "datatables": {
+    "purpose": "Fornisce il codice per le tabelle interattive.",
     "machine": true
   },
   "digiaccess": {
@@ -742,11 +934,38 @@
     "purpose": "Offre la ricerca nel negozio.",
     "machine": true
   },
+  "doppler": {
+    "purpose": "Mostra moduli di iscrizione e traccia le visite.",
+    "cookies": {
+      "_dha__*": "Ricorda i visitatori e le loro attività."
+    },
+    "machine": true
+  },
   "drip": {
     "purpose": "Traccia le visite per automatizzare le email.",
     "cookies": {
       "_drip_client_*": "Ricorda il visitatore e traccia le attività sul sito.",
       "_dripSegment*": "Ricorda quali moduli di iscrizione può vedere il visitatore."
+    },
+    "machine": true
+  },
+  "dynamic-yield": {
+    "purpose": "Personalizza i contenuti e i prodotti consigliati.",
+    "cookies": {
+      "_dyid": "Distingue i visitatori per la personalizzazione.",
+      "_dyjsession": "Identifica le visite per la personalizzazione.",
+      "_dy_soct": "Limita la frequenza con cui vengono mostrate le campagne.",
+      "_dyid_server": "Riconosce i visitatori di ritorno.",
+      "_dy_cs_*": "Supporta campagne di personalizzazione su misura."
+    },
+    "machine": true
+  },
+  "dynamics-365-marketing": {
+    "purpose": "Mostra moduli di iscrizione per il marketing.",
+    "cookies": {
+      "_msci": "Identifica il visitatore per il tracciamento sul sito.",
+      "msdynci_trackingContext": "Collega l'attività sul sito a un messaggio di marketing.",
+      "msdynmkt_formsubmissionid": "Collega l'attività sul sito a un modulo inviato."
     },
     "machine": true
   },
@@ -775,6 +994,15 @@
       "eg_params": "Ricorda i parametri della campagna e la pagina di provenienza.",
       "key_egoi_data": "Identifica il contatto per il tracciamento di marketing.",
       "key_egoi_client": "Ricorda l'account E-goi usato per il tracciamento."
+    },
+    "machine": true
+  },
+  "ecomail": {
+    "purpose": "Mostra moduli di iscrizione e traccia le visite.",
+    "cookies": {
+      "ecvisits*": "Conta le visite per regolare la visualizzazione del modulo di iscrizione.",
+      "ecsession*": "Raggruppa le visite per regolare la visualizzazione del modulo di iscrizione.",
+      "ecmid*": "Collega l'attività sul sito a un contatto email."
     },
     "machine": true
   },
@@ -821,11 +1049,19 @@
     "purpose": "Mostra schede di link incorporate.",
     "machine": true
   },
+  "embedsocial": {
+    "purpose": "Mostra feed dei social media e recensioni.",
+    "machine": true
+  },
   "encharge": {
     "purpose": "Traccia le visite e mostra moduli di iscrizione.",
     "cookies": {
       "encheventsnippet": "Distingue i visitatori."
     },
+    "machine": true
+  },
+  "epayco": {
+    "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
   "equalweb": {
@@ -844,6 +1080,10 @@
       "et_oi_v2": "Memorizza la rinuncia al tracciamento del visitatore.",
       "isSdEnabled": "Indica se viene misurata la profondità di scorrimento."
     },
+    "machine": true
+  },
+  "eventbrite": {
+    "purpose": "Consente ai visitatori di acquistare biglietti per eventi.",
     "machine": true
   },
   "eventfrog": {
@@ -904,6 +1144,15 @@
     },
     "machine": true
   },
+  "fera": {
+    "purpose": "Mostra recensioni, foto e video dei clienti.",
+    "cookies": {
+      "banana_stand_visitor_id": "Permette di inviare e modificare le tue recensioni.",
+      "Fera.Api.ServerNum": "Ricorda quale server usare per le recensioni.",
+      "Fera.App.currentShopper": "Ricorda i dati del cliente forniti dal negozio."
+    },
+    "machine": true
+  },
   "firstpromoter": {
     "purpose": "Traccia iscrizioni e vendite dai link di affiliazione.",
     "cookies": {
@@ -922,6 +1171,10 @@
     "purpose": "Mostra foto incorporate.",
     "machine": true
   },
+  "flutterwave": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
   "fomo": {
     "purpose": "Mostra gli acquisti recenti e le attività dei visitatori.",
     "cookies": {
@@ -935,12 +1188,27 @@
     "purpose": "Carica le icone del sito da Font Awesome.",
     "machine": true
   },
+  "formassembly": {
+    "purpose": "Mostra moduli incorporati.",
+    "machine": true
+  },
+  "formrun": {
+    "purpose": "Mostra moduli e aiuta a compilarli.",
+    "machine": true
+  },
   "formstack": {
     "purpose": "Mostra moduli incorporati.",
     "machine": true
   },
   "found-ee": {
     "purpose": "Crea pubblici pubblicitari dai visitatori del sito.",
+    "machine": true
+  },
+  "foxentry": {
+    "purpose": "Verifica e completa i dati di contatto.",
+    "cookies": {
+      "foxentryCookieMode": "Ricorda l'impostazione del consenso ai cookie."
+    },
     "machine": true
   },
   "fraud-blocker": {
@@ -959,8 +1227,26 @@
     "purpose": "Protegge i moduli da spam e bot.",
     "machine": true
   },
+  "frisbii": {
+    "purpose": "Elabora i pagamenti.",
+    "machine": true
+  },
   "fullstory": {
     "purpose": "Registrazioni delle sessioni e analisi di utilizzo.",
+    "machine": true
+  },
+  "fundraise-up": {
+    "purpose": "Mostra moduli per donazioni e widget per la raccolta fondi.",
+    "cookies": {
+      "fundraiseup_cid": "Identifica i browser per rilevare e prevenire le frodi nelle donazioni.",
+      "fundraiseup_consent": "Ricorda le scelte di consenso ai cookie su Campaign Pages.",
+      "fundraiseup_func": "Ricorda le preferenze e le interazioni con i widget per le donazioni.",
+      "fundraiseup_stat": "Misura le visualizzazioni di pagina, il tempo trascorso e gli errori.",
+      "fundraiseup_mark": "Ricorda il consenso all'invio di eventi di analisi e marketing.",
+      "fundraiseup_tld_probe": "Verifica quale dominio del sito può memorizzare i cookie.",
+      "fundraiseup_session": "Ricorda le scelte di donazione nelle configurazioni precedenti.",
+      "fundraiseup_debug": "Ricorda se la risoluzione dei problemi è attiva."
+    },
     "machine": true
   },
   "futy": {
@@ -979,6 +1265,13 @@
     },
     "machine": true
   },
+  "genesys-cloud": {
+    "purpose": "Offre una chat web con operatori e bot.",
+    "cookies": {
+      "_genesysJsCanary": "Verifica il dominio usato per memorizzare i dati della chat."
+    },
+    "machine": true
+  },
   "getbutton": {
     "purpose": "Mostra un pulsante per WhatsApp e le chat di messaggistica.",
     "cookies": {
@@ -988,6 +1281,10 @@
   },
   "getresponse": {
     "purpose": "Mostra moduli di iscrizione e traccia le visite.",
+    "machine": true
+  },
+  "getsitecontrol": {
+    "purpose": "Mostra moduli di iscrizione e pop-up promozionali.",
     "machine": true
   },
   "getyourguide": {
@@ -1003,6 +1300,34 @@
     "cookies": {
       "_gh_sess": "Mantiene lo stato temporaneo della sessione.",
       "_octo": "Gestisce le sessioni e misura l’uso del servizio."
+    },
+    "machine": true
+  },
+  "givebutter": {
+    "purpose": "Mostra moduli per donazioni e iscrizioni.",
+    "machine": true
+  },
+  "glami": {
+    "purpose": "Traccia le visite e gli acquisti per personalizzare gli annunci.",
+    "cookies": {
+      "gp_g": "Ricorda se la visita proviene da GLAMI.",
+      "glm_gci": "Memorizza l'identificatore del clic sull'annuncio.",
+      "gp_s": "Distingue i visitatori durante la navigazione nel negozio.",
+      "gp_e": "Memorizza l'identificatore del clic sull'annuncio.",
+      "glm_usr*": "Riconosce l'utente GLAMI."
+    },
+    "machine": true
+  },
+  "gls": {
+    "purpose": "Permette di scegliere un punto di ritiro dei pacchi.",
+    "machine": true
+  },
+  "godaddy-analytics": {
+    "purpose": "Misura le visite e le prestazioni delle pagine.",
+    "cookies": {
+      "_tccl_visitor": "Distingue i visitatori.",
+      "_tccl_visit": "Distingue le visite.",
+      "_scc_session": "Conta le pagine e registra le attività durante una visita."
     },
     "machine": true
   },
@@ -1112,6 +1437,21 @@
     },
     "machine": true
   },
+  "goout": {
+    "purpose": "Mostra elenchi di eventi e moduli per prenotare biglietti.",
+    "cookies": {
+      "goout_debug": "Attiva il debug del widget."
+    },
+    "machine": true
+  },
+  "gopay": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
+  "gorgias": {
+    "purpose": "Offre chat dal vivo e assistenza clienti.",
+    "machine": true
+  },
   "gravatar": {
     "purpose": "Mostra le immagini del profilo accanto ai commenti.",
     "machine": true
@@ -1135,6 +1475,14 @@
   },
   "gumroad": {
     "purpose": "Mostra i prodotti e apre il pagamento.",
+    "machine": true
+  },
+  "hand-talk": {
+    "purpose": "Aggiunge la lingua dei segni e strumenti di accessibilità.",
+    "machine": true
+  },
+  "hatena": {
+    "purpose": "Mostra pulsanti per i segnalibri e il loro conteggio.",
     "machine": true
   },
   "hcaptcha": {
@@ -1174,8 +1522,19 @@
     },
     "machine": true
   },
+  "heureka": {
+    "purpose": "Misura le vendite dai link di Heureka.",
+    "cookies": {
+      "hg_ocm_id": "Collega gli acquisti ai clic da Heureka."
+    },
+    "machine": true
+  },
   "heyflow": {
     "purpose": "Mostra moduli e funnel incorporati.",
+    "machine": true
+  },
+  "hostinger-reach": {
+    "purpose": "Mostra moduli di iscrizione alla newsletter.",
     "machine": true
   },
   "hotjar": {
@@ -1208,8 +1567,28 @@
     },
     "machine": true
   },
+  "hubspot-meetings": {
+    "purpose": "Consente ai visitatori di prenotare incontri.",
+    "machine": true
+  },
   "hyperpay": {
     "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
+  "hyros": {
+    "purpose": "Traccia le visite e le conversioni pubblicitarie.",
+    "machine": true
+  },
+  "ihomefinder": {
+    "purpose": "Offre la ricerca e gli annunci di immobili.",
+    "cookies": {
+      "ihf_session_id": "Identifica la sessione di ricerca degli immobili.",
+      "ihf_last_search_url": "Ricorda l'ultima ricerca di immobili.",
+      "ihf_error_mode_times": "Registra gli errori recenti nella ricerca di immobili.",
+      "ihf_subscriber_id": "Identifica l'iscritto al servizio di ricerca degli immobili.",
+      "ihf_remember_me": "Ricorda l'accesso allo strumento di gestione degli immobili.",
+      "ihf_lead_capture_user_id": "Identifica un visitatore per la raccolta di contatti commerciali."
+    },
     "machine": true
   },
   "imgur": {
@@ -1233,6 +1612,14 @@
   },
   "infolinks": {
     "purpose": "Mostra annunci nel testo.",
+    "machine": true
+  },
+  "infomaniak-vod": {
+    "purpose": "Mostra video incorporati.",
+    "machine": true
+  },
+  "inpost": {
+    "purpose": "Consente il checkout e la scelta del punto di ritiro.",
     "machine": true
   },
   "insider": {
@@ -1270,6 +1657,16 @@
     },
     "machine": true
   },
+  "invoca": {
+    "purpose": "Traccia quali campagne di marketing generano chiamate.",
+    "cookies": {
+      "invoca_session": "Collega le visite e le chiamate alle fonti di marketing.",
+      "invoca_revision": "Ricorda la versione del tag in fase di test.",
+      "rrCookie_affiliateInfo*": "Ricorda la fonte di marketing e il numero di telefono.",
+      "invoca_id": "Ricorda una campagna di marketing selezionata."
+    },
+    "machine": true
+  },
   "islamicfinder": {
     "purpose": "Mostra gli orari di preghiera.",
     "machine": true
@@ -1279,6 +1676,10 @@
     "cookies": {
       "COOKIE_ID_pico_lsid": "Misura come i visitatori usano la pubblicazione incorporata."
     },
+    "machine": true
+  },
+  "iyzico": {
+    "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
   "izooto": {
@@ -1304,6 +1705,10 @@
   },
   "jetpack-stats": {
     "purpose": "Conta le visite.",
+    "machine": true
+  },
+  "jitsi": {
+    "purpose": "Consente riunioni video incorporate.",
     "machine": true
   },
   "jivochat": {
@@ -1335,6 +1740,13 @@
   },
   "jw-player": {
     "purpose": "Mostra video incorporati.",
+    "machine": true
+  },
+  "kakao-pixel": {
+    "purpose": "Misura gli annunci e mostra annunci personalizzati.",
+    "cookies": {
+      "_kclid": "Memorizza il clic sull'annuncio per misurare le conversioni."
+    },
     "machine": true
   },
   "kameleoon": {
@@ -1402,6 +1814,10 @@
     },
     "machine": true
   },
+  "komoju": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
   "komoot": {
     "purpose": "Mostra mappe di percorsi incorporate.",
     "machine": true
@@ -1418,8 +1834,26 @@
     "purpose": "Mostra tour virtuali a 360° incorporati.",
     "machine": true
   },
+  "kvikk": {
+    "purpose": "Permette di scegliere un punto di ritiro dei pacchi.",
+    "machine": true
+  },
+  "kwai-pixel": {
+    "purpose": "Misura gli annunci Kwai e le conversioni.",
+    "cookies": {
+      "kwai_uuid": "Distingue i visitatori per la misurazione degli annunci.",
+      "ks_px_test": "Ricorda che il pixel è in fase di test.",
+      "_k_gid_collect": "Evita di inviare due volte lo stesso identificatore.",
+      "_k_cspcb": "Ricorda a quale indirizzo inviare gli eventi."
+    },
+    "machine": true
+  },
   "laposta": {
     "purpose": "Mostra moduli di iscrizione alla newsletter.",
+    "machine": true
+  },
+  "launchdarkly": {
+    "purpose": "Esegue test A/B e ne misura i risultati.",
     "machine": true
   },
   "lead-forensics": {
@@ -1459,6 +1893,23 @@
     "purpose": "Riproduce episodi di podcast incorporati.",
     "machine": true
   },
+  "lightwidget": {
+    "purpose": "Mostra feed di Instagram.",
+    "machine": true
+  },
+  "line-social": {
+    "purpose": "Mostra pulsanti LINE per condividere, aggiungere amici e Mi piace.",
+    "machine": true
+  },
+  "line-tag": {
+    "purpose": "Misura gli annunci LINE e crea gruppi di pubblico pubblicitario.",
+    "cookies": {
+      "__lt__cid*": "Distingue i visitatori per la misurazione degli annunci.",
+      "__lt__sid*": "Raggruppa le visite in sessioni per la misurazione degli annunci.",
+      "__lt__m_*": "Collega i clic sui messaggi LINE alle conversioni."
+    },
+    "machine": true
+  },
   "linkedin-embed": {
     "purpose": "Mostra post e badge di LinkedIn incorporati.",
     "cookies": {
@@ -1492,6 +1943,10 @@
     },
     "machine": true
   },
+  "liveinternet": {
+    "purpose": "Misura le visite e le visualizzazioni di pagina.",
+    "machine": true
+  },
   "liveperson": {
     "purpose": "Chat dal vivo e messaggi di assistenza.",
     "cookies": {
@@ -1515,6 +1970,10 @@
   },
   "loom": {
     "purpose": "Mostra registrazioni dello schermo incorporate.",
+    "machine": true
+  },
+  "loqate": {
+    "purpose": "Suggerisce indirizzi durante la digitazione.",
     "machine": true
   },
   "loyaltylion": {
@@ -1544,7 +2003,10 @@
     "cookies": {
       "mailchimp_user_email": "Ricorda l'email del cliente per i promemoria del carrello.",
       "mailchimp.cart.previous_email": "Elimina i vecchi dati del carrello dopo una modifica dell'email.",
-      "mailchimp.cart.current_email": "Conserva l'email del cliente per il carrello corrente."
+      "mailchimp.cart.current_email": "Conserva l'email del cliente per il carrello corrente.",
+      "mailchimp_campaign_id": "Ricorda la campagna email da cui proviene il cliente.",
+      "mailchimp_email_id": "Ricorda su quale email ha fatto clic il cliente.",
+      "mailchimp_landing_site": "Ricorda la prima pagina visitata dal cliente."
     },
     "machine": true
   },
@@ -1559,6 +2021,15 @@
   },
   "mailjet": {
     "purpose": "Mostra moduli di iscrizione alla newsletter.",
+    "machine": true
+  },
+  "mailkit": {
+    "purpose": "Traccia le visite per l'email marketing.",
+    "cookies": {
+      "_mktr_*": "Ricorda gli eventi sul sito per l'email marketing.",
+      "TRK_*": "Collega le visite e le conversioni alle campagne email.",
+      "MKT_*": "Identifica i visitatori provenienti dalle campagne email."
+    },
     "machine": true
   },
   "mailmunch": {
@@ -1582,12 +2053,30 @@
     "purpose": "Mostra moduli di iscrizione alla newsletter.",
     "machine": true
   },
+  "manago": {
+    "purpose": "Traccia le visite per il marketing personalizzato.",
+    "cookies": {
+      "smuuid": "Identifica i visitatori anonimi per il marketing.",
+      "smclient": "Collega le visite a un contatto identificato.",
+      "smvr": "Registra il numero di visite e di visualizzazioni di pagina.",
+      "_smwp_token": "Registra il browser per le notifiche.",
+      "sm_token_check": "Ricorda il controllo della registrazione per le notifiche."
+    },
+    "machine": true
+  },
   "mapbox": {
     "purpose": "Mostra mappe incorporate.",
     "machine": true
   },
   "maptiler": {
     "purpose": "Mostra mappe incorporate.",
+    "machine": true
+  },
+  "mapy": {
+    "purpose": "Mostra mappe incorporate.",
+    "cookies": {
+      "User-Id": "Verifica le modifiche all'aspetto e alle funzioni della mappa."
+    },
     "machine": true
   },
   "marketo": {
@@ -1641,11 +2130,39 @@
     },
     "machine": true
   },
+  "medallia": {
+    "purpose": "Raccoglie opinioni sul sito.",
+    "cookies": {
+      "kampyle*": "Misura le visite e seleziona gli inviti ai sondaggi.",
+      "Tld-kampyle*": "Misura le visite e seleziona gli inviti ai sondaggi.",
+      "md_isSurveySubmittedInSession": "Ricorda se è stato inviato un sondaggio.",
+      "Tld-md_isSurveySubmittedInSession": "Ricorda se è stato inviato un sondaggio."
+    },
+    "machine": true
+  },
   "media-net": {
     "purpose": "Mostra annunci in base al contenuto della pagina.",
     "cookies": {
       "mnet_ad_pref_close": "Ricorda quali spazi pubblicitari sono stati chiusi.",
       "mnet_session_depth": "Registra quante pagine sono state visitate."
+    },
+    "machine": true
+  },
+  "memberful": {
+    "purpose": "Consente l'iscrizione e l'accesso all'account.",
+    "machine": true
+  },
+  "mercado-pago": {
+    "purpose": "Elabora i pagamenti e previene le frodi.",
+    "cookies": {
+      "mp_st_variant": "Ricorda quale versione del checkout viene mostrata."
+    },
+    "machine": true
+  },
+  "mercado-pago-melidata": {
+    "purpose": "Traccia le visite e le interazioni durante il checkout.",
+    "cookies": {
+      "_wcmpid": "Distingue i visitatori per il tracciamento del checkout."
     },
     "machine": true
   },
@@ -1753,6 +2270,37 @@
     "purpose": "Mostra un orario dei corsi con link di prenotazione.",
     "machine": true
   },
+  "monsido": {
+    "purpose": "Misura le visite e le interazioni dei visitatori.",
+    "cookies": {
+      "monsido": "Riconosce i visitatori di ritorno."
+    },
+    "machine": true
+  },
+  "montonio": {
+    "purpose": "Elabora i pagamenti e offre opzioni di consegna.",
+    "cookies": {
+      "montonio_tz": "Memorizza il fuso orario per offrire i pagamenti disponibili."
+    },
+    "machine": true
+  },
+  "moosend": {
+    "purpose": "Mostra moduli di iscrizione e traccia le visite.",
+    "cookies": {
+      "MOOSEND_USER_ID": "Distingue i visitatori.",
+      "MOOSEND_SITE_ID": "Identifica il sito sottoposto a tracciamento.",
+      "msf_submitted_*": "Ricorda che è stato inviato un modulo.",
+      "msf_shown_*": "Ricorda che è stato mostrato un modulo."
+    },
+    "machine": true
+  },
+  "moshimo": {
+    "purpose": "Traccia le vendite dai link di affiliazione.",
+    "cookies": {
+      "MDK_maf": "Ricorda il clic di affiliazione per attribuire la vendita."
+    },
+    "machine": true
+  },
   "mouseflow": {
     "purpose": "Mappe di calore e registrazioni delle sessioni.",
     "cookies": {
@@ -1788,6 +2336,18 @@
     "purpose": "Carica font con licenza e conta le visualizzazioni di pagina.",
     "machine": true
   },
+  "nagich": {
+    "purpose": "Aggiunge strumenti di accessibilità alla pagina.",
+    "machine": true
+  },
+  "naver-analytics": {
+    "purpose": "Misura le visite, gli annunci e le conversioni.",
+    "cookies": {
+      "wcs_bt": "Ricorda l'ultima visita a ogni sito misurato.",
+      "_fwb": "Distingue i visitatori."
+    },
+    "machine": true
+  },
   "new-relic": {
     "purpose": "Misura le prestazioni del sito.",
     "cookies": {
@@ -1796,7 +2356,28 @@
     },
     "machine": true
   },
+  "nexi-checkout": {
+    "purpose": "Elabora i pagamenti online.",
+    "cookies": {
+      "DeviceTag": "Ricorda il tuo dispositivo se scegli di salvare i dati."
+    },
+    "machine": true
+  },
   "nexi-xpay": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
+  "nitropack": {
+    "purpose": "Velocizza il caricamento delle pagine e fornisce i file del sito.",
+    "cookies": {
+      "nitroCachedPage": "Registra se la pagina è stata ottimizzata.",
+      "nitroCache": "Evita di ripetere le richieste di pagine nella cache.",
+      "np_cache_variation": "Ricorda la variante della pagina nella cache fornita al visitatore.",
+      "nitroImpactGroup": "Mantiene il visitatore in un gruppo di test delle prestazioni."
+    },
+    "machine": true
+  },
+  "novalnet": {
     "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
@@ -1830,6 +2411,10 @@
     },
     "machine": true
   },
+  "omny-studio": {
+    "purpose": "Riproduce podcast incorporati.",
+    "machine": true
+  },
   "onesignal": {
     "purpose": "Invia notifiche push web e messaggi in-app.",
     "machine": true
@@ -1841,6 +2426,10 @@
       "__obref": "Distingue i visitatori.",
       "__oaiq_consent": "Memorizza la scelta di consenso per la misurazione."
     },
+    "machine": true
+  },
+  "openpay": {
+    "purpose": "Elabora i pagamenti con carta e previene le frodi.",
     "machine": true
   },
   "openstreetmap": {
@@ -1909,12 +2498,27 @@
     },
     "machine": true
   },
+  "packeta": {
+    "purpose": "Permette di scegliere un luogo di consegna o ritiro.",
+    "cookies": {
+      "favorite-pickup-points": "Ricorda i tuoi punti di ritiro preferiti."
+    },
+    "machine": true
+  },
   "paddle": {
     "purpose": "Gestisce il checkout ed elabora i pagamenti.",
     "machine": true
   },
   "paddle-retain": {
     "purpose": "Mostra offerte di fatturazione e traccia l'utilizzo.",
+    "machine": true
+  },
+  "pagar-me": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
+  "pagbank": {
+    "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
   "parsely": {
@@ -1927,11 +2531,19 @@
     },
     "machine": true
   },
+  "patreon": {
+    "purpose": "Mostra un pulsante di iscrizione a Patreon.",
+    "machine": true
+  },
   "pay-nl": {
     "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
   "paymob": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
+  "paynow-pl": {
     "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
@@ -1957,7 +2569,27 @@
     "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
+  "paysera": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
+  "paystack": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
   "paytabs": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
+  "paytr": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
+  "payu": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
+  "peach-payments": {
     "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
@@ -1972,6 +2604,10 @@
       "_pendo_guides_blocked.*": "Evita richieste ripetute per le guide bloccate.",
       "_pendo_launcher-closed.*": "Ricorda che il pulsante di avvio delle guide è stato chiuso."
     },
+    "machine": true
+  },
+  "phonepe": {
+    "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
   "phorest": {
@@ -1991,6 +2627,13 @@
       "idrxvr": "Distingue i visitatori tramite un ID assegnato dal server.",
       "atidx": "Distingue i visitatori tramite un ID assegnato dal server.",
       "atid": "Distingue i visitatori tramite un ID assegnato dal server."
+    },
+    "machine": true
+  },
+  "pingdom": {
+    "purpose": "Misura le prestazioni del sito.",
+    "cookies": {
+      "pa-l": "Raggruppa le visualizzazioni di pagina e riconosce le visite di ritorno."
     },
     "machine": true
   },
@@ -2047,6 +2690,14 @@
     "purpose": "Misura le visite senza cookie.",
     "machine": true
   },
+  "plerdy": {
+    "purpose": "Misura le visite, i clic e le conversioni.",
+    "cookies": {
+      "show_plerdy_form_*": "Ricorda se è possibile mostrare di nuovo un pop-up.",
+      "plerdy_ses": "Collega un acquisto alla tua visita."
+    },
+    "machine": true
+  },
   "pocket-casts": {
     "purpose": "Riproduce podcast incorporati.",
     "machine": true
@@ -2095,6 +2746,13 @@
     "purpose": "Mostra le opzioni per acquistare ora e pagare dopo.",
     "machine": true
   },
+  "powr": {
+    "purpose": "Mostra contenuti incorporati e widget interattivi.",
+    "cookies": {
+      "powr_form_*": "Evita invii ripetuti del modulo."
+    },
+    "machine": true
+  },
   "privy": {
     "purpose": "Mostra pop-up e moduli di iscrizione.",
     "cookies": {
@@ -2102,8 +2760,16 @@
     },
     "machine": true
   },
+  "productreview": {
+    "purpose": "Mostra recensioni e valutazioni dei clienti.",
+    "machine": true
+  },
   "provenexpert": {
     "purpose": "Mostra recensioni dei clienti e un sigillo di valutazione.",
+    "machine": true
+  },
+  "przelewy24": {
+    "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
   "pure-chat": {
@@ -2122,6 +2788,18 @@
   },
   "pushengage": {
     "purpose": "Invia notifiche push nel browser.",
+    "machine": true
+  },
+  "pushpushgo": {
+    "purpose": "Invia notifiche push nel browser.",
+    "machine": true
+  },
+  "qualified": {
+    "purpose": "Traccia le visite e offre una chat di vendita.",
+    "cookies": {
+      "__q_state_*": "Ricorda il visitatore e le sue attività nella chat di vendita.",
+      "__q_domainTest": "Verifica il dominio del sito per il widget di chat."
+    },
     "machine": true
   },
   "qualtrics": {
@@ -2203,6 +2881,19 @@
     "purpose": "Chat di assistenza clienti.",
     "machine": true
   },
+  "recite-me": {
+    "purpose": "Aggiunge strumenti di accessibilità alla pagina.",
+    "cookies": {
+      "Recite.Persist": "Mantiene attiva la barra degli strumenti tra le pagine.",
+      "Recite.Preferences": "Ricorda le preferenze di accessibilità.",
+      "Recite.User": "Collega gli eventi di utilizzo della barra degli strumenti a un visitatore."
+    },
+    "machine": true
+  },
+  "reclame-aqui": {
+    "purpose": "Mostra sigilli di reputazione e verifica.",
+    "machine": true
+  },
   "reddit-embed": {
     "purpose": "Mostra post e commenti di Reddit incorporati.",
     "machine": true
@@ -2226,6 +2917,10 @@
     "purpose": "Permette di chattare con il team del sito.",
     "machine": true
   },
+  "responsivevoice": {
+    "purpose": "Legge ad alta voce i testi del sito.",
+    "machine": true
+  },
   "reverbnation": {
     "purpose": "Riproduce audio incorporati.",
     "machine": true
@@ -2238,6 +2933,34 @@
     "purpose": "Mostra recensioni e valutazioni dei clienti.",
     "machine": true
   },
+  "robokassa": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
+  "roistat": {
+    "purpose": "Misura le visite e le conversioni pubblicitarie.",
+    "cookies": {
+      "roistat_*": "Traccia le visite, le chiamate, le email e le chat."
+    },
+    "machine": true
+  },
+  "rubeus": {
+    "purpose": "Traccia le visite per il reclutamento di studenti.",
+    "machine": true
+  },
+  "rudderstack": {
+    "purpose": "Raccoglie i dati delle visite per gli altri strumenti del sito.",
+    "cookies": {
+      "rl_anonymous_id": "Distingue i visitatori.",
+      "rl_user_id": "Memorizza l'utente identificato.",
+      "rl_trait": "Memorizza informazioni sul visitatore.",
+      "rl_group_*": "Memorizza il gruppo del visitatore e i relativi dettagli.",
+      "rl_page_init_*": "Ricorda la prima provenienza del visitatore.",
+      "rl_session": "Memorizza informazioni sulla visita corrente.",
+      "rl_auth_token": "Memorizza un token di autenticazione fornito."
+    },
+    "machine": true
+  },
   "rumble": {
     "purpose": "Mostra video incorporati.",
     "machine": true
@@ -2246,8 +2969,24 @@
     "purpose": "Misura le visite senza cookie.",
     "machine": true
   },
+  "salesforce-chat": {
+    "purpose": "Chat dal vivo e messaggi di assistenza.",
+    "machine": true
+  },
+  "salesforce-personalization": {
+    "purpose": "Personalizza i contenuti in base alle tue visite.",
+    "cookies": {
+      "_evga_*": "Ricorda l'identità del visitatore per personalizzare i contenuti.",
+      "_sfid_*": "Ricorda il consenso al tracciamento e l'identità del visitatore."
+    },
+    "machine": true
+  },
   "salesviewer": {
     "purpose": "Identifica le aziende che visitano il sito.",
+    "machine": true
+  },
+  "sameday": {
+    "purpose": "Seleziona un armadietto per la consegna durante il checkout.",
     "machine": true
   },
   "scalapay": {
@@ -2271,6 +3010,20 @@
       "ajs_anonymous_id": "Distingue i visitatori.",
       "ajs_user_id": "Memorizza l'utente connesso.",
       "ajs_group_id": "Memorizza il gruppo a cui appartiene il visitatore."
+    },
+    "machine": true
+  },
+  "sendcloud": {
+    "purpose": "Permette di scegliere un punto di ritiro per la consegna.",
+    "machine": true
+  },
+  "sender": {
+    "purpose": "Mostra moduli di iscrizione via email e pop-up.",
+    "cookies": {
+      "sender_subscriber_id": "Collega le visite e gli acquisti a un iscritto e a una campagna.",
+      "sender_popup_shown_*": "Ricorda quando è stato mostrato l'ultimo pop-up.",
+      "sender_subscribed_*": "Nasconde un pop-up dopo l'iscrizione del visitatore.",
+      "sender_country": "Ricorda il paese per i campi del telefono e della data."
     },
     "machine": true
   },
@@ -2348,6 +3101,20 @@
     "purpose": "Fornisce più velocemente le immagini del sito.",
     "machine": true
   },
+  "shutto-translation": {
+    "purpose": "Traduce i contenuti del sito.",
+    "cookies": {
+      "stt_lang": "Ricorda la lingua selezionata."
+    },
+    "machine": true
+  },
+  "sift": {
+    "purpose": "Aiuta a prevenire le frodi nei pagamenti.",
+    "cookies": {
+      "__ssid": "Riconosce i visitatori per aiutare a prevenire le frodi."
+    },
+    "machine": true
+  },
   "simple-analytics": {
     "purpose": "Misura le visite senza cookie.",
     "machine": true
@@ -2356,6 +3123,16 @@
     "purpose": "Mostra un calendario di prenotazione incorporato.",
     "cookies": {
       "sb_widget": "Registra l’uso del widget di prenotazione."
+    },
+    "machine": true
+  },
+  "siteimprove": {
+    "purpose": "Misura le visite e il comportamento dei visitatori.",
+    "cookies": {
+      "nmstat": "Distingue i visitatori e collega le visualizzazioni di pagina.",
+      "szcib": "Memorizza la scelta sui cookie nel vecchio banner del consenso.",
+      "sz-feedback-should-hide": "Ricorda che il widget per le opinioni è stato chiuso.",
+      "sz_notrack": "Ricorda la scelta di disattivare l'analisi."
     },
     "machine": true
   },
@@ -2381,6 +3158,37 @@
     "purpose": "Crea e traccia link di affiliazione.",
     "machine": true
   },
+  "sklik": {
+    "purpose": "Misura le conversioni degli annunci e mostra annunci mirati.",
+    "cookies": {
+      "sznaiid": "Collega gli acquisti ai clic sugli annunci."
+    },
+    "machine": true
+  },
+  "skroutz": {
+    "purpose": "Misura le visite e le vendite da Skroutz.",
+    "cookies": {
+      "__skr_nltcs_ss": "Collega le visite provenienti da Skroutz.",
+      "__sa_session": "Mantiene la visita corrente per l'analisi.",
+      "__skr_nltcs_mt": "Memorizza i dettagli della visita per l'analisi.",
+      "_sa_meta": "Memorizza i dettagli della visita per l'analisi.",
+      "__b_skr_nltcs_ss": "Collega le visite provenienti da Skroutz.",
+      "__b_sa_session": "Mantiene la visita corrente per l'analisi.",
+      "__b_skr_nltcs_mt": "Memorizza i dettagli della visita per l'analisi."
+    },
+    "machine": true
+  },
+  "sleeknote": {
+    "purpose": "Mostra pop-up e moduli di iscrizione.",
+    "cookies": {
+      "_sn_n": "Ricorda le visualizzazioni delle campagne e le scelte di consenso.",
+      "_sn_a": "Identifica i visitatori tra le sessioni per l'analisi.",
+      "_sn_m": "Memorizza informazioni per il marketing mirato.",
+      "SNS": "Esegue i controlli iniziali delle campagne una volta per sessione.",
+      "SNSubscribed": "Nasconde le campagne di iscrizione via email dopo un'interazione."
+    },
+    "machine": true
+  },
   "slideshare": {
     "purpose": "Mostra diapositive incorporate.",
     "machine": true
@@ -2389,6 +3197,15 @@
     "purpose": "Conta le visite a questo sito.",
     "cookies": {
       "slimstat_tracking_code": "Mantiene la visita corrente."
+    },
+    "machine": true
+  },
+  "smartemailing": {
+    "purpose": "Mostra moduli di iscrizione e traccia le visite al sito.",
+    "cookies": {
+      "_se20session": "Collega le visite a un contatto email.",
+      "_se20verbosity": "Ricorda le impostazioni diagnostiche del tracciamento.",
+      "se-webform-session-*": "Evita di mostrare ripetutamente un modulo pop-up."
     },
     "machine": true
   },
@@ -2435,6 +3252,10 @@
     },
     "machine": true
   },
+  "snapwidget": {
+    "purpose": "Mostra feed dei social media e recensioni.",
+    "machine": true
+  },
   "snowplow": {
     "purpose": "Misura le visite e l'attività sul sito.",
     "cookies": {
@@ -2457,6 +3278,14 @@
     "cookies": {
       "_secure_speakerd_session": "Mantiene la sessione del lettore."
     },
+    "machine": true
+  },
+  "speedvitals": {
+    "purpose": "Misura la velocità del sito per i visitatori reali.",
+    "machine": true
+  },
+  "spothopper": {
+    "purpose": "Mostra contenuti di ristoranti e moduli di iscrizione.",
     "machine": true
   },
   "spotify": {
@@ -2516,6 +3345,10 @@
     },
     "machine": true
   },
+  "streamable": {
+    "purpose": "Mostra video incorporati.",
+    "machine": true
+  },
   "stripe": {
     "purpose": "Elabora i pagamenti con carta e previene le frodi.",
     "cookies": {
@@ -2532,6 +3365,10 @@
     },
     "machine": true
   },
+  "sumup": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
   "superchat": {
     "purpose": "Chat dal vivo e link alle app di messaggistica.",
     "machine": true
@@ -2544,6 +3381,10 @@
       "sm_ir": "Permette il funzionamento della pagina dei risultati dei sondaggi.",
       "sm_rec": "Mantiene lo stato di accesso ai sondaggi protetti."
     },
+    "machine": true
+  },
+  "survicate": {
+    "purpose": "Raccoglie opinioni tramite sondaggi sul sito.",
     "machine": true
   },
   "tabby": {
@@ -2563,6 +3404,18 @@
       "trc_cookie_storage": "Distingue i visitatori a fini di reportistica.",
       "taboola_session_id": "Evita di mostrare due volte lo stesso contenuto."
     },
+    "machine": true
+  },
+  "tagembed": {
+    "purpose": "Mostra feed dei social media e recensioni dei clienti.",
+    "machine": true
+  },
+  "tailwind-cdn": {
+    "purpose": "Carica gli stili usati per visualizzare il sito.",
+    "machine": true
+  },
+  "tallos": {
+    "purpose": "Permette di chattare con il team del sito.",
     "machine": true
   },
   "tally": {
@@ -2655,6 +3508,10 @@
     "purpose": "Consente di prenotare appuntamenti.",
     "machine": true
   },
+  "toplist": {
+    "purpose": "Misura le visite senza cookie.",
+    "machine": true
+  },
   "tradedoubler": {
     "purpose": "Traccia le vendite dai link di affiliazione.",
     "cookies": {
@@ -2696,6 +3553,10 @@
   },
   "trustindex": {
     "purpose": "Mostra recensioni da Google e altri siti.",
+    "machine": true
+  },
+  "trustmate": {
+    "purpose": "Mostra recensioni e valutazioni dei clienti.",
     "machine": true
   },
   "trustpilot": {
@@ -2758,6 +3619,10 @@
     },
     "machine": true
   },
+  "userheat": {
+    "purpose": "Misura i clic, lo scorrimento e i movimenti del mouse.",
+    "machine": true
+  },
   "userlike": {
     "purpose": "Chat dal vivo.",
     "cookies": {
@@ -2780,11 +3645,34 @@
     "purpose": "Aggiunge un menu di accessibilità al sito.",
     "machine": true
   },
+  "valuecommerce": {
+    "purpose": "Traccia le vendite dai link di affiliazione.",
+    "cookies": {
+      "_VC_PTB_": "Collega i clic di affiliazione alle vendite.",
+      "_vc_citi_*": "Collega i clic di affiliazione alle vendite."
+    },
+    "machine": true
+  },
+  "varify": {
+    "purpose": "Esegue test A/B e ne misura i risultati.",
+    "machine": true
+  },
+  "vdocipher": {
+    "purpose": "Mostra video incorporati.",
+    "cookies": {
+      "vdo_id": "Collega gli errori di riproduzione dello stesso browser."
+    },
+    "machine": true
+  },
   "vega": {
     "purpose": "Valuta il comportamento dei visitatori, mostra chat e pop-up.",
     "cookies": {
       "pa_bsid": "Riconosce la sessione del browser del visitatore."
     },
+    "machine": true
+  },
+  "vercel-analytics": {
+    "purpose": "Misura le visite e gli eventi.",
     "machine": true
   },
   "vg-wort": {
@@ -2810,12 +3698,20 @@
     },
     "machine": true
   },
+  "vipps-mobilepay": {
+    "purpose": "Elabora i pagamenti con Vipps e MobilePay.",
+    "machine": true
+  },
   "visitortracking": {
     "purpose": "Identifica le aziende che visitano il sito.",
     "machine": true
   },
   "vk": {
     "purpose": "Mostra post e widget social incorporati.",
+    "machine": true
+  },
+  "vlibras": {
+    "purpose": "Traduce i testi nella lingua dei segni brasiliana.",
     "machine": true
   },
   "vwo": {
@@ -2904,6 +3800,28 @@
     },
     "machine": true
   },
+  "wisepops": {
+    "purpose": "Mostra pop-up promozionali e moduli di iscrizione.",
+    "cookies": {
+      "wisepops_*": "Ricorda le visite, le attività delle campagne e le preferenze di visualizzazione.",
+      "wisepops": "Ricorda i pop-up mostrati e le iscrizioni precedenti."
+    },
+    "machine": true
+  },
+  "wisernotify": {
+    "purpose": "Mostra notifiche sulle attività di altre persone.",
+    "cookies": {
+      "W_GUID": "Identifica il visitatore.",
+      "W_LMT": "Verifica i limiti di utilizzo del visitatore.",
+      "W_PER_STRG": "Ricorda la scelta di consenso alla memorizzazione.",
+      "W_LMT_EXD_BAR": "Ricorda la chiusura di un messaggio sui limiti di utilizzo.",
+      "W_CLS_NFDGdflt26_Sb42thdfyf_0": "Ricorda la chiusura delle notifiche sulle attività di altre persone.",
+      "N_VIEW_ID": "Collega le visualizzazioni delle notifiche agli invii dei moduli.",
+      "N_HOVER_ID": "Collega i passaggi del mouse sulle notifiche agli invii dei moduli.",
+      "N_CLICK_ID": "Collega i clic sulle notifiche agli invii dei moduli."
+    },
+    "machine": true
+  },
   "wistia": {
     "purpose": "Mostra video incorporati.",
     "cookies": {
@@ -2926,6 +3844,13 @@
   },
   "wolfram-cloud": {
     "purpose": "Mostra notebook interattivi incorporati.",
+    "machine": true
+  },
+  "wompi": {
+    "purpose": "Elabora i pagamenti online.",
+    "cookies": {
+      "ctp_rt": "Ti riconosce per Click to Pay."
+    },
     "machine": true
   },
   "wonderpush": {
@@ -2958,6 +3883,22 @@
     "purpose": "Fornisce emoji e immagini di WordPress.",
     "machine": true
   },
+  "wovn": {
+    "purpose": "Traduce i contenuti del sito.",
+    "cookies": {
+      "wovn_selected_lang": "Ricorda la lingua selezionata.",
+      "wovn_uuid": "Aiuta a contare le visite e a esaminare gli errori.",
+      "wovn_mtm_showed_langs": "Ricorda quali avvisi di traduzione sono stati mostrati.",
+      "wovn_parcel_forwarding_lang": "Ricorda la lingua per l'inoltro dei pacchi.",
+      "__wovn__.Validate": "Verifica se è possibile memorizzare i cookie.",
+      "wovn-*": "Ricorda le scelte sui cookie e sulle traduzioni.",
+      "WAPID": "Aiuta a contare le visite alle pagine tradotte.",
+      "wap_last_event": "Ricorda l'ultimo evento di analisi.",
+      "wap_click_places": "Verifica se è possibile memorizzare i cookie.",
+      "wap-click-places": "Ricorda su quali elementi della pagina è stato fatto clic."
+    },
+    "machine": true
+  },
   "wpmudev-cdn": {
     "purpose": "Fornisce più velocemente immagini e file del sito.",
     "machine": true
@@ -2966,6 +3907,16 @@
     "purpose": "Mostra moduli incorporati.",
     "cookies": {
       "wufooForm": "Aiuta a ridimensionare i moduli incorporati."
+    },
+    "machine": true
+  },
+  "wunderkind": {
+    "purpose": "Traccia le visite per personalizzare il marketing.",
+    "cookies": {
+      "bounceClientVisit*": "Ricorda i visitatori, le sessioni e l'attività di navigazione.",
+      "__idcontext": "Riconosce i browser e i dispositivi su più siti.",
+      "__wknd_*": "Ricorda i visitatori e le loro sessioni di navigazione.",
+      "bxgraph*": "Ricorda la tua scelta di rinunciare al tracciamento."
     },
     "machine": true
   },
@@ -2999,6 +3950,16 @@
     "purpose": "Mostra pulsanti per condividere le pagine su XING.",
     "machine": true
   },
+  "yahoo-japan-ads": {
+    "purpose": "Misura gli annunci e crea gruppi di pubblico pubblicitario.",
+    "cookies": {
+      "_ycl_*": "Ricorda le interazioni con gli annunci.",
+      "_ycla_*": "Ricorda le interazioni con gli annunci.",
+      "_yjr_yjad": "Ricorda le interazioni con gli annunci.",
+      "_yjsu_yjad": "Distingue i visitatori per la pubblicità."
+    },
+    "machine": true
+  },
   "yandex-maps": {
     "purpose": "Mostra mappe incorporate.",
     "machine": true
@@ -3013,6 +3974,10 @@
       "_ym_metrika_enabled": "Verifica che i cookie funzionino.",
       "_ym_hostIndex": "Limita il numero di richieste."
     },
+    "machine": true
+  },
+  "yookassa": {
+    "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
   "yotpo": {
@@ -3032,8 +3997,31 @@
     },
     "machine": true
   },
+  "yubinbango": {
+    "purpose": "Compila indirizzi giapponesi a partire dai codici postali.",
+    "machine": true
+  },
   "yumpu": {
     "purpose": "Mostra riviste e sfogliabili incorporati.",
+    "machine": true
+  },
+  "zalo": {
+    "purpose": "Offre un widget di chat.",
+    "cookies": {
+      "__zi_zdmp": "Distingue i visitatori per il tracciamento.",
+      "zmp3_zpx": "Distingue i visitatori per il tracciamento."
+    },
+    "machine": true
+  },
+  "zarinpal": {
+    "purpose": "Mostra il sigillo di fiducia ZarinPal.",
+    "machine": true
+  },
+  "zenchef": {
+    "purpose": "Consente ai visitatori di prenotare tavoli al ristorante.",
+    "cookies": {
+      "formDataFromCookies": "Ricorda i dati di contatto della prenotazione."
+    },
     "machine": true
   },
   "zendesk-chat": {
