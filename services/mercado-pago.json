@@ -11,7 +11,8 @@
   "legalBasis": "contract",
   "match": {
     "hosts": [
-      "sdk.mercadopago.com/js/v2",
+      "sdk.mercadopago.com",
+      "api.mercadopago.com",
       "www.mercadopago.com/v2/security.js",
       "http2.mlstatic.com/frontend-assets/op-cho-bricks/",
       "http2.mlstatic.com/storage/v1/mercadopago/woocommerce/scripts/v1/super-token.bundle.min.js",
