@@ -1,0 +1,59 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "formassembly",
+  "version": 1,
+  "name": "FormAssembly",
+  "provider": "FormAssembly Inc.",
+  "category": "functional",
+  "purpose": "Shows embedded forms.",
+  "privacyUrl": "https://www.formassembly.com/privacy-policy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework); EU and other regions available",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "tfaforms.com/js/",
+      "tfaforms.net/js/",
+      "preview.formassembly.com"
+    ],
+    "frames": [
+      "tfaforms.com",
+      "tfaforms.net",
+      "govfa.net",
+      "app.formassembly.com/forms/view/",
+      "app.formassembly.com/workflows/start/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "tfa-cache"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "formassembly-web-forms/wp_formassembly.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.formassembly.com/privacy-policy/",
+    "https://help.formassembly.com/help/340359-publish-with-an-iframe",
+    "https://help.formassembly.com/help/javascript-form-publishing",
+    "https://help.formassembly.com/help/wordpress",
+    "https://www.formassembly.com/gdpr-faq/",
+    "https://www.formassembly.com/product/security/",
+    "https://tfaforms.com/js/iframe_resize_helper.js",
+    "https://preview.formassembly.com/publish/253",
+    "https://preview.formassembly.com/wForms/3.11/js/wforms.js?v=52200",
+    "https://preview.formassembly.com/dist/analytics/data-collector.f9f54c12ade21135b7c2.js?v=52200",
+    "https://wordpress.org/plugins/formassembly-web-forms/",
+    "https://plugins.svn.wordpress.org/formassembly-web-forms/trunk/",
+    "https://plugins.svn.wordpress.org/formassembly-web-forms/trunk/wp_formassembly.php",
+    "https://www.dataprivacyframework.gov/list",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
+  ],
+  "checked": "2026-12-10"
+}

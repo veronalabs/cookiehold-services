@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "gorgias",
+  "version": 1,
+  "name": "Gorgias",
+  "provider": "Gorgias Inc.",
+  "category": "functional",
+  "purpose": "Provides live chat and customer support.",
+  "privacyUrl": "https://www.gorgias.com/legal/privacy",
+  "dataCountry": "USA, EU and Australia; support in Canada and Serbia",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "config.gorgias.chat",
+      "assets.gorgias.chat",
+      "config.gorgias.io",
+      "us-east1-898b.gorgias.chat",
+      "api.gorgias.work",
+      "gorgias-convert.com/shorten"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "gorgias.*",
+    "gorgas.floating-chat-input-next-display-time"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.gorgias.com/legal/privacy",
+    "https://www.gorgias.com/legal/eu-privacy-notice",
+    "https://www.gorgias.com/legal/data-processing-agreement",
+    "https://www.gorgias.com/legal/list-of-data-subprocessors",
+    "https://docs.gorgias.com/en-US/configure-chat-for-your-gorgias-helpdesk-81789",
+    "https://docs.gorgias.com/en-US/add-gorgias-chat-domains-to-your-allowlist-2254024",
+    "https://docs.gorgias.com/en-US/certainly-81923",
+    "https://www.gorgias.com/",
+    "https://config.gorgias.chat/bundle-loader/01J5V1J9ZV18ZCZZZ6ZCFDGFE5",
+    "https://config.gorgias.chat/gorgias-chat-bundle.js?rev=c266e810&appKey=01J5V1J9ZV18ZCZZZ6ZCFDGFE5",
+    "https://assets.gorgias.chat/build/static/js/3396.8f96e7fe3846e524.js",
+    "https://assets.gorgias.chat/build/static/js/9975.aed2ef0e0b5ae1af.js",
+    "https://helpcenter.gorgias.com/en-US/gorgias-convert-101-440584",
+    "https://docs.gorgias.com/en-US/set-up-a-custom-domain-for-click-tracking-315727",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/search/gorgias/"
+  ],
+  "checked": "2026-12-10"
+}

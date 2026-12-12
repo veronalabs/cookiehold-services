@@ -1,0 +1,59 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "hostinger-reach",
+  "version": 1,
+  "name": "Hostinger Reach",
+  "provider": "Hostinger International Ltd.",
+  "category": "marketing",
+  "purpose": "Shows newsletter sign-up forms.",
+  "privacyUrl": "https://www.hostinger.com/legal/privacy-policy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn-reach.hostinger.com",
+      "reach.hostinger.com/api/v1/forms/"
+    ],
+    "frames": [
+      "reach-forms.hostingerusercontent.com/form/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "reach_imp_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "hostinger-reach/hostinger-reach.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.hostinger.com/support/hostinger-reach-form-builder-overview-setup-guide/",
+    "https://www.hostinger.com/support/hostinger-reach-how-to-add-a-form-built-with-reach-to-your-wordpress-site/",
+    "https://www.hostinger.com/legal/privacy-policy",
+    "https://www.hostinger.com/legal/dpa",
+    "https://www.hostinger.com/legal/universal-terms-of-service-agreement",
+    "https://www.hostinger.com/legal/cookie-policy",
+    "https://cdn-reach.hostinger.com/js/embed.js",
+    "https://wordpress.org/plugins/hostinger-reach/",
+    "https://plugins.svn.wordpress.org/hostinger-reach/trunk/",
+    "https://plugins.svn.wordpress.org/hostinger-reach/trunk/hostinger-reach.php",
+    "https://plugins.svn.wordpress.org/hostinger-reach/trunk/src/Integrations/Reach/ReachFormBuilder.php",
+    "https://plugins.svn.wordpress.org/hostinger-reach/trunk/src/Blocks/SubscriptionFormBlock.php",
+    "https://plugins.svn.wordpress.org/hostinger-reach/trunk/src/Blocks/Block.php",
+    "https://plugins.svn.wordpress.org/hostinger-reach/trunk/src/Tracking/AbandonedCarts.php",
+    "https://plugins.svn.wordpress.org/hostinger-reach/trunk/src/Integrations/OptInMonster/OptInMonsterIntegration.php",
+    "https://plugins.svn.wordpress.org/hostinger-reach/trunk/src/Functions.php",
+    "https://plugins.svn.wordpress.org/hostinger-reach/trunk/frontend/dist/blocks/subscription-view.js",
+    "https://plugins.svn.wordpress.org/hostinger-reach/trunk/frontend/dist/abandoned-carts.js",
+    "https://plugins.svn.wordpress.org/hostinger-reach/trunk/frontend/dist/optinmonster.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

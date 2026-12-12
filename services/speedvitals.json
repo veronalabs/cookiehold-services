@@ -1,0 +1,49 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "speedvitals",
+  "version": 1,
+  "name": "SpeedVitals RUM",
+  "provider": "",
+  "category": "statistics",
+  "purpose": "Measures website speed for real visitors.",
+  "privacyUrl": "https://speedvitals.com/privacy-policy",
+  "dataCountry": "EU (Netherlands)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "assets.speedvitals.com/vitals.min.js",
+      "rum.speedvitals.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "rum_sid",
+    "rum_sid_ts",
+    "rum_sid_visits_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "speedvitals-rum/speedvitals-rum.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://docs.speedvitals.com/real-user-monitoring/how-to-setup/",
+    "https://docs.speedvitals.com/real-user-monitoring/introduction/",
+    "https://docs.speedvitals.com/real-user-monitoring/data-privacy-and-gdpr/",
+    "https://speedvitals.com/privacy-policy",
+    "https://assets.speedvitals.com/vitals.min.js",
+    "https://speedvitals.com/terms-of-use",
+    "https://wordpress.org/plugins/speedvitals-rum/",
+    "https://plugins.svn.wordpress.org/speedvitals-rum/trunk/",
+    "https://plugins.svn.wordpress.org/speedvitals-rum/trunk/speedvitals-rum.php",
+    "https://plugins.svn.wordpress.org/speedvitals-rum/trunk/README.txt",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

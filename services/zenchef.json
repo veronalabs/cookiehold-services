@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "zenchef",
+  "version": 1,
+  "name": "Zenchef",
+  "provider": "Zenchef SAS",
+  "category": "functional",
+  "purpose": "Lets visitors book restaurant tables.",
+  "privacyUrl": "https://www.zenchef.com/privacy-policy",
+  "dataCountry": "EU and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "sdk.zenchef.com"
+    ],
+    "frames": [
+      "bookings.zenchef.com"
+    ],
+    "inline": [
+      "https://sdk.zenchef.com/v1/sdk.min.js"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "formDataFromCookies",
+      "lifetime": "Session",
+      "purpose": "Remembers booking contact details."
+    }
+  ],
+  "storage": [
+    "zc_popup_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "zenchef-widget-integration/zenchef-widget-integration.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.zenchef.com/privacy-policy",
+    "https://sdk.zenchef.com/configure.html",
+    "https://sdk.zenchef.com/v1/configure.min.js",
+    "https://sdk.zenchef.com/v1/sdk.min.js",
+    "https://www.zenchef.com/cookie-policy",
+    "https://wordpress.org/plugins/zenchef-widget-integration/",
+    "https://plugins.svn.wordpress.org/zenchef-widget-integration/trunk/zenchef-widget-integration.php",
+    "https://plugins.svn.wordpress.org/zenchef-widget-integration/trunk/README.txt",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

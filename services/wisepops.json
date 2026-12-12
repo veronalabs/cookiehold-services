@@ -1,0 +1,75 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "wisepops",
+  "version": 1,
+  "name": "Wisepops",
+  "provider": "Wisepops SAS",
+  "category": "marketing",
+  "purpose": "Shows promotional pop-ups and sign-up forms.",
+  "privacyUrl": "https://wisepops.com/privacy-policy",
+  "dataCountry": "USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "loader.wisepops.com",
+      "wisepops.net",
+      "cdn.wisepops.com",
+      "activity.wisepops.com",
+      "tracking.wisepops.com",
+      "app.getwisp.co",
+      "dx4nr741tfc02.cloudfront.net",
+      "wisp-production-storage.s3.amazonaws.com"
+    ],
+    "inline": [
+      "WisePopsObject"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "wisepops_*",
+      "lifetime": "Session to 2 years",
+      "purpose": "Remembers visits, campaign activity and display preferences."
+    },
+    {
+      "name": "wisepops",
+      "lifetime": "2 years",
+      "purpose": "Remembers pop-ups shown and previous sign-ups."
+    }
+  ],
+  "storage": [
+    "wisepops",
+    "wisepops_*",
+    "wisepops-*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "wisepops-popups/wisepops.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://wisepops.com/",
+    "https://wisepops.com/privacy-policy",
+    "https://wisepops.com/data-processing-agreement",
+    "https://support.wisepops.com/en/articles/10308191-data-security-policy",
+    "https://support.wisepops.com/en/articles/9898232-data-collection-cookies",
+    "https://support.wisepops.com/en/articles/9902078-set-custom-properties-based-on-cookie-values",
+    "https://support.wisepops.com/en/articles/9898267-using-wisepops-with-a-content-security-policy",
+    "https://support.wisepops.com/en/articles/9898261-limit-the-impact-of-wisepops-cookies-on-your-website",
+    "https://support.wisepops.com/en/articles/9897239-install-wisepops-on-wordpress-woocommerce",
+    "https://wisepops.net/loader.js?v=3&h=8Kgx900007",
+    "https://loader.wisepops.com/get-loader.js?v=1&site=8Kgx900007",
+    "https://wisepops.net/v2/feed.js?h=8Kgx900007",
+    "https://wordpress.org/plugins/wisepops-popups/",
+    "https://plugins.svn.wordpress.org/wisepops-popups/trunk/",
+    "https://plugins.svn.wordpress.org/wisepops-popups/trunk/wisepops.php",
+    "https://plugins.svn.wordpress.org/wisepops-popups/trunk/views/setup-code.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

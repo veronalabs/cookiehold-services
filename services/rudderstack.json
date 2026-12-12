@@ -1,0 +1,102 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "rudderstack",
+  "version": 1,
+  "name": "RudderStack",
+  "provider": "RudderStack, Inc.",
+  "category": "statistics",
+  "purpose": "Collects visit data for the site's other tools.",
+  "privacyUrl": "https://www.rudderstack.com/privacy-policy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU or India (selected region)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.rudderlabs.com",
+      "api.rudderstack.com/sourceConfig",
+      "api.rudderlabs.com/sourceConfig",
+      "dataplane.rudderstack.com"
+    ],
+    "inline": [
+      "window.rudderanalytics",
+      "rudderanalytics.load("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "rl_anonymous_id",
+      "lifetime": "1 year",
+      "purpose": "Tells visitors apart."
+    },
+    {
+      "name": "rl_user_id",
+      "lifetime": "1 year",
+      "purpose": "Stores the identified user."
+    },
+    {
+      "name": "rl_trait",
+      "lifetime": "1 year",
+      "purpose": "Stores information about the visitor."
+    },
+    {
+      "name": "rl_group_*",
+      "lifetime": "1 year",
+      "purpose": "Stores the visitor's group and its details."
+    },
+    {
+      "name": "rl_page_init_*",
+      "lifetime": "1 year",
+      "purpose": "Remembers where the visitor first came from."
+    },
+    {
+      "name": "rl_session",
+      "lifetime": "1 year",
+      "purpose": "Stores information about the current visit."
+    },
+    {
+      "name": "rl_auth_token",
+      "lifetime": "1 year",
+      "purpose": "Stores a supplied authentication token."
+    }
+  ],
+  "storage": [
+    "rl_anonymous_id",
+    "rl_user_id",
+    "rl_trait",
+    "rl_group_*",
+    "rl_page_init_*",
+    "rl_session",
+    "rl_auth_token",
+    "rudder_*",
+    "rudder.*",
+    "rs_events.*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.rudderstack.com/privacy-policy/",
+    "https://www.rudderstack.com/data-processing-agreement/",
+    "https://www.rudderstack.com/docs/sources/event-streams/sdks/rudderstack-javascript-sdk/",
+    "https://www.rudderstack.com/docs/sources/event-streams/sdks/rudderstack-javascript-sdk/quickstart/",
+    "https://www.rudderstack.com/docs/sources/event-streams/sdks/rudderstack-javascript-sdk/installation/",
+    "https://www.rudderstack.com/knowledge-base/how-to-send-data-in-5-minutes-using-rudderstack/",
+    "https://www.rudderstack.com/docs/user-guides/how-to-guides/custom-domains/cloudflare/",
+    "https://www.rudderstack.com/docs/get-started/data-plane-regions/",
+    "https://www.rudderstack.com/docs/sources/event-streams/sdks/rudderstack-javascript-sdk/data-storage-cookies/",
+    "https://www.rudderstack.com/docs/sources/event-streams/sdks/rudderstack-javascript-sdk/data-storage-cookies/persistent-data-storage/",
+    "https://cdn.rudderlabs.com/v3/legacy/rsa.min.js",
+    "https://cdn.rudderlabs.com/v1/rudder-analytics.min.js",
+    "https://raw.githubusercontent.com/rudderlabs/rudder-sdk-js/develop/packages/analytics-js/src/services/StoreManager/storages/defaultOptions.ts",
+    "https://raw.githubusercontent.com/rudderlabs/rudder-sdk-js/develop/packages/analytics-js/src/constants/timeouts.ts",
+    "https://raw.githubusercontent.com/rudderlabs/rudder-sdk-js/develop/packages/analytics-js/src/components/userSessionManager/UserSessionManager.ts",
+    "https://www.dataprivacyframework.gov/list",
+    "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=rudderstack&request%5Bper_page%5D=20"
+  ],
+  "checked": "2026-12-10"
+}

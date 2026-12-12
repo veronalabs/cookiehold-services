@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "eventbrite",
+  "version": 1,
+  "name": "Eventbrite",
+  "provider": "Eventbrite, Inc.",
+  "category": "functional",
+  "purpose": "Lets visitors buy event tickets.",
+  "privacyUrl": "https://support.eventbrite.com/hc/en-us/articles/34860965420818-Eventbrite-Privacy-Policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "www.eventbrite.com/static/widgets/eb_widgets.js",
+      "www.eventbrite.co.uk/static/widgets/eb_widgets.js",
+      "www.eventbrite.com/widget-error-logging-pixel.gif",
+      "www.eventbrite.co.uk/widget-error-logging-pixel.gif"
+    ],
+    "frames": [
+      "www.eventbrite.com/checkout-external",
+      "www.eventbrite.co.uk/checkout-external"
+    ],
+    "inline": [
+      "window.EBWidgets.createWidget("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "wp-eventbrite-embedded-checkout/wp-eventbrite-embedded-checkout.php",
+      "widget-for-eventbrite-api/widget-for-eventbrite-api.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://support.eventbrite.com/hc/en-us/articles/34860965420818-Eventbrite-Privacy-Policy",
+    "https://support.eventbrite.com/hc/en-us/articles/34861135031570-Cookie-Statement",
+    "https://www.eventbrite.com/platform/docs/embedded-checkout",
+    "https://www.eventbrite.com/static/widgets/eb_widgets.js",
+    "https://www.eventbrite.co.uk/static/widgets/eb_widgets.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/wp-eventbrite-embedded-checkout/",
+    "https://plugins.svn.wordpress.org/wp-eventbrite-embedded-checkout/trunk/",
+    "https://plugins.svn.wordpress.org/wp-eventbrite-embedded-checkout/trunk/wp-eventbrite-embedded-checkout.php",
+    "https://wordpress.org/plugins/widget-for-eventbrite-api/",
+    "https://plugins.svn.wordpress.org/widget-for-eventbrite-api/trunk/",
+    "https://plugins.svn.wordpress.org/widget-for-eventbrite-api/trunk/widget-for-eventbrite-api.php",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
+  ],
+  "checked": "2026-12-10"
+}

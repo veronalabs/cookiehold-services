@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "qualified",
+  "version": 1,
+  "name": "Qualified",
+  "provider": "Qualified.com, Inc.",
+  "category": "marketing",
+  "purpose": "Tracks visits and offers sales chat.",
+  "privacyUrl": "https://www.qualified.com/legal/privacy",
+  "dataCountry": "USA and other countries (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "js.qualified.com"
+    ],
+    "inline": [
+      "QualifiedObject",
+      "qualified.docking.init("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "__q_state_*",
+      "lifetime": "10 years",
+      "purpose": "Remembers the visitor and their sales chat activity."
+    },
+    {
+      "name": "__q_domainTest",
+      "lifetime": "Immediately deleted",
+      "purpose": "Checks the website domain for the chat widget."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.qualified.com/",
+    "https://www.qualified.com/legal/privacy",
+    "https://www.qualified.com/legal/cookie-policy",
+    "https://www.qualified.com/legal/subprocessors",
+    "https://university.qualified.com/setting-up-qualified-75/add-qualified-to-your-website-167",
+    "https://university.qualified.com/about-the-agentic-marketing-platform-85/privacy-191",
+    "https://university.qualified.com/functional-settings-110/the-qualified-docking-script-376",
+    "https://js.qualified.com/docking.js",
+    "https://js.qualified.com/qualified.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "captivate",
+  "version": 1,
+  "name": "Captivate",
+  "provider": "Captivate Audio Ltd",
+  "category": "media",
+  "purpose": "Plays embedded podcasts.",
+  "privacyUrl": "https://www.captivate.fm/privacy",
+  "dataCountry": "USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "assets.captivate.fm/player/",
+      "artwork.captivate.fm"
+    ],
+    "frames": [
+      "player.captivate.fm"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "audio",
+  "wordpress": {
+    "plugins": [
+      "captivatesync-trade/captivate-sync.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.captivate.fm/privacy",
+    "https://www.captivate.fm/privacy-policy-for-listeners",
+    "https://www.captivate.fm/cookie-policy",
+    "https://help.captivate.fm/en/article/clickable-timestamps-custom-installation-4uyjjb/",
+    "https://www.captivate.fm/feature-focus/podcast-player",
+    "https://player.captivate.fm/show/c49390b9-6909-4cd3-a974-e270cf686f27",
+    "https://player.captivate.fm/js/app.js?id=ebad017183c84af9595f",
+    "https://assets.captivate.fm/player/api.min.js",
+    "https://assets.captivate.fm/player/captivate-timestamps.min.js",
+    "https://wordpress.org/plugins/captivatesync-trade/",
+    "https://plugins.svn.wordpress.org/captivatesync-trade/trunk/",
+    "https://plugins.svn.wordpress.org/captivatesync-trade/trunk/captivate-sync.php",
+    "https://plugins.svn.wordpress.org/captivatesync-trade/trunk/inc/functions.php",
+    "https://plugins.svn.wordpress.org/captivatesync-trade/trunk/inc/class-captivate-sync-front.php",
+    "https://downloads.wordpress.org/plugin/captivatesync-trade.latest-stable.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "plerdy",
+  "version": 1,
+  "name": "Plerdy",
+  "provider": "Andrii Chornyi, individual entrepreneur (FOP)",
+  "category": "statistics",
+  "purpose": "Measures visits, clicks and conversions.",
+  "privacyUrl": "https://www.plerdy.com/privacy-policy/",
+  "dataCountry": "EU (Germany, Ireland), Ukraine and USA; global CDN",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "a.plerdy.com/public/",
+      "d.plerdy.com/public/",
+      "test.plerdy.com/public/",
+      "a.plerdy.com/ab-loader.js",
+      "d.plerdy.com/ab-loader.js",
+      "test.plerdy.com/ab-loader.js"
+    ],
+    "frames": [
+      "a.plerdy.com/click/get_custom_form",
+      "d.plerdy.com/click/get_custom_form",
+      "test.plerdy.com/click/get_custom_form"
+    ],
+    "inline": [
+      "w.__plerdyCode=1;",
+      "_site_hash_code"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "show_plerdy_form_*",
+      "lifetime": "60 days (configurable)",
+      "purpose": "Remembers whether a popup can be shown again."
+    },
+    {
+      "name": "plerdy_ses",
+      "lifetime": "2 hours",
+      "purpose": "Links a purchase to your visit."
+    }
+  ],
+  "storage": [
+    "plerdyVisitorId",
+    "plerdy_marker_first_visit:::/",
+    "plerdy_marker_30:::/",
+    "plerdy_ts:::/",
+    "plerdy_referal:::/",
+    "plerdy_utm_*",
+    "plerdy_click_id*",
+    "session_plerdy_v:::/",
+    "plerdy_url_visit:::/",
+    "plerdy_v3"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "plerdy-heatmap/plerdy_heatmap_tracking.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.plerdy.com/privacy-policy/",
+    "https://www.plerdy.com/dpa/",
+    "https://www.plerdy.com/",
+    "https://a.plerdy.com/public/js/click/main.js",
+    "https://a.plerdy.com/public/js/tracker/core.js",
+    "https://a.plerdy.com/public/js/tracker/forms.js",
+    "https://a.plerdy.com/public/js/tracker/vid.js",
+    "https://wordpress.org/plugins/plerdy-heatmap/",
+    "https://plugins.svn.wordpress.org/plerdy-heatmap/trunk/",
+    "https://plugins.svn.wordpress.org/plerdy-heatmap/trunk/plerdy_heatmap_tracking.php",
+    "https://plugins.svn.wordpress.org/plerdy-heatmap/trunk/includes/Snippet.php",
+    "https://plugins.svn.wordpress.org/plerdy-heatmap/trunk/assets/js/plerdy-ses-bridge.js",
+    "https://plugins.svn.wordpress.org/plerdy-heatmap/trunk/includes/Woo/SessionBridge.php",
+    "https://a.plerdy.com/ab-loader.js?suid=278",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

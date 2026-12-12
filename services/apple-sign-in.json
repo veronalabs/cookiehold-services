@@ -1,0 +1,46 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "apple-sign-in",
+  "version": 1,
+  "name": "Sign in with Apple",
+  "provider": "Apple Distribution International Limited",
+  "category": "functional",
+  "purpose": "Enables sign-in with an Apple Account.",
+  "privacyUrl": "https://www.apple.com/legal/privacy/en-ww/",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "appleid.cdn-apple.com/appleauth/static/jsapi/appleid/",
+      "appleid.cdn-apple.com/appleid/button"
+    ],
+    "inline": [
+      "AppleID.auth.init(",
+      "AppleID.auth.signIn("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://developer.apple.com/documentation/signinwithapple/configuring-your-webpage-for-sign-in-with-apple",
+    "https://developer.apple.com/documentation/signinwithapple/configuring-your-webpage-for-sign-in-with-apple.md",
+    "https://developer.apple.com/documentation/signinwithapple/incorporating-sign-in-with-apple-into-other-platforms.md",
+    "https://www.apple.com/legal/privacy/data/en/sign-in-with-apple/",
+    "https://www.apple.com/legal/privacy/en-ww/",
+    "https://www.apple.com/legal/privacy/en-ww/cookies/",
+    "https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://en-gb.wordpress.org/plugins/sarala-login-page/",
+    "https://en-gb.wordpress.org/plugins/webplatform-social-login/"
+  ],
+  "checked": "2026-12-10"
+}

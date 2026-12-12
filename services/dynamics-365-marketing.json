@@ -1,0 +1,71 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "dynamics-365-marketing",
+  "version": 1,
+  "name": "Dynamics 365 Customer Insights - Journeys",
+  "provider": "",
+  "category": "marketing",
+  "purpose": "Shows marketing sign-up forms.",
+  "privacyUrl": "https://www.microsoft.com/en-us/privacy/privacystatement",
+  "dataCountry": "Selected region; global CDN incl. USA (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "mkt.dynamics.com",
+      "cxppusa1formui01cdnsa01-endpoint.azureedge.net/*/FormLoader/"
+    ],
+    "inline": [
+      "d365mktforms.createForm(",
+      "d365mktforms.FormPlaceholder"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_msci",
+      "lifetime": "1 year",
+      "purpose": "Identifies the visitor for website tracking."
+    },
+    {
+      "name": "msdynci_trackingContext",
+      "lifetime": "1 year",
+      "purpose": "Links website activity to a marketing message."
+    },
+    {
+      "name": "msdynmkt_formsubmissionid",
+      "lifetime": "1 year",
+      "purpose": "Links website activity to a submitted form."
+    }
+  ],
+  "storage": [
+    "cisession_dd",
+    "cisession_previous"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/real-time-marketing-form-create",
+    "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/real-time-marketing-deploy-pages",
+    "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/media/real-time-marketing-forms-pages3.png",
+    "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/developer/realtime-marketing-form-client-side-extensibility",
+    "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/interaction-journey-decision",
+    "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/real-time-marketing-manage-forms",
+    "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/real-time-journeys-cookies",
+    "https://formui-usa1.mkt.dynamics.com/usa/FormLoader/FormLoader.bundle.js",
+    "https://cxppusa1formui01cdnsa01-endpoint.azureedge.net/global/FormLoader/FormLoader.bundle.js",
+    "https://cxppusa1formui01cdnsa01-endpoint.azureedge.net/global/FormLoader/652.chunk.js",
+    "https://cxppusa1formui01cdnsa01-endpoint.azureedge.net/global/FormLoader/public/locales/en-US/translation.json",
+    "https://www.microsoft.com/en-us/privacy/privacystatement",
+    "https://learn.microsoft.com/en-us/dynamics365/get-started/data-residency",
+    "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/outbound-removal-notes",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/integration-dynamics/"
+  ],
+  "checked": "2026-12-10"
+}

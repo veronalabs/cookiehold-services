@@ -1,0 +1,49 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "streamable",
+  "version": 1,
+  "name": "Streamable",
+  "provider": "Bending Spoons US Inc.",
+  "category": "media",
+  "purpose": "Shows embedded videos.",
+  "privacyUrl": "https://streamable-support.zendesk.com/hc/en-us/articles/44623215636372-Streamable-Privacy-Policy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn-cf-east.streamable.com",
+      "statics.streamable.com",
+      "socket.streamable.com",
+      "v.embed-cdn.com/v16/player.js"
+    ],
+    "frames": [
+      "streamable.com/e/",
+      "streamable.com/o/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "video",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://streamable-support.zendesk.com/hc/en-us/articles/44623215636372-Streamable-Privacy-Policy",
+    "https://streamable-support.zendesk.com/hc/en-us/articles/35415648975892-Editing-the-Embed-Code",
+    "https://streamable-support.zendesk.com/hc/en-us/articles/35415672400916-API-Documentation",
+    "https://streamable.com/e/5asony",
+    "https://v.embed-cdn.com/v16/player.js",
+    "https://streamable.com/tools/embed-video",
+    "https://streamable.com/privacy",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/embedpress/",
+    "https://wordpress.org/plugins/dropndot-video-library/",
+    "https://wordpress.org/plugins/smartvp-video-player/"
+  ],
+  "checked": "2026-12-10"
+}

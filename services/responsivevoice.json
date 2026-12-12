@@ -1,0 +1,58 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "responsivevoice",
+  "version": 1,
+  "name": "ResponsiveVoice",
+  "provider": "ResponsiveVoice Inc.",
+  "category": "functional",
+  "purpose": "Reads website text aloud.",
+  "privacyUrl": "https://responsivevoice.org/privacy-policy/",
+  "dataCountry": "EU and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "code.responsivevoice.org",
+      "cdn.responsivevoice.org/sdk/",
+      "texttospeech.responsivevoice.org",
+      "app.responsivevoice.org/analytics/cc/session"
+    ],
+    "inline": [
+      "responsiveVoice.init(",
+      "responsiveVoice.speak("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "rv-voice-cache*",
+    "rv_welcomed_*",
+    "__rv_cache_test__"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "audio",
+  "wordpress": {
+    "plugins": [
+      "responsivevoice-text-to-speech/responsivevoice-text-to-speech.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://responsivevoice.org/privacy-policy/",
+    "https://responsivevoice.org/api/",
+    "https://docs.responsivevoice.org/getting-started/installation/",
+    "https://docs.responsivevoice.org/integrations/wordpress/",
+    "https://docs.responsivevoice.org/guides/app-features/",
+    "https://code.responsivevoice.org/responsivevoice.js",
+    "https://cdn.responsivevoice.org/sdk/latest/responsivevoice.js",
+    "https://wordpress.org/plugins/responsivevoice-text-to-speech/",
+    "https://plugins.svn.wordpress.org/responsivevoice-text-to-speech/trunk/",
+    "https://plugins.svn.wordpress.org/responsivevoice-text-to-speech/trunk/responsivevoice-text-to-speech.php",
+    "https://plugins.svn.wordpress.org/responsivevoice-text-to-speech/trunk/readme.txt",
+    "https://plugins.svn.wordpress.org/responsivevoice-text-to-speech/trunk/includes/AssetManager.php",
+    "https://plugins.svn.wordpress.org/responsivevoice-text-to-speech/trunk/includes/SdkRuntime.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

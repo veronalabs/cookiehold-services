@@ -1,0 +1,71 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "siteimprove",
+  "version": 1,
+  "name": "Siteimprove Analytics",
+  "provider": "Siteimprove A/S",
+  "category": "statistics",
+  "purpose": "Measures visits and visitor behavior.",
+  "privacyUrl": "https://www.siteimprove.com/privacy/privacy-policy/",
+  "dataCountry": "EU (Germany) and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "siteimproveanalytics.com/js/siteanalyze_",
+      "global.siteimproveanalytics.io"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "nmstat",
+      "lifetime": "1000 days",
+      "purpose": "Tells visitors apart and links page views."
+    },
+    {
+      "name": "szcib",
+      "lifetime": "400 days",
+      "purpose": "Stores the cookie choice in the legacy consent banner."
+    },
+    {
+      "name": "sz-feedback-should-hide",
+      "lifetime": "Session",
+      "purpose": "Remembers that the feedback widget was closed."
+    },
+    {
+      "name": "sz_notrack",
+      "lifetime": "1825 days",
+      "purpose": "Remembers the choice to turn off analytics."
+    }
+  ],
+  "storage": [
+    "_si_ctxm"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.siteimprove.com/privacy/privacy-policy/",
+    "https://www.siteimprove.com/privacy/eu-dpa/",
+    "https://www.siteimprove.com/privacy/siteimprove-sub-processors/",
+    "https://help.siteimprove.com/support/solutions/articles/80000448448",
+    "https://help.siteimprove.com/support/solutions/articles/80000448414-analytics-technical-specifications",
+    "https://help.siteimprove.com/support/solutions/articles/80000863908-siteimprove-analytics-cookies",
+    "https://help.siteimprove.com/support/solutions/articles/80001088752-cookieless-tracking",
+    "https://siteimproveanalytics.com/js/siteanalyze_1129200.js",
+    "https://siteimproveanalytics.com/js/siteanalyze_6028340.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/siteimprove/",
+    "https://plugins.svn.wordpress.org/siteimprove/trunk/",
+    "https://plugins.svn.wordpress.org/siteimprove/trunk/siteimprove.php",
+    "https://plugins.svn.wordpress.org/siteimprove/trunk/readme.txt",
+    "https://plugins.svn.wordpress.org/siteimprove/trunk/includes/class-siteimprove.php",
+    "https://plugins.svn.wordpress.org/siteimprove/trunk/admin/class-siteimprove-admin.php"
+  ],
+  "checked": "2026-12-10"
+}

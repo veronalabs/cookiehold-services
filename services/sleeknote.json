@@ -1,0 +1,75 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "sleeknote",
+  "version": 1,
+  "name": "Sleeknote",
+  "provider": "Drip Software LLC",
+  "category": "marketing",
+  "purpose": "Shows pop-ups and sign-up forms.",
+  "privacyUrl": "https://sleeknote.com/privacy-policy",
+  "dataCountry": "EU, USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "sleeknotecustomerscripts.sleeknote.com",
+      "sleeknotestaticcontent.sleeknote.com",
+      "images.sleeknote.com",
+      "analytics.sleeknote.com"
+    ],
+    "inline": [
+      "sleeknotecustomerscripts.sleeknote.com/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_sn_n",
+      "lifetime": "1 year",
+      "purpose": "Remembers campaign displays and consent choices."
+    },
+    {
+      "name": "_sn_a",
+      "lifetime": "1 year",
+      "purpose": "Identifies visitors across sessions for analytics."
+    },
+    {
+      "name": "_sn_m",
+      "lifetime": "1 year",
+      "purpose": "Stores information for marketing targeting."
+    },
+    {
+      "name": "SNS",
+      "lifetime": "Session",
+      "purpose": "Runs initial campaign checks once per session."
+    },
+    {
+      "name": "SNSubscribed",
+      "lifetime": "1 year",
+      "purpose": "Hides email sign-up campaigns after engagement."
+    }
+  ],
+  "storage": [
+    "sn_global_countdown_last_reset_timestamp",
+    "SleekNote"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://sleeknote.com/privacy-policy",
+    "https://sleeknote.com/term-conditions",
+    "https://help.sleeknote.com/hc/en-us/articles/6985098499869-Implement-Your-Tracking-Code",
+    "https://help.sleeknote.com/hc/en-us/articles/7018762514717-PrestaShop",
+    "https://help.sleeknote.com/hc/en-us/articles/9708616757789-Whitelisting-Sleeknote-in-Your-Content-Security-Policy-CSP",
+    "https://help.sleeknote.com/hc/en-us/articles/6991176574621-What-cookies-does-Sleeknote-place-in-my-browser",
+    "https://help.sleeknote.com/hc/en-us/articles/6975024106397-WordPress",
+    "https://sleeknotecustomerscripts.sleeknote.com/83567.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

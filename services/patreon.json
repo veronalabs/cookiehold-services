@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "patreon",
+  "version": 1,
+  "name": "Patreon",
+  "provider": "",
+  "category": "functional",
+  "purpose": "Shows a Patreon membership button.",
+  "privacyUrl": "https://privacy.patreon.com/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "c6.patreon.com/becomePatronButton.bundle.js",
+      "cdn6.patreon.com/becomePatronButton.bundle.js",
+      "api.patreon.com/tracking"
+    ],
+    "frames": [
+      "www.patreon.com/platform/iframe"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "patreon-tracking",
+    "patreon-session-access"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "patreon-connect/patreon.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.patreondevelopers.com/t/support-me-on-patreon-button/102",
+    "https://c6.patreon.com/becomePatronButton.bundle.js",
+    "https://cdn6.patreon.com/becomePatronButton.bundle.js",
+    "https://www.patreon.com/policy/privacy",
+    "https://privacy.patreon.com/",
+    "https://privacy.patreon.com/policies/en/?name=patreon-privacy-policy",
+    "https://www.patreon.com/policy/cookies",
+    "https://docs.patreon.com/",
+    "https://wordpress.org/plugins/patreon-connect/",
+    "https://plugins.svn.wordpress.org/patreon-connect/trunk/",
+    "https://plugins.svn.wordpress.org/patreon-connect/trunk/patreon.php",
+    "https://plugins.svn.wordpress.org/patreon-connect/trunk/classes/patreon_frontend.php",
+    "https://plugins.svn.wordpress.org/patreon-connect/trunk/assets/js/app.js",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

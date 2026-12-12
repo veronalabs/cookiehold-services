@@ -1,0 +1,122 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "wisernotify",
+  "version": 1,
+  "name": "WiserNotify",
+  "provider": "Tatvam Cloud Solutions Inc.",
+  "category": "marketing",
+  "purpose": "Shows social proof notifications.",
+  "privacyUrl": "https://wisernotify.com/privacypolicy/",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "pt.wisernotify.com",
+      "cdn.wisernotify.com",
+      "ns.wisermapp.com",
+      "log.wisernotify.com",
+      "api.wisernotify.com",
+      "is.wisernotify.com",
+      "storage.googleapis.com/pt.wisernotify.com/wn_trblsht.js"
+    ],
+    "inline": [
+      "pt.wisernotify.com/pixel.js"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "W_GUID",
+      "lifetime": "1 day",
+      "purpose": "Identifies the visitor."
+    },
+    {
+      "name": "W_LMT",
+      "lifetime": "1 day",
+      "purpose": "Checks visitor usage limits."
+    },
+    {
+      "name": "W_PER_STRG",
+      "lifetime": "7 days or 1 year",
+      "purpose": "Remembers the storage consent choice."
+    },
+    {
+      "name": "W_LMT_EXD_BAR",
+      "lifetime": "2 days",
+      "purpose": "Remembers a closed usage limit message."
+    },
+    {
+      "name": "W_CLS_NFDGdflt26_Sb42thdfyf_0",
+      "lifetime": "1 day (configurable)",
+      "purpose": "Remembers closed social proof notifications."
+    },
+    {
+      "name": "N_VIEW_ID",
+      "lifetime": "1 hour",
+      "purpose": "Links notification views to form submissions."
+    },
+    {
+      "name": "N_HOVER_ID",
+      "lifetime": "1 hour",
+      "purpose": "Links notification hovers to form submissions."
+    },
+    {
+      "name": "N_CLICK_ID",
+      "lifetime": "1 hour",
+      "purpose": "Links notification clicks to form submissions."
+    }
+  ],
+  "storage": [
+    "W_TID",
+    "W_EXCEED",
+    "W_DLY",
+    "W_FR_USR",
+    "W_PER_IP",
+    "W_PER_EML",
+    "W_GGLFNT",
+    "W_CNF",
+    "W_NEW",
+    "W_RTRN_VST",
+    "W_IIF",
+    "W_CLOSED_WIDGETS",
+    "W_SKIP_NOTIFICATIONS",
+    "W_ANC_CNT",
+    "W_EVRTMR",
+    "W_GL",
+    "W_GL_STAT",
+    "W_EML",
+    "W_UN",
+    "W_GEO",
+    "W_SNGMST",
+    "wn_data"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://wisernotify.com/",
+    "https://wisernotify.com/privacypolicy/",
+    "https://wisernotify.com/gdprfaq/",
+    "https://docs.google.com/document/d/1hVJje_q-5-6JF3z5X9WQtT1WSa-D6CjnRdPAvtbPMUo/export?format=txt",
+    "https://wisernotify.com/docs/privacy-policy/",
+    "https://wisernotify.com/docs/privacy-policy/list-of-cookies-used-by-wisernotify/",
+    "https://wisernotify.com/docs/privacy-policy/gdpr-faq/",
+    "https://wisernotify.com/security/",
+    "https://wisernotify.com/docs/integrations/how-to-install-pixel-code-on-a-custom-website-or-html-site/",
+    "https://cms.wisernotify.com/wp-content/uploads/2025/01/image-3-1.png",
+    "https://pt.wisernotify.com/pixel.js",
+    "https://cdn.wisernotify.com/wiser-goal/user_notif_img/facebook/facebook.svg",
+    "https://storage.googleapis.com/pt.wisernotify.com/wn_trblsht.js",
+    "https://wisernotify.com/docs/integrations/how-to-install-pixel-code-on-your-woocommerce-wordpress/",
+    "https://wordpress.org/plugins/wiser-notify/",
+    "https://plugins.svn.wordpress.org/wiser-notify/trunk/",
+    "https://plugins.svn.wordpress.org/wiser-notify/trunk/Wiser.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "pingdom",
+  "version": 1,
+  "name": "Pingdom",
+  "provider": "",
+  "category": "statistics",
+  "purpose": "Measures website performance.",
+  "privacyUrl": "https://www.solarwinds.com/legal/privacy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "rum-static.pingdom.net",
+      "rum-collector-2.pingdom.net"
+    ],
+    "inline": [
+      "rum-static.pingdom.net/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "pa-l",
+      "lifetime": "43 minutes 12 seconds",
+      "purpose": "Groups page views and recognises returning visits."
+    }
+  ],
+  "storage": [
+    "pa-l",
+    "pa-l_enabled"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "real-user-monitoring-by-pingdom/pingdom-rum.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.pingdom.com/tutorial/add-real-user-monitoring-to-your-site/",
+    "https://documentation.solarwinds.com/en/success_center/pingdom/content/rum/configure_rum.htm",
+    "https://www.solarwinds.com/legal/privacy",
+    "https://www.solarwinds.com/legal/legal-documents/customer-data-processing-addendum",
+    "https://www.solarwinds.com/legal/legal-documents/existing-solarwinds-processors-and-subprocessors",
+    "https://rum-static.pingdom.net/prum.min.js",
+    "https://rum-static.pingdom.net/pa-5b9a6aaacea07b00160000f6.js",
+    "https://plugins.svn.wordpress.org/real-user-monitoring-by-pingdom/trunk/pingdom-rum.php",
+    "https://wordpress.org/plugins/real-user-monitoring-by-pingdom/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

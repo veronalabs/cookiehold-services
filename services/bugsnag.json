@@ -1,0 +1,65 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "bugsnag",
+  "version": 1,
+  "name": "BugSnag",
+  "provider": "SmartBear Ireland Limited",
+  "category": "statistics",
+  "purpose": "Tracks site errors and performance.",
+  "privacyUrl": "https://smartbear.com/privacy/",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "d2wy8f7a9ursnm.cloudfront.net/*/bugsnag",
+      "notify.bugsnag.com",
+      "sessions.bugsnag.com",
+      "notify.bugsnag.smartbear.com",
+      "sessions.bugsnag.smartbear.com",
+      "otlp.bugsnag.com/v1/traces",
+      "otlp.bugsnag.smartbear.com/v1/traces"
+    ],
+    "inline": [
+      "BugsnagPerformance.start(",
+      "Bugsnag.start("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "bugsnag-anonymous-id",
+    "bugsnag-sampling-probability"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "bugsnag/bugsnag.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.bugsnag.com/",
+    "https://smartbear.com/privacy/",
+    "https://smartbear.com/legal/definitions/",
+    "https://smartbear.com/terms-of-use/",
+    "https://smartbear.com/legal/data-processing-addendum/",
+    "https://smartbear.com/legal/solution-specific-terms/",
+    "https://smartbear.com/legal/smartbear-subprocessors/",
+    "https://docs.bugsnag.com/security/overview/",
+    "https://docs.bugsnag.com/platforms/javascript/cdn-guide/",
+    "https://docs.bugsnag.com/platforms/javascript/configuration-options/",
+    "https://docs.bugsnag.com/performance/integration-guides/web/",
+    "https://docs.bugsnag.com/performance/integration-guides/web/configuration-options/",
+    "https://developer.smartbear.com/bugsnag/docs/reporting-events-and-sessions",
+    "https://d2wy8f7a9ursnm.cloudfront.net/v9/bugsnag.js",
+    "https://d2wy8f7a9ursnm.cloudfront.net/v3.4.1/bugsnag-performance.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/bugsnag/",
+    "https://plugins.svn.wordpress.org/bugsnag/trunk/",
+    "https://plugins.svn.wordpress.org/bugsnag/trunk/bugsnag.php"
+  ],
+  "checked": "2026-12-10"
+}

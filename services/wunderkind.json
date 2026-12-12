@@ -1,0 +1,81 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "wunderkind",
+  "version": 1,
+  "name": "Wunderkind",
+  "provider": "Wunderkind Corporation",
+  "category": "marketing",
+  "purpose": "Tracks visits to personalize marketing.",
+  "privacyUrl": "https://www.wunderkind.co/privacy",
+  "dataCountry": "USA and other countries (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "tag.wknd.ai",
+      "tag.bounceexchange.com",
+      "api.bounceexchange.com",
+      "assets.bounceexchange.com",
+      "events.bouncex.net",
+      "idr.cdnwidget.com",
+      "pix.cdnwidget.com",
+      "e.cdnwidget.com",
+      "ids.cdnwidget.com",
+      "pd.cdnwidget.com",
+      "coupons.bounceexchange.com",
+      "optout.cdnwidget.com"
+    ],
+    "inline": [
+      "window.wunderkind.sdk.events"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "bounceClientVisit*",
+      "lifetime": "30 minutes to 1 year",
+      "purpose": "Remembers visitors, sessions and browsing activity."
+    },
+    {
+      "name": "__idcontext",
+      "lifetime": "13 months",
+      "purpose": "Recognizes browsers and devices across websites."
+    },
+    {
+      "name": "__wknd_*",
+      "lifetime": "1 year",
+      "purpose": "Remembers visitors and their browsing sessions."
+    },
+    {
+      "name": "bxgraph*",
+      "lifetime": "About 5 years",
+      "purpose": "Remembers your choice to opt out of tracking."
+    }
+  ],
+  "storage": [
+    "bounceClientVisit*",
+    "__idcontext_*",
+    "wknd_*",
+    "wknd-*",
+    "bxgraph*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.wunderkind.co/privacy",
+    "https://developer.wunderkind.co/docs/server-side-tracking-implementation.md",
+    "https://developer.wunderkind.co/docs/websdk-usage",
+    "https://www.wunderkind.co/data-request-instructions/",
+    "https://www.wunderkind.co/privacy/data-request-instructions/",
+    "https://tag.wknd.ai/3958/i.js",
+    "https://assets.bounceexchange.com/assets/smart-tag/versioned/main-v2_1cd848a832e2839b2296426c9ef07f94.js",
+    "https://assets.bounceexchange.com/assets/smart-tag/versioned/cjs_min_0fb2e79d6d9d9c1e8f577a3a805350a8.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

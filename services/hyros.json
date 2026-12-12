@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "hyros",
+  "version": 1,
+  "name": "HYROS",
+  "provider": "Hyros, Inc.",
+  "category": "marketing",
+  "purpose": "Tracks visits and advertising conversions.",
+  "privacyUrl": "https://hyros.com/privacy-policy",
+  "dataCountry": "USA and other countries (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "t.hyros.com",
+      "lg.hyr.so/v1/lst"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "hyros_sp_submitted_search",
+    "h_p_e_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "hyros-tracking/hyros-tracking.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://hyros.com/privacy-policy",
+    "https://hyros.com/cookie-policy",
+    "https://docs.hyros.com/",
+    "https://docs.hyros.com/docs/standard-script",
+    "https://hyros-docs.vercel.app/llms.txt",
+    "https://hyros-docs.vercel.app/docs/install/v1/standard-script.txt",
+    "https://hyros-docs.vercel.app/docs/install/v1/gtm.txt",
+    "https://hyros-docs.vercel.app/docs/install/v1/woocommerce.txt",
+    "https://docs.hyros.com/docs/tracking-domains",
+    "https://docs.hyros.com/assets/index-vlI5MDjc.js",
+    "https://app.hyros.com/public/tracking/universal",
+    "https://182720.t.hyros.com/v1/lst/universal-script?ph=34dfeaa2585877fab1f2bed582b964e5e0f7c920565ba5195b8b1efc814afcf9&tag=!clicked&spa=true&ref_url=https%3A%2F%2Fdocs.hyros.com%2F",
+    "https://plugins.svn.wordpress.org/hyros-tracking/trunk/assets/js/tracking.js",
+    "https://wordpress.org/plugins/hyros-tracking/",
+    "https://plugins.svn.wordpress.org/hyros-tracking/trunk/hyros-tracking.php",
+    "https://plugins.svn.wordpress.org/hyros-tracking/trunk/includes/HyrosAssets.php",
+    "https://www.dataprivacyframework.gov/list",
+    "https://github.com/jkwakman/Open-Cookie-Database",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
+  ],
+  "checked": "2026-12-10"
+}

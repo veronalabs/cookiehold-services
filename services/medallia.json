@@ -1,0 +1,104 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "medallia",
+  "version": 1,
+  "name": "Medallia Digital Feedback",
+  "provider": "Medallia, Inc.",
+  "category": "statistics",
+  "purpose": "Collects feedback about the website.",
+  "privacyUrl": "https://www.medallia.com/legal/privacy-policy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "nebula-cdn.kampyle.com",
+      "md-scp.kampyle.com",
+      "digital-cloud.medallia.com",
+      "digital-cloud.medallia.eu",
+      "digital-cloud.medallia.ca",
+      "digital-cloud-uk.medallia.eu",
+      "digital-cloud-west.medallia.com",
+      "digital-cloud-prem.medallia.com",
+      "digital-cloud-prem.medallia.eu",
+      "digital-cloud-sin1.medallia.com",
+      "digital-cloud-jed1.medallia.com",
+      "digital-cloud-hnd1.medallia.com",
+      "digital-cloud-gov.medallia.com",
+      "analytics-fe.digital-cloud-eu-main.medallia.eu",
+      "analytics-fe.digital-cloud-us-main.medallia.com",
+      "analytics-fe.digital-cloud-syd1.medallia.com.au",
+      "analytics-fe.digital-cloud-can-main.medallia.ca",
+      "digital-cloud-smf1.medallia.com",
+      "digital-cloud-ams2.medallia.eu",
+      "analytics-fe.digital-cloud-ams2-main.medallia.eu",
+      "digital-cloud-dxb1.medallia.com",
+      "analytics-fe.digital-cloud-dxb1-main.medallia.com",
+      "digital-cloud-dvt1.medallia.com",
+      "analytics-fe.digital-cloud-dvt1-main.medallia.com",
+      "ubt-eu.kampyle.com",
+      "ubt-us.kampyle.com",
+      "ubt-au.kampyle.com",
+      "ubt-can.kampyle.com",
+      "feedback.kampyle.com",
+      "feedback-eu.kampyle.com",
+      "feedback-au.kampyle.com",
+      "feedback-can.kampyle.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "kampyle*",
+      "lifetime": "1 year",
+      "purpose": "Measures visits and selects survey invitations."
+    },
+    {
+      "name": "Tld-kampyle*",
+      "lifetime": "1 year",
+      "purpose": "Measures visits and selects survey invitations."
+    },
+    {
+      "name": "md_isSurveySubmittedInSession",
+      "lifetime": "1 year",
+      "purpose": "Remembers whether a survey was submitted."
+    },
+    {
+      "name": "Tld-md_isSurveySubmittedInSession",
+      "lifetime": "1 year",
+      "purpose": "Remembers whether a survey was submitted."
+    }
+  ],
+  "storage": [
+    "kampyleUserSessionsCount",
+    "kampyleUserSession",
+    "kampyleSessionPageCounter",
+    "kampyleInvitePresented",
+    "kampylePageLoadedTimestamp",
+    "kampyleUserPercentile",
+    "kampyle_userid",
+    "md_isSurveySubmittedInSession"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.medallia.com/legal/privacy-policy/",
+    "https://www.medallia.com/legal/privacy-policy/data-privacy-framework-notice/",
+    "https://docs.medallia.com/en/medallia-digital-feedback/medallia-digital-web/digital-feedback-web-administration/embedding-digital-code-on-a-website",
+    "https://docs.medallia.com/en/medallia-digital-feedback/medallia-digital-web/integration-guide/digital-reference/locally-stored-data",
+    "https://docs.medallia.com/en/medallia-digital-feedback/medallia-digital-web/digital-feedback-web-administration/allow-list-guidance",
+    "https://www.medallia.com/",
+    "https://resources.digital-cloud.medallia.com/wdcus/68939/onsite/embed.js",
+    "https://resources.digital-cloud.medallia.com/wdcus/68939/onsite/generic1792589044019.js",
+    "https://resources.digital-cloud.medallia.com/wdcus/68939/onsite/onsiteData1792589419958.json",
+    "https://md-scp.kampyle.com/usersnap-widget/4.10.0/loader.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=medallia&request%5Bper_page%5D=20"
+  ],
+  "checked": "2026-12-10"
+}

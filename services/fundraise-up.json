@@ -1,0 +1,87 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "fundraise-up",
+  "version": 1,
+  "name": "Fundraise Up",
+  "provider": "Fundraise Up Inc.",
+  "category": "essential",
+  "purpose": "Shows donation forms and fundraising widgets.",
+  "privacyUrl": "https://fundraiseup.com/privacy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework), Canada, EU (Germany) and UK",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "cdn.fundraiseup.com",
+      "static.fundraiseup.com"
+    ],
+    "inline": [
+      "cdn.fundraiseup.com/widget/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "fundraiseup_cid",
+      "lifetime": "400 days",
+      "purpose": "Identifies browsers to detect and prevent donation fraud."
+    },
+    {
+      "name": "fundraiseup_consent",
+      "lifetime": "400 days",
+      "purpose": "Remembers cookie consent choices on Campaign Pages."
+    },
+    {
+      "name": "fundraiseup_func",
+      "lifetime": "Session",
+      "purpose": "Remembers preferences and interactions with donation widgets."
+    },
+    {
+      "name": "fundraiseup_stat",
+      "lifetime": "Session",
+      "purpose": "Measures page views, time spent and errors."
+    },
+    {
+      "name": "fundraiseup_mark",
+      "lifetime": "Session",
+      "purpose": "Remembers consent to send analytics and marketing events."
+    },
+    {
+      "name": "fundraiseup_tld_probe",
+      "lifetime": "Deleted immediately",
+      "purpose": "Checks which site domain can store cookies."
+    },
+    {
+      "name": "fundraiseup_session",
+      "lifetime": "Session",
+      "purpose": "Remembers donation choices on older setups."
+    },
+    {
+      "name": "fundraiseup_debug",
+      "lifetime": "5 years",
+      "purpose": "Remembers whether troubleshooting is enabled."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://fundraiseup.com/privacy/",
+    "https://fundraiseup.com/docs/installation/",
+    "https://ucarecdn.com/850b7145-9ca7-4dae-bf65-09ecfd108f52/",
+    "https://fundraiseup.com/docs/cookies/",
+    "https://fundraiseup.com/cookie-policy/",
+    "https://fundraiseup.com/support/data-centers/",
+    "https://fundraiseup.com/support/wordpress/",
+    "https://cdn.fundraiseup.com/widget/ALGMTNTC",
+    "https://static.fundraiseup.com/elementsApi.3babafd71610361c.js",
+    "https://cdn.fundraiseup.com/embed-data/elements-global/ALGMTNTC.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

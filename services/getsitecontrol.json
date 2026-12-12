@@ -1,0 +1,60 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "getsitecontrol",
+  "version": 1,
+  "name": "Getsitecontrol",
+  "provider": "Getwebcraft Limited",
+  "category": "marketing",
+  "purpose": "Shows sign-up forms and promotional popups.",
+  "privacyUrl": "https://getsitecontrol.com/privacy/",
+  "dataCountry": "USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "l.getsitecontrol.com",
+      "s2.getsitecontrol.com/widgets/",
+      "events.getsitectrl.com/api/v1/events",
+      "m2.getsitecontrol.com/images/"
+    ],
+    "inline": [
+      "gsc.q=gsc.q||[]",
+      "gsc.q = gsc.q || []"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "gsc",
+    "gscw",
+    "gscs"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "getsitecontrol/get-site-control.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://getsitecontrol.com/privacy/",
+    "https://getsitecontrol.com/faq/",
+    "https://getsitecontrol.com/help/install-widgets-website/",
+    "https://assets.getsitecontrol.com/production/_astro/2.C1jrpayd.png",
+    "https://l.getsitecontrol.com/p4r31oz4.js",
+    "https://l.getsitecontrol.com/p4r31oz4.json",
+    "https://l.getsitecontrol.com/od4e6wk5.json",
+    "https://s2.getsitecontrol.com/widgets/es6/runtime.52d1e0e.js",
+    "https://m2.getsitecontrol.com/images/1/ad7317a36fb7405b9cb67f4170cb6c4c_323378837.png",
+    "https://getsitecontrol.com/help/javascript-api/",
+    "https://wordpress.org/plugins/getsitecontrol/",
+    "https://plugins.svn.wordpress.org/getsitecontrol/trunk/",
+    "https://plugins.svn.wordpress.org/getsitecontrol/trunk/get-site-control.php",
+    "https://plugins.svn.wordpress.org/getsitecontrol/trunk/includes/get-site-control-wordpress.php",
+    "https://www.dataprivacyframework.gov/list",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
+  ],
+  "checked": "2026-12-10"
+}

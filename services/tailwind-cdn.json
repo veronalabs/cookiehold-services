@@ -1,0 +1,44 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "tailwind-cdn",
+  "version": 1,
+  "name": "Tailwind CSS Play CDN",
+  "provider": "",
+  "category": "essential",
+  "purpose": "Loads styles used to display the site.",
+  "privacyUrl": "",
+  "dataCountry": "",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "cdn.tailwindcss.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://v3.tailwindcss.com/docs/installation/play-cdn",
+    "https://cdn.tailwindcss.com",
+    "https://cdn.tailwindcss.com/3.4.17",
+    "https://tailwindcss.com/docs/installation/play-cdn",
+    "https://v2.tailwindcss.com/docs/installation",
+    "https://tailwindcss.com/blog/tailwind-is-joining-shopify",
+    "https://tailwindcss.com/privacy-policy",
+    "https://tailwindcss.com/plus/privacy-policy",
+    "https://tailwindui.com/privacy-policy",
+    "https://tailwindcss.com/plus/login",
+    "https://wordpress.org/plugins/taily/",
+    "https://plugins.svn.wordpress.org/taily/trunk/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,83 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "sender",
+  "version": 1,
+  "name": "Sender",
+  "provider": "UAB Sender.lt",
+  "category": "marketing",
+  "purpose": "Shows email sign-up forms and popups.",
+  "privacyUrl": "https://www.sender.net/privacy-policy/",
+  "dataCountry": "EEA; service providers in USA, Canada and India",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.sender.net",
+      "stats.sender.net",
+      "d38rqs2egh08o4.cloudfront.net/ping",
+      "d38rqs2egh08o4.cloudfront.net/forms/",
+      "d38rqs2egh08o4.cloudfront.net/visitor",
+      "d38rqs2egh08o4.cloudfront.net/commerce/",
+      "d38rqs2egh08o4.cloudfront.net/events",
+      "d38rqs2egh08o4.cloudfront.net/identify"
+    ],
+    "inline": [
+      "cdn.sender.net/accounts_resources/universal.js",
+      "sender('trackVisitors')"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "sender_subscriber_id",
+      "lifetime": "30 days",
+      "purpose": "Links visits and purchases to a subscriber and campaign."
+    },
+    {
+      "name": "sender_popup_shown_*",
+      "lifetime": "30 days",
+      "purpose": "Remembers when a popup was last shown."
+    },
+    {
+      "name": "sender_subscribed_*",
+      "lifetime": "30 days",
+      "purpose": "Hides a popup after the visitor subscribes."
+    },
+    {
+      "name": "sender_country",
+      "lifetime": "30 days",
+      "purpose": "Remembers the country for phone and date fields."
+    }
+  ],
+  "storage": [
+    "sender_ecommerce_params",
+    "sender_form_progress_*",
+    "sender_form_timer_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "sender-net-automated-emails/sender.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.sender.net/privacy-policy/",
+    "https://www.sender.net/data-processing-addendum/",
+    "https://www.sender.net/help/lead-capture/how-to-embed-a-form-on-a-website-builder/",
+    "https://www.sender.net/help/lead-capture/form-troubleshooting/",
+    "https://api.sender.net/javascript-sdk/cookies/",
+    "https://api.sender.net/javascript-sdk/campaign-attribution/",
+    "https://cdn.sender.net/accounts_resources/universal.js",
+    "https://cdn.sender.net/accounts_resources/forms-runtime/v2/forms-runtime.js",
+    "https://learn.sender.net/cookies",
+    "https://wordpress.org/plugins/sender-net-automated-emails/",
+    "https://plugins.svn.wordpress.org/sender-net-automated-emails/trunk/",
+    "https://plugins.svn.wordpress.org/sender-net-automated-emails/trunk/sender.php",
+    "https://plugins.svn.wordpress.org/sender-net-automated-emails/trunk/includes/Sender_Automated_Emails.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

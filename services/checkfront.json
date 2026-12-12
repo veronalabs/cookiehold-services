@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "checkfront",
+  "version": 1,
+  "name": "Checkfront",
+  "provider": "Checkfront Bookings, Inc.",
+  "category": "functional",
+  "purpose": "Lets visitors make bookings online.",
+  "privacyUrl": "https://www.checkfront.com/terms/privacy/",
+  "dataCountry": "Canada, EU, USA, Asia and Australia",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "checkfront.com/lib/interface--",
+      "checkfront.com/images/loader.gif"
+    ],
+    "frames": [
+      "checkfront.com/reserve/"
+    ],
+    "inline": [
+      "CHECKFRONT.Widget"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "CheckfrontCart"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "checkfront-wp-booking/checkfront.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.checkfront.com/terms/privacy/",
+    "https://www.checkfront.com/terms/security/",
+    "https://www.checkfront.com/terms/cookie-policy/",
+    "https://www.checkfront.com/support/faq/",
+    "https://support.checkfront.com/hc/en-us/articles/19868389584796-Generating-Booking-Widget-code-to-add-to-your-website",
+    "https://support.checkfront.com/hc/en-us/articles/19868441599516-Working-with-the-WordPress-plugin-shortcode",
+    "https://thelondonexperience.checkfront.com/lib/interface--30.js",
+    "https://www.checkfront.com/company/press/brand-resources/",
+    "https://wordpress.org/plugins/checkfront-wp-booking/",
+    "https://plugins.svn.wordpress.org/checkfront-wp-booking/trunk/",
+    "https://plugins.svn.wordpress.org/checkfront-wp-booking/trunk/checkfront.php",
+    "https://plugins.svn.wordpress.org/checkfront-wp-booking/trunk/CheckfrontWidget.php",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

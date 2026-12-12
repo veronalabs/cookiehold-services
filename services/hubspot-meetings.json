@@ -1,0 +1,53 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "hubspot-meetings",
+  "version": 1,
+  "name": "HubSpot Meetings Scheduler",
+  "provider": "HubSpot Ireland Limited",
+  "category": "functional",
+  "purpose": "Lets visitors book meetings.",
+  "privacyUrl": "https://legal.hubspot.com/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU (Germany), Canada, Australia; others",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "static.hsappstatic.net/MeetingsEmbed/ex/MeetingsEmbedCode.js",
+      "static.hsappstatic.net/MeetingsPublic/"
+    ],
+    "frames": [
+      "meetings.hubspot.com",
+      "meetings-eu1.hubspot.com",
+      "app.hubspot.com/meetings/",
+      "app-eu1.hubspot.com/meetings/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "__hmpl",
+    "HUBLYTICS_EVENTS_53"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://knowledge.hubspot.com/meetings-tool/embed-the-meeting-widget-on-a-page",
+    "https://knowledge.hubspot.com/hs-fs/hubfs/Knowledge_Base_2023-24-25/KB-Meetings/meetings-embed-code.png",
+    "https://static.hsappstatic.net/MeetingsEmbed/ex/MeetingsEmbedCode.js",
+    "https://www.hubspot.com/products/sales/schedule-meeting",
+    "https://knowledge.hubspot.com/meeting-tool/customize-connected-calendar-and-meeting-scheduling-page-settings",
+    "https://app-eu1.hubspot.com/meetings/example?embed=true",
+    "https://legal.hubspot.com/privacy-policy",
+    "https://legal.hubspot.com/dpa",
+    "https://knowledge.hubspot.com/account-security/hubspot-cloud-infrastructure-and-data-hosting-frequently-asked-questions",
+    "https://knowledge.hubspot.com/privacy-and-consent/what-cookies-does-hubspot-set-in-a-visitor-s-browser",
+    "https://static.hsappstatic.net/MeetingsPublic/static-1.61736/bundles/project.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,77 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "nitropack",
+  "version": 1,
+  "name": "NitroPack",
+  "provider": "WPEngine, Inc.",
+  "category": "essential",
+  "purpose": "Speeds up page loading and delivers site files.",
+  "privacyUrl": "https://wpengine.com/legal/privacy/",
+  "dataCountry": "EU and USA (EU-US Data Privacy Framework)",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "nitrocdn.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "nitroCachedPage",
+      "lifetime": "Session",
+      "purpose": "Records whether the page was optimized."
+    },
+    {
+      "name": "nitroCache",
+      "lifetime": "10 seconds",
+      "purpose": "Avoids repeating requests for cached pages."
+    },
+    {
+      "name": "np_cache_variation",
+      "lifetime": "Session",
+      "purpose": "Remembers the cached page variation served."
+    },
+    {
+      "name": "nitroImpactGroup",
+      "lifetime": "1 day",
+      "purpose": "Keeps the visitor in a performance test group."
+    }
+  ],
+  "storage": [
+    "nitroScrollPos",
+    "nitro_prefetched_urls",
+    "nitro-*",
+    "nitro:lastCleanup"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "nitropack/main.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://nitropack.io/",
+    "https://nitropack.io/page/privacy",
+    "https://wpengine.com/legal/privacy/",
+    "https://wpengine.com/legal/dpa/",
+    "https://wpengine.com/legal/nitropack-sub-processor-list/",
+    "https://support.nitropack.io/en/articles/8390428-files-are-not-served-by-nitropack-s-cdn",
+    "https://support.nitropack.io/en/articles/8390371-nitropack-gdpr-data-processing-agreement-template",
+    "https://support.nitropack.io/en/articles/17731315-nitrocachedpage-cookie-missing-secure-and-httponly-attributes",
+    "https://nitropack.io/wp-content/uploads/nitropack_dpa_202107.pdf",
+    "https://plugins.svn.wordpress.org/nitropack/trunk/",
+    "https://plugins.svn.wordpress.org/nitropack/trunk/main.php",
+    "https://plugins.svn.wordpress.org/nitropack/trunk/classes/WordPress/Scripts.php",
+    "https://plugins.svn.wordpress.org/nitropack/trunk/nitropack-sdk/bootstrap.php",
+    "https://plugins.svn.wordpress.org/nitropack/trunk/nitropack-sdk/NitroPack/SDK/Pagecache.php",
+    "https://plugins.svn.wordpress.org/nitropack/trunk/nitropack-sdk/NitroPack/SDK/NitroPack.php",
+    "https://downloads.wordpress.org/plugin/nitropack.latest-stable.zip",
+    "https://wordpress.org/plugins/nitropack/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

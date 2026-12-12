@@ -1,0 +1,47 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "lightwidget",
+  "version": 1,
+  "name": "LightWidget",
+  "provider": "Black Sail Division",
+  "category": "media",
+  "purpose": "Shows Instagram feeds.",
+  "privacyUrl": "https://lightwidget.com/privacy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.lightwidget.com/widgets/lightwidget",
+      "cdn.lightwidget.com/images/",
+      "lightwidget.com/widgets/_.gif"
+    ],
+    "frames": [
+      "lightwidget.com/widgets/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "social",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://lightwidget.com/privacy",
+    "https://lightwidget.com/cookies",
+    "https://lightwidget.com/",
+    "https://lightwidget.com/what-is-widget-embed-code",
+    "https://lightwidget.com/how-to-set-widget-width",
+    "https://lightwidget.com/wordpress-instagram-widget",
+    "https://cdn.lightwidget.com/widgets/lightwidget.js",
+    "https://lightwidget.com/widgets/dc2f25c049455dbbab843e900f86e679.html",
+    "https://cdn.lightwidget.com/widgets/48ae01cbb904594c805ab0bd96c7085c.html",
+    "https://cdn.lightwidget.com/widgets/lightwidget-lightbox.a232e3.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

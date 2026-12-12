@@ -1,0 +1,42 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "spothopper",
+  "version": 1,
+  "name": "SpotHopper",
+  "provider": "SpotHopper Inc.",
+  "category": "functional",
+  "purpose": "Shows restaurant content and sign-up forms.",
+  "privacyUrl": "https://www.spothopperapp.com/legal/privacy-policy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "static.spotapps.co",
+      "www.spothopperapp.com/spots/*/widgets/newsletter.js",
+      "www.spothopperapp.com/lib/iframe-resizer/iframeResizer.js"
+    ],
+    "inline": [
+      "/widgets/newsletter.js?template=newsletter_widget"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.spothopperapp.com/",
+    "https://www.spothopperapp.com/legal/privacy-policy",
+    "https://static.spotapps.co/web/jamesbeach--com/",
+    "https://www.spothopperapp.com/spots/20144/widgets/newsletter.js?template=newsletter_widget1",
+    "https://howto.spothopperapp.com/knowledge/reservation-making",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

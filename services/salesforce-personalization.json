@@ -1,0 +1,66 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "salesforce-personalization",
+  "version": 1,
+  "name": "Marketing Cloud Personalization",
+  "provider": "Salesforce, Inc.",
+  "category": "marketing",
+  "purpose": "Personalizes content based on your visits.",
+  "privacyUrl": "https://www.salesforce.com/company/legal/privacy/",
+  "dataCountry": "EU (Germany), USA (EU-US Data Privacy Framework), Australia and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.evgnet.com/beacon/",
+      "cdn.evergage.com",
+      "evergage.com/api2/event/",
+      "evergage.com/msreceiver",
+      "evergage.com/pr",
+      "evergage.com/er",
+      "evergage.com/visual-editor/launch.js",
+      "demo4.evergage.com/beacon/",
+      "demo5.evergage.com/beacon/",
+      "eng2.evergage.com/beacon/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_evga_*",
+      "lifetime": "2 years",
+      "purpose": "Remembers visitor identity for personalized content."
+    },
+    {
+      "name": "_sfid_*",
+      "lifetime": "2 years",
+      "purpose": "Remembers tracking consent and visitor identity."
+    }
+  ],
+  "storage": [
+    "evgVE"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "evergage/evergage.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://developer.salesforce.com/docs/marketing/personalization/guide/web-integration.html",
+    "https://help.salesforce.com/s/articleView?id=xcloud.use_interaction_studio_to_personalize_websites_configurations.htm&language=en_US&type=5",
+    "https://developer.salesforce.com/docs/marketing/personalization/guide/event-api-requests.html",
+    "https://www.salesforce.com/company/legal/privacy/",
+    "https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/Agreements/data-processing-addendum.pdf",
+    "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf",
+    "https://cdn.evgnet.com/beacon/insautoauctions/mascus_prod/scripts/evergage.min.js",
+    "https://wordpress.org/plugins/evergage/",
+    "https://plugins.svn.wordpress.org/evergage/trunk/",
+    "https://plugins.svn.wordpress.org/evergage/trunk/evergage.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

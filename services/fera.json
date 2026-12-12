@@ -1,0 +1,80 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "fera",
+  "version": 1,
+  "name": "Fera",
+  "provider": "Fera International Ltd.",
+  "category": "media",
+  "purpose": "Shows customer reviews, photos and videos.",
+  "privacyUrl": "https://www.fera.ai/privacy-policy",
+  "dataCountry": "EU (Ireland), Canada and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.fera.ai",
+      "uploads.fera.ai",
+      "geo.bananastand.io",
+      "api.fera.ai",
+      "api2.fera.ai"
+    ],
+    "inline": [
+      "FeraCachedAsset",
+      "window.fera.push(\"configure\","
+    ]
+  },
+  "cookies": [
+    {
+      "name": "banana_stand_visitor_id",
+      "lifetime": "5 years",
+      "purpose": "Lets you submit and edit your reviews."
+    },
+    {
+      "name": "Fera.Api.ServerNum",
+      "lifetime": "30 days",
+      "purpose": "Remembers which review server to use."
+    },
+    {
+      "name": "Fera.App.currentShopper",
+      "lifetime": "1 day",
+      "purpose": "Remembers shopper details supplied by the store."
+    }
+  ],
+  "storage": [
+    "Fera.Geo.geolocateIp.*",
+    "Fera.Cache.*",
+    "Fera.AssetCache*",
+    "Fera.storeSettings",
+    "Fera.Api.ServerNum",
+    "Fera.DevGreeting.*",
+    "Fera.TimeTracker",
+    "Fera.AbTests.buckets",
+    "Fera.Cart",
+    "Fera.ClickEvent",
+    "Fera.EventHistory",
+    "Fera.Fera.EngagementRegistry.historicalEngagements",
+    "Fera.Widget.*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.fera.ai/privacy-policy",
+    "https://www.fera.ai/data-processing-addendum",
+    "https://help.fera.ai/en/articles/5878638-how-to-show-reviews-on-custom-platforms",
+    "https://help.fera.ai/en/articles/6288042-cookies-local-storage-fera-may-save-for-shoppers",
+    "https://help.fera.ai/en/articles/6333459-what-cookies-are-necessary-when-using-fera",
+    "https://cdn.fera.ai/js/fera.js",
+    "https://help.fera.ai/en/articles/5881701-google-tag-manager",
+    "https://help.fera.ai/en/articles/12731142-does-fera-support-woocommerce",
+    "https://help.fera.ai/en/articles/6490569-does-fera-comply-with-gdpr",
+    "https://developers.fera.ai/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

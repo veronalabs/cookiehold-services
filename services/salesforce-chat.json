@@ -1,0 +1,63 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "salesforce-chat",
+  "version": 1,
+  "name": "Salesforce Enhanced Web Chat",
+  "provider": "Salesforce, Inc.",
+  "category": "functional",
+  "purpose": "Provides live chat and support messages.",
+  "privacyUrl": "https://www.salesforce.com/company/legal/privacy/",
+  "dataCountry": "EU, USA (EU-US Data Privacy Framework) and other regions by deployment",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "my.site.com/*/assets/js/bootstrap",
+      "my.site.com/*/assets/js/inert",
+      "my.site.com/*/assets/js/sitecontext",
+      "my.site.com/*/assets/js/filepreview",
+      "my.site.com/*/assets/styles/bootstrap",
+      "my.site.com/*/assets/styles/filepreview",
+      "my.salesforce-scrt.com/embeddedservice/",
+      "my.salesforce-scrt.com/iamessage/"
+    ],
+    "frames": [
+      "my.site.com/*/assets/htdocs/sitecontext",
+      "my.site.com/*/assets/htdocs/filepreview"
+    ],
+    "inline": [
+      "embeddedservice_bootstrap.init("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://developer.salesforce.com/docs/service/messaging-web/guide/api-overview.html",
+    "https://help.salesforce.com/s/articleView?id=service.miaw_faq.htm&language=en_US&type=5",
+    "https://help.salesforce.com/s/articleView?id=004259605&language=en_US&type=1",
+    "https://help.salesforce.com/s/articleView?id=sf.miaw_considerations_and_limitations.htm&language=en_US&type=5",
+    "https://developer.salesforce.com/docs/service/messaging-web/guide/user-verification.html",
+    "https://kastner-oehler.my.site.com/ESWChat1780928562198/assets/js/bootstrap.min.js",
+    "https://kastner-oehler.my.site.com/ESWChat1780928562198/assets/js/bootstrap.js",
+    "https://kastner-oehler.my.site.com/ESWChat1780928562198/assets/js/inert.min.js",
+    "https://kastner-oehler.my.site.com/ESWChat1780928562198/assets/htdocs/sitecontext.min.html",
+    "https://kastner-oehler.my.site.com/ESWChat1780928562198/assets/htdocs/filepreview.min.html",
+    "https://kastner-oehler.my.site.com/ESWChat1780928562198/assets/js/sitecontext.min.js",
+    "https://kastner-oehler.my.site.com/ESWChat1780928562198/assets/js/filepreview.min.js",
+    "https://kastner-oehler.my.site.com/ESWChat1780928562198/assets/styles/bootstrap.min.css",
+    "https://kastner-oehler.my.site.com/ESWChat1780928562198/assets/styles/filepreview.min.css",
+    "https://www.salesforce.com/company/legal/privacy/",
+    "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Agreements/data-processing-addendum.pdf",
+    "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

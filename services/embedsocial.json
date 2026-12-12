@@ -1,0 +1,76 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "embedsocial",
+  "version": 1,
+  "name": "EmbedSocial",
+  "provider": "EmbedSocial PLTD",
+  "category": "media",
+  "purpose": "Shows social media feeds and reviews.",
+  "privacyUrl": "https://embedsocial.com/privacy-policy/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "embedsocial.com/cdn/",
+      "embedsocial.com/embedscript/",
+      "embedsocial.com/api/reviews_badges/",
+      "embedsocial.com/js/iframe.js"
+    ],
+    "frames": [
+      "embedsocial.com/api/pro_",
+      "embedsocial.com/api/widget_preview_for_product/",
+      "embedsocial.com/api/reviews_source_badges_custom/",
+      "embedsocial.com/facebook_album/",
+      "embedsocial.com/api/reviews/widget/",
+      "embedsocial.com/api/get_story_popup/",
+      "embedsocial.com/api/get_lightbox_reviews/"
+    ],
+    "inline": [
+      "EmbedSocialHashtagScript"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "social",
+  "wordpress": {
+    "plugins": [
+      "embedalbum-pro/embedalbum_pro.php",
+      "embedstories/embedstories.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://embedsocial.com/privacy-policy/",
+    "https://embedsocial.com/sub-processors/",
+    "https://embedsocial.com/docs/integrations/javascript-frameworks/",
+    "https://embedsocial.com/docs/integrations/volusion/",
+    "https://embedsocial.com/docs/widgets/cookies/",
+    "https://embedsocial.com/cookie-policy/",
+    "https://embedsocial.com/cdn/ht.js",
+    "https://wordpress.org/plugins/embedalbum-pro/",
+    "https://plugins.svn.wordpress.org/embedalbum-pro/trunk/",
+    "https://plugins.svn.wordpress.org/embedalbum-pro/trunk/embedalbum_pro.php",
+    "https://wordpress.org/plugins/embedstories/",
+    "https://plugins.svn.wordpress.org/embedstories/trunk/",
+    "https://plugins.svn.wordpress.org/embedstories/trunk/embedstories.php",
+    "https://www.dataprivacyframework.gov/list",
+    "https://embedsocial.com/embedscript/biw.js",
+    "https://embedsocial.com/embedscript/eiw.js",
+    "https://embedsocial.com/embedscript/in.js",
+    "https://embedsocial.com/embedscript/ti.js",
+    "https://embedsocial.com/embedscript/gi.js",
+    "https://embedsocial.com/embedscript/gri.js",
+    "https://embedsocial.com/embedscript/cri.js",
+    "https://embedsocial.com/embedscript/sf.js",
+    "https://embedsocial.com/embedscript/ri_min.js",
+    "https://embedsocial.com/embedscript/st.js",
+    "https://embedsocial.com/embedscript/stg.js",
+    "https://embedsocial.com/embedscript/stp.js",
+    "https://embedsocial.com/js/iframe.js"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "launchdarkly",
+  "version": 1,
+  "name": "LaunchDarkly",
+  "provider": "Catamorphic Co.",
+  "category": "statistics",
+  "purpose": "Runs A/B tests and measures their results.",
+  "privacyUrl": "https://launchdarkly.com/policies/privacy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and EU (Germany; optional region)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "clientsdk.launchdarkly.com",
+      "app.launchdarkly.com/sdk/",
+      "clientstream.launchdarkly.com",
+      "events.launchdarkly.com",
+      "clientsdk.eu.launchdarkly.com",
+      "clientstream.eu.launchdarkly.com",
+      "events.eu.launchdarkly.com",
+      "clientsdk.launchdarkly.us",
+      "clientstream.launchdarkly.us",
+      "events.launchdarkly.us",
+      "cdn.jsdelivr.net/npm/@launchdarkly/js-client-sdk",
+      "unpkg.com/launchdarkly-js-client-sdk"
+    ],
+    "inline": [
+      "@launchdarkly/js-client-sdk",
+      "LDClient.initialize("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "ld:*",
+    "LaunchDarkly_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://launchdarkly.com/policies/privacy/",
+    "https://launchdarkly.com/policies/data-processing-addendum/",
+    "https://launchdarkly.com/docs/sdk/client-side/javascript",
+    "https://launchdarkly.com/docs/sdk/features/service-endpoint-configuration",
+    "https://launchdarkly.com/docs/home/infrastructure/eu",
+    "https://launchdarkly.com/docs/sdk/features/local-storage",
+    "https://launchdarkly.com/blog/launchdarkly-ghost-feature-flags/",
+    "https://cdn.jsdelivr.net/npm/@launchdarkly/js-client-sdk@4.14.7",
+    "https://unpkg.com/launchdarkly-js-client-sdk@3.9.7/dist/ldclient.min.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}
