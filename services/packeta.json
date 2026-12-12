@@ -1,0 +1,65 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "packeta",
+  "version": 1,
+  "name": "Packeta",
+  "provider": "Zásilkovna s.r.o.",
+  "category": "essential",
+  "purpose": "Lets you choose a delivery or pickup location.",
+  "privacyUrl": "https://www.packeta.com/privacy-policy",
+  "dataCountry": "EU/EEA; other countries unspecified",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "widget.packeta.com"
+    ],
+    "frames": [
+      "error-page-service-widget-errors.prod.packeta-com.codenow.com"
+    ],
+    "inline": [
+      "Packeta.Widget.pick("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "favorite-pickup-points",
+      "lifetime": "More than 10 years",
+      "purpose": "Remembers your favourite pickup points."
+    }
+  ],
+  "storage": [
+    "favorite-pickup-points"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "packeta/packeta.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.packeta.com/privacy-policy",
+    "https://docs.packeta.com/docs/pudo-delivery/widget",
+    "https://docs.packeta.com/docs/pudo-delivery/examples/packeta-pudos",
+    "https://docs.packeta.com/docs/home-delivery/widget",
+    "https://docs.packeta.com/how-to-update-packeta-widget",
+    "https://codepen.io/Packeta/pen/qBvvyQR",
+    "https://widget.packeta.com/v6/www/js/library.js",
+    "https://widget.packeta.com/www/js/library.js",
+    "https://hd.widget.packeta.com/www/js/library.js",
+    "https://widget.packeta.com/v6/",
+    "https://widget.packeta.com/v6/assets/index-CCyfpmkP.js",
+    "https://widget.packeta.com/v6/runtime-configuration.js",
+    "https://wordpress.org/plugins/packeta/",
+    "https://plugins.svn.wordpress.org/packeta/trunk/",
+    "https://plugins.svn.wordpress.org/packeta/trunk/packeta.php",
+    "https://plugins.svn.wordpress.org/packeta/trunk/src/Packetery/Module/WidgetUrlResolver.php",
+    "https://downloads.wordpress.org/plugin/packeta.latest-stable.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

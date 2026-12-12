@@ -1,0 +1,59 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "kakao-pixel",
+  "version": 1,
+  "name": "Kakao Pixel",
+  "provider": "Kakao Corp.",
+  "category": "marketing",
+  "purpose": "Measures ads and shows personalised ads.",
+  "privacyUrl": "https://www.kakao.com/policy/privacy?lang=en",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "t1.kakaocdn.net/kas/static/kp.js",
+      "t1.daumcdn.net/kas/static/kp.js"
+    ],
+    "frames": [
+      "t1.kakaocdn.net/kas/static/third-party/cookie/ct2.html"
+    ],
+    "inline": [
+      "kakaoPixel("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_kclid",
+      "lifetime": "90 days",
+      "purpose": "Stores the ad click for conversion measurement."
+    }
+  ],
+  "storage": [
+    "KAKAO_PIXEL_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.kakao.com/policy/privacy?lang=en",
+    "https://kakaobusiness.gitbook.io/main/tool/pixel-sdk",
+    "https://kakaobusiness.gitbook.io/main/tool/pixel-sdk/install.md",
+    "https://kakaobusiness.gitbook.io/main/partner/adfit/adfit-sdk/web-sdk",
+    "https://kakaoad.github.io/kakao-pixel/send-page-view-event.html",
+    "https://devtalk.kakao.com/t/sdk/152967",
+    "https://t1.kakaocdn.net/kas/static/kp.js",
+    "https://t1.daumcdn.net/kas/static/kp.js",
+    "https://t1.kakaocdn.net/kas/static/third-party/cookie/ct2.html",
+    "https://info.ds.kakao.com/optouten.do",
+    "https://pf.kakao.com/_TsIAE",
+    "https://wordpress.org/plugins/mshop-mysite/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

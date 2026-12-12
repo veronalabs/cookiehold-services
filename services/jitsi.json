@@ -1,0 +1,47 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "jitsi",
+  "version": 1,
+  "name": "Jitsi Meet",
+  "provider": "8x8, Inc.",
+  "category": "media",
+  "purpose": "Enables embedded video meetings.",
+  "privacyUrl": "https://jitsi.org/meet-jit-si-privacy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "meet.jit.si/external_api.js"
+    ],
+    "frames": [
+      "meet.jit.si"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "jitsiLocalStorage"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "webinar-and-video-conference-with-jitsi-meet/jitsi-meet-wp.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://jitsi.org/meet-jit-si-privacy/",
+    "https://www.8x8.com/legal/terms-and-conditions/privacy-policy",
+    "https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-iframe/",
+    "https://meet.jit.si/external_api.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/webinar-and-video-conference-with-jitsi-meet/",
+    "https://plugins.svn.wordpress.org/webinar-and-video-conference-with-jitsi-meet/trunk/jitsi-meet-wp.php",
+    "https://wordpress.org/plugins/buddymeet/",
+    "https://plugins.svn.wordpress.org/buddymeet/trunk/buddymeet.php"
+  ],
+  "checked": "2026-12-10"
+}

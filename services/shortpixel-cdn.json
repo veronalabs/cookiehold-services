@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "shortpixel-cdn",
-  "version": 2,
+  "version": 3,
   "name": "ShortPixel CDN",
   "provider": "ID SCOUT SRL",
   "category": "essential",
@@ -12,7 +12,8 @@
   "match": {
     "hosts": [
       "cdn.shortpixel.ai",
-      "spcdn.shortpixel.ai"
+      "spcdn.shortpixel.ai",
+      "sp-ao.shortpixel.ai"
     ]
   },
   "cookies": [],
@@ -44,5 +45,5 @@
     "https://wordpress.org/plugins/shortpixel-adaptive-images/",
     "https://wordpress.org/plugins/shortpixel-image-optimiser/"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-12"
 }

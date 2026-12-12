@@ -1,0 +1,60 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "arukereso",
+  "version": 1,
+  "name": "Árukereső",
+  "provider": "Online Comparison Shopping Kft.",
+  "category": "marketing",
+  "purpose": "Measures sales and collects shop reviews.",
+  "privacyUrl": "https://www.arukereso.hu/static/adatvedelem.html",
+  "dataCountry": "EEA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "arukereso.hu/ocm/",
+      "www.arukereso.hu/t2/TrustedShop.php",
+      "assets.arukereso.com/aku.min.js"
+    ],
+    "inline": [
+      "assets.arukereso.com/aku.min.js",
+      "www.arukereso.hu/ocm/sdk.js",
+      "window.aku_request_done"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "hg_ocm_id",
+      "lifetime": "30 days",
+      "purpose": "Links purchases to clicks from Árukereső."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "arukereso-megbizhato-bolt-integracio/wc-arukereso-megbizthato-bolt.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.arukereso.hu/static/adatvedelem.html",
+    "https://www.arukereso.hu/static/conversion-measurement.html",
+    "https://www.arukereso.hu/static/konverziomeres.html",
+    "https://www.arukereso.hu/static/trusted-shop-program.html",
+    "https://sluzby.heureka.cz/napoveda/arukereso-mereni-konverzi/",
+    "https://sluzby.heureka.cz/napoveda/overeno-zakazniky-megbizhato-bolt-program/",
+    "https://www.arukereso.hu/ocm/sdk.js?version=2&page=product_detail",
+    "https://assets.arukereso.com/aku.min.js",
+    "https://wordpress.org/plugins/arukereso-megbizhato-bolt-integracio/",
+    "https://plugins.svn.wordpress.org/arukereso-megbizhato-bolt-integracio/trunk/",
+    "https://plugins.svn.wordpress.org/arukereso-megbizhato-bolt-integracio/trunk/wc-arukereso-megbizthato-bolt.php",
+    "https://wordpress.org/plugins/arukereso-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/arukereso-for-woocommerce/trunk/",
+    "https://plugins.svn.wordpress.org/arukereso-for-woocommerce/trunk/woo-arukereso.php"
+  ],
+  "checked": "2026-12-10"
+}

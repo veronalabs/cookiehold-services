@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "gemius",
-  "version": 1,
+  "version": 2,
   "name": "Gemius",
   "provider": "Gemius S.A.",
   "category": "statistics",
@@ -11,7 +11,9 @@
   "legalBasis": "consent",
   "match": {
     "hosts": [
-      "pro.hit.gemius.pl"
+      "pro.hit.gemius.pl",
+      "spir.hit.gemius.pl/xgemius.",
+      "gapl.hit.gemius.pl/xgemius."
     ],
     "inline": [
       "function gemius_pending(i)",
@@ -62,5 +64,5 @@
     "https://plugins.svn.wordpress.org/gemius-for-wordpress/trunk/",
     "https://plugins.svn.wordpress.org/gemius-for-wordpress/trunk/gemius.php"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-12"
 }

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "phonepe",
+  "version": 1,
+  "name": "PhonePe",
+  "provider": "PhonePe Limited",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.phonepe.com/privacy-policy/",
+  "dataCountry": "India and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "imgstatic.phonepe.com/images/online-merchant-assets/plugins/woocommerce/2529/405/payment_gateway_logo.png",
+      "imgstatic.phonepe.com/images/online-merchant-assets/plugins/woocommerce/64/64/loader.gif",
+      "mercury.phonepe.com"
+    ],
+    "inline": [
+      "window.PhonePeCheckout.transact("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "phonepe-payment-solutions/index.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.phonepe.com/privacy-policy/",
+    "https://developer.phonepe.com/",
+    "https://developer.phonepe.com/payment-gateway/website-integration/standard-checkout/api-integration/api-integration-website",
+    "https://developer.phonepe.com/payment-gateway/website-integration/standard-checkout/api-integration/api-reference/invoke-iframe-paypage",
+    "https://developer.phonepe.com/payment-gateway/website-integration/standard-checkout/api-integration/api-reference/create-payment/initiate-payment",
+    "https://mercury.phonepe.com/web/bundle/checkout.js",
+    "https://mercury.phonepe.com/web/bundle/expressbuy.js",
+    "https://wordpress.org/plugins/phonepe-payment-solutions/",
+    "https://plugins.svn.wordpress.org/phonepe-payment-solutions/trunk/",
+    "https://plugins.svn.wordpress.org/phonepe-payment-solutions/trunk/index.php",
+    "https://plugins.svn.wordpress.org/phonepe-payment-solutions/trunk/root-common/PPEX_Constants.php",
+    "https://plugins.svn.wordpress.org/phonepe-payment-solutions/trunk/PPEX_WC_PG_V2_Client.php",
+    "https://plugins.svn.wordpress.org/phonepe-payment-solutions/trunk/common/PPEX_PG_Constants.php",
+    "https://plugins.svn.wordpress.org/phonepe-payment-solutions/trunk/js/callback.js",
+    "https://plugins.svn.wordpress.org/phonepe-payment-solutions/trunk/js/fingerprint.js",
+    "https://downloads.wordpress.org/plugin/phonepe-payment-solutions.latest-stable.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

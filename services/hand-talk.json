@@ -1,0 +1,93 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "hand-talk",
+  "version": 1,
+  "name": "Hand Talk Plugin",
+  "provider": "",
+  "category": "functional",
+  "purpose": "Adds sign language and accessibility tools.",
+  "privacyUrl": "https://suporte.handtalk.me/hc/pt-br/articles/51820168459540-Pol%C3%ADtica-de-Privacidade-do-site-da-Hand-Talk",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "plugin.handtalk.me",
+      "translation-v3.handtalk.me"
+    ],
+    "inline": [
+      "new HT({",
+      "window.ht = new HT(htConfig);"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "HTAddonsActivated",
+    "HTColorIntensity",
+    "HTColorblindScale",
+    "HTConfigMenuFirstActivation",
+    "HTContrastMode",
+    "HTDisableSoundsActivated",
+    "HTExpanded",
+    "HTFontSizeScale",
+    "HTHadChangePluginSide",
+    "HTHideImagesActivated",
+    "HTHighContrast",
+    "HTHighlightHeadingsActivated",
+    "HTHighlightLinksActivated",
+    "HTHighlightedLettersActivated",
+    "HTLetterSpacingScale",
+    "HTLineHeightScale",
+    "HTMagnifierActivated",
+    "HTOpacity",
+    "HTPageSpeech",
+    "HTPageSpeechFirstActivation",
+    "HTPageStructureActivated",
+    "HTPauseAnimationsActivated",
+    "HTPluginSide",
+    "HTProfileType",
+    "HTReaderMode",
+    "HTReadingGuideScale",
+    "HTReadingMaskActivated",
+    "HTSignLanguageActivated",
+    "HTSignLanguageFirstActivation",
+    "HTSpeed",
+    "HTSurveyBadgeVisible",
+    "HTSurveyNotified",
+    "HTSynonymsMeaningActivated",
+    "HTTextStyle",
+    "HTUserProfileSent",
+    "HT_DRAG_RESOURCES",
+    "htSessionId"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "handtalk/wpht.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://docs.handtalk.me/en/docs/introducao/",
+    "https://docs.handtalk.me/en/docs/introducao/instalacao/",
+    "https://suporte.handtalk.me/hc/pt-br/articles/51820168459540-Pol%C3%ADtica-de-Privacidade-do-site-da-Hand-Talk",
+    "https://suporte.handtalk.me/hc/pt-br/articles/51818608175124-Pol%C3%ADtica-de-Privacidade",
+    "https://suporte.handtalk.me/hc/pt-br/articles/51826859438740-Pol%C3%ADtica-de-Privacidade-do-Site",
+    "https://www.handtalk.me/en/",
+    "https://www.handtalk.me/br/",
+    "https://plugin.handtalk.me/web/latest/handtalk.min.js",
+    "https://docs.handtalk.me/docs/duvidas-erros-limitacoes/coleta-de-dados/",
+    "https://suporte.handtalk.me/hc/pt-br/articles/51856277370644-Seguran%C3%A7a-no-Hand-Talk-Plugin",
+    "https://suporte.handtalk.me/hc/en-us/articles/52014993594900-Advanced-Settings",
+    "https://suporte.handtalk.me/hc/pt-br/articles/51828319162132-Pol%C3%ADtica-de-Seguran%C3%A7a-Hand-Talk",
+    "https://wordpress.org/plugins/handtalk/",
+    "https://plugins.svn.wordpress.org/handtalk/trunk/",
+    "https://plugins.svn.wordpress.org/handtalk/trunk/wpht.php",
+    "https://plugins.svn.wordpress.org/handtalk/trunk/wpht.class.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

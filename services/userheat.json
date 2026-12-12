@@ -1,0 +1,60 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "userheat",
+  "version": 1,
+  "name": "User Heat",
+  "provider": "User Local, Inc.",
+  "category": "statistics",
+  "purpose": "Measures clicks, scrolling and mouse movements.",
+  "privacyUrl": "https://userheat.com/stage/privacy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "uh.nakanohito.jp/uhj2/uh.js"
+    ],
+    "inline": [
+      "window['UserHeatTag']=cla"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "userheat/userheat.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://userheat.com/",
+    "https://userheat.com/stage/privacy",
+    "https://www.userlocal.jp/company/about/",
+    "https://userheat.com/stage/help",
+    "https://userheat.com/howtouse",
+    "https://userheat.com/stage/terms",
+    "https://userheat.com/Users/mailLogin",
+    "https://en.userheat.com/",
+    "https://en.userheat.com/stage/privacy",
+    "https://www.userlocal.jp/privacy/",
+    "https://info.userlocal.jp/data_policy/",
+    "https://uh.nakanohito.jp/uhj2/uh.js",
+    "https://uh.nakanohito.jp/uhj2/uh.js?check=20261210",
+    "https://uh.nakanohito.jp/uh.js",
+    "https://ui.userlocal.jp/",
+    "https://cs.nakanohito.jp/b3/bi.js",
+    "https://wordpress.org/plugins/userheat/",
+    "https://plugins.svn.wordpress.org/userheat/trunk/",
+    "https://plugins.svn.wordpress.org/userheat/trunk/userheat.php",
+    "https://plugins.svn.wordpress.org/userheat/trunk/admin.php",
+    "https://plugins.svn.wordpress.org/user-insight/trunk/",
+    "https://plugins.svn.wordpress.org/user-insight/trunk/user_insight.php",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

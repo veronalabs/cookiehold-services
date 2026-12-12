@@ -2,6 +2,38 @@
 
 Every release, newest first. Sites pick up a release within a week.
 
+## 1.16.0 (2026-12-12)
+
+- 160 new services (#70), from the countries the picker now covers and from
+  the tools sites worldwide run most. 634 services.
+- Checkout first. A gateway that loads on ordinary pages could wait for a
+  yes to Marketing after a scan, and the buyer couldn't pay. Payments and
+  pay-later in Latin America, Africa, Türkiye, India, Japan and Europe
+  (Mercado Pago, PayU, Paystack, iyzico, PhonePe, KOMOJU, Przelewy24, Vipps
+  MobilePay, SumUp and more), pickup-point maps (InPost, Packeta, Sameday,
+  GLS, BOX NOW), the Sift fraud check and donation forms (Fundraise Up,
+  Givebutter) are Essential. Mercado Pago's own tracking script, melidata,
+  has its own entry and is Statistics.
+- Local trackers and widgets: NAVER, Kakao, LINE, LY Ads (Yahoo! JAPAN),
+  Kwai, Cốc Cốc, Skroutz, BestPrice, Heureka, Sklik, GLAMI, Árukereső,
+  Barion and Japanese affiliate tags are Marketing; LiveInternet and TOPlist
+  Statistics; Zalo, Channel Talk, VLibras and Nagich Functional.
+- Worldwide: Vercel Analytics, BugSnag, Siteimprove, RudderStack and
+  LaunchDarkly are Statistics; Wunderkind, Sleeknote, Wisepops and Moosend
+  Marketing; Bitrix24, Gorgias, Chatwoot, Patreon, Eventbrite and booking
+  tools Functional; POWR, EmbedSocial, SnapWidget and Streamable External
+  media.
+- 12 entries match addresses they missed, each confirmed on the vendor's
+  pages: Google Maps on eight more country hosts, HubSpot, Gemius,
+  ShareThis, Meta Pixel, Marketo, ShortPixel, WordPress.com, Mailchimp,
+  HighLevel, Vimeo and Jetpack Stats. Mailchimp lists its three campaign
+  cookies (#56).
+- Nine entries match script names they missed, because a path pattern only
+  matches up to a boundary: Datadog RUM, GetResponse, Google Calendar,
+  Juicer, Kuula, Loom, Rumble, Tripadvisor and VideoPress.
+- The new services have texts in German, Spanish, French, Italian, Dutch,
+  Polish, Portuguese and Arabic.
+
 ## 1.15.1 (2026-11-22)
 
 - Popup Maker is Essential (#67). Its `pum-*` cookie only remembers that a

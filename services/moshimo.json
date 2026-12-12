@@ -1,0 +1,51 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "moshimo",
+  "version": 1,
+  "name": "もしもアフィリエイト",
+  "provider": "株式会社もしも",
+  "category": "marketing",
+  "purpose": "Tracks sales from affiliate links.",
+  "privacyUrl": "https://www.moshimo.co.jp/company/privacy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "i.moshimo.com/af/i/impression",
+      "r.moshimo.com/af/r/",
+      "image.moshimo.com/af-img/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "MDK_maf",
+      "lifetime": "365 days",
+      "purpose": "Remembers the affiliate click to credit a sale."
+    }
+  ],
+  "storage": [
+    "MDK_maf"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://af.moshimo.com/",
+    "https://www.moshimo.co.jp/company/privacy",
+    "https://af.moshimo.com/af/www/merchant",
+    "https://image.moshimo.com/static/pdf/af/merchant/GTM.pdf",
+    "https://af.moshimo.com/af/www/guidebook3",
+    "https://image.moshimo.com/static/img/af/www/guidebook/img-gb3-13.jpg",
+    "https://image.moshimo.com/static/img/af/www/guidebook/img-gb3-17.jpg",
+    "https://r.moshimo.com/af/r/maftag.js",
+    "https://af.moshimo.com/af/shop/service/easy-link-card",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "chatwoot",
+  "version": 1,
+  "name": "Chatwoot",
+  "provider": "Chatwoot Inc",
+  "category": "functional",
+  "purpose": "Lets visitors chat with support.",
+  "privacyUrl": "https://www.chatwoot.com/privacy-policy",
+  "dataCountry": "USA, India and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "app.chatwoot.com/packs/js/sdk.js",
+      "app.chatwoot.com/audio/widget/ding.mp3"
+    ],
+    "frames": [
+      "app.chatwoot.com/widget"
+    ],
+    "inline": [
+      "window.chatwootSDK.run("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "cw_conversation",
+      "lifetime": "1 year",
+      "purpose": "Keeps the conversation across pages and visits."
+    },
+    {
+      "name": "cw_user_*",
+      "lifetime": "1 year",
+      "purpose": "Remembers the identified chat visitor."
+    },
+    {
+      "name": "cw_snooze_campaigns_till",
+      "lifetime": "1 hour",
+      "purpose": "Pauses repeat chat campaign messages."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.chatwoot.com/privacy-policy",
+    "https://www.chatwoot.com/pricing",
+    "https://www.chatwoot.com/hc/user-guide/articles/1677669621-how-to-install-live-chat-on-a-docusaurus-website",
+    "https://www.chatwoot.com/hc/user-guide/articles/1677677232-how-to-install-live_chat-on-a-vue-js-app",
+    "https://www.chatwoot.com/hc/user-guide/articles/1677778232-which-cookies-are-used-by-chatwoot",
+    "https://app.chatwoot.com/packs/js/sdk.js",
+    "https://app.chatwoot.com/audio/widget/ding.mp3",
+    "https://www.chatwoot.com/hc/user-guide/articles/1677669989-how-to-install-live-chat-on-a-word_press-website",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

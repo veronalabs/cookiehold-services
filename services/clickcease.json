@@ -1,0 +1,69 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "clickcease",
+  "version": 1,
+  "name": "ClickCease",
+  "provider": "CHEQ AI Technologies (2018) Ltd.",
+  "category": "marketing",
+  "purpose": "Detects fraudulent ad clicks.",
+  "privacyUrl": "https://cheq.ai/website-privacy-policy/",
+  "dataCountry": "EU and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "www.clickcease.com/monitor/stat.js",
+      "monitor.clickcease.com",
+      "obs.sornavellon.com/i/"
+    ],
+    "frames": [
+      "obs.sornavellon.com/ns/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_cheq_rti_en",
+      "lifetime": "Set by the service",
+      "purpose": "Helps detect bots and fraudulent visits."
+    }
+  ],
+  "storage": [
+    "ccai_hash",
+    "cc_page_id",
+    "cc_visit_id",
+    "cc_fp_id",
+    "cc_recording_time_elapsed"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "clickcease-click-fraud-protection/clickcease.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://cheq.ai/website-privacy-policy/",
+    "https://www.clickcease.com/privacy.html",
+    "https://www.clickcease.com/faq.html",
+    "https://cheq.ai/data-privacy/",
+    "https://cheq.ai/sub-processors/",
+    "https://www.clickcease.com/dpa.html",
+    "https://cheq.ai/data-processing-agreement/",
+    "https://cheq.ai/cookie-policy/",
+    "https://www.clickcease.com/monitor/stat.js",
+    "https://support.clickcease.com/hc/en-us/articles/11197184791313-Installing-ClickCease-Tracking-Code-on-a-WordPress-Based-Website-Manual-Installation",
+    "https://support.clickcease.com/hc/en-us/articles/11197138066449-ClickCease-Sub-Processors",
+    "https://wordpress.org/plugins/clickcease-click-fraud-protection/",
+    "https://plugins.svn.wordpress.org/clickcease-click-fraud-protection/trunk/clickcease.php",
+    "https://plugins.svn.wordpress.org/clickcease-click-fraud-protection/trunk/classes/enums.php",
+    "https://plugins.svn.wordpress.org/clickcease-click-fraud-protection/trunk/classes/rtiService.php",
+    "https://www.dataprivacyframework.gov/list",
+    "https://github.com/jkwakman/Open-Cookie-Database",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.clickcease.com/press.html"
+  ],
+  "checked": "2026-12-10"
+}

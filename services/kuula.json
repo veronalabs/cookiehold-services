@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "kuula",
-  "version": 2,
+  "version": 3,
   "name": "Kuula",
   "provider": "Kuula Inc.",
   "category": "media",
@@ -13,7 +13,8 @@
     "hosts": [
       "kuula.co/share/",
       "mls.kuu.la/share/",
-      "static.kuula.io/embed"
+      "static.kuula.io/embed",
+      "static.kuula.io/embed."
     ]
   },
   "cookies": [],
@@ -44,5 +45,5 @@
     "https://blog.kuula.co/add-virtual-tour-wordpress",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-12"
 }

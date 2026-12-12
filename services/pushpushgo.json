@@ -1,0 +1,51 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "pushpushgo",
+  "version": 1,
+  "name": "PushPushGo",
+  "provider": "PushPushGo sp. z o.o.",
+  "category": "marketing",
+  "purpose": "Sends web push notifications.",
+  "privacyUrl": "https://pushpushgo.com/en/company/privacy-policy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "s-eu-1.pushpushgo.com",
+      "cdn.pushpushgo.com",
+      "api.pushpushgo.com",
+      "static-onsite-3g-a.pushpushgo.com",
+      "static-onsite-3g-b.pushpushgo.com",
+      "static-onsite-5g-a.pushpushgo.com",
+      "static-onsite-5g-b.pushpushgo.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "ppg_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://pushpushgo.com/en/company/privacy-policy",
+    "https://pushpushgo.com/en",
+    "https://pushpushgo.com/en/company/gdpr",
+    "https://pushpushgo.com/en/solutions/products/web-push",
+    "https://help.pushpushgo.com/en/article/integration-and-security",
+    "https://help.pushpushgo.com/en/article/legal-and-compliance-documents.md",
+    "https://s-eu-1.pushpushgo.com/js/69403374034262d112742f78.js",
+    "https://s-eu-1.pushpushgo.com/js/67a0a49da76424667a6b1dc4.js",
+    "https://s-eu-1.pushpushgo.com/js/67a0a49da76424667a6b1dc4/aio.js",
+    "https://cdn.pushpushgo.com/63c574dd030eb6beb6d2c097/worker.js",
+    "https://wordpress.org/plugins/search/pushpushgo/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

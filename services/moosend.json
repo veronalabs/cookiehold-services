@@ -1,0 +1,76 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "moosend",
+  "version": 1,
+  "name": "Moosend",
+  "provider": "Moosend Ltd",
+  "category": "marketing",
+  "purpose": "Shows sign-up forms and tracks visits.",
+  "privacyUrl": "https://moosend.com/privacy-policy/",
+  "dataCountry": "EU",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.stat-track.com/statics/moosend-tracking.min.js",
+      "t.stat-track.com",
+      "forms.m-pages.com"
+    ],
+    "inline": [
+      "MooTrackerObject"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "MOOSEND_USER_ID",
+      "lifetime": "Up to 10 years",
+      "purpose": "Tells visitors apart."
+    },
+    {
+      "name": "MOOSEND_SITE_ID",
+      "lifetime": "Session",
+      "purpose": "Identifies the website being tracked."
+    },
+    {
+      "name": "msf_submitted_*",
+      "lifetime": "10 years",
+      "purpose": "Remembers that a form was submitted."
+    },
+    {
+      "name": "msf_shown_*",
+      "lifetime": "Set by form settings",
+      "purpose": "Remembers that a form was shown."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "moosend-email-marketing/index.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://moosend.com/privacy-policy/",
+    "https://moosend.com/wp-content/uploads/2025/06/Moosend-Privacy-Policy-June-2025-1.pdf",
+    "https://moosend.com/trust/",
+    "https://docs.moosend.com/user-guide/articles/KnowledgeBase/54510-website-tracking?lang=en_US",
+    "https://docs.moosend.com/user-guide/articles/KnowledgeBase/54430-install-website-tracking?lang=en_US",
+    "https://docs.moosend.com/user-guide/articles/KnowledgeBase/54527-work-with-inline-forms?lang=en_US",
+    "https://cdn.stat-track.com/statics/moosend-tracking.min.js",
+    "https://wordpress.org/plugins/moosend-email-marketing/",
+    "https://plugins.svn.wordpress.org/moosend-email-marketing/trunk/",
+    "https://plugins.svn.wordpress.org/moosend-email-marketing/trunk/index.php",
+    "https://plugins.svn.wordpress.org/moosend-email-marketing/trunk/MooTracker.php",
+    "https://plugins.svn.wordpress.org/moosend-email-marketing/trunk/vendor/moosend/website-tracking/src/CookieNames.php",
+    "https://plugins.svn.wordpress.org/moosend-email-marketing/trunk/vendor/moosend/website-tracking/src/Tracker.php",
+    "https://plugins.svn.wordpress.org/moosend-email-marketing/trunk/vendor/moosend/website-tracking/src/Cookie.php",
+    "https://wordpress.org/plugins/moosend/",
+    "https://plugins.svn.wordpress.org/moosend/trunk/moosend-for-wp.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

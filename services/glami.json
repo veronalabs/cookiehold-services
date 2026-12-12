@@ -1,0 +1,73 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "glami",
+  "version": 1,
+  "name": "GLAMI piXel",
+  "provider": "Inspigroup s.r.o.",
+  "category": "marketing",
+  "purpose": "Tracks visits and purchases to tailor ads.",
+  "privacyUrl": "https://www.glami.gr/info/privacy/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "glamipixel.com",
+      "www.glami.gr/js/compiled/pt.js",
+      "www.glami.gr/rt/",
+      "www.glami.gr/tr/"
+    ],
+    "inline": [
+      "GlamiTrackerObject"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "gp_g",
+      "lifetime": "Session",
+      "purpose": "Remembers whether the visit came from GLAMI."
+    },
+    {
+      "name": "glm_gci",
+      "lifetime": "30 days",
+      "purpose": "Stores the advertising click identifier."
+    },
+    {
+      "name": "gp_s",
+      "lifetime": "More than 10 years",
+      "purpose": "Tells visitors apart while browsing the shop."
+    },
+    {
+      "name": "gp_e",
+      "lifetime": "More than 10 years",
+      "purpose": "Stores the advertising click identifier."
+    },
+    {
+      "name": "glm_usr*",
+      "lifetime": "1 year",
+      "purpose": "Recognises the GLAMI user."
+    }
+  ],
+  "storage": [
+    "glamiPixelDebug"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.glami.gr/info/privacy/",
+    "https://www.glami.gr/info/pixel-odigos-egkatastasis/",
+    "https://www.glami.eco/info/pixel/",
+    "https://help.glami.info/pixel-cookies",
+    "https://www.glami.gr/js/compiled/pt.js",
+    "https://glamipixel.com/js/compiled/pt.js",
+    "https://wordpress.org/plugins/mergado-marketing-pack/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

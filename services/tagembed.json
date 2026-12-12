@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "tagembed",
+  "version": 1,
+  "name": "Tagembed",
+  "provider": "",
+  "category": "media",
+  "purpose": "Shows social media feeds and customer reviews.",
+  "privacyUrl": "https://tagembed.com/privacy-policy/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "widget.tagembed.com",
+      "api.tagembed.com/embed",
+      "api.tagembed.com/api/v1/moderation/magentoProduct/getProductVariants",
+      "cloud.tagbox.com/react-app/media/review-logo/tagembed.svg"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "social",
+  "wordpress": {
+    "plugins": [
+      "tagembed-widget/tagembed.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://tagembed.com/",
+    "https://tagembed.com/privacy-policy/",
+    "https://tagembed.com/terms-of-service/",
+    "https://tagembed.com/gdpr/",
+    "https://tagembed.com/support/iframe-instagram-feed/",
+    "https://widget.tagembed.com/embed.min.js",
+    "https://widget.tagembed.com/embed.json",
+    "https://widget.tagembed.com/widget/static/js/main.8Xo0y68_.js",
+    "https://widget.tagembed.com/widget/static/js/app.8Xo0y68_.js",
+    "https://widget.tagembed.com/widget/static/js/api.BOFettwH.chunk.js",
+    "https://widget.tagembed.com/widget/static/js/common.CAs0ddcy.chunk.js",
+    "https://widget.tagembed.com/widget/static/js/Magento.BH8Onu2K.chunk.js",
+    "https://widget.tagembed.com/widget/static/js/post-popup.DVA8nH6v.chunk.js",
+    "https://widget.tagembed.com/widget/static/js/App.CScyQG23.chunk.js",
+    "https://wordpress.org/plugins/tagembed-widget/",
+    "https://plugins.svn.wordpress.org/tagembed-widget/trunk/",
+    "https://plugins.svn.wordpress.org/tagembed-widget/trunk/tagembed.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

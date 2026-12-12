@@ -1,0 +1,109 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "manago",
+  "version": 1,
+  "name": "Manago AI",
+  "provider": "Benhauer sp. z o.o.",
+  "category": "marketing",
+  "purpose": "Tracks visits for personalized marketing.",
+  "privacyUrl": "https://manago.ai/information-obligation",
+  "dataCountry": "EU (Poland)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "salesmanago.pl/static/",
+      "salesmanago.pl/dynamic/",
+      "salesmanago.com/static/",
+      "salesmanago.com/dynamic/",
+      "vc-service.salesmanago.pl",
+      "vc-service.salesmanago.com",
+      "salesmanago.pl/api/r.gif",
+      "salesmanago.com/api/r.gif",
+      "api.salesmanago.com/frame/click"
+    ],
+    "frames": [
+      "app2.salesmanago.pl/cf/advanced/popup/"
+    ],
+    "inline": [
+      "SalesmanagoObject"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "smuuid",
+      "lifetime": "10 years",
+      "purpose": "Identifies anonymous visitors for marketing."
+    },
+    {
+      "name": "smclient",
+      "lifetime": "10 years",
+      "purpose": "Links visits to an identified contact."
+    },
+    {
+      "name": "smvr",
+      "lifetime": "10 years",
+      "purpose": "Records visit and page view counts."
+    },
+    {
+      "name": "_smwp_token",
+      "lifetime": "1 year",
+      "purpose": "Registers the browser for notifications."
+    },
+    {
+      "name": "sm_token_check",
+      "lifetime": "1 day",
+      "purpose": "Remembers the notification registration check."
+    }
+  ],
+  "storage": [
+    "smclient",
+    "smforms",
+    "_smvc",
+    "_smps",
+    "_smsps",
+    "_smwps",
+    "_smswu"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "salesmanago/salesmanago.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://manago.ai/information-obligation",
+    "https://manago.ai/terms",
+    "https://manago.ai/gdpr",
+    "https://support.manago.ai/monitoring-code-integration",
+    "https://docs.salesmanago.com/",
+    "https://www.salesmanago.com/",
+    "https://manago.ai/",
+    "https://www.salesmanago.pl/static/sm.js",
+    "https://www.salesmanago.pl/static/chunk/66.ee681b2cf38277922778.js",
+    "https://www.salesmanago.pl/static/chunk/ContactService.4d149aaea26ca6b0e3d2.js",
+    "https://www.salesmanago.pl/static/chunk/TrackEvent.d642c6d9513ee96e6612.js",
+    "https://www.salesmanago.pl/static/chunk/PageTracker.965235d538d718d50625.js",
+    "https://app2.salesmanago.pl/dynamic/4e07e1c2400b816c/popups.js",
+    "https://support.manago.ai/integration-with-wordpress",
+    "https://wordpress.org/plugins/salesmanago/",
+    "https://plugins.svn.wordpress.org/salesmanago/trunk/",
+    "https://plugins.svn.wordpress.org/salesmanago/trunk/salesmanago.php",
+    "https://plugins.svn.wordpress.org/salesmanago/trunk/src/Frontend/Model/MonitCodeModel.php",
+    "https://plugins.svn.wordpress.org/salesmanago/trunk/src/Frontend/Frontend.php",
+    "https://manago.ai/brand-story",
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/salesmanago/trunk/src/Frontend/Model/Settings.php",
+    "https://www.salesmanago.pl/static/chunk/WebPushModule.fb62e87bacf88253c888.js",
+    "https://www.salesmanago.pl/static/chunk/LeadGenerationPopupStarter.daf589a2a84bae34f0e9.js",
+    "https://www.salesmanago.pl/static/chunk/SocialProofStarter.f3d7029bb9f1c6df6892.js",
+    "https://www.salesmanago.pl/static/chunk/LeadooTrackingIncluderModule.0fb18de7c5461fce6aec.js",
+    "https://manago.ai/pl/cookies-information",
+    "https://manago.ai/cookies"
+  ],
+  "checked": "2026-12-10"
+}

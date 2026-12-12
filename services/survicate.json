@@ -1,0 +1,58 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "survicate",
+  "version": 1,
+  "name": "Survicate",
+  "provider": "Survicate S.A.",
+  "category": "statistics",
+  "purpose": "Collects feedback through website surveys.",
+  "privacyUrl": "https://survicate.com/privacy-policy/",
+  "dataCountry": "EU (Ireland)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "survey.survicate.com",
+      "surveys-static.survicate.com",
+      "surveys-static-prd.survicate-cdn.com",
+      "survey-prd.survicate-cdn.com",
+      "respondent.survicate.com",
+      "hv.survicate.com",
+      "assets.survicate.com",
+      "img.survicate.com",
+      "production-respondent-uploads.s3.eu-west-1.amazonaws.com"
+    ],
+    "inline": [
+      "survey.survicate.com/workspaces/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "survi::*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "survicate/survicate.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://survicate.com/privacy-policy/",
+    "https://help.survicate.com/en/articles/3943182-application-and-infrastructure-security",
+    "https://survicate.com/security/",
+    "https://developers.survicate.com/getting-started/",
+    "https://developers.survicate.com/javascript/installation/",
+    "https://help.survicate.com/en/articles/3943218-how-to-embed-a-survey-using-iframe",
+    "https://survey.survicate.com/workspaces/LGakrWdnSilCZUzEnesXwhJCVKgyHKMP/web_surveys.js",
+    "https://surveys-static-prd.survicate-cdn.com/widget_core-29.2.12.js",
+    "https://wordpress.org/plugins/survicate/",
+    "https://plugins.svn.wordpress.org/survicate/trunk/",
+    "https://plugins.svn.wordpress.org/survicate/trunk/survicate.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

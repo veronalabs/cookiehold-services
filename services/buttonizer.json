@@ -1,0 +1,69 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "buttonizer",
+  "version": 1,
+  "name": "Buttonizer",
+  "provider": "Formilla, LLC",
+  "category": "functional",
+  "purpose": "Shows floating contact buttons and menus.",
+  "privacyUrl": "https://buttonizer.io/privacy-policy/",
+  "dataCountry": "EU (Netherlands)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.buttonizer.io",
+      "api.buttonizer.io",
+      "www.formilla.com/scripts/feedback.js"
+    ],
+    "inline": [
+      "window.Buttonizer.init("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "buttonizer_live_groups_opened",
+      "lifetime": "Session",
+      "purpose": "Remembers which floating menus are open."
+    },
+    {
+      "name": "buttonizer-first-visit",
+      "lifetime": "Session",
+      "purpose": "Limits timed menu opening to once per session."
+    }
+  ],
+  "storage": [
+    "buttonizer_exit_intent_triggered"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "buttonizer-multifunctional-button/buttonizer.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://buttonizer.io/",
+    "https://buttonizer.io/privacy-policy/",
+    "https://buttonizer.io/gdpr/",
+    "https://buttonizer.io/terms/dpa/",
+    "https://community.buttonizer.pro/d/164-does-buttonizer-sets-cookies-gdpr-eu-law",
+    "https://cdn.buttonizer.io/embed.js",
+    "https://cdn.buttonizer.io/static/build-v4.15.4/assets/embed.js",
+    "https://cdn.buttonizer.io/static/build-v4.15.4/assets/js/widget/buttonizer_DvrWDH.js",
+    "https://app.buttonizer.io/integrate/0d7e8b02-5a16-4012-b17a-0cf49086fd6e",
+    "https://wordpress.org/plugins/buttonizer-multifunctional-button/",
+    "https://plugins.svn.wordpress.org/buttonizer-multifunctional-button/trunk/",
+    "https://plugins.svn.wordpress.org/buttonizer-multifunctional-button/trunk/buttonizer.php",
+    "https://plugins.svn.wordpress.org/buttonizer-multifunctional-button/trunk/EnvVars.php",
+    "https://plugins.svn.wordpress.org/buttonizer-multifunctional-button/trunk/app/Core/buttonizer/wp-php-core/src/InitBootstrap.php",
+    "https://plugins.svn.wordpress.org/buttonizer-multifunctional-button/trunk/assets/legacy/frontend.js",
+    "https://plugins.svn.wordpress.org/buttonizer-multifunctional-button/trunk/init.php",
+    "https://downloads.wordpress.org/plugin/buttonizer-multifunctional-button.latest-stable.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

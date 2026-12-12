@@ -1,0 +1,68 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "wompi",
+  "version": 1,
+  "name": "Wompi",
+  "provider": "WOMPI S.A.S.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://wompi.co/es/co/politica-de-privacidad",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "checkout.wompi.co/widget.js",
+      "checkout.wompi.co/bundle.js",
+      "wompijs.wompi.com",
+      "cdn.wompi.co/receipt/receipt-template.js",
+      "public-assets.wompi.com/brand_wompi/logos/"
+    ],
+    "frames": [
+      "checkout.wompi.co/p/"
+    ],
+    "inline": [
+      "new WidgetCheckout(",
+      "$wompi.initialize("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "ctp_rt",
+      "lifetime": "180 days",
+      "purpose": "Remembers you for Click to Pay."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "wompi-portal-de-pagos/wompi-portal-de-pagos.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://docs.wompi.co/en/docs/colombia/widget-checkout-web/",
+    "https://checkout.wompi.co/widget.js",
+    "https://wompi.co/es/co/politica-de-privacidad",
+    "https://www.wompi.co/assets/downloadble/politica-de-privacidad-wompi.pdf",
+    "https://docs.wompi.co/en/docs/colombia/woocommerce-wordpress-plugin/",
+    "https://checkout.wompi.co/p/",
+    "https://checkout.wompi.co/bundle.js",
+    "https://checkout.wompi.co/hotjar.js",
+    "https://checkout.wompi.co/gtmTag.js",
+    "https://docs.wompi.co/en/docs/colombia/latest-version/",
+    "https://wompijs.wompi.com/libs/js/v1.js",
+    "https://wordpress.org/plugins/wompi-portal-de-pagos/",
+    "https://plugins.svn.wordpress.org/wompi-portal-de-pagos/trunk/",
+    "https://plugins.svn.wordpress.org/wompi-portal-de-pagos/trunk/wompi-portal-de-pagos.php",
+    "https://plugins.svn.wordpress.org/wompi-portal-de-pagos/trunk/includes/class-wompi-portal-pagos-gateway-custom.php",
+    "https://plugins.svn.wordpress.org/wompi-portal-de-pagos/trunk/includes/class-wompi-portal-pagos-api.php",
+    "https://downloads.wordpress.org/plugin/wompi-portal-de-pagos.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

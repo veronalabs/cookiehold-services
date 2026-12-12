@@ -1,0 +1,42 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "tallos",
+  "version": 1,
+  "name": "RD Atendimento",
+  "provider": "RD Gestão e Sistemas S.A.",
+  "category": "functional",
+  "purpose": "Lets you chat with the website's team.",
+  "privacyUrl": "https://legal.rdstation.com/pt/privacy-policy/",
+  "dataCountry": "Brazil and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "api.tallos.com.br/megasac-api/whatsapp-button/",
+      "api.tallos.com.br/megasac-api/widget/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.rdstation.com/produtos/conversas/",
+    "https://www.rdstation.com/sobre-nos/",
+    "https://legal.rdstation.com/pt/privacy-policy/",
+    "https://ajuda.rdstation.com/s/article/Integra%C3%A7%C3%A3o-com-chat-do-site?language=pt_BR",
+    "https://app.tallos.com.br/",
+    "https://assets.tallos.com.br/index.0e8bf79bcccc47f22cd8.js?0e8bf79bcccc47f22cd8",
+    "https://assets.tallos.com.br/chunk-4a64578a.0e8bf79bcccc47f22cd8.js",
+    "https://assets.tallos.com.br/chunk-fe1222b8.0e8bf79bcccc47f22cd8.js",
+    "https://api.tallos.com.br/megasac-api/whatsapp-button/69244350a4ec98",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

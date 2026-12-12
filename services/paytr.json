@@ -1,0 +1,66 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "paytr",
+  "version": 1,
+  "name": "PayTR",
+  "provider": "PayTR Ödeme ve Elektronik Para Kuruluşu A.Ş.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.paytr.com/kisisel-verilerin-korunmasi",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "www.paytr.com/js/iframeResizer.min.js",
+      "www.paytr.com/odeme/taksit-tablosu/v2"
+    ],
+    "frames": [
+      "www.paytr.com/odeme/guvenli/",
+      "www.paytr.com/odeme/api/"
+    ],
+    "inline": [
+      "iFrameResize({},'#paytriframe')",
+      "iFrameResize({}, \"#paytriframe\")"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "paytr-sanal-pos-woocommerce-iframe-api/paytr-sanal-pos-woocommerce-iframe-api.php",
+      "paytr-taksit-tablosu-woocommerce/paytr-taksit-tablosu-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.paytr.com/kisisel-verilerin-korunmasi",
+    "https://www.paytr.com/cerez-politikasi",
+    "https://www.paytr.com/on-bilgilendirme",
+    "https://dev.paytr.com/en/iframe-api/iframe-api-1-adim",
+    "https://dev.paytr.com/en/havale-eft-iframe-api/havale-eft-iframe-api-1-adim",
+    "https://dev.paytr.com/en/moduller/wordpress",
+    "https://dev.paytr.com/iframe-api",
+    "https://www.paytr.com/js/iframeResizer.min.js",
+    "https://www.paytr.com/odeme/taksit-tablosu/v2",
+    "https://profiles.wordpress.org/paytrteknik/",
+    "https://wordpress.org/plugins/paytr-sanal-pos-woocommerce-iframe-api/",
+    "https://plugins.svn.wordpress.org/paytr-sanal-pos-woocommerce-iframe-api/trunk/",
+    "https://plugins.svn.wordpress.org/paytr-sanal-pos-woocommerce-iframe-api/trunk/paytr-sanal-pos-woocommerce-iframe-api.php",
+    "https://plugins.svn.wordpress.org/paytr-sanal-pos-woocommerce-iframe-api/trunk/includes/PaytrCoreClass.php",
+    "https://plugins.svn.wordpress.org/paytr-sanal-pos-woocommerce-iframe-api/trunk/assets/js/payTRiframeResizer.js",
+    "https://downloads.wordpress.org/plugin/paytr-sanal-pos-woocommerce-iframe-api.zip",
+    "https://wordpress.org/plugins/paytr-taksit-tablosu-woocommerce/",
+    "https://plugins.svn.wordpress.org/paytr-taksit-tablosu-woocommerce/trunk/",
+    "https://plugins.svn.wordpress.org/paytr-taksit-tablosu-woocommerce/trunk/paytr-taksit-tablosu-woocommerce.php",
+    "https://plugins.svn.wordpress.org/paytr-taksit-tablosu-woocommerce/trunk/assets/js/paytr.js",
+    "https://downloads.wordpress.org/plugin/paytr-taksit-tablosu-woocommerce.zip",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

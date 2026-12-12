@@ -1,0 +1,74 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "yahoo-japan-ads",
+  "version": 1,
+  "name": "LY Ads",
+  "provider": "LY Corporation",
+  "category": "marketing",
+  "purpose": "Measures ads and builds advertising audiences.",
+  "privacyUrl": "https://www.lycorp.co.jp/en/company/privacypolicy/",
+  "dataCountry": "Japan, USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "s.yimg.jp/images/listing/tool/cv/ytag.js",
+      "b98.yahoo.co.jp/pagead/",
+      "b99.yahoo.co.jp/pagead/",
+      "apm.yahoo.co.jp/c",
+      "apm.yahoo.co.jp/rt/"
+    ],
+    "inline": [
+      "yjDataLayer"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_ycl_*",
+      "lifetime": "Up to 1 year",
+      "purpose": "Remembers ad interactions."
+    },
+    {
+      "name": "_ycla_*",
+      "lifetime": "90 days",
+      "purpose": "Remembers ad interactions."
+    },
+    {
+      "name": "_yjr_yjad",
+      "lifetime": "1 year",
+      "purpose": "Remembers ad interactions."
+    },
+    {
+      "name": "_yjsu_yjad",
+      "lifetime": "1 year",
+      "purpose": "Tells visitors apart for advertising."
+    }
+  ],
+  "storage": [
+    "_ycl_*",
+    "_ycla_*",
+    "_yjr_yjad",
+    "_yjsu_yjad"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.lycbiz.jp/en/news/ly-ads/20260218/",
+    "https://www.lycorp.co.jp/en/company/privacypolicy/",
+    "https://raw.githubusercontent.com/yahoojp-marketing/gtm-template-ads-sgt/master/template.tpl",
+    "https://raw.githubusercontent.com/yahoojp-marketing/gtm-template-ads-search-conversion/master/template.tpl",
+    "https://s.yimg.jp/images/listing/tool/cv/ytag.js",
+    "https://ads-developers.yahoo.co.jp/en/ads-api/announcement/230038.html",
+    "https://www.lycbiz.com/jp/service/yahoo-tag-manager/",
+    "https://ads-help.yahoo-net.jp/s/article/H000044297?language=ja",
+    "https://ads-help.yahoo-net.jp/s/article/H000044462?language=ja",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

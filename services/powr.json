@@ -1,0 +1,91 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "powr",
+  "version": 1,
+  "name": "POWR",
+  "provider": "POWR Inc.",
+  "category": "media",
+  "purpose": "Shows embedded content and interactive widgets.",
+  "privacyUrl": "https://www.powr.io/privacy",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "www.powr.io/powr.js",
+      "app.powr.io/assets/webcomponent.js",
+      "public.powrcdn.com/latest/assets/",
+      "www.powrcdn.com/loader/powr-loader.gif",
+      "www.powr.io/usr_hydration.js",
+      "www.powr.io/usr/html_render",
+      "www.powr.io/powr_product_review_badge_installation.js",
+      "s3.us-west-1.amazonaws.com/www.powrcdn.com/powr_logos/powr-logo-icon.svg",
+      "analytics-api.powr.io"
+    ],
+    "frames": [
+      "www.powr.io/plugins/*/view",
+      "www.powr.io/plugins/*/cached_view",
+      "www.powr.io/*/u/",
+      "www.powr.io/app/multi-slider"
+    ],
+    "inline": [
+      "var js, id = 'powr-js'"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "powr_form_*",
+      "lifetime": "14 days",
+      "purpose": "Prevents repeat form submissions."
+    }
+  ],
+  "storage": [
+    "powr_data_*",
+    "powr_client_fingerprint_id",
+    "powr_consumer_session_id"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "powr-pack/powr-pack.php",
+      "powr-social-feed/powr-social-feed.php",
+      "powr-multi-slider/powr-multi-slider.php",
+      "powr-popup/powr-popup.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.powr.io/privacy",
+    "https://www.powr.io/dpa",
+    "https://help.powr.io/article/how-to-install-the-powr-app-on-your-hostinger-website",
+    "https://www.powr.io/powr.js",
+    "https://www.powr.io/form-builder/u/51e83556_1742459835",
+    "https://public.powrcdn.com/latest/assets/packs/854df4a5f2195db4cf847c893570b6511ea89388/apps-view-316321afbba4f991.js",
+    "https://public.powrcdn.com/latest/assets/packs/854df4a5f2195db4cf847c893570b6511ea89388/apps/formBuilder-6bad22324e6aebdd.js",
+    "https://help.powr.io/article/how-to-understand-and-manage-your-cookies-in-powr-apps",
+    "https://www.dataprivacyframework.gov/list",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://profiles.wordpress.org/powr/",
+    "https://wordpress.org/plugins/powr-pack/",
+    "https://plugins.svn.wordpress.org/powr-pack/trunk/",
+    "https://plugins.svn.wordpress.org/powr-pack/trunk/powr-pack.php",
+    "https://wordpress.org/plugins/powr-social-feed/",
+    "https://plugins.svn.wordpress.org/powr-social-feed/trunk/",
+    "https://plugins.svn.wordpress.org/powr-social-feed/trunk/powr-social-feed.php",
+    "https://wordpress.org/plugins/powr-multi-slider/",
+    "https://plugins.svn.wordpress.org/powr-multi-slider/trunk/",
+    "https://plugins.svn.wordpress.org/powr-multi-slider/trunk/powr-multi-slider.php",
+    "https://wordpress.org/plugins/powr-popup/",
+    "https://plugins.svn.wordpress.org/powr-popup/trunk/",
+    "https://plugins.svn.wordpress.org/powr-popup/trunk/powr-popup.php",
+    "https://www.powr.io/usr_hydration.js",
+    "https://www.powr.io/powr_product_review_badge_installation.js",
+    "https://www.powrcdn.com/loader/powr-loader.gif",
+    "https://s3.us-west-1.amazonaws.com/www.powrcdn.com/powr_logos/powr-logo-icon.svg",
+    "https://plugins.svn.wordpress.org/powr-pack/trunk/src/pack.php"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,83 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "bitrix24",
+  "version": 1,
+  "name": "Bitrix24",
+  "provider": "Alaio Cloud Limited",
+  "category": "functional",
+  "purpose": "Shows contact forms and chat widgets.",
+  "privacyUrl": "https://www.bitrix24.eu/privacy/",
+  "dataCountry": "EU (Germany, Ireland), USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.bitrix24.com",
+      "cdn-com.bitrix24.com",
+      "cdn.bitrix24.pl",
+      "cdn-ru.bitrix24.ru",
+      "bitrix24.pl/bitrix/js/crm/site/form/dist/app.bundle.",
+      "bitrix24.com/bitrix/js/crm/site/form/dist/app.bundle.",
+      "fonts.bitrix24.pl",
+      "fonts.bitrix24.com",
+      "bitrix24.com/bitrix/js/crm/form_loader.js",
+      "bitrix24.com/*/resize_cache/*/*/crm/button/"
+    ],
+    "inline": [
+      "/crm/site_button/loader_",
+      "Bitrix24FormObject",
+      "/crm/form/loader_"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "b24_crm_guest_utm",
+      "lifetime": "10 years",
+      "purpose": "Remembers the visit's campaign source."
+    },
+    {
+      "name": "b24_sitebutton_hello",
+      "lifetime": "6 hours",
+      "purpose": "Remembers closing the chat greeting."
+    }
+  ],
+  "storage": [
+    "b24_crm_guest_*",
+    "b24-form-field-stored-values",
+    "b24-analytics-counter-*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "integration-with-bitrix24/bitrix24_forms.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.bitrix24.eu/privacy/",
+    "https://www.bitrix24.com/upload/DPA/Bitrix24_Infrastructure_and_Sub.pdf",
+    "https://helpdesk.bitrix24.com/open/25654730/",
+    "https://helpdesk.bitrix24.com/open/25571971/",
+    "https://apidocs.bitrix24.com/api-reference/crm/form/placement/crm-form-embedding-get.html",
+    "https://apidocs.bitrix24.ru/api-reference/crm/form/placement/crm-form-embedding-get.html",
+    "https://www.bitrix24.eu/",
+    "https://cdn.bitrix24.pl/b16187205/crm/form/loader_30.js",
+    "https://cdn.bitrix24.pl/b16187205/crm/form/app.js",
+    "https://idealan.bitrix24.pl/bitrix/js/crm/site/form/dist/app.bundle.min.js",
+    "https://cdn.bitrix24.com/b30424639/crm/site_button/loader_40_yxxw6q.js",
+    "https://cdn.bitrix24.com/b30424639/crm/form/app.js",
+    "https://global.bitrix24.com/bitrix/js/crm/site/form/dist/app.bundle.min.js",
+    "https://idealan.bitrix24.pl/bitrix/js/crm/site/form/dist/app.bundle.min.css",
+    "https://fonts.bitrix24.pl/css?family=Open+Sans:400,600&display=swap&subset=cyrillic",
+    "https://fonts.bitrix24.com/css?family=Open+Sans:400,600&display=swap&subset=cyrillic",
+    "https://global.bitrix24.com/b30424639/resize_cache/77130/f72cdc32ecc10461003d548dee4468d0/crm/button/ab6774ed6b5cd6c39b0237eded79cfd1.png",
+    "https://wordpress.org/plugins/integration-with-bitrix24/",
+    "https://plugins.svn.wordpress.org/integration-with-bitrix24/trunk/",
+    "https://plugins.svn.wordpress.org/integration-with-bitrix24/trunk/bitrix24_forms.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

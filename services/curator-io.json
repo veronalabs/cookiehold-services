@@ -1,0 +1,62 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "curator-io",
+  "version": 1,
+  "name": "Curator",
+  "provider": "Curator Group Pty Ltd",
+  "category": "media",
+  "purpose": "Shows embedded social media feeds.",
+  "privacyUrl": "https://curator.io/privacy-policy",
+  "dataCountry": "USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.curator.io",
+      "api.curator.io",
+      "curator-assets.b-cdn.net",
+      "cdn-be.curator.io"
+    ],
+    "inline": [
+      "cdn.curator.io/published/",
+      "new Curator.Widgets.Waterfall("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "social",
+  "wordpress": {
+    "plugins": [
+      "curatorio/curator.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://curator.io/",
+    "https://curator.io/privacy-policy",
+    "https://curator.io/legal/dpa",
+    "https://curator.io/legal/sub-processors",
+    "https://curator.io/legal/gdpr",
+    "https://curator.io/docs/widgets",
+    "https://help.curator.io/what-is-curator-732c4",
+    "https://help.curator.io/embedding-your-feed-2ngnc",
+    "https://help.curator.io/data-security-and-system-information-faq-0qtzu",
+    "https://help.curator.io/implementing-content-security-policy-csp-iorli",
+    "https://cdn.curator.io/published/8558f0f9-043f-4bd9-bad1-037cf10a.js",
+    "https://cdn.curator.io/5.0/curator.embed.js",
+    "https://cdn.curator.io/6.0/curator.embed.js",
+    "https://api.curator.io/restricted/feeds/8558f0f9-043f-4bd9-bad1-037cf10a/posts?limit=12",
+    "https://curator-assets.b-cdn.net/8558f0f9-043f-4bd9-bad1-037cf10a/336813705.jpg?width=480",
+    "https://cdn-be.curator.io/cdn/v1.0/post/336813526/video",
+    "https://wordpress.org/plugins/curatorio/",
+    "https://plugins.svn.wordpress.org/curatorio/trunk/",
+    "https://plugins.svn.wordpress.org/curatorio/trunk/curator.php",
+    "https://plugins.svn.wordpress.org/curatorio/trunk/inc/feed.php",
+    "https://plugins.svn.wordpress.org/curatorio/trunk/readme.txt",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

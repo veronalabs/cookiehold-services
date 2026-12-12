@@ -1,0 +1,64 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "collect-chat",
+  "version": 1,
+  "name": "Collectchat",
+  "provider": "Collectchat Inc.",
+  "category": "functional",
+  "purpose": "Provides chatbots and conversational forms.",
+  "privacyUrl": "https://collect.chat/privacy/",
+  "dataCountry": "West Europe",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "collectcdn.com",
+      "api.collect.chat",
+      "dashboard.collect.chat/api/ai/message",
+      "meta.collect.chat/reachat/"
+    ],
+    "frames": [
+      "links.collect.chat"
+    ],
+    "inline": [
+      "collectcdn.com/launcher.js"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "collect_chat_*",
+      "lifetime": "30 days",
+      "purpose": "Remembers visits and chatbot interactions."
+    }
+  ],
+  "storage": [
+    "widgetState"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "collectchat/collect.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://collect.chat/",
+    "https://collect.chat/privacy/",
+    "https://collect.chat/terms/",
+    "https://collect.chat/help/developer/article/1183-cookies",
+    "https://collect.chat/help/article/1004-how-to-add-chatbot-widget-to-website",
+    "https://collect.chat/help/article/1005-how-to-embed-your-chatbot-in-a-webpage",
+    "https://collect.chat/help/article/1139-how-to-enable-developer-options-when-chatbot-type-is-embed",
+    "https://collectcdn.com/launcher.js",
+    "https://collectcdn.com/embed.js",
+    "https://collectcdn.com/widget.js",
+    "https://wordpress.org/plugins/collectchat/",
+    "https://plugins.svn.wordpress.org/collectchat/trunk/",
+    "https://plugins.svn.wordpress.org/collectchat/trunk/collect.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

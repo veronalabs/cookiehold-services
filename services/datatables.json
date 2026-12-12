@@ -1,0 +1,41 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "datatables",
+  "version": 1,
+  "name": "DataTables CDN",
+  "provider": "SpryMedia Limited",
+  "category": "essential",
+  "purpose": "Delivers code for interactive tables.",
+  "privacyUrl": "https://cdn.datatables.net/privacy.html",
+  "dataCountry": "",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "cdn.datatables.net"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "DataTables_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://cdn.datatables.net/",
+    "https://cdn.datatables.net/privacy.html",
+    "https://datatables.net/manual/core/installation",
+    "https://datatables.net/ref/core/option/stateSave",
+    "https://cdn.datatables.net/1.12.1/js/jquery.dataTables.js",
+    "https://cdn.datatables.net/3.1.8/js/dataTables.js",
+    "https://cdn.datatables.net/1.12.1/css/jquery.dataTables.min.css",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

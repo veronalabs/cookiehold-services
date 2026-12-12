@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "tripadvisor",
-  "version": 1,
+  "version": 2,
   "name": "Tripadvisor Widgets",
   "provider": "Tripadvisor LLC",
   "category": "media",
@@ -14,7 +14,8 @@
       "www.jscache.com/wejs",
       "www.tripadvisor.com/WidgetEmbed-",
       "static.tacdn.com/js3/build/concat/widget/",
-      "static.tacdn.com/css2/build/concat/t4b_widget"
+      "static.tacdn.com/css2/build/concat/t4b_widget",
+      "static.tacdn.com/css2/build/concat/t4b_widget_"
     ]
   },
   "cookies": [
@@ -51,5 +52,5 @@
     "https://plugins.svn.wordpress.org/review-widgets-for-tripadvisor/trunk/",
     "https://plugins.svn.wordpress.org/review-widgets-for-tripadvisor/trunk/review-widgets-for-tripadvisor.php"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-12"
 }

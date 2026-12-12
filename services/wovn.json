@@ -1,0 +1,109 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "wovn",
+  "version": 1,
+  "name": "WOVN.io",
+  "provider": "Wovn Technologies, Inc.",
+  "category": "functional",
+  "purpose": "Translates website content.",
+  "privacyUrl": "https://wovn.io/privacy-policy/",
+  "dataCountry": "USA, Japan and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "j.wovn.io",
+      "data.wovn.io",
+      "cdn.wovn.io",
+      "ee.wovn.io",
+      "api.wovn.io",
+      "wap.wovn.io",
+      "wovn.io/assets/tenso_",
+      "wovn.io/assets/raku_ichiban_"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "wovn_selected_lang",
+      "lifetime": "1 year",
+      "purpose": "Remembers the selected language."
+    },
+    {
+      "name": "wovn_uuid",
+      "lifetime": "1 year",
+      "purpose": "Helps count visits and investigate errors."
+    },
+    {
+      "name": "wovn_mtm_showed_langs",
+      "lifetime": "1 year",
+      "purpose": "Remembers which translation notices were shown."
+    },
+    {
+      "name": "wovn_parcel_forwarding_lang",
+      "lifetime": "1 year",
+      "purpose": "Remembers the parcel forwarding language."
+    },
+    {
+      "name": "__wovn__.Validate",
+      "lifetime": "1 day",
+      "purpose": "Checks whether cookies can be stored."
+    },
+    {
+      "name": "wovn-*",
+      "lifetime": "More than 10 years",
+      "purpose": "Remembers cookie and translation choices."
+    },
+    {
+      "name": "WAPID",
+      "lifetime": "More than 10 years",
+      "purpose": "Helps count visits to translated pages."
+    },
+    {
+      "name": "wap_last_event",
+      "lifetime": "More than 10 years",
+      "purpose": "Remembers the latest analytics event."
+    },
+    {
+      "name": "wap_click_places",
+      "lifetime": "1 day",
+      "purpose": "Checks whether cookies can be stored."
+    },
+    {
+      "name": "wap-click-places",
+      "lifetime": "More than 10 years",
+      "purpose": "Remembers which page elements were clicked."
+    }
+  ],
+  "storage": [
+    "__wovn__.TranslationStore",
+    "__wovn__.CookieStore",
+    "__wovn__.wovn_preview_signature",
+    "wap-click-places"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "wovn-io/wovnio.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://wovn.io/privacy-policy/",
+    "https://wovn.io/legal/cookie-notice/",
+    "https://wovn.io/legal/subprocessors/",
+    "https://wovn.io/security/",
+    "https://wovn.io/",
+    "https://j.wovn.io/1",
+    "https://wap.wovn.io/1.js",
+    "https://j.wovn.io/components/ParcelForwarding",
+    "https://wordpress.org/plugins/wovn-io/",
+    "https://plugins.svn.wordpress.org/wovn-io/trunk/wovnio.php",
+    "https://plugins.svn.wordpress.org/wovn-io/trunk/wovnwp/constants.php",
+    "https://plugins.svn.wordpress.org/wovn-io/trunk/wovnwp/wp-classes/html_converter.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "commission-factory",
+  "version": 1,
+  "name": "Commission Factory",
+  "provider": "Commission Factory Pty Ltd",
+  "category": "marketing",
+  "purpose": "Tracks sales from affiliate links.",
+  "privacyUrl": "https://legal.commissionfactory.com/privacy-policy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "t.cfjump.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "cfjump-tag-click",
+      "lifetime": "90 days",
+      "purpose": "Remembers the affiliate click to credit a sale."
+    },
+    {
+      "name": "cfjump-tag-gclid",
+      "lifetime": "90 days",
+      "purpose": "Links an advertising click to a sale."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://legal.commissionfactory.com/privacy-policy",
+    "https://dev.commissionfactory.com/V1/Affiliate/Types/Banner/",
+    "https://help.commissionfactory.com/commission-factory-master-tag",
+    "https://help.commissionfactory.com/tracking-setup-and-integration",
+    "https://help.commissionfactory.com/custom-domain-tracking",
+    "https://legal.commissionfactory.com/tracking-policy",
+    "https://t.cfjump.com/tag/12917",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

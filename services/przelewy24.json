@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "przelewy24",
+  "version": 1,
+  "name": "Przelewy24",
+  "provider": "PayPro S.A.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.przelewy24.pl/en/information-obligation-gdpr-payer",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "apm.przelewy24.pl/installments/installment-calculator-app.umd.sdk.js",
+      "apm.przelewy24.pl/sfinks/simulator",
+      "secure.przelewy24.pl",
+      "sandbox.przelewy24.pl"
+    ],
+    "frames": [
+      "payment-widget.przelewy24.pl",
+      "payment-widget-sandbox.przelewy24.pl",
+      "apm.przelewy24.pl/installments-widget"
+    ],
+    "inline": [
+      "new Przelewy24CardTokenization(",
+      "Przelewy24CardWhileLabelHandler.config(",
+      "Przelewy24PayWithGoogle.config(",
+      "Przelewy24ApplePay.config(",
+      "new InstallmentCalculatorApp("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.przelewy24.pl/en/information-obligation-gdpr-payer",
+    "https://www.przelewy24.pl/polityka-plikow-cookies",
+    "https://developers.przelewy24.pl/",
+    "https://developers.przelewy24.pl/yaml/en_documentation_1.0.yaml",
+    "https://developers.przelewy24.pl/extended/",
+    "https://developers.przelewy24.pl/extended/en_x_documentation_1.0.yaml",
+    "https://secure.przelewy24.pl/js/cardTokenizationIframe.min.js",
+    "https://sandbox.przelewy24.pl/js/cardTokenizationIframe.min.js",
+    "https://secure.przelewy24.pl/inchtml/ajaxPayment/ajax.js",
+    "https://apm.przelewy24.pl/installments/installment-calculator-app.umd.sdk.js",
+    "https://apm.przelewy24.pl/installments-widget",
+    "https://apm.przelewy24.pl/installments-widget/assets/index.DOD9w374.js",
+    "https://payment-widget.przelewy24.pl",
+    "https://payment-widget.przelewy24.pl/assets/index-CBYjk7_j.js",
+    "https://www.przelewy24.pl/do-pobrania/woocommerce",
+    "https://www.przelewy24.pl/do-pobrania/woocommerce-pobierz",
+    "https://www.przelewy24.pl/storage/app/media/do-pobrania/gotowe-wtyczki/woocommerce/woocommerce-przelewy24-v2.0.1.zip",
+    "https://wordpress.org/plugins/woo-przelewy24/",
+    "https://plugins.svn.wordpress.org/woo-przelewy24/trunk/",
+    "https://plugins.svn.wordpress.org/przelewy24/trunk/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

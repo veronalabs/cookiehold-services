@@ -1,0 +1,107 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "dynamic-yield",
+  "version": 1,
+  "name": "Dynamic Yield",
+  "provider": "",
+  "category": "marketing",
+  "purpose": "Personalizes content and product recommendations.",
+  "privacyUrl": "https://www.mastercard.com/us/en/global-privacy-notice.html",
+  "dataCountry": "EU (Germany) and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.dynamicyield.com",
+      "cdn-eu.dynamicyield.com",
+      "st.dynamicyield.com",
+      "st-eu.dynamicyield.com",
+      "rcom.dynamicyield.com",
+      "rcom-eu.dynamicyield.com",
+      "async-px.dynamicyield.com",
+      "async-px-eu.dynamicyield.com",
+      "px.dynamicyield.com",
+      "px-eu.dynamicyield.com",
+      "direct.dy-api.com",
+      "direct.dy-api.eu",
+      "direct-collect.dy-api.com",
+      "direct-collect.dy-api.eu",
+      "client-logs-eu.dynamicyield.com",
+      "shopping-muse-eu.dynamicyield.com",
+      "opt-eu.euc1.dynamicyield.com",
+      "stats-eu.dynamicyield.com",
+      "gw-metadata.euc1.dynamicyield.com"
+    ],
+    "inline": [
+      "DY.recommendationContext"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_dyid",
+      "lifetime": "30 days",
+      "purpose": "Tells visitors apart for personalization."
+    },
+    {
+      "name": "_dyjsession",
+      "lifetime": "30 minutes",
+      "purpose": "Identifies visits for personalization."
+    },
+    {
+      "name": "_dy_soct",
+      "lifetime": "1 year",
+      "purpose": "Limits how often campaigns appear."
+    },
+    {
+      "name": "_dyid_server",
+      "lifetime": "1 year",
+      "purpose": "Recognizes returning visitors."
+    },
+    {
+      "name": "_dy_cs_*",
+      "lifetime": "1 year",
+      "purpose": "Supports custom personalization campaigns."
+    }
+  ],
+  "storage": [
+    "_dyid",
+    "_dy_soct",
+    "_dyuss_*",
+    "_dyaud_*",
+    "_dy_tsrc",
+    "_dy_device",
+    "_dycst",
+    "_dy_csc",
+    "_dyexps",
+    "_dy_att_exps",
+    "_dyrc",
+    "_dybatch",
+    "_dy_cs_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://dy.dev/docs/implement-script",
+    "https://dy.dev/docs/cookie-management",
+    "https://dy.dev/docs/cookie-management.md",
+    "https://dy.dev/docs/experience-apis-implementation",
+    "https://dy.dev/docs/experience-api-basics",
+    "https://dy.dev/docs/third-party-cookies-expiration",
+    "https://support.dynamicyield.com/hc/en-us/articles/360023113433-Data-Privacy-Overview",
+    "https://www.dynamicyield.com/privacy-policy/",
+    "https://www.dynamicyield.com/platform-privacy-policy/",
+    "https://www.mastercard.com/global/en/dynamic-yield-privacy-policy.html",
+    "https://www.mastercard.com/us/en/global-privacy-notice.html",
+    "https://cdn-eu.dynamicyield.com/api/9878344/api_dynamic.js",
+    "https://cdn-eu.dynamicyield.com/api/9878344/api_static.js",
+    "https://cdn-eu.dynamicyield.com/scripts/2.106.0/dy-coll-nojq-min.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

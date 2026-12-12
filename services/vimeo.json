@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "vimeo",
-  "version": 4,
+  "version": 5,
   "name": "Vimeo",
   "provider": "Vimeo.com, Inc.",
   "category": "media",
@@ -12,7 +12,8 @@
   "match": {
     "hosts": [
       "player.vimeo.com",
-      "vimeo.com/*"
+      "vimeo.com/*",
+      "extend.vimeocdn.com/ga"
     ]
   },
   "cookies": [
@@ -61,5 +62,5 @@
     "https://help.vimeo.com/hc/en-us/articles/12427906892689-Use-oEmbed-with-private-videos",
     "https://core.svn.wordpress.org/trunk/wp-includes/js/mediaelement/renderers/vimeo.js"
   ],
-  "checked": "2026-11-07"
+  "checked": "2026-12-12"
 }

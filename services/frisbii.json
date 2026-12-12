@@ -1,0 +1,72 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "frisbii",
+  "version": 1,
+  "name": "Frisbii Pay",
+  "provider": "",
+  "category": "essential",
+  "purpose": "Processes payments.",
+  "privacyUrl": "https://frisbii.com/data-protection-notice/",
+  "dataCountry": "EU",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "checkout.frisbii.com/checkout.js",
+      "checkout.reepay.com/checkout.js",
+      "assets.frisbii.com/images/payment-methods/",
+      "static.reepay.com/flags/",
+      "checkout-api.frisbii.com",
+      "checkout-api.reepay.com",
+      "card.frisbii.com",
+      "card.reepay.com"
+    ],
+    "frames": [
+      "checkout.frisbii.com",
+      "checkout.reepay.com"
+    ],
+    "inline": [
+      "new Reepay."
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "reepay-checkout-gateway/reepay-woocommerce-payment.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://frisbii.com/data-protection-notice/",
+    "https://frisbii.com/data-processing-agreement/",
+    "https://frisbii.com/wp-content/uploads/2025/03/application-dpo.png",
+    "https://frisbii.com/terms-and-conditions/",
+    "https://frisbii.com/sub-processors/",
+    "https://docs.frisbii.com/reference/rebranding-domains",
+    "https://docs.frisbii.com/docs/embedded-checkout",
+    "https://docs.frisbii.com/docs/overlay-checkout",
+    "https://docs.frisbii.com/docs/window-checkout",
+    "https://checkout.frisbii.com/checkout.js",
+    "https://checkout.reepay.com/checkout.js",
+    "https://checkout.frisbii.com/",
+    "https://checkout.frisbii.com/main-BO6QWTZH.js",
+    "https://checkout.frisbii.com/chunk-7R5232ZY.js",
+    "https://checkout.frisbii.com/chunk-SNH6IS5C.js",
+    "https://checkout.frisbii.com/chunk-DAT6MGZ3.js",
+    "https://checkout.frisbii.com/chunk-SMWTYI6F.js",
+    "https://checkout.frisbii.com/chunk-N26IPZME.js",
+    "https://checkout.reepay.com/",
+    "https://checkout.reepay.com/chunk-N5OLLNFZ.js",
+    "https://wordpress.org/plugins/reepay-checkout-gateway/",
+    "https://plugins.svn.wordpress.org/reepay-checkout-gateway/trunk/",
+    "https://plugins.svn.wordpress.org/reepay-checkout-gateway/trunk/reepay-woocommerce-payment.php",
+    "https://downloads.wordpress.org/plugin/reepay-checkout-gateway.1.8.24.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

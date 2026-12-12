@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "wordpress-com-cdn",
-  "version": 2,
+  "version": 3,
   "name": "Jetpack Site Accelerator",
   "provider": "Aut O'Mattic A8C Ireland Ltd.",
   "category": "essential",
@@ -15,7 +15,9 @@
       "i0.wp.com",
       "i1.wp.com",
       "i2.wp.com",
-      "i3.wp.com"
+      "i3.wp.com",
+      "s0.wp.com/i/",
+      "s1.wp.com/i/"
     ]
   },
   "cookies": [],
@@ -48,5 +50,5 @@
     "https://www.dataprivacyframework.gov/list",
     "https://plugins.svn.wordpress.org/jetpack/trunk/modules/photon-cdn.php"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-12"
 }

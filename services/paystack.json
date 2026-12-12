@@ -1,0 +1,65 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "paystack",
+  "version": 1,
+  "name": "Paystack",
+  "provider": "",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://paystack.com/terms",
+  "dataCountry": "EU (Ireland), USA and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "js.paystack.co",
+      "checkout.paystack.com",
+      "api.paystack.co",
+      "standard.paystack.co",
+      "paystack.com/public/css/button.min.css",
+      "s3-eu-west-1.amazonaws.com/pstk-public-files/js/pusher.min.js"
+    ],
+    "frames": [
+      "paystack.com/assets/payment/production/inline.html"
+    ],
+    "inline": [
+      "new PaystackPop(",
+      "PaystackPop.setup("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "woo-paystack/woo-paystack.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://paystack.com/terms",
+    "https://paystack.com/privacy/merchant",
+    "https://support.paystack.com/en/articles/2132162",
+    "https://paystack.com/docs/v2/developer-tools/inline-js",
+    "https://paystack.com/docs/guides/migrating-from-inlinejs-v1-to-v2/",
+    "https://js.paystack.co/v2/inline.js",
+    "https://js.paystack.co/v1/inline.js",
+    "https://checkout.paystack.com/popup?precheckout=true",
+    "https://s3-eu-west-1.amazonaws.com/pstk-public-files/js/pusher.min.js",
+    "https://checkout.paystack.com/assets/index-VXGOeP1h.js",
+    "https://paystack.com/assets/payment/production/inline.html",
+    "https://harmonious-tumble-ce4.notion.site/Paystack-Cookie-Table-9ee8f6d3a47c491c94007b44cacb7d94",
+    "https://wordpress.org/plugins/woo-paystack/",
+    "https://plugins.svn.wordpress.org/woo-paystack/trunk/",
+    "https://plugins.svn.wordpress.org/woo-paystack/trunk/woo-paystack.php",
+    "https://plugins.svn.wordpress.org/woo-paystack/trunk/includes/class-wc-gateway-paystack.php",
+    "https://downloads.wordpress.org/plugin/woo-paystack.zip",
+    "https://www.dataprivacyframework.gov/list",
+    "https://github.com/jkwakman/Open-Cookie-Database",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "bold",
+  "version": 1,
+  "name": "Bold",
+  "provider": "Bold.Co S.A.S.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://bold.co/legal/privacidad-datos-personales",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "bold.co/library/ui-kit.js",
+      "checkout.bold.co"
+    ],
+    "frames": [
+      "checkout.bold.co/btn"
+    ],
+    "inline": [
+      "new BoldCheckout("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "bold-pagos-en-linea/bold-co.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://bold.co/legal/privacidad-datos-personales",
+    "https://bold.co/legal/politica-de-cookies",
+    "https://bold.co/legal/compradores-terminos-y-condiciones",
+    "https://bold.co/legal/aviso-privacidad",
+    "https://bold.co/legal",
+    "https://developers.bold.co/pagos-en-linea/boton-de-pagos/integracion-manual/integracion-manual",
+    "https://developers.bold.co/pagos-en-linea/boton-de-pagos/integracion-manual/integracion-personalizada",
+    "https://developers.bold.co/graphic-resources",
+    "https://checkout.bold.co/library/boldPaymentButton.js",
+    "https://checkout.bold.co/library/ui-kit.js",
+    "https://bold.co/library/ui-kit.js",
+    "https://wordpress.org/plugins/bold-pagos-en-linea/",
+    "https://plugins.svn.wordpress.org/bold-pagos-en-linea/trunk/",
+    "https://plugins.svn.wordpress.org/bold-pagos-en-linea/trunk/bold-co.php",
+    "https://downloads.wordpress.org/plugin/bold-pagos-en-linea.latest-stable.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

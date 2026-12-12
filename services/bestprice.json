@@ -1,0 +1,80 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "bestprice",
+  "version": 1,
+  "name": "BestPrice",
+  "provider": "Phaistos Networks",
+  "category": "marketing",
+  "purpose": "Measures sales and shows BestPrice badges.",
+  "privacyUrl": "https://www.bestprice.gr/policies/privacy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "360.bestprice.gr",
+      "scripts.bestprice.gr",
+      "www.bestprice.gr/api/order"
+    ],
+    "inline": [
+      "a.__bp360 = c;",
+      "window.___360q = window.bp.q;"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "__bp-gid",
+      "lifetime": "30 days",
+      "purpose": "Recognises the visitor for BestPrice orders."
+    },
+    {
+      "name": "__bp-orders",
+      "lifetime": "7 days",
+      "purpose": "Prevents sending the same order twice."
+    },
+    {
+      "name": "__bp_click_token",
+      "lifetime": "30 days",
+      "purpose": "Links a purchase to a BestPrice click."
+    }
+  ],
+  "storage": [
+    "__bpgid",
+    "__bpgid_origin_sync_ts",
+    "__bp_click_token",
+    "__bp_click_token_exp",
+    "__bp_replayed_script_hashes",
+    "__bp_360_iframe_breakout_order",
+    "__bp_360_save_outbox",
+    "__bp_360_terminal:*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "bestprice-analytics-integration/ext-bestprice-analytics-integration.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.bestprice.gr/policies/privacy",
+    "https://www.bestprice.gr/policies/terms",
+    "https://www.bestprice.gr/policies/cookies",
+    "https://www.bestprice.gr/faq/580/pos-mporo-na-energopoiiso-tin-ypiresia-bestprice-360o.html",
+    "https://github.com/TheBestCo/bestprice-360",
+    "https://raw.githubusercontent.com/TheBestCo/bestprice-360/master/README.md",
+    "https://raw.githubusercontent.com/TheBestCo/bestprice-360/master/woocommerce/README.md",
+    "https://360.bestprice.gr/360.js",
+    "https://scripts.bestprice.gr/badge.js",
+    "https://scripts.bestprice.gr/639_85ca957b1ab92b58d5e1.js",
+    "https://wordpress.org/plugins/bestprice-analytics-integration/",
+    "https://plugins.svn.wordpress.org/bestprice-analytics-integration/trunk/",
+    "https://plugins.svn.wordpress.org/bestprice-analytics-integration/trunk/ext-bestprice-analytics-integration.php",
+    "https://plugins.svn.wordpress.org/bestprice-analytics-integration/trunk/includes/",
+    "https://plugins.svn.wordpress.org/bestprice-analytics-integration/trunk/includes/class-wc-bestprice-analytics.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

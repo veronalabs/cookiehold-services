@@ -1,0 +1,84 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "montonio",
+  "version": 1,
+  "name": "Montonio",
+  "provider": "Montonio Finance UAB; Montonio Finance OÜ",
+  "category": "essential",
+  "purpose": "Processes payments and offers delivery options.",
+  "privacyUrl": "https://www.montonio.com/legal/privacy-policy",
+  "dataCountry": "EEA (possible transfers outside EEA)",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "public.montonio.com",
+      "js.montonio.com",
+      "calculator.inbank.eu",
+      "api.card-payments.montonio.com",
+      "api.sandbox-card-payments.montonio.com",
+      "stargate.montonio.com",
+      "sandbox-stargate.montonio.com"
+    ],
+    "frames": [
+      "embedded-blik.montonio.com/input",
+      "embedded-blik.montonio.com/modal"
+    ],
+    "inline": [
+      "window.onMontonioLoaded",
+      "new MontonioCheckout("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "montonio_tz",
+      "lifetime": "30 days",
+      "purpose": "Stores the time zone to offer available payments."
+    }
+  ],
+  "storage": [
+    "montonio",
+    "montonioBnpl*",
+    "montonioHirePurchase*",
+    "montonioPreferred*",
+    "montonioShippingMethodChoices",
+    "montonio_pickup_point_selections"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "montonio-for-woocommerce/montonio.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.montonio.com/legal/privacy-policy",
+    "https://www.montonio.com/legal/data-processors",
+    "https://www.montonio.com/legal",
+    "https://docs.montonio.com/",
+    "https://docs.montonio.com/api/stargate/widgets",
+    "https://docs.montonio.com/api/stargate/guides/payment-methods",
+    "https://docs.montonio.com/api/stargate/guides/embedded-blik",
+    "https://docs.montonio.com/api/stargate/guides/embedded-cards",
+    "https://public.montonio.com/assets/montonio-js/3.x/montonio.bundle.js",
+    "https://js.montonio.com/1.x.x/montonio.umd.js",
+    "https://calculator.inbank.eu/api/calculator",
+    "https://wordpress.org/plugins/montonio-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/montonio-for-woocommerce/trunk/",
+    "https://plugins.svn.wordpress.org/montonio-for-woocommerce/trunk/montonio.php",
+    "https://plugins.svn.wordpress.org/montonio-for-woocommerce/trunk/assets/js/montonio-timezone.js",
+    "https://plugins.svn.wordpress.org/montonio-for-woocommerce/trunk/assets/js/montonio-pis.js",
+    "https://plugins.svn.wordpress.org/montonio-for-woocommerce/trunk/assets/js/montonio-bnpl.js",
+    "https://plugins.svn.wordpress.org/montonio-for-woocommerce/trunk/assets/js/montonio-hire-purchase.js",
+    "https://plugins.svn.wordpress.org/montonio-for-woocommerce/trunk/assets/js/montonio-shipping-pickup-points-search.js",
+    "https://plugins.svn.wordpress.org/montonio-for-woocommerce/trunk/assets/js/montonio-shipping-pickup-points-legacy.js",
+    "https://plugins.svn.wordpress.org/montonio-for-woocommerce/trunk/assets/js/montonio-recommendation-note.js",
+    "https://plugins.svn.wordpress.org/montonio-for-woocommerce/trunk/includes/payment/class-wc-montonio-inbank-calculator.php",
+    "https://downloads.wordpress.org/plugin/montonio-for-woocommerce.latest-stable.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

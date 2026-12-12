@@ -1,0 +1,74 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "peach-payments",
+  "version": 1,
+  "name": "Peach Payments",
+  "provider": "",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.peachpayments.com/legal-doc/privacy-cookie-policy/",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "checkout.peachpayments.com/js/checkout.js",
+      "sandbox-checkout.peachpayments.com/js/checkout.js",
+      "sdk.next.peachpayments.com",
+      "sdk.sandbox-next.peachpayments.com",
+      "app.next.peachpayments.com/api",
+      "app.sandbox-next.peachpayments.com/api",
+      "card.peachpayments.com",
+      "sandbox-card.peachpayments.com"
+    ],
+    "inline": [
+      "Checkout.initiate({",
+      "Checkout.express({"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "customer.browser.deviceId"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "wc-peach-payments-gateway/woocommerce_gateway_peach_payments.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.peachpayments.com/",
+    "https://www.peachpayments.com/legal/",
+    "https://www.peachpayments.com/legal-doc/privacy-cookie-policy/",
+    "https://www.peachpayments.com/wp-content/uploads/2025/12/Privacy-Policy-2026.pdf",
+    "https://developer.peachpayments.com/docs/oppwa-support-copyandpay",
+    "https://developer.peachpayments.com/docs/checkout-embedded",
+    "https://developer.peachpayments.com/docs/checkout-embedded-tutorial",
+    "https://developer.peachpayments.com/docs/checkout-embedded-sdk-reference",
+    "https://developer.peachpayments.com/llms.txt",
+    "https://playground.peachpayments.com/integrate/sdk",
+    "https://playground.peachpayments.com/sdk-web",
+    "https://playground.peachpayments.com/_next/static/chunks/2d6e48d119d99cc2.js",
+    "https://playground.peachpayments.com/_next/static/chunks/83258bc02d332001.js",
+    "https://sdk.next.peachpayments.com/prod/web/0.2.2/v1/HyperLoader.js",
+    "https://sdk.sandbox-next.peachpayments.com/sandbox/web/0.2.2/v1/HyperLoader.js",
+    "https://secure.peachpayments.com/.well-known/csp-config.json",
+    "https://card.peachpayments.com/v1/paymentWidgets.js",
+    "https://sandbox-card.peachpayments.com/v1/paymentWidgets.js",
+    "https://checkout.peachpayments.com/js/checkout.js",
+    "https://sandbox-checkout.peachpayments.com/js/checkout.js",
+    "https://card.peachpayments.com/v1/static/9fb49923ab882c746feef21192605f19/js/static.min.js",
+    "https://eu-prod.oppwa.com/v1/static/9fb49923ab882c746feef21192605f19/js/static.min.js",
+    "https://eu-test.oppwa.com/v1/static/2c926ba82bc6168227db37b0e4b07edf/js/static.min.js",
+    "https://wordpress.org/plugins/wc-peach-payments-gateway/",
+    "https://plugins.svn.wordpress.org/wc-peach-payments-gateway/trunk/",
+    "https://plugins.svn.wordpress.org/wc-peach-payments-gateway/trunk/woocommerce_gateway_peach_payments.php",
+    "https://downloads.wordpress.org/plugin/wc-peach-payments-gateway.latest-stable.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

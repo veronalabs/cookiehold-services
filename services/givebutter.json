@@ -1,0 +1,53 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "givebutter",
+  "version": 1,
+  "name": "Givebutter",
+  "provider": "Givebutter, Inc.",
+  "category": "essential",
+  "purpose": "Shows donation and sign-up forms.",
+  "privacyUrl": "https://givebutter.com/privacy",
+  "dataCountry": "USA",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "widgets.givebutter.com",
+      "givebutter.com/assets/brand/givebutter/Powered/",
+      "givebuttercdn.com/widgets/icons/",
+      "givebutter.com/elements/api/v2/"
+    ],
+    "inline": [
+      "document.createElement(\"givebutter-widget\")"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "givebutter.analytics:0.0.0"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "givebutter/givebutter-widget.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://givebutter.com/privacy",
+    "https://help.givebutter.com/en/articles/6464859-how-to-use-givebutter-widgets-on-your-website",
+    "https://help.givebutter.com/en/articles/7141647-how-to-use-givebutter-widgets-on-a-wordpress-website",
+    "https://help.givebutter.com/en/articles/7198277-how-to-use-givebutter-widgets-on-a-squarespace-website",
+    "https://help.givebutter.com/en/articles/8688409-how-to-switch-from-givebutter-elements-to-givebutter-widgets",
+    "https://widgets.givebutter.com/latest.umd.cjs",
+    "https://givebutter.com/elements/api/v2/elements/signup-form-demo",
+    "https://givebutter.com/elements/api/v2/elements/xLWmpB",
+    "https://wordpress.org/plugins/givebutter/",
+    "https://plugins.svn.wordpress.org/givebutter/trunk/",
+    "https://plugins.svn.wordpress.org/givebutter/trunk/givebutter-widget.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

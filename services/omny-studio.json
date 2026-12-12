@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "omny-studio",
+  "version": 1,
+  "name": "Omny Studio",
+  "provider": "121cast Pty Ltd",
+  "category": "media",
+  "purpose": "Plays embedded podcasts.",
+  "privacyUrl": "https://www.tritondigital.com/privacy-policies",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "omny.fm/_next/static/",
+      "traffic.omny.fm",
+      "www.omnycontent.com"
+    ],
+    "frames": [
+      "omny.fm/shows/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "OMNY_PLAYBACK_RATE",
+    "OMNY_CONSUMPTION_STATE_*",
+    "OMNY_CONSUMPTION_HEARTBEAT_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "audio",
+  "wordpress": {
+    "plugins": [
+      "omny-studio/omny-studio-plugin.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://help.tritondigital.com/docs/embedding-audio-on-your-site",
+    "https://help.tritondigital.com/docs/control-embedded-player-with-playerjs-apis",
+    "https://omnystudio.com/policies/privacy",
+    "https://www.tritondigital.com/privacy-policies",
+    "https://www.tritondigital.com/privacy-faq",
+    "https://www.tritondigital.com/omny-studio-terms-of-service",
+    "https://omnystudio.com/policies/cookies",
+    "https://jsfiddle.net/hc1mnr6t/",
+    "https://omny.fm/shows/omny-website/hot-content/embed?size=square",
+    "https://omny.fm/_next/static/chunks/1v5aai740aumd.js",
+    "https://help.tritondigital.com/docs/embedding-omny-studio-players-on-your-wordpress-site",
+    "https://wordpress.org/plugins/omny-studio/",
+    "https://plugins.svn.wordpress.org/omny-studio/trunk/",
+    "https://plugins.svn.wordpress.org/omny-studio/trunk/omny-studio-plugin.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

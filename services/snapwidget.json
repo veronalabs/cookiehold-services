@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "snapwidget",
+  "version": 1,
+  "name": "SnapWidget",
+  "provider": "Espresso Dev (Pty) Ltd",
+  "category": "media",
+  "purpose": "Shows social feeds and reviews.",
+  "privacyUrl": "https://snapwidget.com/privacy",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "snapwidget.com/js/",
+      "snapwidget.com/stylesheets/snapwidget-lightbox.css",
+      "snapwidget.com/build/js/embed/embed.js",
+      "snapwidget.com/build/css/embed/",
+      "snapwidget.com/build/css/embed-shadow/",
+      "snpimg.com/?ref=",
+      "snapwidget.com/images/imageerrors/",
+      "snapwidget.com/images/three-dots-dark.svg",
+      "snapwidget.com/embed/"
+    ],
+    "frames": [
+      "snapwidget.com/utils/track/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "sw-refresh:*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "social",
+  "wordpress": {
+    "plugins": [
+      "snapwidget-wp-instagram-widget/snapwidget-wp-instagram-widget.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://snapwidget.com/privacy",
+    "https://snapwidget.com/cookies/",
+    "https://snapwidget.com/trust",
+    "https://snapwidget.com/data-processing-agreement",
+    "https://snapwidget.com/docs/account/gdpr.md",
+    "https://snapwidget.com/docs/install/vue.md",
+    "https://snapwidget.com/docs/install/wordpress",
+    "https://snapwidget.com/docs/install/html-website.md",
+    "https://snapwidget.com/docs/widget-settings/lightbox.md",
+    "https://snapwidget.com/docs/api-reference/widgets/get-embed-code.md",
+    "https://snapwidget.com/testimonial-widget",
+    "https://snapwidget.com/js/snapwidget.js",
+    "https://snapwidget.com/js/snapwidget-embed.js",
+    "https://snapwidget.com/js/snapwidget-lightbox.js",
+    "https://snapwidget.com/embed/1089540",
+    "https://snapwidget.com/embed/1089540/shadow",
+    "https://snapwidget.com/build/js/embed/embed.js?v=7b81ad88a265",
+    "https://wordpress.org/plugins/snapwidget-wp-instagram-widget/",
+    "https://plugins.svn.wordpress.org/snapwidget-wp-instagram-widget/trunk/",
+    "https://plugins.svn.wordpress.org/snapwidget-wp-instagram-widget/trunk/snapwidget-wp-instagram-widget.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

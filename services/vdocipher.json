@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "vdocipher",
+  "version": 1,
+  "name": "VdoCipher",
+  "provider": "VdoCipher Media Solutions Pvt Ltd",
+  "category": "media",
+  "purpose": "Shows embedded videos.",
+  "privacyUrl": "https://www.vdocipher.com/page/privacy_policy/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "player.vdocipher.com",
+      "d1z78r8i505acl.cloudfront.net/playerAssets/1.6.10/vdo.js",
+      "dev.vdocipher.com/api/meta/",
+      "themes.vdocipher.com",
+      "s3.amazonaws.com/vdo-us-east/theme/",
+      "clipstat.com/api/v2/",
+      "www.vdocipher.com/api/playback/report"
+    ],
+    "inline": [
+      "vdo.add({"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "vdo_id",
+      "lifetime": "More than 10 years",
+      "purpose": "Links playback errors from the same browser."
+    }
+  ],
+  "storage": [
+    "vdo-test",
+    "vdo/*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "video",
+  "wordpress": {
+    "plugins": [
+      "vdocipher/vdocipher.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.vdocipher.com/page/privacy_policy/",
+    "https://www.vdocipher.com/docs/player/v2/",
+    "https://www.vdocipher.com/docs/player/v2/webcomponent/",
+    "https://www.vdocipher.com/docs/player/v2/cookies-and-local-storage/",
+    "https://www.vdocipher.com/docs/player/v1/",
+    "https://www.vdocipher.com/page/terms/",
+    "https://www.vdocipher.com/blog/compliance-gdpr-privacy/",
+    "https://player.vdocipher.com/v2/player.js",
+    "https://player.vdocipher.com/v2/api.js",
+    "https://player.vdocipher.com/playerAssets/1.6.10/vdo.js",
+    "https://d1z78r8i505acl.cloudfront.net/playerAssets/1.6.10/vdo.js",
+    "https://clipstat.com/",
+    "https://wordpress.org/plugins/vdocipher/",
+    "https://plugins.svn.wordpress.org/vdocipher/trunk/",
+    "https://plugins.svn.wordpress.org/vdocipher/trunk/vdocipher.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

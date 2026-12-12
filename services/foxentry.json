@@ -1,0 +1,66 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "foxentry",
+  "version": 1,
+  "name": "Foxentry",
+  "provider": "AVANTRO s.r.o.",
+  "category": "functional",
+  "purpose": "Checks and completes contact details.",
+  "privacyUrl": "https://foxentry.com/privacy-policy/",
+  "dataCountry": "EU (Germany)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.foxentry.cz",
+      "cdn.foxentry.com",
+      "api.foxentry.cz",
+      "api.foxentry.com"
+    ],
+    "inline": [
+      "new FoxentryBase("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "foxentryCookieMode",
+      "lifetime": "1 year",
+      "purpose": "Remembers the cookie consent setting."
+    }
+  ],
+  "storage": [
+    "FoxentryCache___*",
+    "foxentryCache___*",
+    "foxentryConfigBackup:*",
+    "foxentryProjectCode",
+    "foxentryLibVersion",
+    "foxentryConfiguratorVersion",
+    "foxentryLoaderOptions"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://foxentry.com/privacy-policy/",
+    "https://foxentry.com/help-center/gdpr/",
+    "https://foxentry.com/cs/manual/nas-datovy-kodex/",
+    "https://foxentry.com/help-center/cookies-2022/",
+    "https://foxentry.com/help-center/google-tag-manager/",
+    "https://foxentry.com/help-center/wordpress/",
+    "https://cdn.foxentry.com/js/loader/latest/foxentry.js",
+    "https://cdn.foxentry.cz/js/foxentry-v1.min.js",
+    "https://cdn.foxentry.com/js/lib/latest/lib.js",
+    "https://api.foxentry.cz/user",
+    "https://cdn.foxentry.cz/lib",
+    "https://github.com/Foxentry/Javascript-API",
+    "https://raw.githubusercontent.com/Foxentry/Javascript-API/master/v2/README_EN.md",
+    "https://raw.githubusercontent.com/Foxentry/Javascript-API/master/v1/README.md",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

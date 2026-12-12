@@ -1,0 +1,68 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "gls",
+  "version": 1,
+  "name": "GLS ParcelShop finder with map",
+  "provider": "",
+  "category": "essential",
+  "purpose": "Lets you choose a parcel pickup point.",
+  "privacyUrl": "https://gls-group.eu/GROUP/en/data-protection/",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "map.gls-croatia.com",
+      "map.gls-czech.com",
+      "map.gls-hungary.com",
+      "map.gls-romania.com",
+      "map.gls-serbia.com",
+      "map.gls-slovenia.com",
+      "map.gls-slovakia.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "gls-shipping-for-woocommerce/gls-shipping-for-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://gls-group.eu/HR/en/ecommerce-integration/",
+    "https://gls-group.eu/HR/media/en/images/ux_e_commerce_integration/User-guide.pdf",
+    "https://storitve.gls-slovenia.com/sites/default/files/2025-06/GLS_Delivery_Point_finder_with_map20250619.pdf",
+    "https://gls-group.eu/GROUP/en/data-protection/",
+    "https://gls-group.eu/HR/en/privacy-policy/",
+    "https://gls-group.eu/HR/en/cookie-policy/",
+    "https://map.gls-hungary.com/widget/example/widget.html",
+    "https://map.gls-croatia.com/widget/gls-dpm.js",
+    "https://map.gls-czech.com/widget/gls-dpm.js",
+    "https://map.gls-hungary.com/widget/gls-dpm.js",
+    "https://map.gls-romania.com/widget/gls-dpm.js",
+    "https://map.gls-serbia.com/widget/gls-dpm.js",
+    "https://map.gls-slovenia.com/widget/gls-dpm.js",
+    "https://map.gls-slovakia.com/widget/gls-dpm.js",
+    "https://map.gls-croatia.com/widget/gls-dpm-modern.js",
+    "https://map.gls-czech.com/widget/gls-dpm-modern.js",
+    "https://map.gls-hungary.com/widget/gls-dpm-modern.js",
+    "https://map.gls-romania.com/widget/gls-dpm-modern.js",
+    "https://map.gls-serbia.com/widget/gls-dpm-modern.js",
+    "https://map.gls-slovenia.com/widget/gls-dpm-modern.js",
+    "https://map.gls-slovakia.com/widget/gls-dpm-modern.js",
+    "https://map.gls-croatia.com/widget/gls-dpm-polyfills.js",
+    "https://map.gls-croatia.com/widget/chunk-CGxjXXkZ.js",
+    "https://wordpress.org/plugins/gls-shipping-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/gls-shipping-for-woocommerce/trunk/",
+    "https://plugins.svn.wordpress.org/gls-shipping-for-woocommerce/trunk/gls-shipping-for-woocommerce.php",
+    "https://plugins.svn.wordpress.org/gls-shipping-for-woocommerce/trunk/includes/public/class-gls-shipping-assets.php",
+    "https://downloads.wordpress.org/plugin/gls-shipping-for-woocommerce.latest-stable.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

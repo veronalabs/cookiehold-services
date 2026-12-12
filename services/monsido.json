@@ -1,0 +1,61 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "monsido",
+  "version": 1,
+  "name": "Acquia Web Governance",
+  "provider": "Acquia Inc.",
+  "category": "statistics",
+  "purpose": "Measures visits and visitor interactions.",
+  "privacyUrl": "https://www.acquia.com/about-us/legal/privacy-policy",
+  "dataCountry": "EU, USA (EU-US Data Privacy Framework) and Australia",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "app-script.monsido.com",
+      "tracking.monsido.com",
+      "heatmaps.monsido.com",
+      "cdn.monsido.com/page-assist/",
+      "pagecorrect.monsido.com"
+    ],
+    "inline": [
+      "window._monsido = window._monsido ||"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "monsido",
+      "lifetime": "30 days",
+      "purpose": "Recognizes returning visitors."
+    }
+  ],
+  "storage": [
+    "monPageAssist*",
+    "MonsidoPageAssist-*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.acquia.com/products/acquia-web-governance",
+    "https://www.acquia.com/about-us/legal/privacy-policy",
+    "https://docs.acquia.com/service-offerings/web-governance-product-privacy-notice",
+    "https://docs.acquia.com/web-governance/data-hosting-and-security",
+    "https://docs.acquia.com/web-governance/setup-0",
+    "https://docs.acquia.com/web-governance/tracking",
+    "https://app-script.monsido.com/v2/monsido-script.js",
+    "https://heatmaps.monsido.com/v1/heatmaps.js",
+    "https://cdn.monsido.com/page-assist/mon-page-assist.js",
+    "https://cdn.monsido.com/page-assist/mon-tool.js",
+    "https://cdn.monsido.com/page-assist/v2/mon-page-assist-loader.js",
+    "https://pagecorrect.monsido.com/v1/page-correct.js",
+    "https://wordpress.org/plugins/search/monsido/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

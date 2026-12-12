@@ -1,0 +1,58 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "adjust",
+  "version": 1,
+  "name": "Adjust",
+  "provider": "Adjust GmbH",
+  "category": "marketing",
+  "purpose": "Measures ads and conversions.",
+  "privacyUrl": "https://www.adjust.com/terms/privacy-policy/",
+  "dataCountry": "EU/EEA and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.adjust.com",
+      "app.adjust.com",
+      "view.adjust.com/impression",
+      "app.adjust.world",
+      "gdpr.adjust.com",
+      "gdpr.adjust.world",
+      "eu.adjust.com",
+      "tr.adjust.com",
+      "us.adjust.com",
+      "app.adjust.net.in",
+      "gdpr.adjust.net.in",
+      "app.adjust.cn",
+      "gdpr.adjust.cn"
+    ],
+    "inline": [
+      "cdn.adjust.com/adjust-",
+      "Adjust.initSdk("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "adjust-sdk*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.adjust.com/terms/privacy-policy/",
+    "https://www.adjust.com/terms/general-terms-and-conditions/",
+    "https://dev.adjust.com/en/sdk/web/",
+    "https://dev.adjust.com/en/sdk/web/configuration/",
+    "https://dev.adjust.com/en/sdk/web/features/privacy/",
+    "https://help.adjust.com/en/article/web-attribution",
+    "https://help.adjust.com/en/article/links",
+    "https://cdn.adjust.com/adjust-latest.min.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

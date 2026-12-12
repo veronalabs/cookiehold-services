@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "gohighlevel",
-  "version": 2,
+  "version": 3,
   "name": "HighLevel",
   "provider": "HighLevel LLC",
   "category": "marketing",
@@ -13,7 +13,11 @@
     "hosts": [
       "link.msgsndr.com",
       "api.leadconnectorhq.com",
-      "widgets.leadconnectorhq.com"
+      "widgets.leadconnectorhq.com",
+      "reputationhub.site/reputation/assets/review-widget.js"
+    ],
+    "frames": [
+      "reputationhub.site/reputation/widgets/review_widget/"
     ]
   },
   "cookies": [
@@ -57,5 +61,5 @@
     "https://plugins.svn.wordpress.org/leadconnector/trunk/config.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-12"
 }

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "memberful",
+  "version": 1,
+  "name": "Memberful",
+  "provider": "Memberful, LLC",
+  "category": "functional",
+  "purpose": "Enables membership sign-up and account access.",
+  "privacyUrl": "https://memberful.com/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "js.memberful.com/embed.js"
+    ],
+    "frames": [
+      "memberful.com/account",
+      "memberful.com/auth",
+      "memberful.com/checkout",
+      "memberful.com/gift",
+      "memberful.com/register"
+    ],
+    "inline": [
+      "Memberful.setup(c)",
+      "window.memberfulMetering = "
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "memberful_tracking_params",
+    "memberful_metering"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "memberful-wp/memberful-wp.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://memberful.com/privacy-policy",
+    "https://memberful.com/cookie-policy",
+    "https://memberful.com/docs/plans/promote-and-sell/webflow.md",
+    "https://memberful.com/docs/plans/promote-and-sell/squarespace",
+    "https://js.memberful.com/embed.js",
+    "https://wordpress.org/plugins/memberful-wp/",
+    "https://plugins.svn.wordpress.org/memberful-wp/trunk/",
+    "https://plugins.svn.wordpress.org/memberful-wp/trunk/memberful-wp.php",
+    "https://plugins.svn.wordpress.org/memberful-wp/trunk/src/embed.php",
+    "https://plugins.svn.wordpress.org/memberful-wp/trunk/views/embed.js.php",
+    "https://plugins.svn.wordpress.org/memberful-wp/trunk/src/metering/storage.php",
+    "https://plugins.svn.wordpress.org/memberful-wp/trunk/src/metering/frontend.php",
+    "https://plugins.svn.wordpress.org/memberful-wp/trunk/js/src/metering.js",
+    "https://plugins.svn.wordpress.org/memberful-wp/trunk/src/expiry_banner.php",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

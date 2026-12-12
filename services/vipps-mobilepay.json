@@ -1,0 +1,77 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "vipps-mobilepay",
+  "version": 1,
+  "name": "Vipps MobilePay",
+  "provider": "Vipps MobilePay AS",
+  "category": "essential",
+  "purpose": "Processes payments with Vipps and MobilePay.",
+  "privacyUrl": "https://vipps.no/personvern-og-vilkar/personvern",
+  "dataCountry": "EU/EEA; possible transfers outside EU/EEA",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "cdn.vippsmobilepay.com/js/widget-sdk/",
+      "cdn.vippsmobilepay.com/js/button/",
+      "cdn.vippsmobilepay.com/js/osm/",
+      "designsystem.vippsmobilepay.com/fonts/v1/",
+      "checkout.vipps.no"
+    ],
+    "frames": [
+      "pay.vipps.no",
+      "api.vipps.no",
+      "pay.mobilepay.dk",
+      "pay.mobilepay.fi"
+    ],
+    "inline": [
+      "VippsCheckoutDirect(",
+      "VippsCheckout(",
+      "vipps.host("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "vippsPaymentHandoff",
+    "vippsCheckoutPaymentHandoff",
+    "vippsRecurringExpressAttempt",
+    "vippsRecurringExpressHandoff",
+    "vipps-auto-start:*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "woo-vipps/woo-vipps.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://vipps.no/personvern-og-vilkar/personvern",
+    "https://vippsmobilepay.com/terms-and-conditions/no/private-user",
+    "https://developer.vippsmobilepay.com/docs/APIs/checkout-api/checkout-api-guide/",
+    "https://developer.vippsmobilepay.com/docs/buttons-and-widgets/widget/",
+    "https://developer.vippsmobilepay.com/docs/buttons-and-widgets/buttons/",
+    "https://developer.vippsmobilepay.com/docs/buttons-and-widgets/on-site-messaging/",
+    "https://developer.vippsmobilepay.com/docs/plugins/woocommerce/",
+    "https://checkout.vipps.no/vippsCheckoutSDK.js",
+    "https://checkout.vipps.no/checkout-button/v1/vipps-checkout-button.js",
+    "https://cdn.vippsmobilepay.com/js/widget-sdk/vipps-widget.js",
+    "https://cdn.vippsmobilepay.com/js/button/button.js",
+    "https://cdn.vippsmobilepay.com/js/osm/osm.js",
+    "https://wordpress.org/plugins/woo-vipps/",
+    "https://plugins.svn.wordpress.org/woo-vipps/trunk/",
+    "https://plugins.svn.wordpress.org/woo-vipps/trunk/woo-vipps.php",
+    "https://plugins.svn.wordpress.org/woo-vipps/trunk/payment/Vipps.class.php",
+    "https://plugins.svn.wordpress.org/woo-vipps/trunk/payment/VippsCheckout.class.php",
+    "https://plugins.svn.wordpress.org/woo-vipps/trunk/payment/js/vipps.js",
+    "https://plugins.svn.wordpress.org/woo-vipps/trunk/payment/js/vipps-purchase.js",
+    "https://plugins.svn.wordpress.org/woo-vipps/trunk/payment/Blocks/Payment/js/wc-payment-method-vipps.js",
+    "https://plugins.svn.wordpress.org/woo-vipps/trunk/recurring/assets/js/vipps-recurring-express.js",
+    "https://downloads.wordpress.org/plugin/woo-vipps.latest-stable.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

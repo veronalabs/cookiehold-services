@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "bugherd",
+  "version": 1,
+  "name": "BugHerd",
+  "provider": "Splitrock Studio Pty Ltd",
+  "category": "functional",
+  "purpose": "Collects website feedback and bug reports.",
+  "privacyUrl": "https://bugherd.com/privacy",
+  "dataCountry": "Australia, UK, USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "www.bugherd.com/sidebarv2.js",
+      "sidebar.bugherd.com"
+    ],
+    "inline": [
+      "www.bugherd.com/sidebarv2.js?apikey="
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "BugHerd_change_project*",
+    "bugherdSidebarManuallyAuthenticated",
+    "bugherd_prototype_asset:*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "bugherd/bugherd.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://bugherd.com/privacy",
+    "https://bugherd.com/security",
+    "https://bugherd.com/sub-processors",
+    "https://support.bugherd.com/en/articles/11430729-delay-loading-of-bugherd-script-on-your-site",
+    "https://support.bugherd.com/en/articles/11430476-customise-the-send-feedback-tab",
+    "https://support.bugherd.com/en/articles/11430642-why-isn-t-bugherd-loading-in-safari",
+    "https://support.bugherd.com/en/articles/11425578-install-the-bugherd-wordpress-plugin",
+    "https://www.bugherd.com/sidebarv2.js",
+    "https://sidebar.bugherd.com/embed.js",
+    "https://sidebar.bugherd.com/clients/sidebar/public.1796959672068.js",
+    "https://bugherd.com/",
+    "https://wordpress.org/plugins/bugherd/",
+    "https://plugins.svn.wordpress.org/bugherd/trunk/",
+    "https://plugins.svn.wordpress.org/bugherd/trunk/bugherd.php",
+    "https://www.dataprivacyframework.gov/list",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
+  ],
+  "checked": "2026-12-10"
+}

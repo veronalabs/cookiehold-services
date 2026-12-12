@@ -1,0 +1,50 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "kvikk",
+  "version": 1,
+  "name": "Kvikk Map",
+  "provider": "Kvikk.hu Kft.",
+  "category": "essential",
+  "purpose": "Lets you choose a parcel pickup point.",
+  "privacyUrl": "https://support.kvikk.hu/adatvedelmi-nyilatkozat/",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "cdn.kvikk.hu/map/",
+      "map.kvikk.hu",
+      "points-api.kvikk.hu/map/"
+    ],
+    "inline": [
+      "kvikkMapWidget.open("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://support.kvikk.hu/docs/kvikk-map/introduction/",
+    "https://support.kvikk.hu/adatvedelmi-nyilatkozat/",
+    "https://cdn.kvikk.hu/map/kvikkMapWidget.js",
+    "https://map.kvikk.hu/",
+    "https://map.kvikk.hu/kvikk-map.js",
+    "https://map.kvikk.hu/images/feature-milkrun.svg",
+    "https://support.kvikk.hu/docs/kvikk-map/couriers/",
+    "https://kvikk.hu/",
+    "https://wordpress.org/plugins/hungarian-pickup-points-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/hungarian-pickup-points-for-woocommerce/trunk/",
+    "https://plugins.svn.wordpress.org/hungarian-pickup-points-for-woocommerce/trunk/index.php",
+    "https://plugins.svn.wordpress.org/hungarian-pickup-points-for-woocommerce/trunk/includes/block/pont-picker-block.php",
+    "https://downloads.wordpress.org/plugin/hungarian-pickup-points-for-woocommerce.latest-stable.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "cashfree",
+  "version": 1,
+  "name": "Cashfree Payments",
+  "provider": "Cashfree Payments India Private Limited",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.cashfree.com/privacypolicy/",
+  "dataCountry": "India",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "sdk.cashfree.com"
+    ],
+    "inline": [
+      "Cashfree({",
+      "cashfree.checkout("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "cashfree/cashfree.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.cashfree.com/privacypolicy/",
+    "https://www.cashfree.com/docs/payments/online/web/redirect",
+    "https://www.cashfree.com/devstudio/preview/pg/web/checkout",
+    "https://sdk.cashfree.com/js/v3/cashfree.js",
+    "https://sdk.cashfree.com/js/widget/1.0.1/cashfree-widget.prod.js",
+    "https://wordpress.org/plugins/cashfree/",
+    "https://plugins.svn.wordpress.org/cashfree/trunk/",
+    "https://plugins.svn.wordpress.org/cashfree/trunk/cashfree.php",
+    "https://plugins.svn.wordpress.org/cashfree/trunk/includes/wc-cashfree-scripts.php",
+    "https://plugins.svn.wordpress.org/cashfree/trunk/assets/js/checkout.js",
+    "https://downloads.wordpress.org/plugin/cashfree.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

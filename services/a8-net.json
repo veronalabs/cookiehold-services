@@ -1,0 +1,74 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "a8-net",
+  "version": 1,
+  "name": "A8.net",
+  "provider": "株式会社ファンコミュニケーションズ",
+  "category": "marketing",
+  "purpose": "Tracks sales from affiliate links.",
+  "privacyUrl": "https://www.a8.net/privacy.html",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "statics.a8.net/a8sales/",
+      "px.a8.net/a8fly/earnings",
+      "8pon.a8.net/tracking/v1.0/a8fly/earnings"
+    ],
+    "inline": [
+      "a8sales({"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_a8_*",
+      "lifetime": "More than 10 years",
+      "purpose": "Remembers the affiliate click to credit a sale."
+    },
+    {
+      "name": "_A8Sales_",
+      "lifetime": "More than 10 years",
+      "purpose": "Lists the affiliate tracking cookies."
+    },
+    {
+      "name": "_a8CookiePar_*",
+      "lifetime": "More than 10 years",
+      "purpose": "Remembers affiliate click identifiers after a sale."
+    },
+    {
+      "name": "_a8rp_*",
+      "lifetime": "More than 10 years",
+      "purpose": "Prevents counting the same order twice."
+    },
+    {
+      "name": "A8_DELIVERY",
+      "lifetime": "Session",
+      "purpose": "Passes the affiliate click between domains."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "mw-wp-form-a8-tracker/mw-wp-form-a8-tracker.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.a8.net/privacy.html",
+    "https://www.fancs.com/privacypolicy/",
+    "https://www.fancs.com/btapolicy/",
+    "https://document.a8.net/a8docs/a8-tracking/js-tracking/a8-js-tracking.html",
+    "https://statics.a8.net/a8sales/a8sales.js",
+    "https://statics.a8.net/a8sales/a8crossDomain.js",
+    "https://wordpress.org/plugins/mw-wp-form-a8-tracker/",
+    "https://plugins.svn.wordpress.org/mw-wp-form-a8-tracker/trunk/",
+    "https://plugins.svn.wordpress.org/mw-wp-form-a8-tracker/trunk/mw-wp-form-a8-tracker.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

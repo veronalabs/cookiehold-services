@@ -1,0 +1,73 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "barion-pixel",
+  "version": 1,
+  "name": "Barion Pixel",
+  "provider": "Barion Payment Inc.",
+  "category": "marketing",
+  "purpose": "Personalises ads using browsing activity.",
+  "privacyUrl": "https://www.barion.com/en/privacy-notice/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "pixel.barion.com"
+    ],
+    "inline": [
+      "https://pixel.barion.com/bp.js",
+      "window['barion_pixel_id']"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "ba_vid*",
+      "lifetime": "18 months",
+      "purpose": "Recognises visitors to prevent payment fraud."
+    },
+    {
+      "name": "ba_sid*",
+      "lifetime": "30 minutes or browser session",
+      "purpose": "Recognises sessions to prevent payment fraud."
+    },
+    {
+      "name": "BarionMarketingConsent.*",
+      "lifetime": "18 months",
+      "purpose": "Remembers marketing consent."
+    },
+    {
+      "name": "ba_test",
+      "lifetime": "Session",
+      "purpose": "Checks whether cookies can be stored."
+    }
+  ],
+  "storage": [
+    "BarionIdentity",
+    "BarionMTs"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "advanced-pixel-for-barion/advanced-pixel-for-barion.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.barion.com/en/privacy-notice/",
+    "https://docs.barion.com/Implementing_the_Base_Barion_Pixel",
+    "https://docs.barion.com/Barion_Pixel_Consent_Management_requirements",
+    "https://pixel.barion.com/bp.js",
+    "https://pixel.barion.com/barion.html",
+    "https://pixel.barion.com/barionbase.html",
+    "https://pixel.barion.com/barionmarketing.html",
+    "https://status.barion.com/",
+    "https://wordpress.org/plugins/advanced-pixel-for-barion/",
+    "https://plugins.svn.wordpress.org/advanced-pixel-for-barion/trunk/",
+    "https://plugins.svn.wordpress.org/advanced-pixel-for-barion/trunk/advanced-pixel-for-barion.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

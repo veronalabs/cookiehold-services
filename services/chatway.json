@@ -1,0 +1,71 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "chatway",
+  "version": 1,
+  "name": "Chatway",
+  "provider": "Poptin Ltd.",
+  "category": "functional",
+  "purpose": "Provides live chat support.",
+  "privacyUrl": "https://chatway.app/privacy-policy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.chatway.app",
+      "widget.chatway.app",
+      "files-cdn.chatway.app",
+      "prod-api.chatway.app",
+      "chat.chatway.app"
+    ],
+    "inline": [
+      "https://cdn.chatway.app/widget.js",
+      "wpChatwaySettings"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "ch_cw_*",
+      "lifetime": "1 year",
+      "purpose": "Remembers your chat and contact details."
+    }
+  ],
+  "storage": [
+    "ch_cw_*",
+    "ch_session_info_*",
+    "ch_visitor_*",
+    "ch_quick_reply_open_*",
+    "ch_widget_dismissed_preview_*",
+    "chatway_offline_at",
+    "chatway_settings_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "chatway-live-chat/chatway.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://chatway.app/privacy-policy",
+    "https://chatway.app/terms-of-service",
+    "https://chatway.app/gdpr",
+    "https://developers.chatway.app/operations/guides.quickstart",
+    "https://chatway.app/",
+    "https://cdn.chatway.app/widget.js",
+    "https://widget.chatway.app/",
+    "https://widget.chatway.app/assets/index-fOEy_86B.js",
+    "https://widget.chatway.app/assets/conversation-DWYodbX7.js",
+    "https://wordpress.org/plugins/chatway-live-chat/",
+    "https://plugins.svn.wordpress.org/chatway-live-chat/trunk/",
+    "https://plugins.svn.wordpress.org/chatway-live-chat/trunk/chatway.php",
+    "https://plugins.svn.wordpress.org/chatway-live-chat/trunk/assets/js/frontend.js",
+    "https://plugins.svn.wordpress.org/chatway-live-chat/trunk/app/Front.php",
+    "https://plugins.svn.wordpress.org/chatway-live-chat/trunk/app/Assets.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

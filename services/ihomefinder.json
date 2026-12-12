@@ -1,0 +1,79 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "ihomefinder",
+  "version": 1,
+  "name": "iHomefinder",
+  "provider": "iHomefinder, Inc.",
+  "category": "functional",
+  "purpose": "Provides property search and listings.",
+  "privacyUrl": "https://www.ihomefinder.com/privacy-policy/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "kestrel.idxhome.com",
+      "www.idxhome.com/api/kestrel/"
+    ],
+    "inline": [
+      "window.ihfKestrel = window.ihfKestrel || {}"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "ihf_session_id",
+      "lifetime": "5 years",
+      "purpose": "Identifies the property search session."
+    },
+    {
+      "name": "ihf_last_search_url",
+      "lifetime": "5 years",
+      "purpose": "Remembers the last property search."
+    },
+    {
+      "name": "ihf_error_mode_times",
+      "lifetime": "5 years",
+      "purpose": "Records recent property search errors."
+    },
+    {
+      "name": "ihf_subscriber_id",
+      "lifetime": "5 years",
+      "purpose": "Identifies the property search subscriber."
+    },
+    {
+      "name": "ihf_remember_me",
+      "lifetime": "5 years",
+      "purpose": "Remembers the property organizer login."
+    },
+    {
+      "name": "ihf_lead_capture_user_id",
+      "lifetime": "5 years",
+      "purpose": "Identifies a visitor for lead capture."
+    }
+  ],
+  "storage": [
+    "persist:kestrel",
+    "ihfKestrel.searchAgentAttribution"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.ihomefinder.com/privacy-policy/",
+    "https://www.ihomefinder.com/blog/web-developer-resources/idx-integration-for-websites/",
+    "https://plugins.svn.wordpress.org/optima-express/trunk/iHomefinderConstants.php",
+    "https://plugins.svn.wordpress.org/optima-express/trunk/iHomefinderEnqueueResource.php",
+    "https://plugins.svn.wordpress.org/optima-express/trunk/iHomefinderStateManager.php",
+    "https://kestrel.idxhome.com/ihf-kestrel.js",
+    "https://www.ihomefinder.com/resources/support/quick-start-guide/",
+    "https://wordpress.org/plugins/optima-express/",
+    "https://plugins.svn.wordpress.org/optima-express/trunk/iHomefinder.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

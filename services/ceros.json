@@ -1,0 +1,60 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "ceros",
+  "version": 1,
+  "name": "Ceros",
+  "provider": "Ceros, Inc.",
+  "category": "media",
+  "purpose": "Shows embedded interactive content.",
+  "privacyUrl": "https://www.ceros.com/privacy-policy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "view.ceros.com/scroll-proxy.min.js",
+      "view.ceros.com/webfont-1.6.3.js",
+      "assets.ceros.com",
+      "media.ceros.com",
+      "api.ceros.com/a",
+      "assets.ceros.site/js/",
+      "assets.cdn.ceros.site"
+    ],
+    "frames": [
+      "view.ceros.com",
+      "ceros.site"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "ceros:last-opened-experience",
+    "ceros_user_token"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.ceros.com/privacy-policy/",
+    "https://educate.ceros.com/en/articles/12149807-how-to-embed-a-published-studio-experience",
+    "https://developers.ceros.com/guides/embedding/iframe",
+    "https://developers.ceros.com/guides/embedding/flex-inline",
+    "https://developers.ceros.com/guides/embedding/flex-ssr",
+    "https://developers.ceros.com/guides/embedding/cookie-consent",
+    "https://educate.ceros.com/en/articles/12501222-how-are-ceros-analytics-calculated",
+    "https://educate.ceros.com/en/articles/16648969-set-up-the-ceros-flex-wordpress-plugin",
+    "https://www.ceros.com/terms-and-conditions/",
+    "https://view.ceros.com/scroll-proxy.min.js",
+    "https://view.ceros.com/ceros-educate/educate-example",
+    "https://assets.ceros.com/8.14.146/view.ceros.com/default/assets/player/applications/html5-player/bootstrap-optimized.js",
+    "https://assets.ceros.site/js/embed.v1.js",
+    "https://assets.ceros.site/js/flex-client.js",
+    "https://assets.ceros.site/js/flex-ssr.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

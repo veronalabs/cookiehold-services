@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "mailchimp",
-  "version": 6,
+  "version": 7,
   "name": "Mailchimp",
   "provider": "The Rocket Science Group LLC",
   "category": "marketing",
@@ -13,9 +13,9 @@
     "hosts": [
       "chimpstatic.com/mcjs-connected",
       "list-manage.com/subscribe/post-json",
-      "s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js",
       "downloads.mailchimp.com/js/mc-validate.js",
-      "cdn-images.mailchimp.com/embedcode/"
+      "cdn-images.mailchimp.com/embedcode/",
+      "s3.amazonaws.com/downloads.mailchimp.com/js/"
     ],
     "inline": [
       "window.fnames = new Array()",
@@ -37,6 +37,21 @@
       "name": "mailchimp.cart.current_email",
       "lifetime": "Session",
       "purpose": "Holds the shopper's email for the current cart."
+    },
+    {
+      "name": "mailchimp_campaign_id",
+      "lifetime": "28 days",
+      "purpose": "Remembers the email campaign the shopper came from."
+    },
+    {
+      "name": "mailchimp_email_id",
+      "lifetime": "28 days",
+      "purpose": "Remembers which email the shopper clicked."
+    },
+    {
+      "name": "mailchimp_landing_site",
+      "lifetime": "28 days",
+      "purpose": "Remembers the page the shopper first landed on."
     }
   ],
   "storage": [],
@@ -68,7 +83,8 @@
     "https://plugins.svn.wordpress.org/mailchimp/trunk/mailchimp.php",
     "https://mailchimp.com/help/determine-webpage-signup-location/",
     "https://downloads.mailchimp.com/js/mc-validate.js",
-    "https://s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js"
+    "https://s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js",
+    "https://github.com/mailchimp/mc-woocommerce/blob/master/includes/class-mailchimp-woocommerce-service.php"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-12"
 }

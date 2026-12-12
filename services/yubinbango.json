@@ -1,0 +1,43 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "yubinbango",
+  "version": 1,
+  "name": "YubinBango",
+  "provider": "",
+  "category": "functional",
+  "purpose": "Fills Japanese addresses from postal codes.",
+  "privacyUrl": "",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "yubinbango.github.io/yubinbango/yubinbango.js",
+      "yubinbango.github.io/yubinbango-data/data/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://yubinbango.github.io/",
+    "https://yubinbango.github.io/yubinbango/",
+    "https://yubinbango.github.io/yubinbango/yubinbango.js",
+    "https://raw.githubusercontent.com/yubinbango/yubinbango-core/gh-pages/yubinbango-core.ts",
+    "https://yubinbango.github.io/yubinbango-data/data/100.js",
+    "https://github.com/yubinbango/yubinbango",
+    "https://github.com/yubinbango/yubinbango-core",
+    "https://raw.githubusercontent.com/yubinbango/yubinbango/gh-pages/LICENSE",
+    "https://wordpress.org/plugins/yuban-jp/",
+    "https://plugins.svn.wordpress.org/yuban-jp/trunk/",
+    "https://plugins.svn.wordpress.org/yuban-jp/trunk/readme.txt"
+  ],
+  "checked": "2026-12-10"
+}

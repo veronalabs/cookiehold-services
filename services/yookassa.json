@@ -1,0 +1,63 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "yookassa",
+  "version": 1,
+  "name": "YooKassa",
+  "provider": "ООО НКО «ЮМани»",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://yoomoney.ru/document/politika-konfidencialnosti-ooo-nko-yoomoney?lang=ru",
+  "dataCountry": "Russia",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "static.yoomoney.ru/checkout-client/",
+      "yookassa.ru/checkout-widget/",
+      "static.yoomoney.ru/checkout-js/",
+      "yookassa.ru/integration/oauth-cms/widgets/sber-bnpl-widget.js",
+      "sdk.yookassa.ru",
+      "static.yoomoney.ru/files-front/libs/"
+    ],
+    "frames": [
+      "yoomoney.ru/checkout/checkout-ui"
+    ],
+    "inline": [
+      "new window.YooMoneyCheckoutWidget(",
+      "YooMoneyCheckout("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "yookassa/yookassa.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://yoomoney.ru/document/politika-konfidencialnosti-ooo-nko-yoomoney?lang=ru",
+    "https://yookassa.ru/",
+    "https://yookassa.ru/guide-instruction/",
+    "https://yookassa.ru/developers/payment-acceptance/integration-scenarios/widget/quick-start",
+    "https://yookassa.ru/developers/payment-acceptance/integration-scenarios/checkout-js/library-implementation",
+    "https://static.yoomoney.ru/checkout-client/checkout-widget.js",
+    "https://yookassa.ru/checkout-widget/v1/checkout-widget.js",
+    "https://static.yoomoney.ru/checkout-js/v1/checkout.js",
+    "https://yoomoney.ru/checkout/checkout-ui",
+    "https://wordpress.org/plugins/yookassa/",
+    "https://plugins.svn.wordpress.org/yookassa/trunk/",
+    "https://plugins.svn.wordpress.org/yookassa/trunk/yookassa.php",
+    "https://plugins.svn.wordpress.org/yookassa/trunk/gateway/YooKassaWidgetGateway.php",
+    "https://plugins.svn.wordpress.org/yookassa/trunk/includes/YooKassaSberBnpl.php",
+    "https://yookassa.ru/integration/oauth-cms/widgets/sber-bnpl-widget.js",
+    "https://downloads.wordpress.org/plugin/yookassa.latest-stable.zip",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

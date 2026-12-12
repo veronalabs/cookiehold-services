@@ -1,0 +1,84 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "skroutz",
+  "version": 1,
+  "name": "Skroutz Analytics",
+  "provider": "Skroutz S.A.",
+  "category": "marketing",
+  "purpose": "Measures visits and sales from Skroutz.",
+  "privacyUrl": "https://developer.skroutz.gr/analytics/privacy_policy/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "skroutza.skroutz.gr"
+    ],
+    "inline": [
+      "SkroutzAnalyticsObject",
+      "skroutz_analytics("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "__skr_nltcs_ss",
+      "lifetime": "15 days",
+      "purpose": "Links visits referred by Skroutz."
+    },
+    {
+      "name": "__sa_session",
+      "lifetime": "30 minutes",
+      "purpose": "Keeps the current analytics visit."
+    },
+    {
+      "name": "__skr_nltcs_mt",
+      "lifetime": "Session",
+      "purpose": "Stores visit details for analytics."
+    },
+    {
+      "name": "_sa_meta",
+      "lifetime": "Session",
+      "purpose": "Stores visit details for analytics."
+    },
+    {
+      "name": "__b_skr_nltcs_ss",
+      "lifetime": "15 days",
+      "purpose": "Links visits referred by Skroutz."
+    },
+    {
+      "name": "__b_sa_session",
+      "lifetime": "30 minutes",
+      "purpose": "Keeps the current analytics visit."
+    },
+    {
+      "name": "__b_skr_nltcs_mt",
+      "lifetime": "Session",
+      "purpose": "Stores visit details for analytics."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "skroutz-analytics-woocommerce/wc-skroutz-analytics.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://developer.skroutz.gr/analytics/",
+    "https://developer.skroutz.gr/analytics/privacy_policy/",
+    "https://www.skroutz.gr/privacy",
+    "https://corporate.skroutz.gr/en/privacy-policy/",
+    "https://skroutza.skroutz.gr/skroutza.min.js",
+    "https://skroutza.skroutz.gr/js/payload.262b81c8.min.js",
+    "https://developer.skroutz.gr/analytics/libraries/",
+    "https://wordpress.org/plugins/skroutz-analytics-woocommerce/",
+    "https://plugins.svn.wordpress.org/skroutz-analytics-woocommerce/trunk/",
+    "https://plugins.svn.wordpress.org/skroutz-analytics-woocommerce/trunk/wc-skroutz-analytics.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

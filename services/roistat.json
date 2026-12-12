@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "roistat",
+  "version": 1,
+  "name": "Roistat",
+  "provider": "Roistat, Inc.",
+  "category": "marketing",
+  "purpose": "Measures visits and advertising conversions.",
+  "privacyUrl": "https://roistat.com/privacy-policy",
+  "dataCountry": "USA, Europe and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cloud.roistat.com",
+      "cloud-eu.roistat.com",
+      "cllctr.roistat.com"
+    ],
+    "inline": [
+      "w.roistatProjectId = id; w.roistatHost = h;"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "roistat_*",
+      "lifetime": "Varies by cookie and site",
+      "purpose": "Tracks visits, calls, emails and chats."
+    }
+  ],
+  "storage": [
+    "roistat_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://roistat.com/privacy-policy",
+    "https://help-en.roistat.com/settings/project/tracking_code/installing/",
+    "https://help-ru.roistat.com/faq/FAQ/",
+    "https://cloud.roistat.com/dist/module.js",
+    "https://cllctr.roistat.com/counter.js",
+    "https://help-en.roistat.com/settings/project/tracking_code/visit_number/",
+    "https://help-en.roistat.com/settings/project/tracking_code/redirection/",
+    "https://roistat.com/privacy",
+    "https://roistat.com/dpa",
+    "https://roistat.com/contacts",
+    "https://roistat.com/ru/privacy",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

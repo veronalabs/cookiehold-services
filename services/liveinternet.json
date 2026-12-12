@@ -1,0 +1,49 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "liveinternet",
+  "version": 1,
+  "name": "LiveInternet",
+  "provider": "",
+  "category": "statistics",
+  "purpose": "Measures visits and page views.",
+  "privacyUrl": "",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "counter.yadro.ru"
+    ],
+    "inline": [
+      "counter.yadro.ru/hit"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.liveinternet.ru/code?lang=en",
+    "https://www.liveinternet.ru/code?lang=en&type=52&sub_52=6&mode=single&title=on&js=on&ok=1",
+    "https://www.liveinternet.ru/code?lang=en&type=52&sub_52=6&mode=double&title=on&js=on&ok=1",
+    "https://www.liveinternet.ru/code?lang=en&type=52&sub_52=6&mode=amp&title=on&js=on&ok=1",
+    "https://www.liveinternet.ru/help/faq.html",
+    "https://www.liveinternet.ru/corp/about.html",
+    "https://www.liveinternet.ru/corp/contacts.html",
+    "https://www.liveinternet.ru/",
+    "https://www.liveinternet.ru/add",
+    "https://www.liveinternet.ru/page/confidential.html",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://wordpress.org/plugins/search/liveinternet/",
+    "https://wordpress.org/plugins/get-liveinternet-statistics/",
+    "https://plugins.svn.wordpress.org/get-liveinternet-statistics/trunk/getlicounterparams.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

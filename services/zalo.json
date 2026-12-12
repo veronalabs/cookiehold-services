@@ -1,0 +1,79 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "zalo",
+  "version": 1,
+  "name": "Zalo",
+  "provider": "VNG Corporation",
+  "category": "functional",
+  "purpose": "Provides a chat widget.",
+  "privacyUrl": "https://zalo.me/zalo/policy/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "sp.zalo.me/plugins/sdk.js",
+      "page.widget.zalo.me",
+      "za.zdn.vn/v3/za.js",
+      "sp-zp.zdn.vn/sdk-server-1.0.0.js",
+      "px.dmp.zaloapp.com",
+      "api.widget.zalo.me",
+      "widget.chat.zalo.me"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "__zi_zdmp",
+      "lifetime": "730 days",
+      "purpose": "Tells visitors apart for tracking."
+    },
+    {
+      "name": "zmp3_zpx",
+      "lifetime": "730 days",
+      "purpose": "Tells visitors apart for tracking."
+    }
+  ],
+  "storage": [
+    "zdmp_pid",
+    "zdmp_pssid",
+    "__zi_zdmp",
+    "zmp3_zpx"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "ot-zalo/ot-zalo.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://developers.zalo.me/docs/social/zalo-chat-widget",
+    "https://stc-developers.zdn.vn/static/cms/main-v2.2.2.js",
+    "https://sp.zalo.me/plugins/sdk.js",
+    "https://page.widget.zalo.me/",
+    "https://page.widget.zalo.me/static/static/js/main.4fd0d05e.chunk.js",
+    "https://page.widget.zalo.me/static/static/js/2.901e6311.chunk.js",
+    "https://page.widget.zalo.me/static/static/js/cphandler.js",
+    "https://page.widget.zalo.me/static/static/js/zinit.js?v4",
+    "https://za.zdn.vn/v3/za.js",
+    "https://sp-zp.zdn.vn/sdk-server-1.0.0.js",
+    "https://px.dmp.zaloapp.com/ztr.js?id=7711843404775064594",
+    "https://zalo.me/zalo/policy/",
+    "https://zalo.me/policy/thongbaoxulydulieu/",
+    "https://zalo.vn/dieukhoan/",
+    "https://zalo.me/ott/cookie-policy/",
+    "https://wordpress.org/plugins/ot-zalo/",
+    "https://plugins.svn.wordpress.org/ot-zalo/trunk/",
+    "https://plugins.svn.wordpress.org/ot-zalo/trunk/ot-zalo.php",
+    "https://wordpress.org/plugins/chat-with-me-on-zalo/",
+    "https://plugins.svn.wordpress.org/chat-with-me-on-zalo/trunk/",
+    "https://plugins.svn.wordpress.org/chat-with-me-on-zalo/trunk/chat-with-me-on-zalo.php",
+    "https://plugins.svn.wordpress.org/chat-with-me-on-zalo/trunk/includes/class-chat-with-me-on-zalo.php",
+    "https://www.dataprivacyframework.gov/list",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,92 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "invoca",
+  "version": 1,
+  "name": "Invoca",
+  "provider": "Invoca, Inc.",
+  "category": "marketing",
+  "purpose": "Tracks which marketing campaigns lead to calls.",
+  "privacyUrl": "https://www.invoca.com/legal/privacy-policy",
+  "dataCountry": "USA and other countries (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "solutions.invocacdn.com",
+      "solutions.eu.invocacdn.com",
+      "pnapi.invoca.net",
+      "pnapi.eu.invoca.net",
+      "js3.invoca.net",
+      "js14.invoca.net",
+      "json3.ringrevenue.com",
+      "json14.ringrevenue.com",
+      "pnapi0.invoca.net",
+      "cdn.invoca.solutions"
+    ],
+    "inline": [
+      "Invoca.PNAPI.integration(",
+      "Invoca.advertiser_integration"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "invoca_session",
+      "lifetime": "More than 10 years",
+      "purpose": "Links visits and calls to marketing sources."
+    },
+    {
+      "name": "invoca_revision",
+      "lifetime": "1 hour",
+      "purpose": "Remembers the tag version being tested."
+    },
+    {
+      "name": "rrCookie_affiliateInfo*",
+      "lifetime": "Set by the site",
+      "purpose": "Remembers the marketing source and phone number."
+    },
+    {
+      "name": "invoca_id",
+      "lifetime": "1 day by default",
+      "purpose": "Remembers a selected marketing campaign."
+    }
+  ],
+  "storage": [
+    "Invoca",
+    "INVOCA_DYNAMIC_NUMBER*",
+    "invoca:omnichannel:preview"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.invoca.com/legal/privacy-policy",
+    "https://docs.invoca.com/s/article/tag-configuration-guide.md",
+    "https://docs.invoca.com/s/article/how-invoca-tag-works-on-your-website.md",
+    "https://docs.invoca.com/s/article/invoca-cookie-max-age.md",
+    "https://docs.invoca.com/s/article/content-security-policy.md",
+    "https://docs.invoca.com/s/article/self-host-invoca-tag-library.md",
+    "https://docs.invoca.com/s/article/deploying-invoca-tag.md",
+    "https://docs.invoca.com/s/article/tag-advanced-settings-reference.md",
+    "https://docs.invoca.com/s/article/google-tag-manager-setup.md",
+    "https://docs.invoca.com/developers/web_integration/index.md",
+    "https://docs.invoca.com/developers/web_integration/invoca_tags.md",
+    "https://docs.invoca.com/developers/web_integration/pnapi_web_integration.md",
+    "https://docs.invoca.com/developers/web_integration/advertiser_web_integration.md",
+    "https://docs.invoca.com/developers/web_integration/toolkit_library.md",
+    "https://docs.invoca.com/s/article/deploy-wic-advertiser-landing-page.md",
+    "https://js3.invoca.net/3/integration.js",
+    "https://js14.invoca.net/14/integration.js",
+    "https://pnapi0.invoca.net/0/pnapi_integration.js",
+    "https://cdn.invoca.solutions/js/solutions-1.2.min.js",
+    "https://solutions.invocacdn.com/js/invoca-latest.min.js",
+    "https://solutions.invocacdn.com/js/pnapi_integration-latest.min.js",
+    "https://www.invoca.com/legal/cookie-policy",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

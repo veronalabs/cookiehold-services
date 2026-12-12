@@ -1,0 +1,50 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "infomaniak-vod",
+  "version": 1,
+  "name": "Infomaniak VOD / AOD",
+  "provider": "Infomaniak Network SA",
+  "category": "media",
+  "purpose": "Shows embedded videos.",
+  "privacyUrl": "https://www.infomaniak.com/en/legal/confidentiality-policy",
+  "dataCountry": "Switzerland",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "player.vod2.infomaniak.com/embed/",
+      "api.vod2.infomaniak.com/res/embed/",
+      "vod.infomaniak.com/iframe.php"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "video",
+  "wordpress": {
+    "plugins": [
+      "vod-infomaniak/vod.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.infomaniak.com/en/multimedia/vod-aod",
+    "https://www.infomaniak.com/en/legal/confidentiality-policy",
+    "https://www.infomaniak.com/en/legal/general-data-protection-regulation",
+    "https://www.infomaniak.com/en/legal/policy-use-cookies",
+    "https://www.infomaniak.com/en/support/faq/2525/vod-aod-embed-a-media-file-on-a-web-page-using-the-integration-code",
+    "https://www.infomaniak.com/en/support/faq/1366/vod-service-restrict-video-access-with-a-temporary-token-via-iframe-integration",
+    "https://player.vod2.infomaniak.com/embed/1jijk03u6euvp",
+    "https://player.vod2.infomaniak.com/static/js/main.e5b81022.js",
+    "https://player.vod2.infomaniak.com/env.js",
+    "https://plugins.svn.wordpress.org/vod-infomaniak/trunk/",
+    "https://plugins.svn.wordpress.org/vod-infomaniak/trunk/vod.php",
+    "https://plugins.svn.wordpress.org/vod-infomaniak/trunk/vod.class.php",
+    "https://plugins.svn.wordpress.org/vod-infomaniak/trunk/vod.api.php",
+    "https://plugins.svn.wordpress.org/vod-infomaniak/trunk/vod.template.php",
+    "https://wordpress.org/plugins/vod-infomaniak/"
+  ],
+  "checked": "2026-12-10"
+}

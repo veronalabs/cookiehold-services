@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "gopay",
+  "version": 1,
+  "name": "GoPay",
+  "provider": "GoPay Czech odštěpný závod (Worldline NV)",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://help.gopay.com/en/articles/16847167-privacy-policy-effective-from-1-april-2025",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "gate.gopay.cz",
+      "gw.sandbox.gopay.com"
+    ],
+    "frames": [
+      "gate.gopay.cz/gw/v3/",
+      "gw.sandbox.gopay.com/gw/v3/"
+    ],
+    "inline": [
+      "_gopay.checkout("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "gopay-gateway/gopay-gateway.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://help.gopay.com/en/articles/16847167-privacy-policy-effective-from-1-april-2025",
+    "https://help.gopay.com/en/articles/16847166-cookies-policy",
+    "https://doc.gopay.com/",
+    "https://help.gopay.com/cs/articles/16847053-implementace-noveho-vzhledu-platebni-brany-pro-stavajici-zakazniky",
+    "https://gate.gopay.cz/gp-gw/js/embed.js",
+    "https://gw.sandbox.gopay.com/gp-gw/js/embed.js",
+    "https://wordpress.org/plugins/gopay-gateway/",
+    "https://plugins.svn.wordpress.org/gopay-gateway/trunk/",
+    "https://plugins.svn.wordpress.org/gopay-gateway/trunk/gopay-gateway.php",
+    "https://plugins.svn.wordpress.org/gopay-gateway/trunk/includes/class-gopay-gateway.php",
+    "https://plugins.svn.wordpress.org/gopay-gateway/trunk/includes/assets/js/gopay-checkout.js",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

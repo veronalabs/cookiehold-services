@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "komoju",
+  "version": 1,
+  "name": "KOMOJU",
+  "provider": "KOMOJU Co., Ltd.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://en.komoju.com/privacy-policy/",
+  "dataCountry": "Japan, USA and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "multipay.komoju.com",
+      "komoju.com/api/v1/",
+      "komoju.com/payment_methods/"
+    ],
+    "inline": [
+      "Komoju.multipay.configure("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "komoju-japanese-payments/index.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://en.komoju.com/privacy-policy/",
+    "https://en.komoju.com/news/company-name-change-to-komoju/",
+    "https://docs.komoju.com/en/docs/integration-guides/web-integrations/hosted-fields/introduction-to-hosted-fields",
+    "https://docs.komoju.com/en/docs/integration-guides/web-integrations/hosted-fields/standard-integration",
+    "https://docs.komoju.com/en/docs/development/legacy/multipay-legacy",
+    "https://multipay.komoju.com/fields.js",
+    "https://multipay.komoju.com/fields/credit_card/module.js",
+    "https://multipay.komoju.com/fields/apple_pay/merchant-side/module.js",
+    "https://komoju.com/payment_methods/credit_card.svg",
+    "https://multipay.komoju.com/fields-iframe.html",
+    "https://multipay.komoju.com/fields-iframe.js",
+    "https://multipay.komoju.com",
+    "https://multipay.komoju.com/widget.html",
+    "https://multipay.komoju.com/widget.js",
+    "https://multipay.komoju.com/extras/error-reporting/module.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/komoju-japanese-payments/",
+    "https://plugins.svn.wordpress.org/komoju-japanese-payments/trunk/index.php"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "vercel-analytics",
+  "version": 1,
+  "name": "Vercel Web Analytics",
+  "provider": "Vercel Inc.",
+  "category": "statistics",
+  "purpose": "Measures visits and events.",
+  "privacyUrl": "https://vercel.com/legal/privacy-notice",
+  "dataCountry": "USA (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "va.vercel-scripts.com/v1/script.",
+      "cdn.vercel-insights.com/v1/script.",
+      "va.vercel-scripts.com/v1/flags/script.",
+      "cdn.vercel-insights.com/v1/flags/script."
+    ],
+    "inline": [
+      "window.vaq"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "__va_attribution"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://vercel.com/docs/analytics",
+    "https://vercel.com/docs/analytics/quickstart",
+    "https://vercel.com/docs/analytics/package",
+    "https://vercel.com/docs/analytics/privacy-policy",
+    "https://vercel.com/legal/privacy-notice",
+    "https://vercel.com/legal/dpa",
+    "https://vercel.com/docs/security/compliance",
+    "https://raw.githubusercontent.com/vercel/analytics/main/packages/web/src/utils.ts",
+    "https://raw.githubusercontent.com/vercel/analytics/main/packages/web/src/generic.ts",
+    "https://va.vercel-scripts.com/v1/script.js",
+    "https://va.vercel-scripts.com/v1/script.debug.js",
+    "https://cdn.vercel-insights.com/v1/script.debug.js",
+    "https://va.vercel-scripts.com/v1/flags/script.js",
+    "https://va.vercel-scripts.com/v1/flags/script.debug.js",
+    "https://cdn.vercel-insights.com/v1/flags/script.debug.js",
+    "https://wordpress.org/plugins/search/vercel%20analytics/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

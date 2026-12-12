@@ -1,0 +1,49 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "reclame-aqui",
+  "version": 1,
+  "name": "Reclame AQUI",
+  "provider": "Óbvio Brasil Software e Serviços S.A.",
+  "category": "media",
+  "purpose": "Shows reputation and verification seals.",
+  "privacyUrl": "https://www.reclameaqui.com.br/politica-de-privacidade/",
+  "dataCountry": "USA, Brazil and Chile",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "s3.amazonaws.com/raichu-beta/ra-verified/",
+      "s3.amazonaws.com/raichu-beta/selos/",
+      "api.reclameaqui.com.br/embed-raverified/hash/",
+      "api.reclameaqui.com.br/embed-reputation/hash/"
+    ],
+    "frames": [
+      "verificada.reclameaqui.com.br/embed/static"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.reclameaqui.com.br/politica-de-privacidade/",
+    "https://manual.reclameaqui.com.br/ra-verificada",
+    "https://manual.reclameaqui.com.br/plano-basic",
+    "https://manual.reclameaqui.com.br/area-da-empresa",
+    "https://manual.reclameaqui.com.br/termo-de-uso-ra-brand-page",
+    "https://cdn.prod.website-files.com/62ebf6608ef108148b05d828/633dc6b78b0d703249043871_embed-rav.png",
+    "https://cdn.prod.website-files.com/62ebf6608ef108148b05d828/62ebf6618ef108469e05d9a5_Captura%20de%20Tela%202021-10-06%20a%CC%80s%2011.12.16.png",
+    "https://s3.amazonaws.com/raichu-beta/ra-verified/bundle.js",
+    "https://s3.amazonaws.com/raichu-beta/selos/bundle.js",
+    "https://verificada.reclameaqui.com.br/embed/static?id=MGFmR2VYb1poMExWOXF5TzpmYWxhaQ%3D%3D&model=compact_1",
+    "https://parasuaempresa.reclameaqui.com.br/politica-de-privacidade-empresa",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

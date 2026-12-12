@@ -1,0 +1,70 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "nexi-checkout",
+  "version": 1,
+  "name": "Nexi Checkout",
+  "provider": "Nets Denmark A/S",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://cdn.dibspayment.com/terms/privacynotice.pdf",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "checkout.dibspayment.eu"
+    ],
+    "inline": [
+      "new Dibs.Checkout("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "DeviceTag",
+      "lifetime": "400 days",
+      "purpose": "Remembers your device if you choose to save details."
+    }
+  ],
+  "storage": [
+    "redirectNets"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "dibs-easy-for-woocommerce/dibs-easy-for-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://cdn.dibspayment.com/terms/privacynotice.pdf",
+    "https://cdn.dibspayment.com/terms/easy/terms_of_use.pdf",
+    "https://developer.nexigroup.com/nexi-checkout/en-EU/api/checkout-js-sdk/",
+    "https://developer.nexigroup.com/nexi-checkout/en-EU/docs/integrate-checkout-on-your-website-embedded/",
+    "https://developer.nexigroup.com/nexi-checkout/en-EU/docs/test-environment/",
+    "https://developer.nexigroup.com/nexi-checkout/en-EU/docs/checkout/",
+    "https://developer.nexigroup.com/nexi-checkout/en-EU/docs/test-the-demo-store/",
+    "https://developer.nexigroup.com/nexi-checkout/en-EU/docs/checkout-for-woocommerce/",
+    "https://checkout.dibspayment.eu/v1/checkout.js?v=1",
+    "https://test.checkout.dibspayment.eu/v1/checkout.js?v=1",
+    "https://checkout.dibspayment.eu/v1/",
+    "https://test.checkout.dibspayment.eu/v1/",
+    "https://checkout.dibspayment.eu/v1/app.5c6b569f833b2e9e3219.js",
+    "https://checkout.dibspayment.eu/v1/env.aa3272cb6ee79304ea9f.js",
+    "https://www.nexi.de/en/bezahlloesungen/checkout/gtc-nexi-checkout",
+    "https://www.nexi.de/content/dam/nexide/downloads/download-center/agb-nexi-checkout/Privacy_notice_-_Nets_Easy_-_2024_update_-_Final_UK.pdf",
+    "https://www.nexi.de/content/dam/nexide/downloads/download-center/agb-nexi-checkout/Description_of_Save_my_Details_-_Final_UK.pdf",
+    "https://downloads.wordpress.org/plugin/dibs-easy-for-woocommerce.zip",
+    "https://wordpress.org/plugins/dibs-easy-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/dibs-easy-for-woocommerce/trunk/",
+    "https://plugins.svn.wordpress.org/dibs-easy-for-woocommerce/trunk/dibs-easy-for-woocommerce.php",
+    "https://plugins.svn.wordpress.org/dibs-easy-for-woocommerce/trunk/classes/class-nets-easy-assets.php",
+    "https://plugins.svn.wordpress.org/dibs-easy-for-woocommerce/trunk/src/PaymentMethods/BaseGateway.php",
+    "https://plugins.svn.wordpress.org/dibs-easy-for-woocommerce/trunk/assets/js/nets-easy-for-woocommerce.js",
+    "https://plugins.svn.wordpress.org/dibs-easy-for-woocommerce/trunk/assets/js/nexi-checkout-inline.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

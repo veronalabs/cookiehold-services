@@ -1,0 +1,59 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "godaddy-analytics",
+  "version": 1,
+  "name": "GoDaddy Real User Metrics (RUM)",
+  "provider": "GoDaddy.com, LLC",
+  "category": "statistics",
+  "purpose": "Measures visits and page performance.",
+  "privacyUrl": "https://www.godaddy.com/en/legal/agreements/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "img1.wsimg.com/traffic-assets/js/tccl.",
+      "img1.wsimg.com/traffic-assets/js/tccl-",
+      "img1.wsimg.com/signals/js/clients/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_tccl_visitor",
+      "lifetime": "1 year",
+      "purpose": "Tells visitors apart."
+    },
+    {
+      "name": "_tccl_visit",
+      "lifetime": "30 minutes",
+      "purpose": "Tells visits apart."
+    },
+    {
+      "name": "_scc_session",
+      "lifetime": "20 minutes",
+      "purpose": "Counts pages and records activity during a visit."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.godaddy.com/en/legal/agreements/privacy-policy",
+    "https://www.godaddy.com/en/legal/agreements/european-supplemental-privacy-notice",
+    "https://www.godaddy.com/en/legal/agreements/data-privacy-framework-notice",
+    "https://www.godaddy.com/help/why-am-i-signed-up-for-real-user-metrics-31969",
+    "https://www.godaddy.com/help/allow-website-visitors-to-set-cookie-and-tracking-preferences-27806",
+    "https://img1.wsimg.com/traffic-assets/js/tccl.min.js",
+    "https://img1.wsimg.com/signals/js/clients/scc-c2/scc-c2.min.js",
+    "https://img1.wsimg.com/traffic-assets/js/tccl-tti.min.js",
+    "https://img1.wsimg.com/signals/js/clients/tti/tti.min.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

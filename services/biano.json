@@ -1,0 +1,87 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "biano",
+  "version": 1,
+  "name": "Biano Pixel",
+  "provider": "Biano.cz s.r.o.",
+  "category": "marketing",
+  "purpose": "Personalizes product ads and measures purchases.",
+  "privacyUrl": "https://www.biano.cz/podminky/ochrana-osobnich-udaju",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "pixel.biano.cz",
+      "pixel.biano.sk",
+      "pixel.biano.ro",
+      "pixel.biano.nl",
+      "pixel.biano.hu",
+      "pixel.biano.pt",
+      "pixel.biano.gr",
+      "pixel.biano.it",
+      "pixel.biano.bg",
+      "pixel.biano.com",
+      "bianopixel.com",
+      "p.biano.cz",
+      "p.biano.sk",
+      "p.biano.ro",
+      "p.biano.nl",
+      "p.biano.hu",
+      "p.biano.pt",
+      "p.biano.gr",
+      "p.biano.it",
+      "p.biano.bg",
+      "p.biano.com"
+    ],
+    "inline": [
+      "bianoTrack"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_biano",
+      "lifetime": "10 years",
+      "purpose": "Tells visitors apart."
+    },
+    {
+      "name": "_biano_clid",
+      "lifetime": "30 days",
+      "purpose": "Records visits from Biano product ads."
+    },
+    {
+      "name": "_biano_probe",
+      "lifetime": "1 minute",
+      "purpose": "Checks which site domain can store cookies."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.biano.cz/commercial/pixel",
+    "https://www.biano.cz/podminky/ochrana-osobnich-udaju",
+    "https://www.biano.cz/podminky/zpracovani-cookies",
+    "https://raw.githubusercontent.com/BianoCZ/pixel-gtm-template/master/template.tpl",
+    "https://bianopixel.com/min/pixel.js",
+    "https://bianopixel.com/debug/pixel.js",
+    "https://www.biano.cz/magazin/navod-jak-implementovat-merici-kod-biano-pixel-na-shoptet",
+    "https://raw.githubusercontent.com/BianoCZ/pixel-gtm-template-shoptet/master/template.tpl",
+    "https://www.biano.cz/podminky/zasady-ochrany-osobnich-udaju-biano-star",
+    "https://pixel.biano.cz/min/pixel.js",
+    "https://pixel.biano.sk/min/pixel.js",
+    "https://pixel.biano.com/min/pixel.js",
+    "https://wordpress.org/plugins/mergado-marketing-pack/",
+    "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request[search]=biano&request[per_page]=20",
+    "https://plugins.svn.wordpress.org/mergado-marketing-pack/trunk/",
+    "https://plugins.svn.wordpress.org/mergado-marketing-pack/trunk/mergado-marketing-pack.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

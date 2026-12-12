@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "mapy",
+  "version": 1,
+  "name": "Mapy.com",
+  "provider": "Seznam.cz, a.s.",
+  "category": "media",
+  "purpose": "Shows embedded maps.",
+  "privacyUrl": "https://o-seznam.cz/pravni-informace/ochrana-udaju/mapy-com/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "api.mapy.com",
+      "api.mapy.cz"
+    ],
+    "frames": [
+      "mapy.com/",
+      "mapy.cz/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "User-Id",
+      "lifetime": "1 year",
+      "purpose": "Tests changes to the map's appearance and features."
+    }
+  ],
+  "storage": [
+    "UserwebConfigSettings"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "map",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://o-seznam.cz/pravni-informace/ochrana-udaju/mapy-com/",
+    "https://o-seznam.cz/pravni-informace/personalizace/cookies/",
+    "https://developer.mapy.com/further-uses-of-mapycz/iframe/",
+    "https://developer.mapy.com/mapy-cz-is-now-mapy-com-what-does-this-mean-for-developers/",
+    "https://raw.githubusercontent.com/mapycom/developer/master/docs/rest-api/map-tiles.md",
+    "https://mapy.com/en/",
+    "https://mapy.com/js/userweb.2.85.17.js",
+    "https://api.mapy.cz/loader.js",
+    "https://developer.mapy.com/cs/js-api/ukonceni-podpory-js-sdk/",
+    "https://o-seznam.cz/pravni-informace/ochrana-udaju/",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/wpify-mapy-cz/",
+    "https://plugins.svn.wordpress.org/wpify-mapy-cz/trunk/wpify-mapy-cz.php"
+  ],
+  "checked": "2026-12-10"
+}

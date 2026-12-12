@@ -1,0 +1,66 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "conekta",
+  "version": 1,
+  "name": "Conekta",
+  "provider": "Grupo Conektame, S.A. de C.V.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.conekta.com/legal/privacy",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "assets.conekta.com/component/",
+      "assets.conekta.com/checkout/img/",
+      "assets.conekta.com/cpanel/statics/assets/brands/logos/",
+      "assets.conekta.com/cpanel/statics/assets/img/",
+      "assets.conekta.com/cpanel/statics/assets/fonts/Inter/",
+      "dc.conekta.com",
+      "pay.conekta.com"
+    ],
+    "frames": [
+      "pay.conekta.com/components/",
+      "3ds-pay.conekta.com"
+    ],
+    "inline": [
+      "ConektaCheckoutComponents.Integration("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "conektaSource",
+    "conekta:*",
+    "conekta-dc_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "conekta-payment-gateway/conekta_checkout.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.conekta.com/legal/privacy",
+    "https://developers.conekta.com/docs/componente-de-pago",
+    "https://developers.conekta.com/docs/componente-de-pago.md",
+    "https://developers.conekta.com/docs/3ds2-direct-api",
+    "https://developers.conekta.com/docs/3ds2-direct-api.md",
+    "https://pay.conekta.com/v1.0/js/conekta-checkout.min.js",
+    "https://pay.conekta.com/components/component-frame",
+    "https://assets.conekta.com/component/5.64.8/component-static.min.js",
+    "https://wordpress.org/plugins/conekta-payment-gateway/",
+    "https://plugins.svn.wordpress.org/conekta-payment-gateway/trunk/",
+    "https://plugins.svn.wordpress.org/conekta-payment-gateway/trunk/conekta_checkout.php",
+    "https://plugins.svn.wordpress.org/conekta-payment-gateway/trunk/resources/js/frontend/loadConektaScript.js",
+    "https://plugins.svn.wordpress.org/conekta-payment-gateway/trunk/resources/js/frontend/conekta_cash.js",
+    "https://plugins.svn.wordpress.org/conekta-payment-gateway/trunk/resources/js/frontend/index.js",
+    "https://downloads.wordpress.org/plugin/conekta-payment-gateway.latest-stable.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}
