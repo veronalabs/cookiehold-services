@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "meta-pixel",
-  "version": 8,
+  "version": 9,
   "name": "Meta Pixel",
   "provider": "Meta Platforms Ireland Limited",
   "category": "marketing",
@@ -16,7 +16,6 @@
       "capi-automation.s3.us-east-2.amazonaws.com/public/client_js/capiParamBuilder/clientParamBuilder.bundle.js"
     ],
     "inline": [
-      "connect.facebook.net",
       "fbq('init'",
       "fbq(\"init\"",
       "fbq('track",
