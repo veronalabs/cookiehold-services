@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "loom",
-  "version": 3,
+  "version": 4,
   "name": "Loom",
   "provider": "Atlassian Pty Ltd and Atlassian, Inc.",
   "category": "media",
@@ -11,11 +11,13 @@
   "legalBasis": "consent",
   "match": {
     "hosts": [
-      "loom.com/embed",
-      "useloom.com/embed",
       "cdn.loom.com",
       "unpkg.com/@loomhq/loom-embed",
       "unpkg.com/@loomhq/*"
+    ],
+    "frames": [
+      "loom.com/embed",
+      "useloom.com/embed"
     ]
   },
   "cookies": [],
