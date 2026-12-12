@@ -13,11 +13,11 @@
     "hosts": [
       "public.montonio.com",
       "js.montonio.com",
-      "api.card-payments.montonio.com/payment-intents",
-      "api.sandbox-card-payments.montonio.com/payment-intents",
-      "stargate.montonio.com/api",
-      "sandbox-stargate.montonio.com/api",
-      "calculator.inbank.eu"
+      "calculator.inbank.eu",
+      "api.card-payments.montonio.com",
+      "api.sandbox-card-payments.montonio.com",
+      "stargate.montonio.com",
+      "sandbox-stargate.montonio.com"
     ],
     "frames": [
       "embedded-blik.montonio.com/input",

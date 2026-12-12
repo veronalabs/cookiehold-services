@@ -11,8 +11,8 @@
   "legalBasis": "contract",
   "match": {
     "hosts": [
-      "secure.payu.com/javascript/sdk",
-      "static.payu.com/res/v2/widget-mini-installments.js"
+      "static.payu.com/res/v2/widget-mini-installments.js",
+      "secure.payu.com"
     ],
     "frames": [
       "secure.payu.com/front/secure-form/"

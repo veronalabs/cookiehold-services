@@ -11,14 +11,14 @@
   "legalBasis": "contract",
   "match": {
     "hosts": [
-      "card.peachpayments.com/v1/paymentWidgets.js",
-      "sandbox-card.peachpayments.com/v1/paymentWidgets.js",
       "checkout.peachpayments.com/js/checkout.js",
       "sandbox-checkout.peachpayments.com/js/checkout.js",
       "sdk.next.peachpayments.com",
       "sdk.sandbox-next.peachpayments.com",
       "app.next.peachpayments.com/api",
-      "app.sandbox-next.peachpayments.com/api"
+      "app.sandbox-next.peachpayments.com/api",
+      "card.peachpayments.com",
+      "sandbox-card.peachpayments.com"
     ],
     "inline": [
       "Checkout.initiate({",

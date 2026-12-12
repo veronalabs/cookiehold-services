@@ -11,8 +11,8 @@
   "legalBasis": "contract",
   "match": {
     "hosts": [
-      "gate.gopay.cz/gp-gw/",
-      "gw.sandbox.gopay.com/gp-gw/"
+      "gate.gopay.cz",
+      "gw.sandbox.gopay.com"
     ],
     "frames": [
       "gate.gopay.cz/gw/v3/",

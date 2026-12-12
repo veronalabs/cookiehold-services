@@ -12,7 +12,7 @@
   "match": {
     "hosts": [
       "assets.pagseguro.com.br/checkout-sdk-js/",
-      "sdk.pagseguro.com/checkout-sdk/"
+      "sdk.pagseguro.com/checkout-sdk"
     ],
     "inline": [
       "PagSeguro.encryptCard(",

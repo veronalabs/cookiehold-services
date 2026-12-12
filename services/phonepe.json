@@ -11,9 +11,9 @@
   "legalBasis": "contract",
   "match": {
     "hosts": [
-      "mercury.phonepe.com/web/bundle/",
       "imgstatic.phonepe.com/images/online-merchant-assets/plugins/woocommerce/2529/405/payment_gateway_logo.png",
-      "imgstatic.phonepe.com/images/online-merchant-assets/plugins/woocommerce/64/64/loader.gif"
+      "imgstatic.phonepe.com/images/online-merchant-assets/plugins/woocommerce/64/64/loader.gif",
+      "mercury.phonepe.com"
     ],
     "inline": [
       "window.PhonePeCheckout.transact("

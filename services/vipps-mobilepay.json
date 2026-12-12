@@ -11,12 +11,11 @@
   "legalBasis": "contract",
   "match": {
     "hosts": [
-      "checkout.vipps.no/vippsCheckoutSDK.js",
-      "checkout.vipps.no/checkout-button/",
       "cdn.vippsmobilepay.com/js/widget-sdk/",
       "cdn.vippsmobilepay.com/js/button/",
       "cdn.vippsmobilepay.com/js/osm/",
-      "designsystem.vippsmobilepay.com/fonts/v1/"
+      "designsystem.vippsmobilepay.com/fonts/v1/",
+      "checkout.vipps.no"
     ],
     "frames": [
       "pay.vipps.no",

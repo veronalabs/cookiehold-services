@@ -11,8 +11,8 @@
   "legalBasis": "contract",
   "match": {
     "hosts": [
-      "checkout.bold.co/library/",
-      "bold.co/library/ui-kit.js"
+      "bold.co/library/ui-kit.js",
+      "checkout.bold.co"
     ],
     "frames": [
       "checkout.bold.co/btn"

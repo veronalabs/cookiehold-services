@@ -11,15 +11,10 @@
   "legalBasis": "contract",
   "match": {
     "hosts": [
-      "secure.przelewy24.pl/inchtml/ajaxPayment/",
-      "secure.przelewy24.pl/js/cardTokenizationIframe.min.js",
-      "sandbox.przelewy24.pl/js/cardTokenizationIframe.min.js",
-      "secure.przelewy24.pl/whitelabel/card/javascript/",
-      "sandbox.przelewy24.pl/whitelabel/card/javascript/",
-      "secure.przelewy24.pl/bundle/payWithGoogle/",
-      "secure.przelewy24.pl/bundle/applepay/",
       "apm.przelewy24.pl/installments/installment-calculator-app.umd.sdk.js",
-      "apm.przelewy24.pl/sfinks/simulator"
+      "apm.przelewy24.pl/sfinks/simulator",
+      "secure.przelewy24.pl",
+      "sandbox.przelewy24.pl"
     ],
     "frames": [
       "payment-widget.przelewy24.pl",

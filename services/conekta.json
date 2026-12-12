@@ -11,13 +11,13 @@
   "legalBasis": "contract",
   "match": {
     "hosts": [
-      "pay.conekta.com/v1.0/js/",
       "assets.conekta.com/component/",
       "assets.conekta.com/checkout/img/",
       "assets.conekta.com/cpanel/statics/assets/brands/logos/",
       "assets.conekta.com/cpanel/statics/assets/img/",
       "assets.conekta.com/cpanel/statics/assets/fonts/Inter/",
-      "dc.conekta.com"
+      "dc.conekta.com",
+      "pay.conekta.com"
     ],
     "frames": [
       "pay.conekta.com/components/",
