@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "google-maps",
-  "version": 6,
+  "version": 7,
   "name": "Google Maps",
   "provider": "Google Ireland Limited",
   "category": "media",
@@ -19,7 +19,15 @@
       "maps.google.ch/maps",
       "maps.google.fr/maps",
       "maps.google.nl/maps",
-      "maps.google.es/maps"
+      "maps.google.es/maps",
+      "maps.google.co.jp/maps",
+      "maps.google.pl/maps",
+      "maps.google.cz/maps",
+      "maps.google.gr/maps",
+      "maps.google.com.br/maps",
+      "maps.google.com.tr/maps",
+      "maps.google.co.uk/maps",
+      "maps.google.com.au/maps"
     ],
     "frames": [
       "google.com/maps",
@@ -29,7 +37,15 @@
       "google.fr/maps",
       "google.nl/maps",
       "google.it/maps",
-      "google.es/maps"
+      "google.es/maps",
+      "google.co.jp/maps",
+      "google.pl/maps",
+      "google.cz/maps",
+      "google.gr/maps",
+      "google.com.br/maps",
+      "google.com.tr/maps",
+      "google.co.uk/maps",
+      "google.com.au/maps"
     ]
   },
   "cookies": [
@@ -89,5 +105,5 @@
     "https://maps.google.it/maps/api/js",
     "https://maps.google.at/maps/api/js"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-12"
 }

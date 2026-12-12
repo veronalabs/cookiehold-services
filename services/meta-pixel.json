@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "meta-pixel",
-  "version": 7,
+  "version": 8,
   "name": "Meta Pixel",
   "provider": "Meta Platforms Ireland Limited",
   "category": "marketing",
@@ -12,7 +12,8 @@
   "match": {
     "hosts": [
       "connect.facebook.net",
-      "facebook.com/tr"
+      "facebook.com/tr",
+      "capi-automation.s3.us-east-2.amazonaws.com/public/client_js/capiParamBuilder/clientParamBuilder.bundle.js"
     ],
     "inline": [
       "connect.facebook.net",
@@ -76,5 +77,5 @@
     "https://plugins.svn.wordpress.org/facebook-conversion-pixel/trunk/facebook-conversion-pixel.php",
     "https://plugins.svn.wordpress.org/official-facebook-pixel/trunk/js/facebook_signal.js"
   ],
-  "checked": "2026-11-11"
+  "checked": "2026-12-12"
 }
