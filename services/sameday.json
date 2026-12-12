@@ -1,0 +1,49 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "sameday",
+  "version": 1,
+  "name": "Sameday",
+  "provider": "S.C. DELIVERY SOLUTIONS S.A.",
+  "category": "essential",
+  "purpose": "Selects a delivery locker at checkout.",
+  "privacyUrl": "https://sameday.ro/politica-de-confidentialitate/",
+  "dataCountry": "EU (Romania)",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "cdn.sameday.ro/locker-plugin/"
+    ],
+    "frames": [
+      "lockerplugin.sameday.ro"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "samedaycourier-shipping/samedaycourier-shipping.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://sameday.ro/politica-de-confidentialitate/",
+    "https://sameday.ro/politica-de-confidentialitate/?lang=en",
+    "https://sameday.ro/informatii-cookies/",
+    "https://github.com/sameday-courier/woocommerce-plugin",
+    "https://cdn.sameday.ro/locker-plugin/lockerpluginsdk.js",
+    "https://cdn.sameday.ro/locker-plugin/lockerpluginsdk.css",
+    "https://lockerplugin.sameday.ro/",
+    "https://sameday.ro/resurse-pentru-afacerea-ta/",
+    "https://wordpress.org/plugins/samedaycourier-shipping/",
+    "https://plugins.svn.wordpress.org/samedaycourier-shipping/trunk/",
+    "https://plugins.svn.wordpress.org/samedaycourier-shipping/trunk/samedaycourier-shipping.php",
+    "https://downloads.wordpress.org/plugin/samedaycourier-shipping.latest-stable.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

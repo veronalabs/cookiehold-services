@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "pagbank",
+  "version": 1,
+  "name": "PagBank",
+  "provider": "PagSeguro Tecnologia Ltda.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://sobreuol.noticias.uol.com.br/normas-de-seguranca-e-privacidade/",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "assets.pagseguro.com.br/checkout-sdk-js/",
+      "sdk.pagseguro.com/checkout-sdk/"
+    ],
+    "inline": [
+      "PagSeguro.encryptCard(",
+      "PagSeguro.setUp(",
+      "PagSeguro.authenticate3DS("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "pagbank-for-woocommerce/pagbank-for-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://developer.pagbank.com.br/reference/criar-pagar-pedido-com-cartao",
+    "https://developer.pagbank.com.br/reference/criar-pagar-pedido-com-3ds-validacao-pagbank",
+    "https://developer.pagbank.com.br/reference/criar-pagar-pedido-com-3ds-validacao-pagbank.md",
+    "https://assets.pagseguro.com.br/checkout-sdk-js/rc/dist/browser/pagseguro.min.js",
+    "https://pagbank.com.br/",
+    "https://pagbank.com.br/sobre/seguranca-e-privacidade",
+    "https://sobreuol.noticias.uol.com.br/normas-de-seguranca-e-privacidade.html",
+    "https://sobreuol.noticias.uol.com.br/normas-de-seguranca-e-privacidade/",
+    "https://sobreuol.noticias.uol.com.br/normas-de-seguranca-e-privacidade/pagbank/",
+    "https://sobreuol.noticias.uol.com.br/normas-de-seguranca-e-privacidade/pagseguro/",
+    "https://wordpress.org/plugins/pagbank-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/pagbank-for-woocommerce/trunk/",
+    "https://plugins.svn.wordpress.org/pagbank-for-woocommerce/trunk/pagbank-for-woocommerce.php",
+    "https://plugins.svn.wordpress.org/pagbank-for-woocommerce/trunk/src/core/Gateways/CreditCardPaymentGateway.php",
+    "https://downloads.wordpress.org/plugin/pagbank-for-woocommerce.latest-stable.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

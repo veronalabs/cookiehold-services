@@ -1,0 +1,50 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "mercado-pago-melidata",
+  "version": 1,
+  "name": "Mercado Pago (Melidata)",
+  "provider": "",
+  "category": "statistics",
+  "purpose": "Tracks checkout visits and interactions.",
+  "privacyUrl": "https://www.mercadopago.com.br/privacidade/declaracao-privacidade/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "http2.mlstatic.com/storage/v1/plugins/melidata/woocommerce.min.js",
+      "http2.mlstatic.com/storage/v1/mercadopago/woocommerce/scripts/behavior-tracking.min.js",
+      "api.mercadopago.com/v1/plugins/melidata/",
+      "api.mercadopago.com/homol/v1/plugins/melidata/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_wcmpid",
+      "lifetime": "365 days",
+      "purpose": "Tells visitors apart for checkout tracking."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "woocommerce-mercadopago/woocommerce-mercadopago.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://http2.mlstatic.com/storage/v1/plugins/melidata/woocommerce.min.js",
+    "https://www.mercadopago.com.br/privacidade/declaracao-privacidade/",
+    "https://plugins.svn.wordpress.org/woocommerce-mercadopago/trunk/src/Hooks/Scripts.php",
+    "https://raw.githubusercontent.com/mercadopago/cart-woocommerce/main/assets/js/melidata/melidata-client.js",
+    "https://wordpress.org/plugins/woocommerce-mercadopago/",
+    "https://plugins.svn.wordpress.org/woocommerce-mercadopago/trunk/",
+    "https://plugins.svn.wordpress.org/woocommerce-mercadopago/trunk/woocommerce-mercadopago.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

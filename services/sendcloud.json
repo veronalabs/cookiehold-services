@@ -1,0 +1,53 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "sendcloud",
+  "version": 1,
+  "name": "Sendcloud",
+  "provider": "Sendcloud B.V.",
+  "category": "essential",
+  "purpose": "Lets you choose a delivery pickup point.",
+  "privacyUrl": "https://www.sendcloud.com/privacy-policy/",
+  "dataCountry": "EU (AWS EU Central and EU North)",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "embed.sendcloud.sc/spp/",
+      "cdn.sendcloud.com/service-point-picker/",
+      "servicepoints.sendcloud.sc"
+    ],
+    "inline": [
+      "sendcloud.servicePoints.open("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "sendcloud-connected-shipping/sendcloud-connected-shipping.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.sendcloud.com/privacy-policy/",
+    "https://www.sendcloud.com/security/",
+    "https://www.sendcloud.com/data-processing-addendum/",
+    "https://www.sendcloud.com/cookie-policy/",
+    "https://account.sendcloud.com/privacy/",
+    "https://support.sendcloud.com/hc/en-us/articles/44403180314641-Service-points-for-API-Integrations",
+    "https://sendcloud-public.gitlab.io/spp-integration-example/",
+    "https://embed.sendcloud.sc/spp/1.0.0/api.min.js",
+    "https://servicepoints.sendcloud.sc/embed/v3/service-point-picker/",
+    "https://cdn.sendcloud.com/service-point-picker/CACHE/js/output.a78643a23252.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/sendcloud-connected-shipping/",
+    "https://plugins.svn.wordpress.org/sendcloud-connected-shipping/trunk/",
+    "https://plugins.svn.wordpress.org/sendcloud-connected-shipping/trunk/sendcloud-connected-shipping.php",
+    "https://plugins.svn.wordpress.org/sendcloud-connected-shipping/trunk/includes/ServicePoint/Checkout/class-checkout-handler.php"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "epayco",
+  "version": 1,
+  "name": "Davipay",
+  "provider": "EPAYCO.COM S.A.S",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.davipay.com/legal/politica-de-tratamiento-de-datos/",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "checkout.epayco.co",
+      "apiflow.epayco.co/payment/api/v2/checkout/create/getip",
+      "ms-checkout-create-transaction.epayco.co",
+      "multimedia.epayco.io/plugins-sdks/checkout/",
+      "369969691f476073508a-60bf0867add971908d4f26a64519c2aa.ssl.cf5.rackcdn.com/btns/epayco/",
+      "apify-private.epayco.co/getip",
+      "secure.epayco.co/create/transaction/"
+    ],
+    "frames": [
+      "new-checkout.epayco.co/checkout/",
+      "secure.epayco.co/czgvMpNW3YEaaFhLee"
+    ],
+    "inline": [
+      "ePayco.checkout.configure("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "epayco-gateway/woocommerce-gateway-payco.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.davipay.com/desarrolladores/",
+    "https://www.davipay.com/legal/politica-de-tratamiento-de-datos/",
+    "https://www.davipay.com/legal/terminos-y-condiciones/",
+    "https://docs.davipay.com/docs/checkout-implementacion",
+    "https://checkout.epayco.co/checkout-v2.js",
+    "https://checkout.epayco.co/checkout.js",
+    "https://wordpress.org/plugins/epayco-gateway/",
+    "https://plugins.svn.wordpress.org/epayco-gateway/trunk/",
+    "https://plugins.svn.wordpress.org/epayco-gateway/trunk/woocommerce-gateway-payco.php",
+    "https://plugins.svn.wordpress.org/epayco-gateway/trunk/classes/class-wc-gateway-epayco.php",
+    "https://downloads.wordpress.org/plugin/epayco-gateway.latest-stable.zip",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

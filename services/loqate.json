@@ -1,0 +1,49 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "loqate",
+  "version": 1,
+  "name": "Loqate",
+  "provider": "",
+  "category": "functional",
+  "purpose": "Suggests addresses as you type.",
+  "privacyUrl": "https://www.loqate.com/en-gb/products-services-privacy-notice/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "pcapredict.com/js/sensor.js",
+      "api.addressy.com",
+      "services.postcodeanywhere.co.uk"
+    ],
+    "inline": [
+      ".pcapredict.com/js/sensor.js",
+      "new pca.Address("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.loqate.com/en-gb/products-services-privacy-notice/",
+    "https://docs.loqate.com/our-services/address-capture/sdk.md",
+    "https://docs.loqate.com/our-services/tag-setup-guide.md",
+    "https://www.loqate.com/en-gb/tech/",
+    "https://services.pcapredict.com/js/sensor.js",
+    "https://api.addressy.com/js/address-4.05.js",
+    "https://services.postcodeanywhere.co.uk/css/platformcaptureplus-1.00.min.css",
+    "https://plugins.svn.wordpress.org/address-email-and-phone-validation/trunk/functions/pcapredict-functions.php",
+    "https://plugins.svn.wordpress.org/address-email-and-phone-validation/trunk/pca-predict.php",
+    "https://wordpress.org/plugins/address-email-and-phone-validation/",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

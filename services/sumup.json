@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "sumup",
+  "version": 1,
+  "name": "SumUp",
+  "provider": "SumUp Limited",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.sumup.com/en-ie/privacy/",
+  "dataCountry": "EEA and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "gateway.sumup.com/gateway/ecom/card/v2/sdk.js",
+      "static.sumup.com/online-payment/"
+    ],
+    "frames": [
+      "gateway.sumup.com/gateway/ecom/card/v2/",
+      "gateway.sumup.com/redirect.html"
+    ],
+    "inline": [
+      "SumUpCard.mount(",
+      "(window.SumUpPayment).mount("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "sumup-payment-gateway-for-woocommerce/sumup-payment-gateway-for-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.sumup.com/en-ie/privacy/",
+    "https://www.sumup.com/en-ie/terms/",
+    "https://www.sumup.com/en-ie/terms/payment/",
+    "https://www.sumup.com/en-ie/cookies/",
+    "https://developer.sumup.com/online-payments/checkouts/card-widget/",
+    "https://developer.sumup.com/online-payments/checkouts/card-widget/index.md",
+    "https://gateway.sumup.com/gateway/ecom/card/v2/sdk.js",
+    "https://gateway.sumup.com/gateway/ecom/card/v2/form.html",
+    "https://gateway.sumup.com/gateway/ecom/card/v2/hosted.js",
+    "https://wordpress.org/plugins/sumup-payment-gateway-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/sumup-payment-gateway-for-woocommerce/trunk/",
+    "https://plugins.svn.wordpress.org/sumup-payment-gateway-for-woocommerce/trunk/sumup-payment-gateway-for-woocommerce.php",
+    "https://downloads.wordpress.org/plugin/sumup-payment-gateway-for-woocommerce.latest-stable.zip",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

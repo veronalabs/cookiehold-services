@@ -1,0 +1,52 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "addressfinder",
+  "version": 1,
+  "name": "Addressfinder",
+  "provider": "Addressfinder Pty Limited",
+  "category": "functional",
+  "purpose": "Autocompletes and verifies contact details.",
+  "privacyUrl": "https://addressfinder.com/au/privacy",
+  "dataCountry": "Australia, EU (Germany) and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "api.addressfinder.io"
+    ],
+    "inline": [
+      "new AddressFinder.Widget(",
+      "new AddressfinderEmail.Email.Widget(",
+      "new AddressfinderPhone.Phone.Widget("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "addressfinder-woo/woocommerce-addressfinder.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://addressfinder.com/",
+    "https://addressfinder.com/au/privacy",
+    "https://addressfinder.com/au/docs/address-widget/integration-guide",
+    "https://addressfinder.com/au/docs/address-widget/code-generator",
+    "https://addressfinder.com/au/docs/email-verification/integration",
+    "https://addressfinder.com/au/docs/phone-verification/integration",
+    "https://api.addressfinder.io/assets/v3/widget.js",
+    "https://api.addressfinder.io/assets/email/v2/widget.js",
+    "https://api.addressfinder.io/assets/phone/v2/widget.js",
+    "https://wordpress.org/plugins/addressfinder-woo/",
+    "https://plugins.svn.wordpress.org/addressfinder-woo/trunk/",
+    "https://plugins.svn.wordpress.org/addressfinder-woo/trunk/woocommerce-addressfinder.php",
+    "https://plugins.svn.wordpress.org/addressfinder-woo/trunk/addressfinder.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

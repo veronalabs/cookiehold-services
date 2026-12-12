@@ -1,0 +1,49 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "paysera",
+  "version": 1,
+  "name": "Paysera",
+  "provider": "Paysera LT, UAB",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.paysera.com/v2/en/legal/privacy-policy",
+  "dataCountry": "EU/EEA, USA, Albania, Kosovo, Georgia, Morocco, Philippines, India and elsewhere",
+  "legalBasis": "contract",
+  "match": {
+    "inline": [
+      "new PayseraCheckout.App("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "paysera_house_numbers",
+    "paysera_terminal_selection"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "woo-payment-gateway-paysera/paysera.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.paysera.com/v2/en/legal/privacy-policy",
+    "https://developers.paysera.com/guides/checkout-classic/additional-features/payment-window",
+    "https://www.paysera.com/v2/en/marketing-guidelines",
+    "https://bank.paysera.com/js/compiled/quality-sign.js",
+    "https://wordpress.org/plugins/woo-payment-gateway-paysera/",
+    "https://plugins.svn.wordpress.org/woo-payment-gateway-paysera/trunk/",
+    "https://plugins.svn.wordpress.org/woo-payment-gateway-paysera/trunk/paysera.php",
+    "https://plugins.svn.wordpress.org/woo-payment-gateway-paysera/trunk/src/PayseraInit.php",
+    "https://plugins.svn.wordpress.org/woo-payment-gateway-paysera/trunk/assets/build/paysera-checkout-fields.js",
+    "https://plugins.svn.wordpress.org/woo-payment-gateway-paysera/trunk/assets/build/paysera-shipping-block-frontend.js",
+    "https://downloads.wordpress.org/plugin/woo-payment-gateway-paysera.latest-stable.zip",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

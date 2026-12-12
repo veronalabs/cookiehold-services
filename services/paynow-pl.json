@@ -1,0 +1,51 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "paynow-pl",
+  "version": 1,
+  "name": "paynow",
+  "provider": "mElements S.A.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.paynow.pl/regulaminy/pliki/polityka_prywatnosci_w_melements_26022026.pdf",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "static.paynow.pl"
+    ],
+    "inline": [
+      "import('https://static.paynow.pl/scripts/PyG5QjFDUI.min.js')"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "pay-by-paynow-pl/pay-by-paynow-pl.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.paynow.pl/regulaminy",
+    "https://www.paynow.pl/regulaminy/pliki/polityka_prywatnosci_w_melements_26022026.pdf",
+    "https://docs.paynow.pl/docs/v3/saved-cards-and-subscriptions",
+    "https://docs.paynow.pl/docs/v3/white-label-payment",
+    "https://docs.paynow.pl/docs/v3/integration",
+    "https://static.paynow.pl/scripts/PyG5QjFDUI.min.js",
+    "https://faq.paynow.pl/docs/woocommerce",
+    "https://wordpress.org/plugins/pay-by-paynow-pl/",
+    "https://plugins.svn.wordpress.org/pay-by-paynow-pl/trunk/",
+    "https://plugins.svn.wordpress.org/pay-by-paynow-pl/trunk/pay-by-paynow-pl.php",
+    "https://plugins.svn.wordpress.org/pay-by-paynow-pl/trunk/assets/js/front.js",
+    "https://plugins.svn.wordpress.org/pay-by-paynow-pl/trunk/Blocks/Payment/src/js/paynow-card-payment-block.js",
+    "https://plugins.svn.wordpress.org/pay-by-paynow-pl/trunk/includes/gateways/class-wc-gateway-pay-by-paynow-pl-card-payment.php",
+    "https://downloads.wordpress.org/plugin/pay-by-paynow-pl.latest-stable.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

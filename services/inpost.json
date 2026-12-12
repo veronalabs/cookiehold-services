@@ -1,0 +1,72 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "inpost",
+  "version": 1,
+  "name": "InPost",
+  "provider": "InPost sp. z o.o.",
+  "category": "essential",
+  "purpose": "Enables checkout and pickup-point selection.",
+  "privacyUrl": "https://terms.inpost-group.com/pl/polityka-prywatnosci-konta-inpost",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "geowidget.inpost.pl",
+      "geowidget.inpost-group.com",
+      "geowidget.easypack24.net",
+      "inpostpay-widget-v2.inpost.pl"
+    ],
+    "frames": [
+      "geowidget-app.inpost.pl/index.html",
+      "geowidget-app.inpost-group.com/index.html"
+    ],
+    "inline": [
+      "InPostPayWidget.init(",
+      "inpost.geowidget.init"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "INPOSTPAY_PENDING_BINDING_ID",
+    "INPOSTPAY_BROWSER_ID"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "inpost-for-woocommerce/woocommerce-inpost.php",
+      "inpost-paczkomaty/inpost-paczkomaty.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://terms.inpost-group.com/pl/polityka-prywatnosci-konta-inpost",
+    "https://terms.inpost-group.com/cookie-policy",
+    "https://inpost.pl/polityka-prywatnosci",
+    "https://dokumentacja-inpost.atlassian.net/wiki/spaces/PL/pages/50069505/Geowidget+v5",
+    "https://dokumentacja-inpost.atlassian.net/wiki/spaces/PL/pages/481755145/Geowidget+International",
+    "https://geowidget.inpost-group.com/docs/index.html",
+    "https://dokumentacja-inpost.atlassian.net/wiki/spaces/PL/pages/622593/4.5.0+Geowidget+Documentation+Old",
+    "https://dokumentacja-inpost.atlassian.net/wiki/spaces/PL/pages/697008299/Widget+2.0+ENG",
+    "https://geowidget.inpost.pl/inpost-geowidget.js",
+    "https://geowidget.inpost-group.com/inpost-geowidget.js",
+    "https://geowidget.easypack24.net/js/sdk-for-javascript.js",
+    "https://inpostpay-widget-v2.inpost.pl/inpostpay.widget.v2.js",
+    "https://geowidget-app.inpost.pl/index.html",
+    "https://geowidget-app.inpost-group.com/index.html",
+    "https://inpost.pl/aktualnosci-integracja-inpost-z-woocommerce-jak-skonfigurowac-dostawe-geowidget-i-koszty-wysylki-w",
+    "https://inpostpay.pl/aktualnosci-instalacja-i-konfiguracja-wtyczki-inpost-pay-w-sklepie-z-wordpress",
+    "https://wordpress.org/plugins/inpost-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/inpost-for-woocommerce/trunk/",
+    "https://plugins.svn.wordpress.org/inpost-for-woocommerce/trunk/woocommerce-inpost.php",
+    "https://wordpress.org/plugins/inpost-paczkomaty/",
+    "https://plugins.svn.wordpress.org/inpost-paczkomaty/trunk/",
+    "https://plugins.svn.wordpress.org/inpost-paczkomaty/trunk/inpost-paczkomaty.php",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

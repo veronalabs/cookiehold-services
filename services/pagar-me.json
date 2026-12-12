@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "pagar-me",
+  "version": 1,
+  "name": "Stone",
+  "provider": "Stone Instituição de Pagamento S.A.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://docs.stone.com.br/aviso-de-privacidade/",
+  "dataCountry": "USA, England and Portugal",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "auth-3ds.pagar.me",
+      "auth-3ds-sdx.pagar.me",
+      "checkout.pagar.me/v1/tokenizecard.js",
+      "assets.pagar.me/pagarme-js",
+      "api.pagar.me",
+      "api.mundipagg.com/core/v1/tokens",
+      "api.mundipagg.com/maps/v1.0/BR",
+      "checkout.mundipagg.com/images/brands",
+      "cdn.mundipagg.com/assets/images/logos/brands/png/",
+      "3ds-nx-js.stone.com.br",
+      "3ds.stone.com.br/v2",
+      "3ds-sdx.stone.com.br/v2"
+    ],
+    "inline": [
+      "PagarmeCheckout.init("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "pagarme-payments-for-woocommerce/woo-pagarme-payments.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.pagar.me/",
+    "https://docs.stone.com.br/aviso-de-privacidade/",
+    "https://docs.stone.com.br/aviso-de-cookies/",
+    "https://docs.pagar.me/reference/pagarme-js",
+    "https://docs.pagar.me/docs/manual-integracao-3ds",
+    "https://docs.pagar.me/v1.0.0/docs/bibliotecas-pagarme",
+    "https://checkout.pagar.me/v1/tokenizecard.js",
+    "https://assets.pagar.me/pagarme-js/3.0/pagarme.min.js",
+    "https://auth-3ds.pagar.me/bundle.js",
+    "https://auth-3ds-sdx.pagar.me/bundle.js",
+    "https://3ds-nx-js.stone.com.br/live/v2/3ds2.min.js",
+    "https://3ds-nx-js.stone.com.br/test/v2/3ds2.min.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/pagarme-payments-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/pagarme-payments-for-woocommerce/trunk/",
+    "https://plugins.svn.wordpress.org/pagarme-payments-for-woocommerce/trunk/woo-pagarme-payments.php",
+    "https://downloads.wordpress.org/plugin/pagarme-payments-for-woocommerce.latest-stable.zip",
+    "https://plugins.svn.wordpress.org/pagarme-payments-for-woocommerce/tags/3.10.1/src/Block/Checkout/Form/Tds.php",
+    "https://plugins.svn.wordpress.org/pagarme-payments-for-woocommerce/tags/3.10.1/templates/checkout/form/card/tds.phtml",
+    "https://plugins.svn.wordpress.org/pagarme-payments-for-woocommerce/tags/3.10.1/assets/javascripts/front/checkout/model/payment/card.js"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "novalnet",
+  "version": 1,
+  "name": "Novalnet",
+  "provider": "Novalnet AG",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.novalnet.de/datenschutz",
+  "dataCountry": "EU (Germany)",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "cdn.novalnet.de",
+      "payport.novalnet.de",
+      "paygate.novalnet.de/v2/",
+      "paygate.novalnet.de/default/img/",
+      "secure.novalnet.de/paymentform/"
+    ],
+    "frames": [
+      "paygate.novalnet.de/paygate.jsp",
+      "paygate.novalnet.de/nn/"
+    ],
+    "inline": [
+      "NovalnetUtility.setClientKey(",
+      "NovalnetUtility.createCreditCardForm(",
+      "Novalnet.setParam("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "woocommerce-novalnet-gateway/novalnet-payment-gateway.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.novalnet.de/datenschutz",
+    "https://www.novalnet.de/impressum",
+    "https://www.novalnet.de/rechenzentren",
+    "https://www.novalnet.de/cookie-richtlinie",
+    "https://developer.novalnet.de/",
+    "https://developer.novalnet.de/onlinepayments/aboutcreditcard",
+    "https://developer.novalnet.de/onlinepayments/apicreditcard",
+    "https://developer.novalnet.de/onlinepayments/hostedpaymentpage",
+    "https://developer.novalnet.de/onlinepayments/inline",
+    "https://developer.novalnet.de/onlinepayments/overlay",
+    "https://cdn.novalnet.de/js/v2/NovalnetUtility.js",
+    "https://cdn.novalnet.de/js/v2/NovalnetUtility-1.1.2.js",
+    "https://cdn.novalnet.de/js/v3/payment.js",
+    "https://cdn.novalnet.de/js/v2/ccd.lib.v2.js",
+    "https://paygate.novalnet.de/v2/checkout-1.0.0.js",
+    "https://wordpress.org/plugins/woocommerce-novalnet-gateway/",
+    "https://plugins.svn.wordpress.org/woocommerce-novalnet-gateway/trunk/",
+    "https://plugins.svn.wordpress.org/woocommerce-novalnet-gateway/trunk/novalnet-payment-gateway.php",
+    "https://plugins.svn.wordpress.org/woocommerce-novalnet-gateway/trunk/class-wc-novalnet.php",
+    "https://downloads.wordpress.org/plugin/woocommerce-novalnet-gateway.latest-stable.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

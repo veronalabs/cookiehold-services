@@ -1,0 +1,81 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "box-now",
+  "version": 1,
+  "name": "BOX NOW",
+  "provider": "",
+  "category": "essential",
+  "purpose": "Lets you choose a parcel delivery locker.",
+  "privacyUrl": "https://boxnow.gr/en/personal-data-processing-notice",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "widget-cdn.boxnow.gr/map-widget/client/",
+      "widget-cdn.boxnow.bg/map-widget/client/",
+      "widget-cdn.boxnow.cy/map-widget/client/",
+      "widget-cdn.boxnow.hr/map-widget/client/"
+    ],
+    "frames": [
+      "widget-v5.boxnow.gr",
+      "widget-v5.boxnow.bg",
+      "widget-v5.boxnow.cy",
+      "widget-v5.boxnow.hr",
+      "widget-v5.boxnow.si"
+    ],
+    "inline": [
+      "_bn_map_widget_config"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "box_now_selected_locker"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "box-now-delivery/box-now-delivery.php",
+      "box-now-delivery-croatia/box-now-delivery.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://boxnow.gr/en/personal-data-processing-notice",
+    "https://boxnow.bg/personal-data-processing-notice",
+    "https://boxnow.cy/en/personal-data-processing-notice",
+    "https://boxnow.hr/personal-data-processing-notice",
+    "https://boxnow.gr/widget-developers",
+    "https://boxnow.bg/diy/eshops/api",
+    "https://boxnow.cy/widget-developers",
+    "https://boxnow.hr/en/diy/widget/developers",
+    "https://map-docs.boxnow.bg/integration",
+    "https://widget-cdn.boxnow.gr/map-widget/client/v5.js",
+    "https://widget-cdn.boxnow.bg/map-widget/client/v5.js",
+    "https://widget-cdn.boxnow.cy/map-widget/client/v5.js",
+    "https://widget-cdn.boxnow.hr/map-widget/client/v5.js",
+    "https://widget-v5.boxnow.gr/iframe.html?&countryCode=gr&language=gr",
+    "https://widget-v5.boxnow.bg/iframe.html?&countryCode=bg&language=bg",
+    "https://widget-v5.boxnow.cy/iframe.html?&countryCode=cy&language=gr",
+    "https://widget-v5.boxnow.hr/iframe.html?&countryCode=hr&language=hr",
+    "https://widget-v5.boxnow.si/?&countryCode=si&language=si",
+    "https://widget-v5.boxnow.gr/bundle.js",
+    "https://widget-v5.boxnow.gr/functions/setupSidebar.js",
+    "https://wordpress.org/plugins/box-now-delivery/",
+    "https://plugins.svn.wordpress.org/box-now-delivery/trunk/",
+    "https://plugins.svn.wordpress.org/box-now-delivery/trunk/box-now-delivery.php",
+    "https://plugins.svn.wordpress.org/box-now-delivery/trunk/js/box-now-delivery.js",
+    "https://plugins.svn.wordpress.org/box-now-delivery/trunk/js/box-now-delivery-blocks.js",
+    "https://wordpress.org/plugins/box-now-delivery-croatia/",
+    "https://plugins.svn.wordpress.org/box-now-delivery-croatia/trunk/",
+    "https://plugins.svn.wordpress.org/box-now-delivery-croatia/trunk/box-now-delivery.php",
+    "https://plugins.svn.wordpress.org/box-now-delivery-croatia/trunk/readme.txt",
+    "https://plugins.svn.wordpress.org/box-now-delivery-croatia/trunk/js/box-now-delivery.js",
+    "https://plugins.svn.wordpress.org/box-now-delivery-croatia/trunk/js/box-now-delivery-blocks.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

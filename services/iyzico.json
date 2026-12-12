@@ -1,0 +1,66 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "iyzico",
+  "version": 1,
+  "name": "iyzico",
+  "provider": "iyzi Ödeme ve Elektronik Para Hizmetleri A.Ş.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.iyzico.com/gizlilik-politikasi",
+  "dataCountry": "Turkey",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "cdn.iyzipay.com/checkoutform/",
+      "static.iyzipay.com/checkoutform/",
+      "sandbox-static.iyzipay.com/checkoutform/",
+      "sandbox-static.iyzipay.com/marketing-display/",
+      "cdnsandbox.iyzipay.com/checkoutform/"
+    ],
+    "frames": [
+      "sandbox-cpp.iyzipay.com"
+    ],
+    "inline": [
+      "iyziInit.createTag();",
+      "iyziUcsInit.createTag();"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "checkoutFormPayWithIyzicoInCheckoutv2"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "iyzico-woocommerce/woocommerce-gateway-iyzico.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.iyzico.com/gizlilik-politikasi",
+    "https://www.iyzico.com/cerez-politikasi",
+    "https://docs.iyzico.com/en/payment-methods/checkoutform/cf-implementation",
+    "https://docs.iyzico.com/odeme-metotlari/odeme-formu/cf-entegrasyonu/cf-ornek-entegrasyon",
+    "https://docs.iyzico.com/en/getting-started/preliminaries/api-reference-beta/payment-methods/checkoutform",
+    "https://static.iyzipay.com/checkoutform/v2/bundle.js",
+    "https://static.iyzipay.com/checkoutform/v2/10.chunk.cb360.js",
+    "https://cdn.iyzipay.com/checkoutform/v2/4.chunk.27b76.js",
+    "https://cdn.iyzipay.com/checkoutform/v2/bundle.js",
+    "https://sandbox-static.iyzipay.com/checkoutform/v2/bundle.js",
+    "https://cdnsandbox.iyzipay.com/checkoutform/v2/bundle.js",
+    "https://cdn.iyzipay.com/buyer-protection/iyzico-bpo.js",
+    "https://wordpress.org/plugins/iyzico-woocommerce/",
+    "https://plugins.svn.wordpress.org/iyzico-woocommerce/trunk/",
+    "https://plugins.svn.wordpress.org/iyzico-woocommerce/trunk/woocommerce-gateway-iyzico.php",
+    "https://plugins.svn.wordpress.org/iyzico-woocommerce/trunk/includes/Common/Helpers/BuyerProtection.php",
+    "https://plugins.svn.wordpress.org/iyzico-woocommerce/trunk/includes/Common/Hooks/PublicHooks.php",
+    "https://downloads.wordpress.org/plugin/iyzico-woocommerce.zip",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

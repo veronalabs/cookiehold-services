@@ -1,0 +1,59 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "flutterwave",
+  "version": 1,
+  "name": "Flutterwave",
+  "provider": "Flutterwave, UAB",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://flutterwave.com/eu/privacy-notice",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "checkout.flutterwave.com",
+      "checkout-v3.flutterwave.com",
+      "assets.flutterwave.com"
+    ],
+    "inline": [
+      "FlutterwaveCheckout("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "rave-woocommerce-payment-gateway/rave-woocommerce-payment-gateway.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://flutterwave.com/eu/privacy-notice",
+    "https://www.flutterwave.com/us/privacy-notice",
+    "https://flutterwave.com/gb/privacy-notice",
+    "https://www.flutterwave.com/us/cookies-policy",
+    "https://developer.flutterwave.com/docs/collections-inflow/inline",
+    "https://checkout.flutterwave.com/v3.js",
+    "https://checkout.flutterwave.com/",
+    "https://checkout-v3.flutterwave.com/",
+    "https://checkout.flutterwave.com/assets/js/scripts.min.js",
+    "https://checkout-v3.flutterwave.com/js/app.c023548c.js",
+    "https://checkout-v3.flutterwave.com/js/checkout.js",
+    "https://wordpress.org/plugins/rave-woocommerce-payment-gateway/",
+    "https://plugins.svn.wordpress.org/rave-woocommerce-payment-gateway/trunk/",
+    "https://plugins.svn.wordpress.org/rave-woocommerce-payment-gateway/trunk/rave-woocommerce-payment-gateway.php",
+    "https://plugins.svn.wordpress.org/rave-woocommerce-payment-gateway/trunk/includes/",
+    "https://plugins.svn.wordpress.org/rave-woocommerce-payment-gateway/trunk/includes/class-flutterwave.php",
+    "https://plugins.svn.wordpress.org/rave-woocommerce-payment-gateway/trunk/includes/class-flw-wc-payment-gateway.php",
+    "https://plugins.svn.wordpress.org/rave-woocommerce-payment-gateway/trunk/includes/client/",
+    "https://plugins.svn.wordpress.org/rave-woocommerce-payment-gateway/trunk/includes/client/class-flw-wc-payment-gateway-sdk.php",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

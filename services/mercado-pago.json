@@ -1,0 +1,84 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "mercado-pago",
+  "version": 1,
+  "name": "Mercado Pago",
+  "provider": "",
+  "category": "essential",
+  "purpose": "Processes payments and prevents fraud.",
+  "privacyUrl": "https://www.mercadopago.com/privacy/privacy-notice",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "sdk.mercadopago.com/js/v2",
+      "www.mercadopago.com/v2/security.js",
+      "http2.mlstatic.com/frontend-assets/op-cho-bricks/",
+      "http2.mlstatic.com/storage/v1/mercadopago/woocommerce/scripts/v1/super-token.bundle.min.js",
+      "http2.mlstatic.com/storage/v1/mercadopago/woocommerce/scripts/v1/super-token.bundle.min.css",
+      "http2.mlstatic.com/storage/v1/mercadopago/woocommerce/scripts/smart-pix/v1/smart-pix.bundle.min.js",
+      "http2.mlstatic.com/storage/v1/mercadopago/woocommerce/scripts/smart-pix/v1/smart-pix.bundle.min.css",
+      "http2.mlstatic.com/storage/v1/mercadopago/woocommerce/scripts/cho-pro-fast-payments/v1/cho-pro-fast-payments.bundle.min"
+    ],
+    "frames": [
+      "secure-fields.mercadopago.com",
+      "api-static.mercadopago.com/secure-fields"
+    ],
+    "inline": [
+      "new MercadoPago("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "mp_st_variant",
+      "lifetime": "30 days",
+      "purpose": "Remembers which checkout version is shown."
+    }
+  ],
+  "storage": [
+    "_mp_flow_id",
+    "_mp_public_key",
+    "mp_js_cache_age_checked",
+    "mp_super_token_init_checked"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "woocommerce-mercadopago/woocommerce-mercadopago.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.mercadopago.com/privacy/privacy-notice",
+    "https://www.mercadopago.com/privacy/privacy-notice/1.0",
+    "https://www.mercadopago.com.br/developers/en/docs/checkout-pro-preferences/web-integration/add-frontend-sdk",
+    "https://www.mercadopago.com.ar/developers/en/docs/checkout-pro-preferences/how-tos/improve-payment-approval/recommendations",
+    "https://github.com/mercadopago/sdk-js",
+    "https://sdk.mercadopago.com/js/v2",
+    "https://www.mercadopago.com/v2/security.js",
+    "https://http2.mlstatic.com/storage/v1/mercadopago/woocommerce/scripts/v1/super-token.bundle.min.js",
+    "https://http2.mlstatic.com/storage/v1/mercadopago/woocommerce/scripts/v1/super-token.bundle.min.css",
+    "https://http2.mlstatic.com/storage/v1/mercadopago/woocommerce/scripts/smart-pix/v1/smart-pix.bundle.min.js",
+    "https://http2.mlstatic.com/storage/v1/mercadopago/woocommerce/scripts/smart-pix/v1/smart-pix.bundle.min.css",
+    "https://http2.mlstatic.com/storage/v1/mercadopago/woocommerce/scripts/cho-pro-fast-payments/v1/cho-pro-fast-payments.bundle.min.js",
+    "https://http2.mlstatic.com/storage/v1/mercadopago/woocommerce/scripts/behavior-tracking.min.js",
+    "https://wordpress.org/plugins/woocommerce-mercadopago/",
+    "https://plugins.svn.wordpress.org/woocommerce-mercadopago/trunk/",
+    "https://plugins.svn.wordpress.org/woocommerce-mercadopago/trunk/woocommerce-mercadopago.php",
+    "https://plugins.svn.wordpress.org/woocommerce-mercadopago/trunk/src/Helpers/Url.php",
+    "https://plugins.svn.wordpress.org/woocommerce-mercadopago/trunk/src/Hooks/Scripts.php",
+    "https://plugins.svn.wordpress.org/woocommerce-mercadopago/trunk/assets/js/session.min.js",
+    "https://plugins.svn.wordpress.org/woocommerce-mercadopago/trunk/assets/js/checkouts/super-token-loader.min.js",
+    "https://plugins.svn.wordpress.org/woocommerce-mercadopago/trunk/assets/js/checkouts/mp-checkout-session-data-register.min.js",
+    "https://plugins.svn.wordpress.org/woocommerce-mercadopago/trunk/assets/js/scripts/mp-behavior-tracking.min.js",
+    "https://plugins.svn.wordpress.org/woocommerce-mercadopago/trunk/assets/js/melidata/melidata-client.min.js",
+    "https://downloads.wordpress.org/plugin/woocommerce-mercadopago.zip",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

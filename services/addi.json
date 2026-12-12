@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "addi",
+  "version": 1,
+  "name": "Addi",
+  "provider": "Adelante Soluciones Financieras S.A.S.",
+  "category": "essential",
+  "purpose": "Enables buy now, pay later payments.",
+  "privacyUrl": "https://co.addi.com/pp",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "s3.amazonaws.com/statics.addi.com/woocommerce/",
+      "cdn.addi.com/product-details-widget/",
+      "statics.addi.com",
+      "channels-public-api.addi.com/allies/"
+    ],
+    "frames": [
+      "preapproval.addi.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "buy-now-pay-later-addi/addi-gateway.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://co.addi.com/pp",
+    "https://co.addi.com/",
+    "https://co.addi.com/aliados",
+    "https://support.addi.com/woocommerce-integrations/instalacion-del-addi-widget?allySlug=keykelsastienda-ecommerce",
+    "https://s3.amazonaws.com/statics.addi.com/woocommerce/woocommerce-widget-wrapper-new.bundle.min.js",
+    "https://cdn.addi.com/product-details-widget/prod/v1/product-details-widget.esm.js",
+    "https://cdn.addi.com/product-details-widget/prod/v1/p-97f7ceac.entry.js",
+    "https://cdn.addi.com/home-banner-widget/prod/v1/home-banner-widget.esm.js",
+    "https://cdn.addi.com/home-banner-widget/prod/v1/p-2fa394e3.entry.js",
+    "https://wordpress.org/plugins/buy-now-pay-later-addi/",
+    "https://plugins.svn.wordpress.org/buy-now-pay-later-addi/trunk/",
+    "https://plugins.svn.wordpress.org/buy-now-pay-later-addi/trunk/addi-gateway.php",
+    "https://plugins.svn.wordpress.org/buy-now-pay-later-addi/trunk/includes/class-wc-addi-gateway.php",
+    "https://plugins.svn.wordpress.org/buy-now-pay-later-addi/trunk/js/frontend-functions.js",
+    "https://downloads.wordpress.org/plugin/buy-now-pay-later-addi.2.1.1.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

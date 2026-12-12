@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "sift",
+  "version": 1,
+  "name": "Sift",
+  "provider": "Sift Science, Inc.",
+  "category": "essential",
+  "purpose": "Helps prevent payment fraud.",
+  "privacyUrl": "https://sift.com/legal-and-compliance/service-privacy-notice/",
+  "dataCountry": "USA (EU-US Data Privacy Framework), Ukraine and other countries",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "cdn.sift.com",
+      "cdn.siftscience.com",
+      "b.siftscience.com",
+      "hexagon-analytics.com/images/"
+    ],
+    "inline": [
+      "window._sift"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "__ssid",
+      "lifetime": "4 years",
+      "purpose": "Recognises visitors to help prevent fraud."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://sift.com/legal-and-compliance/service-privacy-notice/",
+    "https://developers.sift.com/docs/curl/apis-overview/overview/",
+    "https://cdn.sift.com/s.js",
+    "https://siftscience.zendesk.com/hc/en-us/articles/203983666-JavaScript-setup-with-a-Content-Security-Policy",
+    "https://raw.githubusercontent.com/Automattic/woocommerce-payments/develop/client/fraud-scripts/sift.js",
+    "https://plugins.svn.wordpress.org/woocommerce-payments/trunk/includes/class-wc-payments-fraud-service.php",
+    "https://wordpress.org/plugins/woocommerce-payments/",
+    "https://plugins.svn.wordpress.org/woocommerce-payments/trunk/",
+    "https://plugins.svn.wordpress.org/woocommerce-payments/trunk/woocommerce-payments.php",
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.dataprivacyframework.gov/participant/550"
+  ],
+  "checked": "2026-12-10"
+}

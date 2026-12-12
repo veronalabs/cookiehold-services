@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "payu",
+  "version": 1,
+  "name": "PayU",
+  "provider": "PayU S.A.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://poland.payu.com/prywatnosc/polityka-prywatnosci-payu/",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "secure.payu.com/javascript/sdk",
+      "static.payu.com/res/v2/widget-mini-installments.js"
+    ],
+    "frames": [
+      "secure.payu.com/front/secure-form/"
+    ],
+    "inline": [
+      "var payu = PayU("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "woo-payu-payment-gateway/woocommerce-gateway-payu.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://poland.payu.com/prywatnosc/polityka-prywatnosci-payu/",
+    "https://developers.payu.com/europe/docs/checkout/secure-form/",
+    "https://developers.payu.com/europe/docs/payment-solutions/credit/widget/",
+    "https://poland.payu.com/prywatnosc/polityka-cookies-payu/",
+    "https://secure.payu.com/javascript/sdk",
+    "https://secure.payu.com/front/secure-form/form/",
+    "https://secure.payu.com/front/secure-form/form/assets/index-De71lUDl.js",
+    "https://secure.payu.com/front/secure-form/ring/",
+    "https://secure.payu.com/front/secure-form/ring/assets/index-BR24e51a.js",
+    "https://static.payu.com/res/v2/widget-mini-installments.js",
+    "https://wordpress.org/plugins/woo-payu-payment-gateway/",
+    "https://plugins.svn.wordpress.org/woo-payu-payment-gateway/trunk/",
+    "https://plugins.svn.wordpress.org/woo-payu-payment-gateway/trunk/woocommerce-gateway-payu.php",
+    "https://downloads.wordpress.org/plugin/woo-payu-payment-gateway.latest-stable.zip",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}
