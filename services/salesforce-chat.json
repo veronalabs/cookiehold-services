@@ -11,18 +11,18 @@
   "legalBasis": "consent",
   "match": {
     "hosts": [
-      "my.site.com/*/assets/js/bootstrap",
-      "my.site.com/*/assets/js/inert",
-      "my.site.com/*/assets/js/sitecontext",
-      "my.site.com/*/assets/js/filepreview",
-      "my.site.com/*/assets/styles/bootstrap",
-      "my.site.com/*/assets/styles/filepreview",
+      "my.site.com/*/assets/js/bootstrap.",
+      "my.site.com/*/assets/js/inert.",
+      "my.site.com/*/assets/js/sitecontext.",
+      "my.site.com/*/assets/js/filepreview.",
+      "my.site.com/*/assets/styles/bootstrap.",
+      "my.site.com/*/assets/styles/filepreview.",
       "my.salesforce-scrt.com/embeddedservice/",
       "my.salesforce-scrt.com/iamessage/"
     ],
     "frames": [
-      "my.site.com/*/assets/htdocs/sitecontext",
-      "my.site.com/*/assets/htdocs/filepreview"
+      "my.site.com/*/assets/htdocs/sitecontext.",
+      "my.site.com/*/assets/htdocs/filepreview."
     ],
     "inline": [
       "embeddedservice_bootstrap.init("

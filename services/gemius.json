@@ -12,8 +12,8 @@
   "match": {
     "hosts": [
       "pro.hit.gemius.pl",
-      "spir.hit.gemius.pl/xgemius",
-      "gapl.hit.gemius.pl/xgemius"
+      "spir.hit.gemius.pl/xgemius.",
+      "gapl.hit.gemius.pl/xgemius."
     ],
     "inline": [
       "function gemius_pending(i)",

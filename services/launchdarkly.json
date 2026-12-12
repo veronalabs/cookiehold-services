@@ -21,8 +21,10 @@
       "clientsdk.launchdarkly.us",
       "clientstream.launchdarkly.us",
       "events.launchdarkly.us",
-      "cdn.jsdelivr.net/npm/@launchdarkly/js-client-sdk",
-      "unpkg.com/launchdarkly-js-client-sdk"
+      "cdn.jsdelivr.net/npm/@launchdarkly/*",
+      "unpkg.com/launchdarkly-js-client-sdk",
+      "unpkg.com/*/dist/ldclient.",
+      "unpkg.com/launchdarkly-js-client-sdk@3"
     ],
     "inline": [
       "@launchdarkly/js-client-sdk",

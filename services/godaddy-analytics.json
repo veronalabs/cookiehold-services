@@ -9,7 +9,13 @@
   "privacyUrl": "https://www.godaddy.com/en/legal/agreements/privacy-policy",
   "dataCountry": "USA (EU-US Data Privacy Framework)",
   "legalBasis": "consent",
-  "match": {},
+  "match": {
+    "hosts": [
+      "img1.wsimg.com/traffic-assets/js/tccl.",
+      "img1.wsimg.com/traffic-assets/js/tccl-",
+      "img1.wsimg.com/signals/js/clients/"
+    ]
+  },
   "cookies": [
     {
       "name": "_tccl_visitor",

@@ -11,10 +11,10 @@
   "legalBasis": "consent",
   "match": {
     "hosts": [
-      "va.vercel-scripts.com/v1/script",
-      "cdn.vercel-insights.com/v1/script",
-      "va.vercel-scripts.com/v1/flags/script",
-      "cdn.vercel-insights.com/v1/flags/script"
+      "va.vercel-scripts.com/v1/script.",
+      "cdn.vercel-insights.com/v1/script.",
+      "va.vercel-scripts.com/v1/flags/script.",
+      "cdn.vercel-insights.com/v1/flags/script."
     ],
     "inline": [
       "window.vaq"

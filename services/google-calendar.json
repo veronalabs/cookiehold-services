@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "google-calendar",
-  "version": 2,
+  "version": 3,
   "name": "Google Calendar",
   "provider": "Google Ireland Limited",
   "category": "media",
@@ -17,7 +17,8 @@
       "google.com/calendar/embed",
       "calendar.google.com/calendar/u/",
       "calendar.google.com/calendar/b/",
-      "www.googleapis.com/calendar/v3"
+      "www.googleapis.com/calendar/v3",
+      "calendar.google.com/calendar/scheduling-button-script."
     ],
     "inline": [
       "calendar.schedulingButton.load("
@@ -52,5 +53,5 @@
     "https://www.dataprivacyframework.gov/list",
     "https://plugins.svn.wordpress.org/google-calendar-events/trunk/"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-12"
 }
