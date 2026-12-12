@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "nagich",
+  "version": 1,
+  "name": "נגיש בקליק",
+  "provider": "נגיש בקליק בע\"מ",
+  "category": "functional",
+  "purpose": "Adds accessibility tools to the page.",
+  "privacyUrl": "https://www.nagich.co.il/html5/?G=11878&_id=11878&did=5276",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "aacdn.nagich.com",
+      "access.nagich.com",
+      "cdn.nagich.co.il"
+    ],
+    "inline": [
+      "aacdn.nagich.com/core/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "INDbtnPosition",
+    "INDNavigation",
+    "INDcustomMenuLang",
+    "INDcustomMenuLang-full-ISO"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.nagich.co.il/",
+    "https://www.nagich.co.il/html5/?G=11878&_id=11878&did=5276",
+    "https://www.nagich.co.il/html5/?G=11803&SM=11808&_id=11808&did=5276",
+    "https://www.nagich.co.il/html5/?G=11827&_id=11827&did=5276",
+    "https://www.nagich.co.il/html5/ProLookup.taf?G=11801&SM=11814&_ID=44417&did=5276",
+    "https://www.nagich.co.il/html5/Web/5276/Google-Tag-Manage_4.jpg",
+    "https://www.nagich.co.il/html5/ProLookup.taf?G=11801&SM=11814&_ID=44414&did=5276",
+    "https://aacdn.nagich.com/core/2.0.2/accessibility.js",
+    "https://cdn.nagich.co.il/core/5.2.5/accessibility.js",
+    "https://js.nagich.co.il/core/5.0.5/accessibility.js",
+    "https://plugins.svn.wordpress.org/equalweb/trunk/includes/class-eqw-widget.php",
+    "https://plugins.svn.wordpress.org/equalweb/trunk/equalweb.php",
+    "https://wordpress.org/plugins/equalweb/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

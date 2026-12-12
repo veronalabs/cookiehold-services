@@ -1,0 +1,42 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "coccoc-ads",
+  "version": 1,
+  "name": "Cốc Cốc Ad Platform",
+  "provider": "",
+  "category": "marketing",
+  "purpose": "Measures ad visits and conversions.",
+  "privacyUrl": "https://qc.coccoc.com/en/support/privacy-policy-3",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "pixel.coccoc.com"
+    ],
+    "inline": [
+      "ccpixel.pixelId"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://qc.coccoc.com/en/",
+    "https://pixel.coccoc.com/js",
+    "https://qc.coccoc.com/en/support/privacy-policy-3",
+    "https://coccoc.com/en/policy",
+    "https://qc.coccoc.com/en/support/types-of-ad-campaigns-2",
+    "https://qc.coccoc.com/en/support/terms-of-use-2",
+    "https://qc.coccoc.com/static/js/main.134412df.chunk.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

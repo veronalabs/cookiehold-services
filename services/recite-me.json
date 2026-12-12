@@ -1,0 +1,73 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "recite-me",
+  "version": 1,
+  "name": "Recite Me Assistive Toolbar",
+  "provider": "Recite Me Limited",
+  "category": "functional",
+  "purpose": "Adds accessibility tools to the page.",
+  "privacyUrl": "https://reciteme.com/policies/privacy-policy/",
+  "dataCountry": "UK, EEA, USA and Australia (region and feature dependent)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "api.reciteme.com",
+      "uswestapi.reciteme.com",
+      "auapi.reciteme.com",
+      "cdn.reciteme.com/reciteme_toolbar_launcher.min.js",
+      "events.reciteme.com",
+      "linguistics.reciteme.com",
+      "docreader.reciteme.com"
+    ],
+    "inline": [
+      "Recite.load(",
+      "window.reciteLauncherOptions"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "Recite.Persist",
+      "lifetime": "365 days",
+      "purpose": "Keeps the toolbar active between pages."
+    },
+    {
+      "name": "Recite.Preferences",
+      "lifetime": "365 days",
+      "purpose": "Remembers accessibility preferences."
+    },
+    {
+      "name": "Recite.User",
+      "lifetime": "Session",
+      "purpose": "Links toolbar usage events to a visitor."
+    }
+  ],
+  "storage": [
+    "Recite.Preferences",
+    "reciteLauncher.directTranslation",
+    "reciteLauncher.directTranslation.probe"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://reciteme.com/policies/privacy-policy/",
+    "https://knowledge.reciteme.com/knowledge/recite-me-sub-processors",
+    "https://knowledge.reciteme.com/knowledge/recite-me-toolbar-setup-guide",
+    "https://setup.reciteme.com/",
+    "https://reciteme.com/",
+    "https://knowledge.reciteme.com/knowledge/cookie-policy",
+    "https://knowledge.reciteme.com/kb-assets/667a41d0-Cookie_Policy_Final.pdf",
+    "https://cdn.reciteme.com/reciteme_toolbar_launcher.min.js",
+    "https://api.reciteme.com/asset/js?key=881a1e4710fbd5627753b926da658ea4947140f5&v=4.0.2",
+    "https://setup.reciteme.com/plugins/wordpress/index.html",
+    "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=recite%20me&request%5Bper_page%5D=20",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

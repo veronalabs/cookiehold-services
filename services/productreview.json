@@ -1,0 +1,48 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "productreview",
+  "version": 1,
+  "name": "ProductReview.com.au",
+  "provider": "ProductReview.com.au Pty Limited",
+  "category": "media",
+  "purpose": "Shows customer reviews and ratings.",
+  "privacyUrl": "https://www.productreview.com.au/i/privacy-policy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.productreview.com.au/assets/widgets/",
+      "cdn.productreview.com.au/resize/",
+      "api.productreview.com.au/api/services/"
+    ],
+    "inline": [
+      "window.__productReviewCallbackQueue.push("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.productreview.com.au/i/privacy-policy",
+    "https://support.productreview.com.au/hc/en-us/articles/360001382895-How-do-I-use-my-Product-IDs-with-ProductReview-review-widgets-and-rating-badges",
+    "https://support.productreview.com.au/hc/article_attachments/4406168148111",
+    "https://cdn.productreview.com.au/assets/widgets/loader.js",
+    "https://cdn.productreview.com.au/assets/widgets/src_comprehensive-widget_iframe_tsx_caf1fbd0.js",
+    "https://cdn.productreview.com.au/assets/widgets/comprehensive-widget-iframe.js",
+    "https://cdn.productreview.com.au/assets/widgets/src_comprehensive-widget_components_ReviewsPage_tsx_3699111e.js",
+    "https://support.productreview.com.au/hc/en-us/articles/360004128116-How-do-I-integrate-my-Brand-Management-account-with-my-eCommerce-store",
+    "https://support.productreview.com.au/hc/en-us/articles/360001207256-I-want-to-feature-the-ProductReview-com-au-logo-on-my-marketing-materials-How-can-I-do-this",
+    "https://www.dataprivacyframework.gov/list",
+    "https://github.com/jkwakman/Open-Cookie-Database",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
+  ],
+  "checked": "2026-12-10"
+}

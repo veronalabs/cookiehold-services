@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "varify",
+  "version": 1,
+  "name": "Varify",
+  "provider": "Varify Software GmbH",
+  "category": "statistics",
+  "purpose": "Runs A/B tests and measures their results.",
+  "privacyUrl": "https://varify.io/en/privacy-statement/",
+  "dataCountry": "EU (Germany); worldwide CDN delivery",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "app.varify.io",
+      "ip.varify.dev",
+      "t.varify.io",
+      "w.varify.io",
+      "assets.varify.io"
+    ],
+    "inline": [
+      "window.varify = window.varify || {}"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "varify-experiment-*",
+    "varify-has-been-tracked",
+    "varify_anonymous_id",
+    "varify_session_id",
+    "varify_unique_events"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://varify.io/en/privacy-statement/",
+    "https://varify.io/en/imprint/",
+    "https://varify.io/en/information-about-data-protection/",
+    "https://varify.io/en/platform-security/",
+    "https://varify.io/assets/downloads/legal/DPA_Varify_Software_GmbH_CI_v9_2026-09-03_EN_signed.pdf",
+    "https://docs.varify.io/en/varify-snippet-implementation/",
+    "https://docs.varify.io/en/troubleshooting/content-security-policy-error/",
+    "https://docs.varify.io/en/cname/",
+    "https://app.varify.io/varify.js",
+    "https://t.varify.io/latest/sdk.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

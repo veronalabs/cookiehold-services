@@ -1,0 +1,70 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "kwai-pixel",
+  "version": 1,
+  "name": "Kwai Pixel",
+  "provider": "",
+  "category": "marketing",
+  "purpose": "Measures Kwai ads and conversions.",
+  "privacyUrl": "https://www.kwai.com/business/legal/privacy-policy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "s1.kwai.net/kos/s101/nlav11187/pixel/",
+      "s16-11187.ap4r.com/kos/s101/nlav11187/pixel/"
+    ],
+    "inline": [
+      "KwaiAnalyticsObject",
+      "kwaiq.load("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "kwai_uuid",
+      "lifetime": "1 year",
+      "purpose": "Tells visitors apart for ad measurement."
+    },
+    {
+      "name": "ks_px_test",
+      "lifetime": "30 minutes",
+      "purpose": "Remembers that the pixel is being tested."
+    },
+    {
+      "name": "_k_gid_collect",
+      "lifetime": "2 days",
+      "purpose": "Stops the same identifier being sent twice."
+    },
+    {
+      "name": "_k_cspcb",
+      "lifetime": "1 day",
+      "purpose": "Remembers which address to send events to."
+    }
+  ],
+  "storage": [
+    "kwai_session_id",
+    "ks_px_test"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.kwai.com/business/produtos",
+    "https://docs.qingque.cn/d/home/eZQCNZ1wBFnEpQEAMmOhfoVwI?identityId=1pTerwwOjbg",
+    "https://www.kwai.com/",
+    "https://cdn-static.kwai.net/kos/s101/nlav11312/kwai-nuxt-pwa-pc-online/app.e6c727908cf06852f06d.js",
+    "https://s1.kwai.net/kos/s101/nlav11187/pixel/custom/core-noery.js",
+    "https://s16-11187.ap4r.com/kos/s101/nlav11187/pixel/custom/core-noery.js",
+    "https://www.kwai.com/business/legal/privacy-policy",
+    "https://www.kwai.com/business/pt-BR/legal/2",
+    "https://www.kwai.com/legal/cookie-and-similar-technologies-policy",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

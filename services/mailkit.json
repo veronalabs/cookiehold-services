@@ -1,0 +1,63 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "mailkit",
+  "version": 1,
+  "name": "Mailkit",
+  "provider": "Mailkit s.r.o.",
+  "category": "marketing",
+  "purpose": "Tracks visits for email marketing.",
+  "privacyUrl": "https://www.mailkit.com/about-us/privacy-policy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "u.mailkit.eu/js/",
+      "api.mailkit.eu/api/js_v1/"
+    ],
+    "inline": [
+      "_mailkit.push("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_mktr_*",
+      "lifetime": "Set by the site",
+      "purpose": "Remembers website events for email marketing."
+    },
+    {
+      "name": "TRK_*",
+      "lifetime": "Session",
+      "purpose": "Links visits and conversions to email campaigns."
+    },
+    {
+      "name": "MKT_*",
+      "lifetime": "3 months",
+      "purpose": "Identifies visitors arriving from email campaigns."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.mailkit.com/resources/api/other/event-api",
+    "https://www.mailkit.com/resources/documentation/account-management/mailkit-cookies",
+    "https://www.mailkit.com/about-us/privacy-policy",
+    "https://www.mailkit.com/cz/o-nas/obchodni-podminky",
+    "https://www.mailkit.com/about-us/terms-and-conditions",
+    "https://www.mailkit.com/about-us/contact",
+    "https://u.mailkit.eu/js/jsapi_v2.js",
+    "https://u.mailkit.eu/js/jsapi_bootstrap.js",
+    "https://eventapi.docs.mailkit.com/",
+    "https://www.mailkit.com/cz/o-nas/media/tiskove-zpravy/mailkit-vyrazne-posiluje-infrastrukturu-technologie-i-spolehlivost-sluzeb",
+    "https://wordpress.org/plugins/mergado-marketing-pack/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

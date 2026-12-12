@@ -1,0 +1,72 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "smartemailing",
+  "version": 1,
+  "name": "SmartEmailing",
+  "provider": "SmartSelling a.s.",
+  "category": "marketing",
+  "purpose": "Shows sign-up forms and tracks website visits.",
+  "privacyUrl": "https://www.smartemailing.cz/zasady-ochrany-osobnich-udaju/",
+  "dataCountry": "EU",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "app.smartemailing.cz/public/web-forms-v2/subscribe/",
+      "app.smartemailing.cz/js/tracking/",
+      "app.smartemailing.cz/tracking/tracker/",
+      "se-forms.cz"
+    ],
+    "inline": [
+      "https://app.smartemailing.cz/js/tracking/",
+      "_se.push("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_se20session",
+      "lifetime": "1 year",
+      "purpose": "Links visits to an email contact."
+    },
+    {
+      "name": "_se20verbosity",
+      "lifetime": "1 day",
+      "purpose": "Remembers tracking diagnostic settings."
+    },
+    {
+      "name": "se-webform-session-*",
+      "lifetime": "Session or configured duration",
+      "purpose": "Prevents repeated display of a pop-up form."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "smartemailing/smartemailing.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.smartemailing.cz/zasady-ochrany-osobnich-udaju/",
+    "https://help.smartemailing.cz/article/1495-webove-formulare",
+    "https://app.smartemailing.cz/docs/tracking/",
+    "https://app.smartemailing.cz/js/tracking/tracker.js",
+    "https://app.smartemailing.cz/public/web-forms-v2/subscribe/1541-s9wvqxicagfp3wgzifikqxdwn4wj647p4iliq00s0qk91et3mhn8s98eaxfppvopgo66uzcodzkj5vuhgrhsi0p9s28xxil019zu",
+    "https://se-forms.cz/public/web-forms-v2/load-form-html-wrapper/1541-s9wvqxicagfp3wgzifikqxdwn4wj647p4iliq00s0qk91et3mhn8s98eaxfppvopgo66uzcodzkj5vuhgrhsi0p9s28xxil019zu",
+    "https://napoveda.smartemailing.cz/article/1293-webtracking",
+    "https://www.smartemailing.cz/",
+    "https://www.smartemailing.cz/ochrana-osobnich-udaju-2013/",
+    "https://se-forms.cz/welcome/login/",
+    "https://wordpress.org/plugins/smartemailing/",
+    "https://plugins.svn.wordpress.org/smartemailing/trunk/",
+    "https://plugins.svn.wordpress.org/smartemailing/trunk/smartemailing.php",
+    "https://plugins.svn.wordpress.org/smartemailing/trunk/src/Templates.php",
+    "https://plugins.svn.wordpress.org/smartemailing/trunk/src/Features/FrontendTracking.php",
+    "https://downloads.wordpress.org/plugin/smartemailing.zip"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,65 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "line-tag",
+  "version": 1,
+  "name": "LINE Tag",
+  "provider": "LY Corporation",
+  "category": "marketing",
+  "purpose": "Measures LINE ads and builds ad audiences.",
+  "privacyUrl": "https://www.lycorp.co.jp/en/company/privacypolicy/",
+  "dataCountry": "Japan, USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "d.line-scdn.net/n/line_tag/public/release/v1/lt.js",
+      "d.line-cdn.net/n/line_tag/public/release/v1/lt.js",
+      "tr.line.me/tag.gif",
+      "tr.line.me/err.gif"
+    ],
+    "inline": [
+      "_ltq.push(arguments)"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "__lt__cid*",
+      "lifetime": "2 years",
+      "purpose": "Tells visitors apart for ad measurement."
+    },
+    {
+      "name": "__lt__sid*",
+      "lifetime": "30 minutes",
+      "purpose": "Groups visits into sessions for ad measurement."
+    },
+    {
+      "name": "__lt__m_*",
+      "lifetime": "364 days",
+      "purpose": "Links LINE message clicks to conversions."
+    }
+  ],
+  "storage": [
+    "__lt__cid",
+    "__lt__m_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.lycbiz.com/jp/manual/line-ads/tracking_001/",
+    "https://www.lycbiz.com/jp/manual/line-ads/tracking_002/",
+    "https://vos.line-scdn.net/lbstw-static/images/uploads/download_files/cd328b7f6309c22c250ba3223f494e4e/B2B_LINE%20TODAY_Masthead%20Ad_2026_EN.pdf",
+    "https://terms2.line.me/line_tag_guideline?lang=ja",
+    "https://www.lycorp.co.jp/en/company/privacypolicy/",
+    "https://d.line-scdn.net/n/line_tag/public/release/v1/lt.js",
+    "https://tag.flvcdn.net/ltag.js",
+    "https://www.lycbiz.com/jp/news/line-official-account/20251218/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "cux",
+  "version": 1,
+  "name": "CUX",
+  "provider": "CUX Research Sp. z o. o.",
+  "category": "statistics",
+  "purpose": "Records visits and creates heatmaps.",
+  "privacyUrl": "https://cux.io/legal/privacy-policy/",
+  "dataCountry": "EU (Germany, Poland and France)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "dc.cux.io"
+    ],
+    "inline": [
+      "_cuxSettings"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_cux_pv*",
+      "lifetime": "Session",
+      "purpose": "Identifies page views and their timing."
+    },
+    {
+      "name": "_cux_ref",
+      "lifetime": "Session",
+      "purpose": "Remembers the referring page."
+    },
+    {
+      "name": "_cux_s",
+      "lifetime": "Session",
+      "purpose": "Identifies the current session."
+    },
+    {
+      "name": "_cux_u",
+      "lifetime": "Until cleared",
+      "purpose": "Tells visitors apart."
+    },
+    {
+      "name": "_cux_v*",
+      "lifetime": "Until cleared",
+      "purpose": "Identifies visits and their timing."
+    },
+    {
+      "name": "_cux_e*",
+      "lifetime": "Until cleared",
+      "purpose": "Remembers visits excluded from analysis and their timing."
+    },
+    {
+      "name": "_cux_lrid",
+      "lifetime": "Until cleared",
+      "purpose": "Links a visit to Google Analytics."
+    },
+    {
+      "name": "_cux_n*",
+      "lifetime": "Until cleared",
+      "purpose": "Identifies CUX connections and their timing."
+    },
+    {
+      "name": "_cux_pr",
+      "lifetime": "Session",
+      "purpose": "Helps measure page refreshes."
+    }
+  ],
+  "storage": [
+    "_cux_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://cux.io/legal/privacy-policy/",
+    "https://cux.io/security/",
+    "https://cux.io/knowledge-base/privacy/",
+    "https://content.cux.io/uploads/Screenshot_2025_10_28_at_13_48_28_ae30fe591a.png",
+    "https://cux.io/knowledge-base/installing-snippet-manually/",
+    "https://content.cux.io/uploads/fe0_Ye_M_Xh_Pter_QVGC_0iu_Lw_T1v_Xbysvaj_O3w_56a6752dcc.png",
+    "https://dc.cux.io/analyzer.js",
+    "https://cux.io/knowledge-base/integrate-snippet/",
+    "https://cux.io/knowledge-base/install-cux-snippet-with-google-tag-manager/",
+    "https://www.dataprivacyframework.gov/list",
+    "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=cux&request%5Bper_page%5D=20"
+  ],
+  "checked": "2026-12-10"
+}

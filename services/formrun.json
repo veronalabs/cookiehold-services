@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "formrun",
+  "version": 1,
+  "name": "formrun",
+  "provider": "株式会社ベーシック",
+  "category": "functional",
+  "purpose": "Shows forms and helps you complete them.",
+  "privacyUrl": "https://basicinc.jp/privacy",
+  "dataCountry": "Japan; USA for some features",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "sdk.form.run/js/v2/",
+      "form.run/collect_error.gif"
+    ],
+    "frames": [
+      "form.run/embed/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "fr_input_*",
+    "formrunQueryStrings*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://basicinc.jp/privacy",
+    "https://form.run/home/use/security",
+    "https://faq.form.run/faq/frequent-question-security",
+    "https://basicinc.jp/cross-border-transfer",
+    "https://faq.form.run/faq/share",
+    "https://faq.form.run/faq/initialvalue-iframe",
+    "https://faq.form.run/faq/create-code-type-form",
+    "https://faq.form.run/faq/sample-codes",
+    "https://form.run/home/blog/media_tips_embeddingiframe",
+    "https://formrun.hatenablog.com/entry/how-to-configure-validations",
+    "https://sdk.form.run/js/v2/formrun.js",
+    "https://sdk.form.run/js/v2/embed.js",
+    "https://form.run/home/cookie",
+    "https://run.basicinc.jp/cookie_policy",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

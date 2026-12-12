@@ -1,0 +1,50 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "shutto-translation",
+  "version": 1,
+  "name": "shutto翻訳",
+  "provider": "",
+  "category": "functional",
+  "purpose": "Translates website content.",
+  "privacyUrl": "https://www.e-365.co.jp/privacy",
+  "dataCountry": "Japan and other unspecified countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "d.shutto-translation.com",
+      "b.shutto-translation.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "stt_lang",
+      "lifetime": "2 weeks",
+      "purpose": "Remembers the selected language."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.submit.ne.jp/shutto-translation",
+    "https://www.e-365.co.jp/privacy",
+    "https://www.submit.ne.jp/shutto-translation/hc/manual/privacy-guide",
+    "https://www.submit.ne.jp/shutto-translation/hc/manual/security",
+    "https://www.submit.ne.jp/shutto-translation/hc/manual/publishing",
+    "https://www.submit.ne.jp/hubfs/_services/shutto-translation/image/st_option-price_setting_script-tag2.png",
+    "https://www.submit.ne.jp/shutto-translation/hc/manual/cookie",
+    "https://www.submit.ne.jp/shutto-translation/news/20211005",
+    "https://d.shutto-translation.com/trans.js?id=17",
+    "https://d.shutto-translation.com/scripts/2.6.67/main.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=shutto&request%5Bper_page%5D=20"
+  ],
+  "checked": "2026-12-10"
+}

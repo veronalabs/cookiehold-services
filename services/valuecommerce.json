@@ -1,0 +1,75 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "valuecommerce",
+  "version": 1,
+  "name": "NAINS AFFILIATE",
+  "provider": "ValueCommerce Co., Ltd.",
+  "category": "marketing",
+  "purpose": "Tracks sales from affiliate links.",
+  "privacyUrl": "https://www.valuecommerce.co.jp/en/privacy_policy/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "aml.valuecommerce.com",
+      "dalb.valuecommerce.com",
+      "dalc.valuecommerce.com",
+      "cv.valuecommerce.com",
+      "trj.valuecommerce.com",
+      "itag.valuecommerce.com/cgi-bin/",
+      "itag.valuecommerce.ne.jp/cgi-bin/",
+      "a.imgvc.com/i/bf.png",
+      "b.imgvc.com/l",
+      "ptb.valuecommerce.com",
+      "mlbc.valuecommerce.com/mlb",
+      "pti.valuecommerce.com/fetchpti"
+    ],
+    "inline": [
+      "var vc_pid"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_VC_PTB_",
+      "lifetime": "More than 10 years",
+      "purpose": "Links affiliate clicks to sales."
+    },
+    {
+      "name": "_vc_citi_*",
+      "lifetime": "Set by the site",
+      "purpose": "Links affiliate clicks to sales."
+    }
+  ],
+  "storage": [
+    "_vc_lsc_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.valuecommerce.co.jp/en/privacy_policy/",
+    "https://www.valuecommerce.co.jp/en/privacy_policy/privacy_action/",
+    "https://www.valuecommerce.co.jp/en/news/c_news/3935/",
+    "https://www.valuecommerce.co.jp/news/c_press/6907/",
+    "https://www.valuecommerce.ne.jp/",
+    "https://www.valuecommerce.ne.jp/stepup/guide/tool/linkswitch/",
+    "https://www.valuecommerce.ne.jp/stepup/guide/tool/linkswitch/wordpress/",
+    "https://www.valuecommerce.ne.jp/wp/wp-content/uploads/2021/10/WordPress3.png",
+    "https://help.valuecommerce.ne.jp/aff/tool/linkswitch/01/",
+    "https://pub-docs.valuecommerce.ne.jp/docs/tag-support/main_tag/",
+    "https://pub-docs.valuecommerce.ne.jp/docs/tag-support/LPtag/",
+    "https://pub-docs.valuecommerce.ne.jp/docs/tag-support/87_iTAG_WebSmart/",
+    "https://aml.valuecommerce.com/vcdal.js",
+    "https://trj.valuecommerce.com/vclp.js",
+    "https://cv.valuecommerce.com/vccv.min.js",
+    "https://www.valuecommerce.ne.jp/policy/tracking/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

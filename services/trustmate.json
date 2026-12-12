@@ -1,0 +1,66 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "trustmate",
+  "version": 1,
+  "name": "TrustMate",
+  "provider": "TrustMate S.A.",
+  "category": "media",
+  "purpose": "Shows customer reviews and ratings.",
+  "privacyUrl": "https://trustmate.io/en/privacy-policy",
+  "dataCountry": "Europe",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "trustmate.io/widget/api/",
+      "trustmate.pro/widget/api/",
+      "trustmate.io/platforms/widget/",
+      "trustmate.pro/platforms/widget/",
+      "trustmate.io/platforms/*/widget/hornet/script",
+      "trustmate.io/build/js/widget/",
+      "trustmate.io/api/invitation/script",
+      "trustmate.io/images/widgets/",
+      "cdn.trustmate.io/assets/media/cache/",
+      "trustmate.io/images/smile-transparent.gif",
+      "trustmate.io/images/icons/camera.png",
+      "trustmate.io/web/api/invitation/dispatch"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "tm_invitation_used_*",
+    "tm-modal-data"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "trustmate-io-integration-for-woocommerce/trustmate-plugin.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://trustmate.io/en/privacy-policy",
+    "https://trustmate.io/en/integrations",
+    "https://trustmate.io/en",
+    "https://trustmate.io/widget/api/0b9dd60d-51a0-4c2c-8403-9452bfcde7f3/script?language=en",
+    "https://trustmate.io/widget/api/b3327393-a54c-473a-a1f0-bf9a9682154b/script?product=1124",
+    "https://trustmate.pro/widget/api/0b9dd60d-51a0-4c2c-8403-9452bfcde7f3/script?language=en",
+    "https://trustmate.io/build/js/widget/lemur.396d38ab.js",
+    "https://trustmate.io/build/js/widget/hydra.7f973098.js",
+    "https://trustmate.io/api/invitation/script",
+    "https://trustmate.io/widget/api/7727f6c7-5d23-498d-b746-5d5868ebce92",
+    "https://trustmate.io/changelog",
+    "https://plugins.svn.wordpress.org/trustmate-io-integration-for-woocommerce/trunk/trustmate-plugin.php",
+    "https://plugins.svn.wordpress.org/trustmate-io-integration-for-woocommerce/trunk/embed_scripts.php",
+    "https://plugins.svn.wordpress.org/trustmate-io-integration-for-woocommerce/trunk/ssr.php",
+    "https://plugins.svn.wordpress.org/trustmate-io-integration-for-woocommerce/tags/1.15.0/embed_scripts.php",
+    "https://plugins.svn.wordpress.org/trustmate-io-integration-for-woocommerce/tags/1.15.0/trustmate-plugin.php",
+    "https://wordpress.org/plugins/trustmate-io-integration-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/trustmate-io-integration-for-woocommerce/trunk/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

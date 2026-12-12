@@ -1,0 +1,72 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "doppler",
+  "version": 1,
+  "name": "Doppler",
+  "provider": "Doppler LLC",
+  "category": "marketing",
+  "purpose": "Shows sign-up forms and tracks visits.",
+  "privacyUrl": "https://www.fromdoppler.com/es/legal/privacidad/",
+  "dataCountry": "USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "hub.fromdoppler.com/public/",
+      "cdn.fromdoppler.com/formgenerator/",
+      "hubapi.fromdoppler.com",
+      "apis.fromdoppler.com/doppler-popup-hub-msa/api",
+      "apis.fromdoppler.com/doppler-product-scraping",
+      "apis.fromdoppler.com/doppler-push-contact",
+      "app2.fromdoppler.com/Lists/FormProcessing/"
+    ],
+    "inline": [
+      "$jqf().ready("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_dha__*",
+      "lifetime": "1 year",
+      "purpose": "Remembers visitors and their activity."
+    }
+  ],
+  "storage": [
+    "_dha__*",
+    "_dph_widget",
+    "doppler-form-visited-*",
+    "dp_modalCloseDate",
+    "dp_modalSubmitDate"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "doppler-form/doppler-form.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.fromdoppler.com/es/legal/privacidad/",
+    "https://www.fromdoppler.com/es/legal/cookies/",
+    "https://www.fromdoppler.com/es/legal/terminos-condiciones/",
+    "https://help.fromdoppler.com/en/how-to-integrate-wordpress-forms-with-doppler/",
+    "https://help.fromdoppler.com/en/how-to-insert-the-tracking-script-into-your-store",
+    "https://help.fromdoppler.com/wp-content/uploads/2023/05/Screenshot_14.png",
+    "https://help.fromdoppler.com/en/how-to-create-a-subscription-form/",
+    "https://help.fromdoppler.com/wp-content/uploads/2012/04/Forms_9-1.png",
+    "https://help.fromdoppler.com/wp-content/uploads/2012/04/Forms_11-1.png",
+    "https://hub.fromdoppler.com/public/dhtrack.js",
+    "https://hub.fromdoppler.com/public/dhapi.js",
+    "https://cdn.fromdoppler.com/formgenerator/latest/vendor.js",
+    "https://wordpress.org/plugins/doppler-form/",
+    "https://plugins.svn.wordpress.org/doppler-form/trunk/doppler-form.php",
+    "https://plugins.svn.wordpress.org/doppler-form/trunk/includes/class-doppler-form-activator.php",
+    "https://plugins.svn.wordpress.org/doppler-form/trunk/public/doppler-forms-public.php",
+    "https://plugins.svn.wordpress.org/doppler-form/trunk/public/js/doppler-form-public.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

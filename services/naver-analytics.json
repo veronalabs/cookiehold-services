@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "naver-analytics",
+  "version": 1,
+  "name": "NAVER Analytics",
+  "provider": "NAVER Corporation",
+  "category": "marketing",
+  "purpose": "Measures visits, ads and conversions.",
+  "privacyUrl": "https://policy.naver.com/rules/privacy.html",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "wcs.naver.net/wcslog.js",
+      "wcs.naver.com"
+    ],
+    "inline": [
+      "wcs_add[\"wa\"]",
+      "wcs_do();"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "wcs_bt",
+      "lifetime": "More than 10 years",
+      "purpose": "Remembers the last visit to each measured site."
+    },
+    {
+      "name": "_fwb",
+      "lifetime": "More than 10 years",
+      "purpose": "Tells visitors apart."
+    }
+  ],
+  "storage": [
+    "NA_NACC",
+    "NAC",
+    "NACT",
+    "gfp_uuid_iv"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "naver-analytics/naver-analytics.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://analytics.naver.com/",
+    "https://analytics.naver.com/popup/termofuse.html",
+    "https://policy.naver.com/rules/privacy.html",
+    "https://policy.naver.com/policy/privacy_en.html",
+    "https://help.naver.com/service/9864/contents/15303?lang=ko&osType=PC",
+    "https://help.naver.com/service/9864/contents/15516?lang=ko&osType=PC",
+    "https://naver.github.io/conversion-tracking/pages/07_naver_analytics_guide/",
+    "https://wcs.naver.net/wcslog.js",
+    "https://ssl.pstatic.net/melona/libs/gfp-nac-module/synchronizer.js",
+    "https://wordpress.org/plugins/naver-analytics/",
+    "https://plugins.svn.wordpress.org/naver-analytics/trunk/",
+    "https://plugins.svn.wordpress.org/naver-analytics/trunk/naver-analytics.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "rubeus",
+  "version": 1,
+  "name": "Rubeus",
+  "provider": "",
+  "category": "marketing",
+  "purpose": "Tracks visits for student recruitment.",
+  "privacyUrl": "https://rbacademy.apprbs.com.br/politica-de-privacidade",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "tracking.apprubeus.com.br",
+      "docs.rubeus.com.br/assets/images/baseline_clear_white_48dp.png"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "rb_lgpd"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://rubeus.com.br/",
+    "https://rubeus.com.br/produtos/monitoramento-de-paginas/",
+    "https://docs.rubeus.com.br/monitoramento/instalacao/",
+    "https://docs.rubeus.com.br/monitoramento/modo-manual/",
+    "https://rbacademy.apprbs.com.br/politica-de-privacidade",
+    "https://tracking.apprubeus.com.br/libs/RBTracking.min.js",
+    "https://tracking.apprubeus.com.br/js/CustomChannel.min.js",
+    "https://tracking.apprubeus.com.br/page/corsFrame",
+    "https://docs.rubeus.com.br/assets/images/baseline_clear_white_48dp.png",
+    "https://wordpress.org/plugins/search/rubeus/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

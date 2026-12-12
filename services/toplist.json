@@ -1,0 +1,71 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "toplist",
+  "version": 1,
+  "name": "TOPlist",
+  "provider": "TOPlist s.r.o.",
+  "category": "statistics",
+  "purpose": "Measures visits without cookies.",
+  "privacyUrl": "https://o.toplist.cz/napoveda/dokumentace/osobni-udaje/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "toplist.cz/dot.asp",
+      "toplist.cz/count.asp",
+      "toplist.sk/dot.asp",
+      "toplist.sk/count.asp"
+    ],
+    "frames": [
+      "toplist.cz/count.asp?id=",
+      "toplist.sk/count.asp?id="
+    ],
+    "inline": [
+      "toplist.cz/dot.asp",
+      "toplist.cz/count.asp",
+      "toplist.sk/dot.asp",
+      "toplist.sk/count.asp"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "toplist/toplist.php",
+      "toplistcz/toplist.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://o.toplist.cz/napoveda/dokumentace/osobni-udaje/",
+    "https://www.toplist.cz/code/",
+    "https://profi.toplist.cz/api/v1/code?type=blank&start=0&link=",
+    "https://profi.toplist.cz/api/v1/code?type=&start=0&link=",
+    "https://profi.toplist.cz/api/v1/code?type=counter&start=0&link=",
+    "https://profi.toplist.cz/api/v1/code?type=text&start=0&link=",
+    "https://o.toplist.cz/blog/mereni-navstevnosti-bez-cookies/",
+    "https://o.toplist.cz/napoveda/kod-na-stranku/redakcni-systemy/",
+    "https://o.toplist.cz/blog/wordpress-plugin/",
+    "https://o.toplist.cz/napoveda/kod-na-stranku/jak-si-nastavit-merici-kod-toplistu-do-google-tag-manageru/",
+    "https://o.toplist.cz/napoveda/tipy-a-triky/",
+    "https://o.toplist.cz/obchodni-podminky/",
+    "https://o.toplist.cz/kontakt/",
+    "https://wordpress.org/plugins/toplist/",
+    "https://plugins.svn.wordpress.org/toplist/trunk/",
+    "https://plugins.svn.wordpress.org/toplist/trunk/toplist.php",
+    "https://wordpress.org/plugins/toplistcz/",
+    "https://plugins.svn.wordpress.org/toplistcz/trunk/",
+    "https://plugins.svn.wordpress.org/toplistcz/trunk/toplist.php",
+    "https://wordpress.org/plugins/toplist-cz/",
+    "https://plugins.svn.wordpress.org/toplist-cz/trunk/",
+    "https://plugins.svn.wordpress.org/toplist-cz/trunk/toplist.php",
+    "https://wordpress.org/plugins/tags/web/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

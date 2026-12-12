@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "hatena",
+  "version": 1,
+  "name": "はてなブックマーク",
+  "provider": "Hatena Co., Ltd.",
+  "category": "media",
+  "purpose": "Shows bookmark buttons and bookmark counts.",
+  "privacyUrl": "https://policies.hatena.ne.jp/privacypolicy-en",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "b.st-hatena.com/js/bookmark_button.js",
+      "b.st-hatena.com/images/v4/public/entry-button/",
+      "b.st-hatena.com/images/entry-button/",
+      "b.st-hatena.com/css/entry-button.css",
+      "b.st-hatena.com/count/entries",
+      "b.hatena.ne.jp/entry.count",
+      "bookmark.hatenaapis.com/count/entry",
+      "bookmark.hatenaapis.com/count/entries"
+    ],
+    "frames": [
+      "b.hatena.ne.jp/entry/button/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "social",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://b.hatena.ne.jp/guide/bbutton",
+    "https://b.st-hatena.com/c5fb71e6cbd03d6478c09977ac98002927754650/js/v4/guide_bbutton.js",
+    "https://b.st-hatena.com/js/bookmark_button.js",
+    "https://b.hatena.ne.jp/entry/button/?url=https%3A%2F%2Fwww.hatena.ne.jp%2F",
+    "https://b.st-hatena.com/css/entry-button.css?d493d4dfa8bf5ebc624476e0e98de3037416c976",
+    "https://developer.hatena.ne.jp/ja/documents/bookmark/apis/getcount/",
+    "https://policies.hatena.ne.jp/privacypolicy-en",
+    "https://policies.hatena.ne.jp/privacypolicy-ja",
+    "https://b.hatena.ne.jp/help/entry/bbutton",
+    "https://bookmark.hatenastaff.com/entry/2019/08/26/111011",
+    "https://b.hatena.ne.jp/entry.count?url=https%3A%2F%2Fwww.hatena.ne.jp%2F",
+    "https://www.dataprivacyframework.gov/list",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://wordpress.org/plugins/tags/hatena/",
+    "https://wordpress.org/plugins/hatena-bookmark-comment/"
+  ],
+  "checked": "2026-12-10"
+}

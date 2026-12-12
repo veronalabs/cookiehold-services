@@ -1,0 +1,69 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "sklik",
+  "version": 1,
+  "name": "Sklik and Seznam Nákupy (Zboží.cz)",
+  "provider": "Seznam.cz, a.s.",
+  "category": "marketing",
+  "purpose": "Measures ad conversions and targets ads.",
+  "privacyUrl": "https://o-seznam.cz/pravni-informace/ochrana-udaju/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "c.seznam.cz",
+      "l.seznam.cz/sul.js",
+      "sem.seznam.cz/rtgconv",
+      "www.zbozi.cz/conversion/js/conv",
+      "www.zbozi.cz/action/*/conversion"
+    ],
+    "inline": [
+      "window.rc.retargetingHit(",
+      "window.rc.conversionHit(",
+      "SEM('track',",
+      "SEM('updateConsent',",
+      "SEM('updateUserData',"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "sznaiid",
+      "lifetime": "30 days",
+      "purpose": "Links purchases to advertising clicks."
+    }
+  ],
+  "storage": [
+    "szn:idnts:cch"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://o-seznam.cz/pravni-informace/ochrana-udaju/",
+    "https://o-seznam.cz/pravni-informace/personalizace/cookies/",
+    "https://o-seznam.cz/reklama/sklik/",
+    "https://napoveda.sklik.cz/merici-skripty/retargetingovy-kod/",
+    "https://napoveda.sklik.cz/merici-skripty/konverzni-kod/",
+    "https://napoveda.sklik.cz/inzerce-nakupy/merici-a-konverzni-kod-zbozi-cz/",
+    "https://napoveda.sklik.cz/merici-skripty/seznam-event-measurement/",
+    "https://napoveda.sklik.cz/merici-skripty/seznam-event-measurement/implementace-sem/zakladni-skript/",
+    "https://napoveda.sklik.cz/merici-skripty/seznam-event-measurement/konfigurace-sem/consent-a-sprava-souhlasu/",
+    "https://napoveda.sklik.cz/merici-skripty/seznam-event-measurement/implementace-sem/server-to-server-s2s-mereni/",
+    "https://napoveda.sklik.cz/merici-skripty/seznam-event-measurement/implementace-sem/e-commerce-platformy/sofico-aktivace-seznam-event-measurement-sem/",
+    "https://raw.githubusercontent.com/seznam/zbozi-konverze/master/README.md",
+    "https://c.seznam.cz/js/rc.js",
+    "https://www.zbozi.cz/conversion/js/conv.js",
+    "https://www.zbozi.cz/conversion/js/conv-v3.js",
+    "https://wordpress.org/plugins/wpify-woo/",
+    "https://plugins.svn.wordpress.org/wpify-woo/trunk/",
+    "https://plugins.svn.wordpress.org/wpify-woo/trunk/wpify-woo.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

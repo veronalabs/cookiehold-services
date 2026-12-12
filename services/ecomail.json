@@ -1,0 +1,80 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "ecomail",
+  "version": 1,
+  "name": "Ecomail",
+  "provider": "ECOMAIL.CZ, s.r.o.",
+  "category": "marketing",
+  "purpose": "Shows sign-up forms and tracks visits.",
+  "privacyUrl": "https://ecomail.app/privacy-policy/",
+  "dataCountry": "EU (Germany), UK and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "d70shl7vidtft.cloudfront.net/widget.js",
+      "d70shl7vidtft.cloudfront.net/ecmtr-",
+      "d1fc8wv8zag5ca.cloudfront.net/2.4.2/sp.js",
+      "d2dpiwfhf3tz0r.cloudfront.net/i",
+      "r71z7bzeb1.execute-api.eu-west-1.amazonaws.com/production/form",
+      "ecomailapp.cz/public/subscribe/",
+      "ecomailapp.cz/public/subscriber/update/"
+    ],
+    "inline": [
+      "d70shl7vidtft.cloudfront.net/widget.js",
+      "d70shl7vidtft.cloudfront.net/ecmtr-",
+      "d1fc8wv8zag5ca.cloudfront.net/2.4.2/sp.js",
+      "var ecomailArgs="
+    ]
+  },
+  "cookies": [
+    {
+      "name": "ecvisits*",
+      "lifetime": "1 year",
+      "purpose": "Counts visits to control sign-up form display."
+    },
+    {
+      "name": "ecsession*",
+      "lifetime": "Up to 1 day",
+      "purpose": "Groups visits to control sign-up form display."
+    },
+    {
+      "name": "ecmid*",
+      "lifetime": "30 minutes",
+      "purpose": "Links website activity to an email contact."
+    }
+  ],
+  "storage": [
+    "ecWidgetSecondsSpent*",
+    "ecm_wa_changed_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "ecomail/ecomail.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://ecomail.app/privacy-policy/",
+    "https://ecomail.app/data-register/",
+    "https://ecomail.app/terms-and-conditions/",
+    "https://ecomail.app/ecomail-app-cookies/",
+    "https://support.ecomail.app/en/articles/5151900-collecting-contacts-using-signup-forms",
+    "https://support.ecomail.cz/cs/articles/66729-implementace-trackovaciho-kodu",
+    "https://support.ecomail.app/en/articles/5242260-tracking-code-implementation",
+    "https://support.ecomail.cz/cs/articles/9618848-google-consent-mode-v2",
+    "https://d70shl7vidtft.cloudfront.net/widget.js",
+    "https://d70shl7vidtft.cloudfront.net/ecmtr-2.4.2.js",
+    "https://d1fc8wv8zag5ca.cloudfront.net/2.4.2/sp.js",
+    "https://wordpress.org/plugins/ecomail/",
+    "https://plugins.svn.wordpress.org/ecomail/trunk/ecomail.php",
+    "https://plugins.svn.wordpress.org/ecomail/trunk/src/Frontend.php",
+    "https://plugins.svn.wordpress.org/ecomail/trunk/assets/scripts/plugin.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

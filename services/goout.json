@@ -1,0 +1,52 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "goout",
+  "version": 1,
+  "name": "GoOut",
+  "provider": "PLG Czech Republic, s.r.o.",
+  "category": "functional",
+  "purpose": "Shows event listings and ticket booking forms.",
+  "privacyUrl": "https://terms.goout.net/article/454-zasady-soukromi",
+  "dataCountry": "USA (marketing and analytics transfers)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "partners.goout.net",
+      "goout.net/services/entities/v2/schedules",
+      "goout.net/services/saleform/conversion/v1/connect"
+    ],
+    "frames": [
+      "goout.net/*/tickets/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "goout_debug",
+      "lifetime": "1 day",
+      "purpose": "Enables widget debugging."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://terms.goout.net/article/454-zasady-soukromi",
+    "https://terms.goout.net/article/455-zasady-pouzivani-cookies",
+    "https://partners.goout.net/cz-prague/doxnet.js",
+    "https://partners.goout.net/cz-brno/fledacz.js",
+    "https://partners.goout.net/framework/auto.js",
+    "https://partners.goout.net/framework/widgets-api.js",
+    "https://goout.net/en/helpcentre/",
+    "https://help.goout.net/",
+    "https://gitlab.com/GoOutNet/IssueTracker/-/blob/master/wiki/Development/Widgets%20and%20Parsers/Developing-Widgets.md",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

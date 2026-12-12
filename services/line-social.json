@@ -1,0 +1,51 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "line-social",
+  "version": 1,
+  "name": "LINE Social Plugins",
+  "provider": "LY Corporation",
+  "category": "media",
+  "purpose": "Shows LINE share, friend and like buttons.",
+  "privacyUrl": "https://www.lycorp.co.jp/en/company/privacypolicy/",
+  "dataCountry": "Japan, USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "www.line-website.com/social-plugins/",
+      "d.line-scdn.net/r/web/social-plugin/js/thirdparty/loader.min.js"
+    ],
+    "frames": [
+      "social-plugins.line.me/widget/"
+    ],
+    "inline": [
+      "LineIt.loadButton()"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "social",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://developers.line.biz/en/docs/line-social-plugins/general/overview/",
+    "https://developers.line.biz/en/docs/line-social-plugins/install-guide/using-line-share-buttons/",
+    "https://developers.line.biz/en/docs/line-social-plugins/install-guide/using-add-friend-buttons/",
+    "https://developers.line.biz/en/docs/line-social-plugins/install-guide/using-like-buttons/",
+    "https://www.lycorp.co.jp/en/company/privacypolicy/",
+    "https://developers.line.biz/en/news/tags/social-plugins/1/",
+    "https://developers.line.biz/_nuxt/BLUqlvq6.js",
+    "https://www.line-website.com/social-plugins/js/thirdparty/loader.min.js",
+    "https://d.line-scdn.net/r/web/social-plugin/js/thirdparty/loader.min.js",
+    "https://social-plugins.line.me/widget/share?url=https%3A%2F%2Fline.me%2Fen",
+    "https://social-plugins.line.me/widget/like?url=https%3A%2F%2Fline.me%2Fen",
+    "https://www.line-website.com/social-plugins/js/widget/button.1.29.0.0.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

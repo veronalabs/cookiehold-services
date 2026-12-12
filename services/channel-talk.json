@@ -1,0 +1,70 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "channel-talk",
+  "version": 1,
+  "name": "Channel Talk",
+  "provider": "Channel Corporation",
+  "category": "functional",
+  "purpose": "Provides live chat support.",
+  "privacyUrl": "https://channel.io/us/privacy",
+  "dataCountry": "South Korea; USA and other countries depending on features",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.channel.io/plugin/",
+      "cf.channel.io/asset/plugin/images/",
+      "cf.channel.io/asset/emoji/images/"
+    ],
+    "inline": [
+      "ChannelIOInitialized"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "ch-veil-id",
+      "lifetime": "1 year",
+      "purpose": "Recognises returning chat visitors."
+    },
+    {
+      "name": "ch-session-*",
+      "lifetime": "30 minutes",
+      "purpose": "Maintains the visitor's chat session."
+    },
+    {
+      "name": "ch-x-*",
+      "lifetime": "Varies by connected app",
+      "purpose": "Keeps connected chat apps signed in."
+    }
+  ],
+  "storage": [
+    "Channel.*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "channel-io/channel_io.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://channel.io/us/privacy",
+    "https://channel.io/en/privacy",
+    "https://channel.io/us",
+    "https://developers.channel.io/en/articles/Quickstart-d27c51d1",
+    "https://docs.channel.io/help/en/articles/Customer-Classification-b2b4aab2",
+    "https://cdn.channel.io/plugin/ch-plugin-web.js",
+    "https://cdn.channel.io/plugin/ch-plugin-core-20261210201750.js",
+    "https://cdn.channel.io/plugin/ch-plugin-core.f3b1bedb.vendor.js",
+    "https://cf.channel.io/asset/plugin/images/img-plugin-fallback.png",
+    "https://cf.channel.io/asset/emoji/images/80/smile.png",
+    "https://wordpress.org/plugins/channel-io/",
+    "https://plugins.svn.wordpress.org/channel-io/trunk/",
+    "https://plugins.svn.wordpress.org/channel-io/trunk/channel_io.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}

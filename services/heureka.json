@@ -1,0 +1,65 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "heureka",
+  "version": 1,
+  "name": "Heureka",
+  "provider": "Heureka Group a.s.",
+  "category": "marketing",
+  "purpose": "Measures sales from Heureka links.",
+  "privacyUrl": "https://heureka.group/en/terms-and-conditions/protection-of-personal-data-on-heureka-portal",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "www.heureka.cz/ocm/sdk.js",
+      "www.heureka.sk/ocm/sdk.js",
+      "cdn.heureka.group/ocm/sdk.js",
+      "harvester.ocm.heureka.group",
+      "heureka.cz/ocm/harvest",
+      "heureka.sk/ocm/harvest"
+    ],
+    "inline": [
+      "www.heureka.cz/ocm/sdk.js",
+      "www.heureka.sk/ocm/sdk.js",
+      "www.heureka.cz\\/ocm\\/sdk.js",
+      "www.heureka.sk\\/ocm\\/sdk.js"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "hg_ocm_id",
+      "lifetime": "30 days",
+      "purpose": "Links purchases to clicks from Heureka."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "heureka/heureka.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://heureka.group/en/terms-and-conditions/protection-of-personal-data-on-heureka-portal",
+    "https://heureka.group/wp-content/uploads/2026/06/List-of-Personal-Data-Recipients.pdf",
+    "https://sluzby.heureka.cz/napoveda/mereni-konverzi/",
+    "https://www.heureka.cz/ocm/sdk.js",
+    "https://sluzby.heureka.cz/help/icons-and-widgets-from-the-verified-by-customers-service/",
+    "https://affiliate.heureka.cz/login",
+    "https://www.heurekashopping.cz/resources/attachments/p0/79/affiliatenapovedacz.pdf",
+    "https://cz.im9.cz/direct/i/gjs.php?n=wdgt&sak=90023E02F1212BE0F89817DC1B01D492",
+    "https://serve.affiliate.heureka.cz/js/trixam.min.js",
+    "https://wordpress.org/plugins/heureka/",
+    "https://plugins.svn.wordpress.org/heureka/trunk/",
+    "https://plugins.svn.wordpress.org/heureka/trunk/heureka.php",
+    "https://plugins.svn.wordpress.org/heureka/trunk/src/Woocommerce.php",
+    "https://wordpress.org/plugins/wpify-woo/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-10"
+}
