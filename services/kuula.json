@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "kuula",
-  "version": 3,
+  "version": 4,
   "name": "Kuula",
   "provider": "Kuula Inc.",
   "category": "media",
@@ -11,10 +11,12 @@
   "legalBasis": "consent",
   "match": {
     "hosts": [
-      "kuula.co/share/",
-      "mls.kuu.la/share/",
       "static.kuula.io/embed",
       "static.kuula.io/embed."
+    ],
+    "frames": [
+      "kuula.co/share/",
+      "mls.kuu.la/share/"
     ]
   },
   "cookies": [],

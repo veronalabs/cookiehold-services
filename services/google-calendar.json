@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "google-calendar",
-  "version": 3,
+  "version": 4,
   "name": "Google Calendar",
   "provider": "Google Ireland Limited",
   "category": "media",
@@ -11,17 +11,19 @@
   "legalBasis": "consent",
   "match": {
     "hosts": [
-      "calendar.google.com/calendar/embed",
-      "calendar.google.com/calendar/appointments",
       "calendar.google.com/calendar/scheduling-button-script",
-      "google.com/calendar/embed",
-      "calendar.google.com/calendar/u/",
-      "calendar.google.com/calendar/b/",
       "www.googleapis.com/calendar/v3",
       "calendar.google.com/calendar/scheduling-button-script."
     ],
     "inline": [
       "calendar.schedulingButton.load("
+    ],
+    "frames": [
+      "calendar.google.com/calendar/embed",
+      "calendar.google.com/calendar/appointments",
+      "google.com/calendar/embed",
+      "calendar.google.com/calendar/u/",
+      "calendar.google.com/calendar/b/"
     ]
   },
   "cookies": [
