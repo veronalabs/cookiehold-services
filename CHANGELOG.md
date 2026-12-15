@@ -2,6 +2,19 @@
 
 Every release, newest first. Sites pick up a release within a week.
 
+## 1.16.1 (2026-12-15)
+
+- Google Calendar, Loom and Kuula hold their embedded pages only as
+  frames (#71). Their page addresses also matched links inside a site's own
+  scripts, so a script that only built an "open in Calendar" link waited for
+  a yes to External media.
+- Meta Pixel no longer claims Facebook's SDK loader in languages
+  facebook-embed doesn't list, such as `fr_CA`: the loader is External
+  media, and the pixel snippet is still Marketing.
+- Snowplow's tracker loaded from jsDelivr is held as Statistics instead of
+  passing as the CDN. A versioned address needs a plugin that reads `@` as
+  a boundary (veronalabs/cookiehold#486).
+
 ## 1.16.0 (2026-12-12)
 
 - 160 new services (#70), from the countries the picker now covers and from
