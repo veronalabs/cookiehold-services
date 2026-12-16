@@ -1,14 +1,14 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "addi",
-  "version": 1,
+  "version": 2,
   "name": "Addi",
   "provider": "Adelante Soluciones Financieras S.A.S.",
-  "category": "essential",
-  "purpose": "Enables buy now, pay later payments.",
+  "category": "marketing",
+  "purpose": "Shows pay-later offers.",
   "privacyUrl": "https://co.addi.com/pp",
   "dataCountry": "",
-  "legalBasis": "contract",
+  "legalBasis": "consent",
   "match": {
     "hosts": [
       "s3.amazonaws.com/statics.addi.com/woocommerce/",
@@ -18,7 +18,9 @@
       "cdn.addi.com/home-banner-widget/"
     ],
     "frames": [
-      "preapproval.addi.com"
+      "preapproval.addi.com",
+      "preapproval-sandbox.addi.com",
+      "preapproval.addi-staging.com"
     ]
   },
   "cookies": [],
@@ -32,7 +34,9 @@
     "plugins": [
       "buy-now-pay-later-addi/addi-gateway.php"
     ],
-    "handles": []
+    "handles": [
+      "widget-addi"
+    ]
   },
   "sources": [
     "https://co.addi.com/pp",
@@ -52,5 +56,5 @@
     "https://downloads.wordpress.org/plugin/buy-now-pay-later-addi.2.1.1.zip",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-16"
 }

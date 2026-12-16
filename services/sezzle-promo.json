@@ -1,0 +1,50 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "sezzle-promo",
+  "version": 1,
+  "name": "Sezzle pay-later offers",
+  "provider": "Sezzle Inc.",
+  "category": "marketing",
+  "purpose": "Shows pay-later offers and ads.",
+  "privacyUrl": "https://legal.sezzle.com/privacy/en-us",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "widget.sezzle.com",
+      "checkout-sdk.sezzle.com/sezzle-ads.js",
+      "media.sezzle.com/images/sezzle-ads/"
+    ],
+    "inline": [
+      "document.sezzleConfig",
+      "new AwesomeSezzle("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "sezzle-woocommerce-payment/woocommerce-gateway-sezzle.php"
+    ],
+    "handles": [
+      "sezzle_ads_sdk"
+    ]
+  },
+  "sources": [
+    "https://legal.sezzle.com/privacy/en-us",
+    "https://docs.sezzle.com/docs/guides/widgets/sdk",
+    "https://docs.sezzle.com/docs/guides/widgets/sdk.md",
+    "https://docs.sezzle.com/docs/guides/widgets/checkout-installments.md",
+    "https://widget.sezzle.com/v1/javascript/price-widget",
+    "https://checkout-sdk.sezzle.com/sezzle-ads.js",
+    "https://my.sezzle.com/merchant-marketing-guidelines",
+    "https://plugins.svn.wordpress.org/sezzle-woocommerce-payment/trunk/woocommerce-gateway-sezzle.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-16"
+}

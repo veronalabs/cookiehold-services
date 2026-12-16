@@ -1,0 +1,52 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "kueski",
+  "version": 1,
+  "name": "Kueski Pay",
+  "provider": "Kueski, S.A.P.I. de C.V., SOFOM, E.N.R.",
+  "category": "marketing",
+  "purpose": "Shows pay-later offers.",
+  "privacyUrl": "https://preguntas.frecuentes.kueski.com/hc/es/articles/12385430001563-AVISO-DE-PRIVACIDAD-INTEGRAL-PARA-CLIENTES-Y-USUARIOS-DE-KUESKI-S-A-P-I-DE-C-V-SOFOM-E-N-R",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.kueskipay.com/widgets.js",
+      "cdn.kueskipay.com/widgets/",
+      "api.kueskipay.com/v1/configurations",
+      "testing.kueskipay.com/v1/configurations"
+    ],
+    "inline": [
+      "new KueskipayAdvertising().init()"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "kpay_widget_merchant_cache",
+    "kpay:widget-health:*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "kueskipay-gateway/kueski-gateway.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.kueskipay.com/",
+    "https://preguntas.frecuentes.kueski.com/hc/es/articles/12385430001563-AVISO-DE-PRIVACIDAD-INTEGRAL-PARA-CLIENTES-Y-USUARIOS-DE-KUESKI-S-A-P-I-DE-C-V-SOFOM-E-N-R",
+    "https://www.kueskipay.com/guias-de-integracion",
+    "https://cdn.kueskipay.com/widgets.js",
+    "https://cdn.kueskipay.com/widgets/campaigns.js",
+    "https://wordpress.org/plugins/kueskipay-gateway/",
+    "https://plugins.svn.wordpress.org/kueskipay-gateway/trunk/kueski-gateway.php",
+    "https://plugins.svn.wordpress.org/kueskipay-gateway/trunk/public/class-wc-kueski-gateway-public.php",
+    "https://plugins.svn.wordpress.org/kueskipay-gateway/trunk/includes/class-wc-kueski-gateway.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-15"
+}

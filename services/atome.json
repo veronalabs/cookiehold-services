@@ -1,0 +1,48 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "atome",
+  "version": 1,
+  "name": "Atome",
+  "provider": "",
+  "category": "marketing",
+  "purpose": "Shows pay-later offers.",
+  "privacyUrl": "https://www.atome.sg/privacy-policy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "atome-paylater-fe.s3-accelerate.amazonaws.com/merchant-plugins/production/static/",
+      "d3adhqenoxpdg2.cloudfront.net/merchant-plugins/staging/static/",
+      "gateway.apaylater.com/plugins/"
+    ],
+    "inline": [
+      "window.atomePaymentPluginPriceDividerOptions"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.atome.sg/privacy-policy",
+    "https://partner.apaylater.com/docs/WooCommerce/PluginIntegration/",
+    "https://gateway.apaylater.com/woocommerce/v4/aaclub_wc_plugin.zip",
+    "https://gateway.apaylater.com/woocommerce/aaclub_wc_plugin.zip",
+    "https://atome-paylater-fe.s3-accelerate.amazonaws.com/merchant-plugins/production/static/price_divider/main.js",
+    "https://d3adhqenoxpdg2.cloudfront.net/merchant-plugins/staging/static/price_divider/main.js",
+    "https://gateway.apaylater.com/plugins/intro/index.js",
+    "https://gateway.apaylater.com/plugins/wc/price-divider.js",
+    "https://api.wordpress.org/plugins/info/1.2/?action=plugin_information&request%5Bslug%5D=atome.sg",
+    "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=Atome&request%5Bper_page%5D=100",
+    "https://plugins.svn.wordpress.org/atome.sg/trunk/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-15"
+}

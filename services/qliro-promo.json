@@ -1,0 +1,48 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "qliro-promo",
+  "version": 1,
+  "name": "Qliro pay-later offers",
+  "provider": "Qliro AB",
+  "category": "marketing",
+  "purpose": "Shows pay-later offers.",
+  "privacyUrl": "https://qliro.com/privacy-policy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "widgets.qliro.com"
+    ],
+    "frames": [
+      "widgets.qliro.com/info/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "qliro-for-woocommerce/qliro-for-woocommerce.php"
+    ],
+    "handles": [
+      "qliro-one-widget"
+    ]
+  },
+  "sources": [
+    "https://developers.qliro.com/on-site-material",
+    "https://developers.qliro.com/on-site-material/get-started-widgets/preparations-widgets",
+    "https://developers.qliro.com/on-site-material/get-started-widgets/payment-widget",
+    "https://widgets.qliro.com/?c=SE&l=sv",
+    "https://widgets.qliro.com/info/sv.html",
+    "https://qliro.com/privacy-policy",
+    "https://plugins.svn.wordpress.org/qliro-for-woocommerce/trunk/qliro-for-woocommerce.php",
+    "https://plugins.svn.wordpress.org/qliro-for-woocommerce/trunk/classes/widgets/class-qliro-one-payment-widget.php",
+    "https://plugins.svn.wordpress.org/qliro-for-woocommerce/trunk/classes/widgets/class-qliro-one-banner-widget.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-16"
+}

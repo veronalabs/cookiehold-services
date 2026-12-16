@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "sezzle",
-  "version": 1,
+  "version": 2,
   "name": "Sezzle",
   "provider": "Sezzle Inc.",
   "category": "essential",
@@ -11,15 +11,12 @@
   "legalBasis": "contract",
   "match": {
     "hosts": [
-      "widget.sezzle.com",
       "checkout-sdk.sezzle.com",
       "checkout.sezzle.com"
     ],
     "inline": [
-      "document.sezzleConfig",
       "new SezzleInstallmentWidget(",
-      "checkoutSdk.renderSezzleButton(",
-      "new AwesomeSezzle("
+      "checkoutSdk.renderSezzleButton("
     ]
   },
   "cookies": [],
@@ -63,5 +60,5 @@
     "https://github.com/jkwakman/Open-Cookie-Database",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-16"
 }

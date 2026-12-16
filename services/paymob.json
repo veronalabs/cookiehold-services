@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "paymob",
-  "version": 1,
+  "version": 2,
   "name": "Paymob",
   "provider": "",
   "category": "essential",
@@ -13,7 +13,6 @@
     "hosts": [
       "cdn.jsdelivr.net/npm/paymob-pixel@latest",
       "cdn.jsdelivr.net/npm/paymob-pixel@1.2.7",
-      "cdn.jsdelivr.net/npm/paymob-widget@latest",
       "eg.checkout.paymob.com/iframe-card",
       "eg.checkout.paymob.com/iframe-card-v2",
       "uae.checkout.paymob.com/iframe-card",
@@ -65,5 +64,5 @@
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-14"
+  "checked": "2026-12-16"
 }

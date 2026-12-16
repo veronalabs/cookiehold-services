@@ -1,0 +1,61 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "tabby-promo",
+  "version": 1,
+  "name": "Tabby pay-later offers",
+  "provider": "",
+  "category": "marketing",
+  "purpose": "Shows pay-later offers.",
+  "privacyUrl": "https://tabby.ai/en-AE/legal/privacy-policy/latest",
+  "dataCountry": "Saudi Arabia and UAE; other countries unspecified",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "checkout.tabby.ai/tabby-promo.js",
+      "checkout.tabby.sa/tabby-promo.js",
+      "meter.checkout.tabby.ai",
+      "checkout.tabby.ai/dp-event-collector/",
+      "checkout.tabby.sa/dp-event-collector/"
+    ],
+    "inline": [
+      "new TabbyPromo("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "owjojo1123pok",
+      "lifetime": "Session",
+      "purpose": "Remembers a device fingerprint."
+    }
+  ],
+  "storage": [
+    "owjojo1123pok"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "tabby-checkout/tabby-checkout.php"
+    ],
+    "handles": [
+      "tabby-checkout-promo"
+    ]
+  },
+  "sources": [
+    "https://docs.tabby.ai/pay-in-4-custom-integration/on-site-messaging",
+    "https://docs.tabby.ai/pay-in-4-custom-integration/on-site-messaging.md",
+    "https://tabby.ai/en-AE/legal/privacy-policy/latest",
+    "https://cms-cdn.tabby.ai/static/17d3ddf8f2ddd9e6fd4dd4154408994cfb64ab77_fb762eb29b/17d3ddf8f2ddd9e6fd4dd4154408994cfb64ab77_fb762eb29b.pdf",
+    "https://checkout.tabby.ai/tabby-promo.js",
+    "https://checkout.tabby.sa/tabby-promo.js",
+    "https://plugins.svn.wordpress.org/tabby-checkout/trunk/tabby-checkout.php",
+    "https://plugins.svn.wordpress.org/tabby-checkout/trunk/includes/class-wc-tabby-promo.php",
+    "https://plugins.svn.wordpress.org/tabby-checkout/trunk/includes/class-wc-tabby-config.php",
+    "https://www.dataprivacyframework.gov/list",
+    "https://checkout.tabby.ai/tabby-card.js"
+  ],
+  "checked": "2026-12-16"
+}

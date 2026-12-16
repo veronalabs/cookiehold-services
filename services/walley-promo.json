@@ -1,0 +1,62 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "walley-promo",
+  "version": 1,
+  "name": "Walley pay-later offers",
+  "provider": "Norion Bank AB",
+  "category": "marketing",
+  "purpose": "Shows pay-later offers.",
+  "privacyUrl": "https://www.walley.se/dataskydd/",
+  "dataCountry": "EU/EEA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "checkout.walleypay.com/widget/part-payment/",
+      "checkout.uat.walleydev.com/widget/part-payment/",
+      "checkout.walleypay.com/widget/part-payment-info-modal/",
+      "checkout.uat.walleydev.com/widget/part-payment-info-modal/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "collector-checkout-for-woocommerce/collector-checkout-for-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.walley.se/dataskydd/",
+    "https://www.walleypay.com/data-protection/",
+    "https://dev.walleypay.com/checkout/widgets/",
+    "https://dev.walleypay.com/docs/checkout/widgets/part-payment-widget/",
+    "https://dev.walleypay.com/docs/checkout/endpoints/",
+    "https://dev.walleypay.com/docs/checkout/renderiframe/",
+    "https://api.walleypay.com/walley-checkout-loader.js",
+    "https://api.uat.walleydev.com/walley-checkout-loader.js",
+    "https://checkout.walleypay.com/widget/part-payment/",
+    "https://checkout.uat.walleydev.com/widget/part-payment/",
+    "https://checkout.walleypay.com/widget/part-payment/assets/index-YVbWgoV0.js",
+    "https://checkout.walleypay.com/widget/part-payment/assets/package-domain-i9DDilds.js",
+    "https://checkout.walleypay.com/widget/part-payment/assets/package-interaction-BTIKu5nB.js",
+    "https://checkout.walleypay.com/widget/part-payment/assets/package-language-BLyzpsS-.js",
+    "https://checkout.walleypay.com/widget/part-payment/assets/package-react-LI3tDOiI.js",
+    "https://checkout.walleypay.com/widget/part-payment/assets/package-widget-part-payment-zrWaFjI6.js",
+    "https://checkout.walleypay.com/widget/part-payment/assets/preload-helper-DUTjbZNf.js",
+    "https://checkout.walleypay.com/widget/part-payment/assets/rolldown-runtime-B0lUwjiP.js",
+    "https://checkout.walleypay.com/widget/part-payment/assets/strings-base-vSWkqSfW.js",
+    "https://checkout.walleypay.com/widget/part-payment/assets/strings-countries-DkJCyZKC.js",
+    "https://checkout.walleypay.com/widget/part-payment/assets/vendor-D5i27HuG.js",
+    "https://wordpress.org/plugins/collector-checkout-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/collector-checkout-for-woocommerce/trunk/collector-checkout-for-woocommerce.php",
+    "https://plugins.svn.wordpress.org/collector-checkout-for-woocommerce/trunk/classes/class-walley-part-payment-widget.php",
+    "https://plugins.svn.wordpress.org/collector-checkout-for-woocommerce/trunk/assets/js/walley-part-payment-widget.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-16"
+}
