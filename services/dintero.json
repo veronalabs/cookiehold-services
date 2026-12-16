@@ -1,0 +1,66 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "dintero",
+  "version": 1,
+  "name": "Dintero Checkout",
+  "provider": "Dintero AS",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.dintero.com/legal/privacy-policy",
+  "dataCountry": "EU/EEA and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "checkout.dintero.com",
+      "payments.psp.dintero.com",
+      "payments.psp-test.dintero.com",
+      "api.dintero.com/v1/accounts/P10000000/auth/",
+      "api.dintero.com/v1/accounts/P10000000/customers/users",
+      "sandbox.visa-click-to-pay.test.dintero.com"
+    ],
+    "frames": [
+      "sandbox.apple-pay.test.dintero.com/card",
+      "sandbox.google-pay.test.dintero.com/card/"
+    ],
+    "inline": [
+      "dintero.embed("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "dintero-pop-out-pre-redirect-size"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "dintero-checkout-for-woocommerce/dintero-checkout-for-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.dintero.com/legal/privacy-policy",
+    "https://www.dintero.com/legal/end-customer-terms",
+    "https://dintero.com/legal/cookies",
+    "https://www.dintero.com/legal/dpa",
+    "https://docs.google.com/document/d/1FgpLLwjYWknBrs1xOW3UVo4CoRG2nP13vb_je-vG01o/edit?usp=sharing",
+    "https://docs.google.com/document/d/1FgpLLwjYWknBrs1xOW3UVo4CoRG2nP13vb_je-vG01o/export?format=txt",
+    "https://docs.dintero.com/docs/checkout/sdk/checkout-web-sdk",
+    "https://docs.dintero.com/docs/checkout/display-payment-logos",
+    "https://checkout.dintero.com/",
+    "https://checkout.dintero.com/assets/App-Dujd-rbn.js",
+    "https://payments.psp.dintero.com/checkout/v1/sdk/psp-sdk.js",
+    "https://plugins.svn.wordpress.org/dintero-checkout-for-woocommerce/trunk/assets/js/dintero-checkout-web-sdk.umd.min.js",
+    "https://plugins.svn.wordpress.org/dintero-checkout-for-woocommerce/trunk/classes/class-dintero-checkout-assets.php",
+    "https://plugins.svn.wordpress.org/dintero-checkout-for-woocommerce/trunk/classes/class-dintero-checkout-widget.php",
+    "https://plugins.svn.wordpress.org/dintero-checkout-for-woocommerce/trunk/classes/class-dintero-checkout-gateway.php",
+    "https://plugins.svn.wordpress.org/dintero-checkout-for-woocommerce/trunk/includes/dintero-checkout-functions.php",
+    "https://wordpress.org/plugins/dintero-checkout-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/dintero-checkout-for-woocommerce/trunk/dintero-checkout-for-woocommerce.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-15"
+}

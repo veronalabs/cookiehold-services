@@ -1,0 +1,58 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "unzer",
+  "version": 1,
+  "name": "Unzer",
+  "provider": "Unzer E-Com GmbH",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.unzer.com/en/data-protection/",
+  "dataCountry": "USA (possible service-provider processing)",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "static-v2.unzer.com",
+      "api.unzer.com",
+      "sbx-api.unzer.com",
+      "static-cc.unzer.com",
+      "static-cc.test.unzer.com"
+    ],
+    "inline": [
+      "customElements.whenDefined(\"unzer-payment\")",
+      "customElements.whenDefined('unzer-payment')"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "unzer-payments/unzer-payments.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.unzer.com/en/data-protection/",
+    "https://a.storyblok.com/f/118211/x/1afe9300ee/20240920_datenschutzhinweise_unzer_e-com_endkunden.pdf",
+    "https://docs.unzer.com/online-payments/ui-component-v2/",
+    "https://static-v2.unzer.com/v2/ui-components/index.js",
+    "https://static-v2.unzer.com/v2/ui-components/runtime-BbpigB4D.js",
+    "https://static-v2.unzer.com/v2/ui-components/papi.service.js",
+    "https://static-v2.unzer.com/v2/ui-components/unzer-card.component.js",
+    "https://static-cc.unzer.com/v2/card-ui/index.html",
+    "https://static-cc.test.unzer.com/v2/card-ui/index.html",
+    "https://static-cc.unzer.com/v2/card-ui/bundle.js",
+    "https://static-v2.unzer.com/v2/ui-components/unzer-payment.component.js",
+    "https://static-v2.unzer.com/v2/ui-components/threatmetrix-DcAUCpQs.js",
+    "https://wordpress.org/plugins/unzer-payments/",
+    "https://plugins.svn.wordpress.org/unzer-payments/trunk/unzer-payments.php",
+    "https://plugins.svn.wordpress.org/unzer-payments/trunk/includes/Gateways/AbstractGateway.php",
+    "https://plugins.svn.wordpress.org/unzer-payments/trunk/includes/Gateways/Blocks/AbstractBlock.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-15"
+}

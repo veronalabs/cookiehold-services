@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "amwalpay",
+  "version": 1,
+  "name": "AmwalPay",
+  "provider": "",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://amwalpay.om/privacy-policy/",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "checkout.amwalpg.com",
+      "test.amwalpg.com"
+    ],
+    "inline": [
+      "SmartBox.Checkout.configure",
+      "SmartBox.Checkout.showSmartBox("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "APG.language",
+    "SmartBoxInitializePaymentOrderKey"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "amwalpay-for-woocommerce/amwalpay-for-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://amwalpay.om/privacy-policy/",
+    "https://amwalpay.om/terms-and-conditions/",
+    "https://amwalpay.om/developers/smartbox/implementation/",
+    "https://checkout.amwalpg.com/js/SmartBox.js?v=1.1",
+    "https://test.amwalpg.com:7443/js/SmartBox.js?v=1.1",
+    "https://test.amwalpg.com:19443/js/SmartBox.js?v=1.1",
+    "https://checkout.amwalpg.com/add-payment/",
+    "https://checkout.amwalpg.com/main-KCOPRXLI.js",
+    "https://checkout.amwalpg.com/chunk-3JMPMXCN.js",
+    "https://checkout.amwalpg.com/ananymous-payment.component-PMVZJSGV.js",
+    "https://checkout.amwalpg.com/chunk-WKBYB47V.js",
+    "https://plugins.svn.wordpress.org/amwalpay-for-woocommerce/trunk/amwalpay-for-woocommerce.php",
+    "https://plugins.svn.wordpress.org/amwalpay-for-woocommerce/trunk/includes/helper/amwalpay.php",
+    "https://plugins.svn.wordpress.org/amwalpay-for-woocommerce/trunk/includes/gateway/class-amwalpay-gateway.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-15"
+}

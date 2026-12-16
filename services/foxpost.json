@@ -1,0 +1,49 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "foxpost",
+  "version": 1,
+  "name": "FOXPOST",
+  "provider": "FoxPost Kft.",
+  "category": "essential",
+  "purpose": "Lets you choose a parcel pickup point.",
+  "privacyUrl": "https://www.foxpost.hu/uploads/documents/hu/adatkezelesi_tajekoztato.pdf",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "cdn.foxpost.hu",
+      "osm.foxpost.hu",
+      "foxpost.hu/uploads/documents/hu/qrkod.png"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "foxpost-packeta-group/foxpost-packeta-group.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://foxpost.hu/altalanos-szerzodesi-feltetelek",
+    "https://www.foxpost.hu/uploads/documents/hu/adatkezelesi_tajekoztato.pdf",
+    "https://foxpost.hu/uploads/documents/hu/adatkezelesi_tajekoztato.pdf",
+    "https://foxpost.hu/uzleti-partnereknek/integracios-segedlet",
+    "https://cdn.foxpost.hu/apt-finder/v1/documentation/",
+    "https://cdn.foxpost.hu/apt-finder/v1/app/",
+    "https://cdn.foxpost.hu/apt-finder/v1/app/assets/js/app.min.js?v=1797413136",
+    "https://osm.foxpost.hu/styles/foxpost-light/style.json",
+    "https://osm.foxpost.hu/data/v3.json",
+    "https://wordpress.org/plugins/foxpost-packeta-group/",
+    "https://plugins.svn.wordpress.org/foxpost-packeta-group/trunk/foxpost-packeta-group.php",
+    "https://plugins.svn.wordpress.org/foxpost-packeta-group/trunk/public/partials/foxpost-wc-shipping-map.php",
+    "https://plugins.svn.wordpress.org/foxpost-packeta-group/trunk/includes/woocommerce-blocks-checkout/src/index.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-15"
+}

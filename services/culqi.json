@@ -1,0 +1,62 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "culqi",
+  "version": 1,
+  "name": "Culqi",
+  "provider": "Banco de Crédito del Perú",
+  "category": "essential",
+  "purpose": "Processes online payments and prevents fraud.",
+  "privacyUrl": "https://culqi.com/politicas-de-privacidad/",
+  "dataCountry": "Peru and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "checkout.culqi.com",
+      "js.culqi.com",
+      "3ds.culqi.com",
+      "secure.culqi.com",
+      "api.culqi.com",
+      "checkoutview.culqi.com"
+    ],
+    "inline": [
+      "Culqi.publicKey",
+      "Culqi3DS.publicKey",
+      "new CulqiCheckout("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "culqi-uuid"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "culqi-full-integration/index.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://culqi.com/politicas-de-privacidad/",
+    "https://culqi.com/static/files/Politica_de_Cookies_v2.pdf",
+    "https://docs.culqi.com/es/documentacion/checkout/v4",
+    "https://docs.culqi.com/es/documentacion/checkout/checkout-custom",
+    "https://docs.culqi.com/es/documentacion/culqi-3ds/v1/configuracion/",
+    "https://docs.culqi.com/es/documentacion/plugins/",
+    "https://docs.culqi.com/es/documentacion/plugins/woocommerce/",
+    "https://checkout.culqi.com/js/v4",
+    "https://js.culqi.com/checkout-js",
+    "https://3ds.culqi.com/",
+    "https://checkoutview.culqi.com/",
+    "https://checkoutview.culqi.com/assets/index-e7klY2Z5.js",
+    "https://wordpress.org/plugins/culqi-full-integration/",
+    "https://plugins.svn.wordpress.org/culqi-full-integration/trunk/index.php",
+    "https://plugins.svn.wordpress.org/culqi-full-integration/trunk/includes/3rd-party/plugins/woocommerce/class-fullculqi-wc-method.php",
+    "https://plugins.svn.wordpress.org/culqi-full-integration/trunk/includes/3rd-party/plugins/woocommerce/assets/js/wc-checkout.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-15"
+}

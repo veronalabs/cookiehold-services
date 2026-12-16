@@ -1,0 +1,63 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "easypay",
+  "version": 1,
+  "name": "easypay",
+  "provider": "Easypay, Instituição de Pagamento, Lda.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.easypay.pt/en/privacy-policy",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "e-commerce.easypay.pt",
+      "e-commerce.test.easypay.pt",
+      "api.prod.easypay.pt",
+      "api.test.easypay.pt",
+      "cc.easypay.pt",
+      "cc.test.easypay.pt",
+      "cdn.easypay.pt/checkout/",
+      "cdn.easypay.pt/fonts/overpass-v12-latin-ext-",
+      "cdn.sandbox.easypay.pt/fonts/overpass-v12-latin-ext-"
+    ],
+    "frames": [
+      "pay.easypay.pt",
+      "pay.sandbox.easypay.pt"
+    ],
+    "inline": [
+      "easypayCheckout.startCheckout("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "easypay-gateway-checkout-wc/easypay-checkout.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.easypay.pt/en/privacy-policy",
+    "https://www.easypay.pt/politica-de-privacidade",
+    "https://docs.easypay.pt/docs/products/checkout",
+    "https://cdn.easypay.pt/checkout/2.9.1/",
+    "https://pay.easypay.pt/en",
+    "https://pay.easypay.pt/_nuxt/34cc64b.js",
+    "https://pay.easypay.pt/_nuxt/8bbbd9c.js",
+    "https://pay.sandbox.easypay.pt/en",
+    "https://pay.sandbox.easypay.pt/_nuxt/BcYaQUlD.js",
+    "https://pay.sandbox.easypay.pt/_nuxt/CWdOM_Q4.js",
+    "https://wordpress.org/plugins/easypay-gateway-checkout-wc/",
+    "https://plugins.svn.wordpress.org/easypay-gateway-checkout-wc/trunk/easypay-checkout.php",
+    "https://plugins.svn.wordpress.org/easypay-gateway-checkout-wc/trunk/constants.php",
+    "https://plugins.svn.wordpress.org/easypay-gateway-checkout-wc/trunk/src/index.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-15"
+}

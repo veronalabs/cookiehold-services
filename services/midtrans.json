@@ -1,0 +1,69 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "midtrans",
+  "version": 1,
+  "name": "Midtrans",
+  "provider": "PT Midtrans",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://midtrans.com/privacy-notice",
+  "dataCountry": "Indonesia and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "app.midtrans.com",
+      "app.sandbox.midtrans.com",
+      "api.midtrans.com",
+      "api.sandbox.midtrans.com",
+      "panapi.midtrans.com",
+      "panapi.sandbox.midtrans.com",
+      "snap-assets.midtrans.com/snap/v4/assets/",
+      "snap-assets.sandbox.midtrans.com/snap/v4/assets/",
+      "static-assets.midtrans.com/images/logo-midtrans-positive.png"
+    ],
+    "inline": [
+      "snap.pay(",
+      "snap.embed("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "snap_customer_details_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "midtrans-woocommerce/midtrans-gateway.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://midtrans.com/privacy-notice",
+    "https://midtrans.com/cookies",
+    "https://docs.midtrans.com/reference/snap-js",
+    "https://docs.midtrans.com/reference/snap-js.md",
+    "https://docs.midtrans.com/docs/technical-faq",
+    "https://app.midtrans.com/snap/snap.js",
+    "https://app.sandbox.midtrans.com/snap/snap.js",
+    "https://app.midtrans.com/snap/v4/popup",
+    "https://app.sandbox.midtrans.com/snap/v4/popup",
+    "https://snap-assets.midtrans.com/snap/v4/assets/snap-popup-app.production.18628d3487500f22c911.js",
+    "https://snap-assets.sandbox.midtrans.com/snap/v4/assets/snap-popup-app.sandbox.75d1cb2f0bdcc561df83.js",
+    "https://plugins.svn.wordpress.org/midtrans-woocommerce/trunk/midtrans-gateway.php",
+    "https://plugins.svn.wordpress.org/midtrans-woocommerce/trunk/class/payment-page.php",
+    "https://plugins.svn.wordpress.org/midtrans-woocommerce/trunk/class/class.midtrans-gateway.php",
+    "https://plugins.svn.wordpress.org/midtrans-woocommerce/trunk/class/class.midtrans-gateway-promo.php",
+    "https://plugins.svn.wordpress.org/midtrans-woocommerce/trunk/class/class.midtrans-gateway-installment.php",
+    "https://plugins.svn.wordpress.org/midtrans-woocommerce/trunk/abstract/abstract.midtrans-gateway.php",
+    "https://plugins.svn.wordpress.org/midtrans-woocommerce/trunk/public/js/midtrans-payment-page-main.js",
+    "https://plugins.svn.wordpress.org/midtrans-woocommerce/trunk/public/js/midtrans-payment-page-mp.js",
+    "https://plugins.svn.wordpress.org/midtrans-woocommerce/trunk/public/js/midtrans-payment-page-ga.js",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-15"
+}
