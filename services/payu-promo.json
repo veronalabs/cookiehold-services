@@ -13,6 +13,9 @@
     "hosts": [
       "static.payu.com/res/v2/widget-mini-installments.js",
       "credit-widget-config.payu.com"
+    ],
+    "inline": [
+      "OpenPayU.Installments.miniInstallment("
     ]
   },
   "cookies": [],

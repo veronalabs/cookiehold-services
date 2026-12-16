@@ -12,7 +12,9 @@
   "match": {
     "hosts": [
       "checkout-sdk.sezzle.com",
-      "checkout.sezzle.com"
+      "checkout.sezzle.com",
+      "d34uoa9py2cgca.cloudfront.net/branding/sezzle-logos/",
+      "media.sezzle.com/branding/"
     ],
     "inline": [
       "new SezzleInstallmentWidget(",

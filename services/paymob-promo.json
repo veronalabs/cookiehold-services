@@ -17,6 +17,9 @@
       "ksa.paymob.com/api/ecommerce/installment-plans/product",
       "pakistan.paymob.com/api/ecommerce/installment-plans/product",
       "oman.paymob.com/api/ecommerce/installment-plans/product"
+    ],
+    "inline": [
+      "new PaymobWidget("
     ]
   },
   "cookies": [],
