@@ -2,6 +2,27 @@
 
 Every release, newest first. Sites pick up a release within a week.
 
+## 1.17.0 (2026-12-16)
+
+- Pay-later promos that have their own script wait for a yes to
+  Marketing (#73, #62). The "pay in 4" line under a price is an ad for a
+  way to pay, and it ran before a choice and after Reject inside the
+  checkout entry. Tabby, Sezzle, Paymob, PayU, Walley and Qliro now each
+  have a "pay-later offers" entry in Marketing; their checkout stays
+  Essential. Kueski, Atome and Addi load only their promo on the shop, so
+  each is now Marketing as a whole.
+- Klarna, Afterpay, Affirm, Tamara and Postpay stay Essential: their promo
+  and checkout come from one script, so holding it would break payment.
+  Their promo lines still show before a choice and after Reject.
+- 19 checkout services, Essential so the buyer can always pay: Culqi,
+  Clip, Getnet, AmwalPay, Midtrans, Toss Payments, KG INICIS, HitPay,
+  Windcave, Svea Checkout, Qliro Checkout, Walley Checkout, Dintero,
+  Worldline Global Online Pay, Unzer, easypay and tatrapay+, and the FOXPOST
+  and DPD pickup maps. 661 services.
+- 23 logos for local payment and delivery services, from Simple Icons and
+  the brands' own press kits. Brands whose terms don't allow it keep their
+  initials.
+
 ## 1.16.1 (2026-12-15)
 
 - Google Calendar, Loom and Kuula hold their embedded pages only as
