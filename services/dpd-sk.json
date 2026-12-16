@@ -1,0 +1,51 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "dpd-sk",
+  "version": 1,
+  "name": "DPD pickup map",
+  "provider": "Direct Parcel Distribution SK s.r.o.",
+  "category": "essential",
+  "purpose": "Lets you choose a parcel pickup point.",
+  "privacyUrl": "https://www.dpd.com/sk/sk/ochrana-osobnych-udajov/",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "pus-maps.dpd.sk",
+      "api.dpd.sk/parcelshop/mask/v2"
+    ],
+    "inline": [
+      "new DpdPudo.Widget("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "dpdPudoMap-widget-state"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "wc-dpd/wc-dpd.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://pus-maps.dpd.sk/dokumentacia.html",
+    "https://www.dpd.com/sk/sk/ochrana-osobnych-udajov/",
+    "https://pus-maps.dpd.sk/lib/library.js",
+    "https://pus-maps.dpd.sk/",
+    "https://pus-maps.dpd.sk/index.820d222ca376cc5641b5.js",
+    "https://pus-maps.dpd.sk/documentation.fa9f9fb8c00815f27f5c.js",
+    "https://www.dpd.com/sk/sk/ooh-dorucovanie/",
+    "https://wordpress.org/plugins/wc-dpd/",
+    "https://plugins.svn.wordpress.org/wc-dpd/trunk/",
+    "https://plugins.svn.wordpress.org/wc-dpd/trunk/wc-dpd.php",
+    "https://plugins.svn.wordpress.org/wc-dpd/trunk/includes/Assets.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-15"
+}

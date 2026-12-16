@@ -63,10 +63,10 @@ cdnjs (`cloudflare`), chatwoot (`chatwoot`), cloudflare-stream (`cloudflare`),
 cloudflare-turnstile (`cloudflare`), cloudflare-web-analytics (`cloudflare`),
 cloudinary (`cloudinary`), conekta (`conekta`), dailymotion (`dailymotion`),
 datadog-rum (`datadog`), discord-widget (`discord`), disqus (`disqus`),
-dynatrace (`dynatrace`), emarsys (`sap`), facebook-embed (`facebook`),
-fareharbor (`fareharbor`), fathom (`fathom`), flickr (`flickr`),
-font-awesome (`fontawesome`), formstack (`formstack`), giphy (`giphy`),
-github-gist (`github`), google-ads (`googleads`),
+dpd-sk (`dpd`), dynatrace (`dynatrace`), emarsys (`sap`),
+facebook-embed (`facebook`), fareharbor (`fareharbor`), fathom (`fathom`),
+flickr (`flickr`), font-awesome (`fontawesome`), formstack (`formstack`),
+giphy (`giphy`), github-gist (`github`), google-ads (`googleads`),
 google-adsense (`googleadsense`), google-analytics (`googleanalytics`),
 google-calendar (`googlecalendar`), google-docs (`googledocs`),
 google-drive (`googledrive`), google-fonts (`googlefonts`),
@@ -80,19 +80,21 @@ hubspot-meetings (`hubspot`), imgur (`imgur`), infomaniak-vod (`infomaniak`),
 instagram-embed (`instagram`), instatus (`instatus`), intercom (`intercom`),
 issuu (`issuu`), jquery-cdn (`jquery`), jsdelivr (`jsdelivr`),
 kickstarter (`kickstarter`), klarna (`klarna`), klook (`klook`),
-ko-fi (`kofi`), komoot (`komoot`), kununu (`kununu`), kuula (`kuula`),
-lemon-squeezy (`lemonsqueezy`), livechat (`livechat`), loom (`loom`),
-mailchimp (`mailchimp`), mapbox (`mapbox`), maptiler (`maptiler`),
-matomo (`matomo`), matomo-cloud (`matomo`), matomo-tag-manager (`matomo`),
-mautic (`mautic`), meta-pixel (`meta`), mixcloud (`mixcloud`),
+ko-fi (`kofi`), komoot (`komoot`), kueski (`kueski`), kununu (`kununu`),
+kuula (`kuula`), lemon-squeezy (`lemonsqueezy`), livechat (`livechat`),
+loom (`loom`), mailchimp (`mailchimp`), mapbox (`mapbox`),
+maptiler (`maptiler`), matomo (`matomo`), matomo-cloud (`matomo`),
+matomo-tag-manager (`matomo`), mautic (`mautic`),
+mercado-pago (`mercadopago`), meta-pixel (`meta`), mixcloud (`mixcloud`),
 mixpanel (`mixpanel`), naver-analytics (`naver`), new-relic (`newrelic`),
 openstreetmap (`openstreetmap`), paddle (`paddle`), paddle-retain (`paddle`),
-parsely (`parsedotly`), patreon (`patreon`), paypal (`paypal`),
-paypal-marketing (`paypal`), phonepe (`phonepe`), pingdom (`pingdom`),
-pinterest-embed (`pinterest`), pinterest-tag (`pinterest`),
-plausible (`plausibleanalytics`), pocket-casts (`pocketcasts`),
-posthog (`posthog`), qualtrics (`qualtrics`), quantcast (`quantcast`),
-quora-pixel (`quora`), rakuten-advertising (`rakuten`), razorpay (`razorpay`),
+pagbank (`pagseguro`), parsely (`parsedotly`), patreon (`patreon`),
+paypal (`paypal`), paypal-marketing (`paypal`), phonepe (`phonepe`),
+pingdom (`pingdom`), pinterest-embed (`pinterest`),
+pinterest-tag (`pinterest`), plausible (`plausibleanalytics`),
+pocket-casts (`pocketcasts`), posthog (`posthog`), qualtrics (`qualtrics`),
+quantcast (`quantcast`), quora-pixel (`quora`),
+rakuten-advertising (`rakuten`), razorpay (`razorpay`),
 reddit-embed (`reddit`), reddit-pixel (`reddit`),
 reverbnation (`reverbnation`), rumble (`rumble`), sentry (`sentry`),
 shopify-buy-button (`shopify`), simple-analytics (`simpleanalytics`),
@@ -148,6 +150,9 @@ forbid changing its logo, only a one-colour file it supplies is used, as
 supplied.
 
 - activecampaign: ActiveCampaign press kit https://www.activecampaign.com/brand
+- atome: Atome media kit (linked from
+  https://www.atome.sg/news/atome-names-astro-as-first-global-celebrity-brand-ambassador).
+  The symbol from its logo
 - aweber: AWeber press page https://www.aweber.com/press.htm. Its one-colour
   brandmark (`AW_BRANDMARK_GRAY.eps`), traced from the preview in that file
 - birdeye: Birdeye press page https://birdeye.com/press/
@@ -172,10 +177,21 @@ supplied.
   its monochrome logo
 - crisp: Crisp brand assets, https://crisp.chat/en/about/
 - digistore24: Digistore24 press page https://www.digistore24.com/de/presse/
+- dintero: Dintero marketing materials
+  https://www.dintero.com/marketing-materials. Its wordmark; Dintero has no
+  separate symbol
 - ecwid: Ecwid media page https://www.ecwid.com/media. The cart icon from its
   logo
 - eversports: Eversports press page
   https://www.eversportsmanager.com/de-AT/presse
+- foxpost: FOXPOST brand guide
+  https://foxpost.hu/uzleti-partnereknek/megjelenesi-utmutato. The fox from
+  its black logo
+- getnet: Getnet brand guide
+  https://www.getnet.net/br/boas-vindas/guia-digital-da-marca-getnet. Its
+  black short logo, as supplied
+- inpost: InPost downloads https://inpost.pl/en/downloads. The symbol from its
+  logo
 - jameda: jameda press portal https://presse.jameda.de/presskits/logo. The
   symbol from its logo
 - jetpack-comments, jetpack-stats, wordpress-com-cdn: Automattic brand
@@ -186,17 +202,34 @@ supplied.
 - judge-me: Judge.me media kit https://judge.me/media-kit. Its white symbol,
   as supplied; the kit offers it "For compact placements where Judge.me is
   already identified"
+- kg-inicis: KG Inicis CI page https://www.inicis.com/intro-ci. The KG
+  logotype from its one-colour CI; the page allows the logotype alone where
+  space is short
 - kit: Kit brand page https://kit.com/brand. Its wordmark; Kit has no separate
   symbol
+- komoju: KOMOJU about page https://ja.komoju.com/about-us/. Its wordmark;
+  KOMOJU has no separate symbol
 - loyaltylion: LoyaltyLion brand guidelines
   https://loyaltylion.com/resources/brand-guidelines. Its black icon, as
   supplied
+- midtrans: Midtrans logo collection https://github.com/veritrans/logo (linked
+  from
+  https://docs.midtrans.com/docs/do-you-provide-logos-for-the-all-the-payment-types-on-midtrans).
+  Its black logogram, as supplied
 - mouseflow: Mouseflow press page https://mouseflow.com/press-releases/
+- novalnet: Novalnet logo page https://www.novalnet.de/service-novalnet-logos.
+  Its wordmark, without "AG" and the tagline; Novalnet has no separate symbol
 - openai-ads: OpenAI design guidelines https://openai.com/brand/
   (openai-logos.zip). The black Blossom. Its terms: "Use the logo only when it
   directly relates to OpenAI services."
 - optinmonster: OptinMonster press page https://optinmonster.com/press/. The
   Archie mascot
+- packeta: Packeta media page https://www.packeta.pl/media. Its icon, as
+  supplied
+- paysera: Paysera marketing guidelines
+  https://www.paysera.com/v2/en/marketing-guidelines. The symbol from its logo
+- peach-payments: Peach Payments brand kit
+  https://app.brandbay.io/brand/peach-payments-1. Its icon, as supplied
 - podium: Podium press page https://www.podium.com/press. The symbol from its
   black logo
 - popup-maker: Popup Maker brand assets https://wppopupmaker.com/brand-assets/
@@ -204,6 +237,12 @@ supplied.
 - provenexpert: ProvenExpert press materials
   https://www.provenexpert.com/en-us/press-material/. The check mark from its
   square logo
+- qliro: Qliro press images
+  https://qliro.com/sv/investor-relations/press-images. Its black symbol, as
+  supplied
+- qliro-promo: Qliro press images
+  https://qliro.com/sv/investor-relations/press-images. Its black symbol, as
+  supplied (as for qliro)
 - quantum-metric: Quantum Metric brand assets
   https://www.quantummetric.com/brand-assets. Its brandmark, as supplied
 - rapidmail: Positive Group press kit
@@ -221,7 +260,18 @@ supplied.
 - tally: Tally press kit https://tally.so/help/press-kit. Its icon, as
   supplied
 - tidio: Tidio brand PDF https://assets.tidio.com/homepage/brand/assets.pdf
+- toss-payments: Toss brand page https://brand.toss.im/. The symbol from its
+  one-colour logo
+- unzer: Unzer download page https://www.unzer.com/de/download/. Its wordmark;
+  Unzer has no separate symbol
 - usersnap: Usersnap press page https://usersnap.com/press. Its icon
+- walley: Walley developer docs https://dev.walleypay.com/docs/wallify/. Its
+  black logo, as supplied; Walley has no separate symbol
+- walley-promo: Walley developer docs https://dev.walleypay.com/docs/wallify/.
+  Its black logo, as supplied (as for walley)
 - weglot: Weglot press page https://www.weglot.com/press
+- wompi: Wompi graphic resources
+  https://www.wompi.co/es/co/desarrolladores/recursos-graficos. Its compact
+  logo
 - yotpo: Yotpo brand kit https://www.yotpo.com/about/. Its wordmark; no
   separate symbol is offered

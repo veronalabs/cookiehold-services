@@ -1,0 +1,59 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "windcave",
+  "version": 1,
+  "name": "Windcave",
+  "provider": "Windcave Limited UAB",
+  "category": "essential",
+  "purpose": "Processes payments and prevents fraud.",
+  "privacyUrl": "https://sec.windcave.com/pxmi3/privacy-policy",
+  "dataCountry": "New Zealand, Australia, USA, UK, Canada, Singapore, Lithuania and Malta",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "sec.windcave.com",
+      "uat.windcave.com"
+    ],
+    "inline": [
+      "WindcavePayments.DropIn.create(",
+      "WindcavePayments.HostedFields.create("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "gravity-forms-dps-pxpay/gravityforms-dps-pxpay.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://sec.windcave.com/pxmi3/privacy-policy",
+    "https://www.windcave.com/privacy-policy",
+    "https://www.windcave.com/legal",
+    "https://windcave.com/developer-ecommerce-drop-in",
+    "https://www.windcave.com/developer-ecommerce-hosted-fields",
+    "https://windcave.com/developer-e-commerce-api-rest",
+    "https://sec.windcave.com/js/windcavepayments-dropin-v1.js",
+    "https://sec.windcave.com/js/windcavepayments-hostedfields-v1.js",
+    "https://sec.windcave.com/js/lib/drop-in-v1.js",
+    "https://sec.windcave.com/js/lib/hosted-fields-v1.js",
+    "https://sec.windcave.com/js/hosted-fields/input_field_v1.htm",
+    "https://sec.windcave.com/js/hosted-fields/selector_dropdown_v1.htm",
+    "https://sec.windcave.com/js/lib/logging-v1.js",
+    "https://sec.windcave.com/js/lib/threeds-iframe-v1.js",
+    "https://sec.windcave.com/js/windcavepayments-applepay-v1.js",
+    "https://sec.windcave.com/js/windcavepayments-googlepay-v1.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/gravity-forms-dps-pxpay/",
+    "https://plugins.svn.wordpress.org/gravity-forms-dps-pxpay/trunk/gravityforms-dps-pxpay.php",
+    "https://plugins.svn.wordpress.org/gravity-forms-dps-pxpay/trunk/includes/class.GFDpsPxPayAddOn.php",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
+  ],
+  "checked": "2026-12-15"
+}

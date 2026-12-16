@@ -1,0 +1,51 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "kg-inicis",
+  "version": 1,
+  "name": "KG INICIS",
+  "provider": "주식회사 케이지이니시스",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.inicis.com/privacy",
+  "dataCountry": "Japan, USA and China (global payment methods)",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "stdpay.inicis.com",
+      "stgstdpay.inicis.com",
+      "stdux.inicis.com"
+    ],
+    "inline": [
+      "INIStdPay.pay("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.inicis.com/privacy",
+    "https://www.inicis.com/",
+    "https://manual.inicis.com/pay/stdpay_pc.html",
+    "https://manual.inicis.com/pay/stdpay_m.html",
+    "https://manual.inicis.com/assets/qna.html",
+    "https://manual.inicis.com/download/general_pc.zip",
+    "https://stdpay.inicis.com/stdjs/INIStdPay.js",
+    "https://stgstdpay.inicis.com/stdjs/INIStdPay.js",
+    "https://stdux.inicis.com/stdpay/stdjs/INIStdPay_third-party.js",
+    "https://stdpay.inicis.com/stdcss/INIStdPay.css",
+    "https://www.dataprivacyframework.gov/list",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://plugins.svn.wordpress.org/korea-for-woocommerce/trunk/korea-for-woocommerce.php",
+    "https://plugins.svn.wordpress.org/korea-for-woocommerce/trunk/includes/admin/addons/class-wc-korea-addons-premium.php",
+    "https://plugins.svn.wordpress.org/korea-for-woocommerce/trunk/includes/analytics/class-wc-korea-naver-analytics.php"
+  ],
+  "checked": "2026-12-15"
+}

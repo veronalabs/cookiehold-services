@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "clip",
+  "version": 1,
+  "name": "Clip",
+  "provider": "PAYCLIP, S. DE R.L. DE C.V.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.clip.mx/privacidad",
+  "dataCountry": "USA",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "sdk.clip.mx",
+      "tools.clip.mx/transparent/risk"
+    ],
+    "frames": [
+      "elements.clip.mx",
+      "dev-elements.payclip.com",
+      "stage-elements.clip.mx",
+      "3ds.payclip.com"
+    ],
+    "inline": [
+      "new ClipSDK("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "clip-mexico-payments-for-ecommerce-transparent-checkout/clip-mexico-payments-for-ecommerce-transparent-checkout.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.clip.mx/privacidad",
+    "https://developer.clip.mx/reference/configuracion-del-sdk-de-checkout-transparente",
+    "https://developer.clip.mx/reference/autenticacion-3ds-sdk",
+    "https://sdk.clip.mx/js/clip-sdk.js",
+    "https://elements.clip.mx/elements/card",
+    "https://tools.clip.mx/transparent/risk?org_id=k8vif92e&session_id=clip_mx",
+    "https://tools.clip.mx/transparent/metrics",
+    "https://wordpress.org/plugins/clip-mexico-payments-for-ecommerce-transparent-checkout/",
+    "https://plugins.svn.wordpress.org/clip-mexico-payments-for-ecommerce-transparent-checkout/trunk/clip-mexico-payments-for-ecommerce-transparent-checkout.php",
+    "https://plugins.svn.wordpress.org/clip-mexico-payments-for-ecommerce-transparent-checkout/trunk/src/gateway/class-wc-clip-transparent.php",
+    "https://plugins.svn.wordpress.org/clip-mexico-payments-for-ecommerce-transparent-checkout/trunk/src/gateway/class-three-d-s-checkout.php",
+    "https://plugins.svn.wordpress.org/clip-mexico-payments-for-ecommerce-transparent-checkout/trunk/assets/js/clip-transparent-payment.js",
+    "https://plugins.svn.wordpress.org/clip-mexico-payments-for-ecommerce-transparent-checkout/trunk/assets/js/clip-transparent-datadog.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-15"
+}

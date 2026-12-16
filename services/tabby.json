@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "tabby",
-  "version": 1,
+  "version": 2,
   "name": "Tabby",
   "provider": "",
   "category": "essential",
@@ -15,7 +15,6 @@
       "checkout.tabby.sa"
     ],
     "inline": [
-      "new TabbyPromo(",
       "new TabbyCard("
     ]
   },
@@ -24,16 +23,9 @@
       "name": "xxx111otrckid",
       "lifetime": "Session",
       "purpose": "Links visits to Tabby checkout."
-    },
-    {
-      "name": "owjojo1123pok",
-      "lifetime": "Session",
-      "purpose": "Remembers a device identifier."
     }
   ],
-  "storage": [
-    "owjojo1123pok"
-  ],
+  "storage": [],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -44,7 +36,6 @@
       "tabby-checkout/tabby-checkout.php"
     ],
     "handles": [
-      "tabby-checkout-promo",
       "tabby-checkout-integration"
     ]
   },
@@ -65,5 +56,5 @@
     "https://plugins.svn.wordpress.org/tabby-checkout/trunk/includes/class-wc-gateway-tabby-checkout-base.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-14"
+  "checked": "2026-12-16"
 }

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "toss-payments",
+  "version": 1,
+  "name": "Toss Payments",
+  "provider": "주식회사 토스페이먼츠",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://pages.tosspayments.com/terms/homepage/privacy/policy/",
+  "dataCountry": "USA and Singapore (selected payment methods)",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "js.tosspayments.com",
+      "payment-widget.tosspayments.com",
+      "payment-gateway.tosspayments.com",
+      "payment-gateway-sandbox.tosspayments.com",
+      "apigw.tosspayments.com",
+      "apigw-sandbox.tosspayments.com",
+      "api.tosspayments.com",
+      "connect.tosspayments.com",
+      "frontend-storage.tosspayments.com/payment-widget/",
+      "services.tosspayments.com/unleash/api/frontend"
+    ],
+    "frames": [
+      "pages.tosspayments.com/blank.html"
+    ],
+    "inline": [
+      "TossPayments("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "seoulcommerce-payment-gateway-for-tosspayments/tosspayments-gateway-for-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://pages.tosspayments.com/terms/homepage/privacy/policy/",
+    "https://pages.tosspayments.com/terms/homepage/privacy/policy-crossborder/",
+    "https://pages.tosspayments.com/terms/homepage/privacy/policy-entrustment/",
+    "https://www.tosspayments.com/",
+    "https://docs.tosspayments.com/sdk/v2/js/environment",
+    "https://docs.tosspayments.com/en/integration-widget",
+    "https://docs.tosspayments.com/en/integration-types",
+    "https://js.tosspayments.com/v2/standard",
+    "https://payment-widget.tosspayments.com/v2/entry/payment-methods",
+    "https://polyfill-fe.toss.im/index.js",
+    "https://static.toss.im/tps/others-swap.css?v=20260410",
+    "https://static.toss.im/tps/main-swap.css?v=20260410",
+    "https://static.toss.im/tossface-font/tossface.css",
+    "https://payment-widget.tosspayments.com/payment-widget/bbcc3a49234ad1ab89a37f1e8478b532a71d679e/_next/static/chunks/pages/_app-20480f1b572faa8e.js",
+    "https://payment-widget.tosspayments.com/payment-widget/bbcc3a49234ad1ab89a37f1e8478b532a71d679e/_next/static/chunks/pages/v2/entry/payment-methods-39b4bbaa11f078e4.js",
+    "https://wordpress.org/plugins/seoulcommerce-payment-gateway-for-tosspayments/",
+    "https://plugins.svn.wordpress.org/seoulcommerce-payment-gateway-for-tosspayments/trunk/",
+    "https://plugins.svn.wordpress.org/seoulcommerce-payment-gateway-for-tosspayments/trunk/tosspayments-gateway-for-woocommerce.php",
+    "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=tosspayments&request%5Bper_page%5D=50",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-15"
+}

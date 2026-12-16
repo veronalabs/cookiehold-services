@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "tatrapay",
+  "version": 1,
+  "name": "tatrapay+",
+  "provider": "Tatra banka, a.s.",
+  "category": "essential",
+  "purpose": "Processes payments and calculates instalments.",
+  "privacyUrl": "https://www.tatrabanka.sk/sk/o-banke/pravne-informacie/",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "moja.tatrabanka.sk/ib-mfes/nasplatky-button/",
+      "api.tatrabanka.sk/tatrapayplus/production/v1/paylater/loans/precalculation"
+    ],
+    "frames": [
+      "api.tatrabanka.sk/tatrapayplus/production/v1/auth",
+      "api.tatrabanka.sk/tatrapayplus/sandbox/v1/auth"
+    ],
+    "inline": [
+      "window.tatrapayplusCartTotalUrl = "
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "tatrapay-payment-gateway/tatrapayplus.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.tatrabanka.sk/sk/business/ucty-platby/prijimanie-platieb/tatrapay-plus/",
+    "https://www.tatrabanka.sk/sk/o-banke/pravne-informacie/",
+    "https://www.tatrabanka.sk/sk/o-banke/dolezite-dokumenty/zasady-pouzivania-suborov-cookies/",
+    "https://moja.tatrabanka.sk/ib-mfes/nasplatky-button/1.1.1/main.js",
+    "https://developer.tatrabanka.sk/pages/devportal/sk/index.html",
+    "https://raw.githubusercontent.com/tatrabanka/tatrapayplus-docs/main/docs/libraries/node/v1/create_payment.mdx",
+    "https://raw.githubusercontent.com/tatrabanka/tatrapayplus-docs/main/docs/libraries/node/v1/index.mdx",
+    "https://plugins.svn.wordpress.org/tatrapay-payment-gateway/trunk/tatrapayplus.php",
+    "https://plugins.svn.wordpress.org/tatrapay-payment-gateway/trunk/includes/class-tatrapayplus-gateway.php",
+    "https://plugins.svn.wordpress.org/tatrapay-payment-gateway/trunk/includes/class-tatrapayplus-gateway-paylater-blocks-support.php",
+    "https://plugins.svn.wordpress.org/tatrapay-payment-gateway/trunk/admin/class-tatrapayplus-admin.php",
+    "https://wordpress.org/plugins/tatrapay-payment-gateway/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-15"
+}

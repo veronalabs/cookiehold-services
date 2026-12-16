@@ -69,7 +69,7 @@
     "machine": true
   },
   "addi": {
-    "purpose": "يتيح الشراء الآن والدفع لاحقا.",
+    "purpose": "يعرض عروض الدفع لاحقا.",
     "machine": true
   },
   "addressfinder": {
@@ -222,6 +222,10 @@
     },
     "machine": true
   },
+  "amwalpay": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
   "anghami": {
     "purpose": "يشغّل المقاطع الصوتية المضمّنة.",
     "machine": true
@@ -263,6 +267,10 @@
     "cookies": {
       "hg_ocm_id": "يربط عمليات الشراء بالنقرات الواردة من Árukereső."
     },
+    "machine": true
+  },
+  "atome": {
+    "purpose": "يعرض عروض الدفع لاحقا.",
     "machine": true
   },
   "attentive": {
@@ -707,6 +715,10 @@
     },
     "machine": true
   },
+  "clip": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
   "cloudflare-stream": {
     "purpose": "يعرض مقاطع الفيديو المضمّنة.",
     "machine": true
@@ -842,6 +854,10 @@
     },
     "machine": true
   },
+  "culqi": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت ويمنع الاحتيال.",
+    "machine": true
+  },
   "curator-io": {
     "purpose": "يعرض منشورات وسائل التواصل الاجتماعي المضمّنة.",
     "machine": true
@@ -915,6 +931,10 @@
     },
     "machine": true
   },
+  "dintero": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
   "discord-widget": {
     "purpose": "يعرض الأعضاء المتصلين في خادم Discord.",
     "machine": true
@@ -939,6 +959,10 @@
     "cookies": {
       "_dha__*": "يتذكر الزوار ونشاطهم."
     },
+    "machine": true
+  },
+  "dpd-sk": {
+    "purpose": "يتيح اختيار نقطة لاستلام الطرود.",
     "machine": true
   },
   "drip": {
@@ -995,6 +1019,10 @@
       "key_egoi_data": "يتعرف على جهة الاتصال لأغراض التتبع التسويقي.",
       "key_egoi_client": "يتذكر حساب E-goi المستخدم للتتبع."
     },
+    "machine": true
+  },
+  "easypay": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
   },
   "ecomail": {
@@ -1211,6 +1239,10 @@
     },
     "machine": true
   },
+  "foxpost": {
+    "purpose": "يتيح اختيار نقطة لاستلام الطرود.",
+    "machine": true
+  },
   "fraud-blocker": {
     "purpose": "يكشف النقرات المزيفة على إعلانات الموقع.",
     "machine": true
@@ -1281,6 +1313,10 @@
     "cookies": {
       "gb-widget-cookie*": "يحد من تكرار ظهور رسالة الترحيب في الدردشة."
     },
+    "machine": true
+  },
+  "getnet": {
+    "purpose": "يعالج المدفوعات ويمنع الاحتيال.",
     "machine": true
   },
   "getresponse": {
@@ -1541,6 +1577,10 @@
     "purpose": "يعرض نماذج ومسارات تفاعلية مضمّنة.",
     "machine": true
   },
+  "hitpay": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
   "hostinger-reach": {
     "purpose": "يعرض نماذج الاشتراك في النشرة الإخبارية.",
     "machine": true
@@ -1768,6 +1808,10 @@
     },
     "machine": true
   },
+  "kg-inicis": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
   "kickstarter": {
     "purpose": "يعرض بطاقات مشاريع مضمّنة.",
     "machine": true
@@ -1830,6 +1874,10 @@
   },
   "komoot": {
     "purpose": "يعرض خرائط مضمّنة لمسارات الرحلات.",
+    "machine": true
+  },
+  "kueski": {
+    "purpose": "يعرض عروض الدفع لاحقا.",
     "machine": true
   },
   "kununu": {
@@ -2243,6 +2291,10 @@
     },
     "machine": true
   },
+  "midtrans": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
   "mindbody": {
     "purpose": "يتيح للزوار حجز الحصص والمواعيد.",
     "machine": true
@@ -2561,6 +2613,10 @@
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
   },
+  "paymob-promo": {
+    "purpose": "يعرض عروض الدفع لاحقا.",
+    "machine": true
+  },
   "paynow-pl": {
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
@@ -2605,6 +2661,10 @@
   },
   "payu": {
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
+  "payu-promo": {
+    "purpose": "يعرض عروض الدفع لاحقا.",
     "machine": true
   },
   "peach-payments": {
@@ -2811,6 +2871,14 @@
   },
   "pushpushgo": {
     "purpose": "يرسل إشعارات فورية عبر المتصفح.",
+    "machine": true
+  },
+  "qliro": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
+  "qliro-promo": {
+    "purpose": "يعرض عروض الدفع لاحقا.",
     "machine": true
   },
   "qualified": {
@@ -3068,6 +3136,10 @@
   },
   "sezzle": {
     "purpose": "يتيح الشراء الآن والدفع لاحقا.",
+    "machine": true
+  },
+  "sezzle-promo": {
+    "purpose": "يعرض عروض الدفع لاحقا والإعلانات.",
     "machine": true
   },
   "shareaholic": {
@@ -3409,11 +3481,25 @@
     "purpose": "يجمع الملاحظات عبر استبيانات الموقع.",
     "machine": true
   },
+  "svea-checkout": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "cookies": {
+      "SveaCheckout.RememberMe.*": "يتذكر اختيار العميل بشأن حفظ بياناته.",
+      "SveaCheckout.Identity.*": "يتذكر بيانات العميل لعمليات الشراء اللاحقة."
+    },
+    "machine": true
+  },
   "tabby": {
     "purpose": "يتيح الدفع بالتقسيط باستخدام Tabby.",
     "cookies": {
-      "xxx111otrckid": "يربط الزيارات بعملية الدفع عبر Tabby.",
-      "owjojo1123pok": "يتذكر معرّف الجهاز."
+      "xxx111otrckid": "يربط الزيارات بعملية الدفع عبر Tabby."
+    },
+    "machine": true
+  },
+  "tabby-promo": {
+    "purpose": "يعرض عروض الدفع لاحقا.",
+    "cookies": {
+      "owjojo1123pok": "يتذكر بصمة الجهاز."
     },
     "machine": true
   },
@@ -3450,6 +3536,10 @@
   },
   "tap-payments": {
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
+  "tatrapay": {
+    "purpose": "يعالج المدفوعات ويحسب الأقساط.",
     "machine": true
   },
   "tawk-to": {
@@ -3532,6 +3622,10 @@
   },
   "toplist": {
     "purpose": "يقيس الزيارات دون ملفات تعريف الارتباط.",
+    "machine": true
+  },
+  "toss-payments": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
   },
   "tradedoubler": {
@@ -3632,6 +3726,10 @@
   },
   "unsplash": {
     "purpose": "يعرض صورا يستضيفها Unsplash.",
+    "machine": true
+  },
+  "unzer": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
   },
   "usabilla": {
@@ -3754,6 +3852,14 @@
     },
     "machine": true
   },
+  "walley": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
+  "walley-promo": {
+    "purpose": "يعرض عروض الدفع لاحقا.",
+    "machine": true
+  },
   "webengage": {
     "purpose": "يتتبع الزيارات لتخصيص الرسائل التسويقية.",
     "cookies": {
@@ -3820,6 +3926,10 @@
       "WMF-Last-Access": "يحصي الأجهزة دون تكرار.",
       "NetworkProbeLimit": "يحد من فحوص أداء الشبكة."
     },
+    "machine": true
+  },
+  "windcave": {
+    "purpose": "يعالج المدفوعات ويمنع الاحتيال.",
     "machine": true
   },
   "wisepops": {
@@ -3903,6 +4013,10 @@
   },
   "wordpress-org": {
     "purpose": "يوفر رموز WordPress التعبيرية وصوره.",
+    "machine": true
+  },
+  "worldline": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
   },
   "wovn": {

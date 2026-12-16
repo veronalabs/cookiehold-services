@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "paymob-promo",
+  "version": 1,
+  "name": "Paymob pay-later offers",
+  "provider": "",
+  "category": "marketing",
+  "purpose": "Shows pay-later offers.",
+  "privacyUrl": "https://www.paymob.com/support/privacy-policy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.jsdelivr.net/npm/paymob-widget@",
+      "accept.paymob.com/api/ecommerce/installment-plans/product",
+      "uae.paymob.com/api/ecommerce/installment-plans/product",
+      "ksa.paymob.com/api/ecommerce/installment-plans/product",
+      "pakistan.paymob.com/api/ecommerce/installment-plans/product",
+      "oman.paymob.com/api/ecommerce/installment-plans/product"
+    ],
+    "inline": [
+      "new PaymobWidget("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "paymob-for-woocommerce/init-paymob.php"
+    ],
+    "handles": [
+      "paymob-widget-sdk",
+      "paymob-affordability-widget",
+      "paymob-affordability-widget-panel-header",
+      "paymob-affordability-widget-panel-layout"
+    ]
+  },
+  "sources": [
+    "https://www.paymob.com/support/privacy-policy",
+    "https://developers.paymob.com/paymob-docs/developers/checkout-experiences/affordability-widget",
+    "https://developers.paymob.com/paymob-docs/integration-paths/plugins/wordpress",
+    "https://cdn.jsdelivr.net/npm/paymob-widget@latest/main.js",
+    "https://plugins.svn.wordpress.org/paymob-for-woocommerce/trunk/includes/helper/affordability_widget/class-paymob-affordability-widget.php",
+    "https://plugins.svn.wordpress.org/paymob-for-woocommerce/trunk/assets/js/vendor/paymob-widget/main.js",
+    "https://wordpress.org/plugins/paymob-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/paymob-for-woocommerce/trunk/",
+    "https://plugins.svn.wordpress.org/paymob-for-woocommerce/trunk/init-paymob.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-16"
+}

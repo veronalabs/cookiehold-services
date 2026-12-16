@@ -1,0 +1,47 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "qliro",
+  "version": 1,
+  "name": "Qliro Checkout",
+  "provider": "Qliro AB",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://qliro.com/privacy-policy",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "inline": [
+      "window.q1Ready"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "qliro-for-woocommerce/qliro-for-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://qliro.com/privacy-policy",
+    "https://qliro.com/hubfs/New%20website%20-%20Privacy%20policy/Cookie%20Policy%20Qliro.pdf",
+    "https://developers.qliro.com/qliro-checkout/get-started/load-checkout",
+    "https://developers.qliro.com/qliro-checkout/get-started/first-order",
+    "https://developers.qliro.com/qliro-checkout/frontend-features/listeners",
+    "https://developers.qliro.com/qliro-checkout/frontend-features/listeners.md",
+    "https://developers.qliro.com/llms.txt",
+    "https://developers.qliro.com/llms-full.txt",
+    "https://plugins.svn.wordpress.org/qliro-for-woocommerce/trunk/qliro-for-woocommerce.php",
+    "https://plugins.svn.wordpress.org/qliro-for-woocommerce/trunk/assets/js/qliro-one-for-woocommerce.js",
+    "https://plugins.svn.wordpress.org/qliro-for-woocommerce/trunk/includes/qliro-one-functions.php",
+    "https://plugins.svn.wordpress.org/qliro-for-woocommerce/trunk/classes/class-qliro-one-assets.php",
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-15"
+}

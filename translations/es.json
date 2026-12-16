@@ -69,7 +69,7 @@
     "machine": true
   },
   "addi": {
-    "purpose": "Permite comprar ahora y pagar después.",
+    "purpose": "Muestra ofertas de pago aplazado.",
     "machine": true
   },
   "addressfinder": {
@@ -222,6 +222,10 @@
     },
     "machine": true
   },
+  "amwalpay": {
+    "purpose": "Procesa pagos en línea.",
+    "machine": true
+  },
   "anghami": {
     "purpose": "Reproduce audio incrustado.",
     "machine": true
@@ -263,6 +267,10 @@
     "cookies": {
       "hg_ocm_id": "Vincula las compras con los clics procedentes de Árukereső."
     },
+    "machine": true
+  },
+  "atome": {
+    "purpose": "Muestra ofertas de pago aplazado.",
     "machine": true
   },
   "attentive": {
@@ -707,6 +715,10 @@
     },
     "machine": true
   },
+  "clip": {
+    "purpose": "Procesa pagos en línea.",
+    "machine": true
+  },
   "cloudflare-stream": {
     "purpose": "Muestra vídeos incrustados.",
     "machine": true
@@ -842,6 +854,10 @@
     },
     "machine": true
   },
+  "culqi": {
+    "purpose": "Procesa pagos en línea y previene el fraude.",
+    "machine": true
+  },
   "curator-io": {
     "purpose": "Muestra feeds de redes sociales incrustados.",
     "machine": true
@@ -915,6 +931,10 @@
     },
     "machine": true
   },
+  "dintero": {
+    "purpose": "Procesa pagos en línea.",
+    "machine": true
+  },
   "discord-widget": {
     "purpose": "Muestra los miembros conectados de un servidor de Discord.",
     "machine": true
@@ -939,6 +959,10 @@
     "cookies": {
       "_dha__*": "Recuerda a los visitantes y su actividad."
     },
+    "machine": true
+  },
+  "dpd-sk": {
+    "purpose": "Permite elegir un punto de recogida de paquetes.",
     "machine": true
   },
   "drip": {
@@ -995,6 +1019,10 @@
       "key_egoi_data": "Identifica al contacto para el seguimiento de marketing.",
       "key_egoi_client": "Recuerda la cuenta de E-goi utilizada para el seguimiento."
     },
+    "machine": true
+  },
+  "easypay": {
+    "purpose": "Procesa pagos en línea.",
     "machine": true
   },
   "ecomail": {
@@ -1211,6 +1239,10 @@
     },
     "machine": true
   },
+  "foxpost": {
+    "purpose": "Permite elegir un punto de recogida de paquetes.",
+    "machine": true
+  },
   "fraud-blocker": {
     "purpose": "Detecta clics falsos en los anuncios del sitio.",
     "machine": true
@@ -1277,6 +1309,10 @@
     "cookies": {
       "gb-widget-cookie*": "Limita la frecuencia del saludo del chat."
     },
+    "machine": true
+  },
+  "getnet": {
+    "purpose": "Procesa pagos y previene el fraude.",
     "machine": true
   },
   "getresponse": {
@@ -1533,6 +1569,10 @@
     "purpose": "Muestra formularios y embudos incrustados.",
     "machine": true
   },
+  "hitpay": {
+    "purpose": "Procesa pagos en línea.",
+    "machine": true
+  },
   "hostinger-reach": {
     "purpose": "Muestra formularios de suscripción al boletín.",
     "machine": true
@@ -1759,6 +1799,10 @@
     },
     "machine": true
   },
+  "kg-inicis": {
+    "purpose": "Procesa pagos en línea.",
+    "machine": true
+  },
   "kickstarter": {
     "purpose": "Muestra tarjetas de proyectos incrustadas.",
     "machine": true
@@ -1820,6 +1864,10 @@
   },
   "komoot": {
     "purpose": "Muestra mapas de rutas incrustados.",
+    "machine": true
+  },
+  "kueski": {
+    "purpose": "Muestra ofertas de pago aplazado.",
     "machine": true
   },
   "kununu": {
@@ -2229,6 +2277,10 @@
     },
     "machine": true
   },
+  "midtrans": {
+    "purpose": "Procesa pagos en línea.",
+    "machine": true
+  },
   "mindbody": {
     "purpose": "Permite reservar clases y citas.",
     "machine": true
@@ -2543,6 +2595,10 @@
     "purpose": "Procesa pagos en línea.",
     "machine": true
   },
+  "paymob-promo": {
+    "purpose": "Muestra ofertas de pago aplazado.",
+    "machine": true
+  },
   "paynow-pl": {
     "purpose": "Procesa pagos en línea.",
     "machine": true
@@ -2587,6 +2643,10 @@
   },
   "payu": {
     "purpose": "Procesa pagos en línea.",
+    "machine": true
+  },
+  "payu-promo": {
+    "purpose": "Muestra ofertas de pago aplazado.",
     "machine": true
   },
   "peach-payments": {
@@ -2792,6 +2852,14 @@
   },
   "pushpushgo": {
     "purpose": "Envía notificaciones push en el navegador.",
+    "machine": true
+  },
+  "qliro": {
+    "purpose": "Procesa pagos en línea.",
+    "machine": true
+  },
+  "qliro-promo": {
+    "purpose": "Muestra ofertas de pago aplazado.",
     "machine": true
   },
   "qualified": {
@@ -3049,6 +3117,10 @@
   },
   "sezzle": {
     "purpose": "Permite comprar ahora y pagar después.",
+    "machine": true
+  },
+  "sezzle-promo": {
+    "purpose": "Muestra ofertas de pago aplazado y anuncios.",
     "machine": true
   },
   "shareaholic": {
@@ -3387,11 +3459,25 @@
     "purpose": "Recoge opiniones mediante encuestas del sitio.",
     "machine": true
   },
+  "svea-checkout": {
+    "purpose": "Procesa pagos en línea.",
+    "cookies": {
+      "SveaCheckout.RememberMe.*": "Recuerda si se deben guardar los datos del cliente.",
+      "SveaCheckout.Identity.*": "Recuerda los datos del cliente para futuras compras."
+    },
+    "machine": true
+  },
   "tabby": {
     "purpose": "Ofrece pagos a plazos con Tabby.",
     "cookies": {
-      "xxx111otrckid": "Vincula las visitas con el proceso de pago de Tabby.",
-      "owjojo1123pok": "Recuerda un identificador del dispositivo."
+      "xxx111otrckid": "Vincula las visitas con el proceso de pago de Tabby."
+    },
+    "machine": true
+  },
+  "tabby-promo": {
+    "purpose": "Muestra ofertas de pago aplazado.",
+    "cookies": {
+      "owjojo1123pok": "Recuerda una huella digital del dispositivo."
     },
     "machine": true
   },
@@ -3428,6 +3514,10 @@
   },
   "tap-payments": {
     "purpose": "Procesa pagos en línea.",
+    "machine": true
+  },
+  "tatrapay": {
+    "purpose": "Procesa pagos y calcula las cuotas.",
     "machine": true
   },
   "tawk-to": {
@@ -3510,6 +3600,10 @@
   },
   "toplist": {
     "purpose": "Mide las visitas sin cookies.",
+    "machine": true
+  },
+  "toss-payments": {
+    "purpose": "Procesa pagos en línea.",
     "machine": true
   },
   "tradedoubler": {
@@ -3610,6 +3704,10 @@
   },
   "unsplash": {
     "purpose": "Muestra fotos alojadas en Unsplash.",
+    "machine": true
+  },
+  "unzer": {
+    "purpose": "Procesa pagos en línea.",
     "machine": true
   },
   "usabilla": {
@@ -3732,6 +3830,14 @@
     },
     "machine": true
   },
+  "walley": {
+    "purpose": "Procesa pagos en línea.",
+    "machine": true
+  },
+  "walley-promo": {
+    "purpose": "Muestra ofertas de pago aplazado.",
+    "machine": true
+  },
   "webengage": {
     "purpose": "Rastrea visitas para personalizar mensajes de marketing.",
     "cookies": {
@@ -3798,6 +3904,10 @@
       "WMF-Last-Access": "Cuenta los dispositivos únicos.",
       "NetworkProbeLimit": "Limita las comprobaciones de rendimiento de la red."
     },
+    "machine": true
+  },
+  "windcave": {
+    "purpose": "Procesa pagos y previene el fraude.",
     "machine": true
   },
   "wisepops": {
@@ -3881,6 +3991,10 @@
   },
   "wordpress-org": {
     "purpose": "Sirve emojis e imágenes de WordPress.",
+    "machine": true
+  },
+  "worldline": {
+    "purpose": "Procesa pagos en línea.",
     "machine": true
   },
   "wovn": {

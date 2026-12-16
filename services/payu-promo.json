@@ -1,0 +1,44 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "payu-promo",
+  "version": 1,
+  "name": "PayU pay-later offers",
+  "provider": "PayU S.A.",
+  "category": "marketing",
+  "purpose": "Shows pay-later offers.",
+  "privacyUrl": "https://poland.payu.com/prywatnosc/polityka-prywatnosci-payu/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "static.payu.com/res/v2/widget-mini-installments.js",
+      "credit-widget-config.payu.com"
+    ],
+    "inline": [
+      "OpenPayU.Installments.miniInstallment("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "https://credit-widget-config.payu.com/v2_0/*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "woo-payu-payment-gateway/woocommerce-gateway-payu.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://developers.payu.com/europe/docs/payment-solutions/credit/widget/",
+    "https://static.payu.com/res/v2/widget-mini-installments.js",
+    "https://poland.payu.com/prywatnosc/polityka-prywatnosci-payu/",
+    "https://plugins.svn.wordpress.org/woo-payu-payment-gateway/trunk/woocommerce-gateway-payu.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-16"
+}

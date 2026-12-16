@@ -1,0 +1,73 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "walley",
+  "version": 1,
+  "name": "Walley Checkout",
+  "provider": "Norion Bank AB",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.walley.se/dataskydd/",
+  "dataCountry": "EU/EEA and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "checkout.collector.se",
+      "checkout-uat.collector.se",
+      "api.walleypay.com/walley-checkout-loader.js",
+      "api.uat.walleydev.com/walley-checkout-loader.js",
+      "checkout.walleypay.com",
+      "checkout.uat.walleydev.com",
+      "cdn.walleypay.com/font/",
+      "cdn.uat.walleydev.com/font/",
+      "cdn.walleypay.com/img/checkout/",
+      "cdn.uat.walleydev.com/img/checkout/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "walley"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "collector-checkout-for-woocommerce/collector-checkout-for-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.walley.se/dataskydd/",
+    "https://www.walleypay.com/data-protection/",
+    "https://www.walleypay.com/cookieinfo-settings/",
+    "https://dev.walleypay.com/docs/checkout/introduction/",
+    "https://dev.walleypay.com/docs/checkout/endpoints/",
+    "https://dev.walleypay.com/docs/checkout/renderiframe/",
+    "https://dev.walleypay.com/docs/checkout/content-security-policy/",
+    "https://dev.walleypay.com/docs/checkout/widgets/part-payment-widget/",
+    "https://checkout.collector.se/collector-checkout-loader.js",
+    "https://checkout.collector.se/walley-checkout-loader.js",
+    "https://checkout-uat.collector.se/collector-checkout-loader.js",
+    "https://checkout-uat.collector.se/walley-checkout-loader.js",
+    "https://api.walleypay.com/walley-checkout-loader.js",
+    "https://api.uat.walleydev.com/walley-checkout-loader.js",
+    "https://checkout.walleypay.com/b2c/",
+    "https://checkout.uat.walleydev.com/b2c/",
+    "https://checkout.walleypay.com/assets/index-LlUdpH_n.js",
+    "https://checkout.walleypay.com/assets/package-checkout-v2-Cl-e7Jzq.js",
+    "https://checkout.walleypay.com/assets/package-domain-RGXKsaBo.js",
+    "https://checkout.walleypay.com/assets/package-interaction-D8RhBlzk.js",
+    "https://checkout.walleypay.com/assets/package-language-BjyNLE2k.js",
+    "https://checkout.walleypay.com/assets/package-react-15qLvD79.js",
+    "https://checkout.uat.walleydev.com/assets/package-react-15qLvD79.js",
+    "https://checkout.walleypay.com/assets/rolldown-runtime-BLXQ4ufn.js",
+    "https://checkout.walleypay.com/assets/vendor-DRsvhqxq.js",
+    "https://wordpress.org/plugins/collector-checkout-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/collector-checkout-for-woocommerce/trunk/collector-checkout-for-woocommerce.php",
+    "https://plugins.svn.wordpress.org/collector-checkout-for-woocommerce/trunk/includes/collector-checkout-for-woocommerce-functions.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-15"
+}

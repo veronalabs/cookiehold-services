@@ -1,0 +1,64 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "hitpay",
+  "version": 1,
+  "name": "HitPay",
+  "provider": "HitPay Payment Solutions Pte. Ltd.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://hitpayapp.com/privacy-policy",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "hit-pay.com/hitpay.js",
+      "hit-pay.com/hitpay-main.js",
+      "api.hit-pay.com",
+      "api.sandbox.hit-pay.com",
+      "securecheckout.hit-pay.com",
+      "securecheckout.sandbox.hit-pay.com"
+    ],
+    "frames": [
+      "hit-pay.com/hitpay-iframe.html"
+    ],
+    "inline": [
+      "window.HitPay.init(",
+      "window.HitPay.toggle("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "hitpay-payment-gateway/hitpay-payment-gateway.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://hitpayapp.com/privacy-policy",
+    "https://hitpayapp.com/blog/hitpay-dropin-ui",
+    "https://docs.hitpayapp.com/plugins/woocommerce",
+    "https://docs.hitpayapp.com/security",
+    "https://hit-pay.com/hitpay.js",
+    "https://sandbox.hit-pay.com/hitpay.js",
+    "https://hit-pay.com/hitpay-iframe.html",
+    "https://sandbox.hit-pay.com/hitpay-iframe.html",
+    "https://hit-pay.com/hitpay-main.js",
+    "https://sandbox.hit-pay.com/hitpay-main.js",
+    "https://securecheckout.hit-pay.com/icons/payment-methods/duitnow.png",
+    "https://securecheckout.sandbox.hit-pay.com/icons/payment-methods/duitnow.png",
+    "https://hit-pay.com/",
+    "https://sandbox.hit-pay.com/",
+    "https://hitpayapp.com/",
+    "https://wordpress.org/plugins/hitpay-payment-gateway/",
+    "https://plugins.svn.wordpress.org/hitpay-payment-gateway/trunk/hitpay-payment-gateway.php",
+    "https://plugins.svn.wordpress.org/hitpay-payment-gateway/trunk/includes/regular-checkout.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-15"
+}

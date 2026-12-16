@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "worldline",
+  "version": 1,
+  "name": "Worldline Global Online Pay",
+  "provider": "",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://worldline.com/en/compliancy/privacy",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "payment.direct.worldline-solutions.com",
+      "payment.preprod.direct.worldline-solutions.com",
+      "payment.direct.ecom.worldline-solutions.com",
+      "payment.direct.ecom.preprod.worldline-solutions.com"
+    ],
+    "inline": [
+      "new Tokenizer(hostedTokenizationUrl,"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "worldline-for-woocommerce/worldline-for-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://developer.worldline.com/en/home/merchants",
+    "https://worldline.com/en/compliancy/privacy",
+    "https://worldline.com/en/home/privacy.html",
+    "https://docs.connect.worldline-solutions.com/privacy-policy/",
+    "https://docs.direct.worldline-solutions.com/en/integration/basic-integration-methods/hosted-tokenization-page",
+    "https://docs.direct.worldline-solutions.com/en/integration/api-developer-guide/api",
+    "https://payment.direct.worldline-solutions.com/hostedtokenization/js/client/tokenizer.min.js",
+    "https://payment.preprod.direct.worldline-solutions.com/hostedtokenization/js/client/tokenizer.min.js",
+    "https://payment.direct.ecom.worldline-solutions.com/hostedtokenization/js/client/tokenizer.min.js",
+    "https://payment.direct.ecom.preprod.worldline-solutions.com/hostedtokenization/js/client/tokenizer.min.js",
+    "https://support.legacy.worldline-solutions.com/en/cookie/",
+    "https://wordpress.org/plugins/worldline-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/worldline-for-woocommerce/trunk/worldline-for-woocommerce.php",
+    "https://plugins.svn.wordpress.org/worldline-for-woocommerce/trunk/config.php",
+    "https://plugins.svn.wordpress.org/worldline-for-woocommerce/trunk/modules/worldline/worldline-hosted-tokenization-gateway/src/HostedTokenizationGatewayModule.php",
+    "https://plugins.svn.wordpress.org/bambora-online-checkout/trunk/bambora-online-checkout.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-15"
+}
