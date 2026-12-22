@@ -33,6 +33,15 @@ test('a valid service passes', () => {
   assert.deepEqual(checkServices(files(service())), []);
 });
 
+test('WordPress plugin names can use capitals in the main file only', () => {
+  const check = (path) => checkServices(files(service({ wordpress: { plugins: [path], handles: [] } })));
+  assert.deepEqual(check('zoho-forms/zohoForms.php'), []);
+  assert.deepEqual(check('pinterest-pin-it-button-on-image-hover-and-post/pinterest-pin-It-button.php'), []);
+  for (const path of ['Zoho-forms/zohoForms.php', 'zoho-forms/zohoForms.PHP', 'zoho-forms/sub/zohoForms.php']) {
+    assert.equal(only(check(path), '/wordpress/plugins/0').length, 1, path);
+  }
+});
+
 test('a service must say where its facts come from and when they were checked', () => {
   const { sources, checked, ...rest } = service();
   const problems = checkServices(files(rest));

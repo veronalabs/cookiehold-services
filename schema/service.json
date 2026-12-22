@@ -116,9 +116,9 @@
       "properties": {
         "plugins": {
           "type": "array",
-          "items": { "type": "string", "pattern": "^[a-z0-9_.-]+/[a-z0-9_.-]+\\.php$" },
+          "items": { "type": "string", "pattern": "^[a-z0-9_.-]+/[A-Za-z0-9_.-]+\\.php$" },
           "uniqueItems": true,
-          "description": "Plugins that usually add this service, as folder/main-file.php."
+          "description": "Plugins that usually add this service, as folder/main-file.php. Use the lowercase slug and keep the file name's original case."
         },
         "handles": {
           "type": "array",
