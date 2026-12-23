@@ -5,7 +5,7 @@
   "name": "Swetrix",
   "provider": "Swetrix Ltd",
   "category": "statistics",
-  "purpose": "Measures visits without cookies.",
+  "purpose": "Measures visits and optional session recordings.",
   "privacyUrl": "https://swetrix.com/privacy",
   "dataCountry": "EU (Germany); UK and USA via service providers",
   "legalBasis": "consent",
@@ -13,7 +13,8 @@
     "hosts": [
       "swetrix.org",
       "api.swetrix.com",
-      "cdn.jsdelivr.net/npm/swetrix"
+      "cdn.jsdelivr.net/npm/swetrix",
+      "jsdelivr.net/npm/swetrix"
     ],
     "inline": [
       "swetrix.init(",
