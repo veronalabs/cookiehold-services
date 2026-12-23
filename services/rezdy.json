@@ -1,0 +1,46 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "rezdy",
+  "version": 1,
+  "name": "Rezdy",
+  "provider": "Rezdy Pty Limited",
+  "category": "functional",
+  "purpose": "Lets visitors book tours and activities.",
+  "privacyUrl": "https://rezdy.com/privacy-policy/",
+  "dataCountry": "EU, Canada, Australia, USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "rezdy.com/pluginJs",
+      "rezdy.com/ajax",
+      "widgets.rezdy.com"
+    ],
+    "frames": [
+      "rezdy.com/catalog",
+      "rezdy.com/catalogWidget",
+      "rezdy.com/calendarWidget",
+      "rezdy.com/book",
+      "rezdy.com/product"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://demo.rezdy.com/pluginJs",
+    "https://rezdy.com/website-tools/",
+    "https://rezdy.com/security/",
+    "https://rezdy.com/privacy-policy/",
+    "https://rezdy.com/booking-software-terms-and-conditions/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

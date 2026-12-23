@@ -1,0 +1,58 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "cliniko",
+  "version": 1,
+  "name": "Cliniko",
+  "provider": "Red Guava Pty Ltd",
+  "category": "functional",
+  "purpose": "Lets visitors book clinic appointments.",
+  "privacyUrl": "https://www.cliniko.com/policies/privacy/",
+  "dataCountry": "Australia, UK, Canada or EU (Ireland) by account; USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.cliniko.com"
+    ],
+    "frames": [
+      "cliniko.com/bookings"
+    ],
+    "inline": [
+      "cliniko-bookings-resize",
+      "cliniko-bookings-page"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_cliniko_app_session",
+      "lifetime": "Session",
+      "purpose": "Maintains the visitor's booking session.",
+      "httpOnly": true
+    },
+    {
+      "name": "onlineBookingsLocalDataConsent",
+      "lifetime": "1 year",
+      "purpose": "Remembers cookie consent on Cliniko booking pages."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.cliniko.com/policies/privacy/",
+    "https://www.cliniko.com/policies/cookies/",
+    "https://www.cliniko.com/security/",
+    "https://help.cliniko.com/en/articles/1877915-cliniko-subprocessors",
+    "https://help.cliniko.com/en/articles/1023839-embed-online-bookings-in-your-website",
+    "https://help.cliniko.com/en/articles/5946172-connect-cliniko-online-bookings-with-google-analytics-4-embedded",
+    "https://help.cliniko.com/en/articles/4726326-tracking-the-referral-source-in-google-analytics-with-cliniko-online-bookings-embedded",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

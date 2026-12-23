@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "savvycal",
+  "version": 1,
+  "name": "SavvyCal",
+  "provider": "SavvyCal, Inc.",
+  "category": "functional",
+  "purpose": "Lets visitors book appointments.",
+  "privacyUrl": "https://savvycal.com/privacy",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "embed.savvycal.com",
+      "js.savvycal.app"
+    ],
+    "frames": [
+      "savvycal.com",
+      "savvycal.app"
+    ],
+    "inline": [
+      "window.SavvyCal=window.SavvyCal||function",
+      "SavvyCal('init'",
+      "SavvyCal('inline'",
+      "SavvyCal('open'",
+      "SavvyCal.openPopup("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://savvycal.com/privacy",
+    "https://savvycal.com/cookie-policy",
+    "https://savvycal.com/dpa",
+    "https://savvycal.com/data-processors",
+    "https://docs.savvycal.com/embedding-links-on-your-website",
+    "https://docs.savvycal.app/embedding/booking-embed",
+    "https://docs.savvycal.app/embedding/booking-embed-v1",
+    "https://embed.savvycal.com/v1/embed.js",
+    "https://js.savvycal.app/v2/embed.js",
+    "https://js.savvycal.app/v1/booking-embed.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

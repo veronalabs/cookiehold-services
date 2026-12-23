@@ -1,0 +1,52 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "headway",
+  "version": 1,
+  "name": "Headway",
+  "provider": "Headway App, Inc.",
+  "category": "functional",
+  "purpose": "Shows a product changelog notification widget.",
+  "privacyUrl": "https://headwayapp.co/privacy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.headwayapp.co"
+    ],
+    "frames": [
+      "headway-widget.net"
+    ],
+    "inline": [
+      "cdn.headwayapp.co/widget.js",
+      "HW_config",
+      "Headway.init("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "HW_seenItems*",
+    "HW_readItems*",
+    "HW__seenItems*",
+    "HW__readItems*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://headwayapp.co/privacy",
+    "https://headwayapp.co/terms",
+    "https://headwayapp.co/security",
+    "https://docs.headwayapp.co/",
+    "https://docs.headwayapp.co/widget.md",
+    "https://cdn.headwayapp.co/widget.js",
+    "https://headway-widget.net/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

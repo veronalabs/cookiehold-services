@@ -1,0 +1,60 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "greenhouse",
+  "version": 1,
+  "name": "Greenhouse",
+  "provider": "Greenhouse Software, Inc.",
+  "category": "functional",
+  "purpose": "Shows embedded job listings.",
+  "privacyUrl": "https://www.greenhouse.com/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU (Germany) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "boards.greenhouse.io/embed/job_board/js",
+      "boards.eu.greenhouse.io/embed/job_board/js",
+      "app.greenhouse.io/embed/job_board/js",
+      "boards-api.greenhouse.io",
+      "api.greenhouse.io/v1/boards/",
+      "job-boards.cdn.greenhouse.io"
+    ],
+    "frames": [
+      "boards.greenhouse.io",
+      "boards.eu.greenhouse.io",
+      "job-boards.greenhouse.io",
+      "job-boards.eu.greenhouse.io"
+    ],
+    "inline": [
+      "Grnhse.Iframe.load("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "gh-test",
+    "gh-tracking"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "greenhouse-job-board/greenhouse-job-board.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.greenhouse.com/privacy-policy",
+    "https://www.greenhouse.com/cookie-notice",
+    "https://www.greenhouse.com/subprocessors-in-use",
+    "https://www.greenhouse.com/data-processing-addendum",
+    "https://docs.greenhouse.io/job-board.html",
+    "https://boards.greenhouse.io/embed/job_board/js?for=greenhouse",
+    "https://job-boards.greenhouse.io/embed/job_board?for=greenhouse",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/greenhouse-job-board/",
+    "https://plugins.svn.wordpress.org/greenhouse-job-board/trunk/greenhouse-job-board.php"
+  ],
+  "checked": "2026-12-23"
+}

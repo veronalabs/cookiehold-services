@@ -1,0 +1,61 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "personio",
+  "version": 1,
+  "name": "Personio",
+  "provider": "Personio SE & Co. KG",
+  "category": "functional",
+  "purpose": "Shows embedded job listings.",
+  "privacyUrl": "https://www.personio.com/privacy-policy/",
+  "dataCountry": "EU (Germany); possible transfers to other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "jobs.personio.de/xml",
+      "jobs.personio.com/xml",
+      "assets.cdn.personio.de/artifact-service/personio-jobs/"
+    ],
+    "frames": [
+      "jobs.personio.de",
+      "jobs.personio.com"
+    ],
+    "inline": [
+      "querySelector('#personio-iframe')"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "internal_channel_id",
+      "lifetime": "Session",
+      "purpose": "Identifies the recruiting channel for job applications."
+    },
+    {
+      "name": "external_posting_id",
+      "lifetime": "Session",
+      "purpose": "Identifies the external job posting for applications."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "personio-integration-light/personio-integration-light.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.personio.com/privacy-policy/",
+    "https://personio.jobs.personio.de/privacy-policy",
+    "https://developer.personio.de/docs/integration-via-iframe",
+    "https://developer.personio.de/docs/retrieving-open-job-positions",
+    "https://personio.jobs.personio.de/",
+    "https://personio.jobs.personio.com/",
+    "https://wordpress.org/plugins/personio-integration-light/",
+    "https://plugins.svn.wordpress.org/personio-integration-light/trunk/personio-integration-light.php"
+  ],
+  "checked": "2026-12-23"
+}

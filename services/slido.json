@@ -1,0 +1,70 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "slido",
+  "version": 1,
+  "name": "Slido",
+  "provider": "sli.do s.r.o.",
+  "category": "functional",
+  "purpose": "Embeds interactive live Q&A, polls and quizzes.",
+  "privacyUrl": "https://www.slido.com/terms#privacy-policy",
+  "dataCountry": "EU (Ireland, Germany), USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "app.sli.do",
+      "wall.sli.do",
+      "app.slido.com",
+      "wall.slido.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "Slido.Privacy",
+      "lifetime": "Up to 1 year",
+      "purpose": "Stores cookie consent preferences."
+    },
+    {
+      "name": "slido_*",
+      "lifetime": "Up to 1 year",
+      "purpose": "Keeps the Slido session and login active."
+    },
+    {
+      "name": "Slido.*",
+      "lifetime": "Up to 1 year",
+      "purpose": "Keeps the Slido session and settings active."
+    },
+    {
+      "name": "currentAccountUuid",
+      "lifetime": "Up to 1 year",
+      "purpose": "Identifies the active Slido account."
+    }
+  ],
+  "storage": [
+    "Slido.Privacy.LS"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.slido.com/terms",
+    "https://www.slido.com/terms#privacy-policy",
+    "https://www.slido.com/terms#service-providers",
+    "https://www.slido.com/cookie-policy",
+    "https://www.slido.com/security",
+    "https://www.slido.com/slido-dpa",
+    "https://www.slido.com/slido-spds",
+    "https://community.slido.com/live-video-embedding-250/embed-slido-into-a-website-408",
+    "https://app.sli.do/",
+    "https://wall.sli.do/",
+    "https://app.slido.com/",
+    "https://wall.slido.com/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

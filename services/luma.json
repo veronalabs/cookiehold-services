@@ -1,0 +1,64 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "luma",
+  "version": 1,
+  "name": "Luma",
+  "provider": "Luma Labs, Inc.",
+  "category": "functional",
+  "purpose": "Lets visitors register for events.",
+  "privacyUrl": "https://luma.com/privacy-policy",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "embed.luma.com",
+      "embed.lu.ma",
+      "web.lumacdn.com"
+    ],
+    "frames": [
+      "luma.com/embed/",
+      "lu.ma/embed/",
+      "luma.com/embed-checkout/",
+      "lu.ma/embed-checkout/"
+    ],
+    "inline": [
+      "luma.initCheckout("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "luma.did",
+      "lifetime": "120 days",
+      "purpose": "Identifies the visitor's device across Luma pages.",
+      "httpOnly": true
+    },
+    {
+      "name": "luma.first-page",
+      "lifetime": "120 days",
+      "purpose": "Records the first Luma page the visitor loaded.",
+      "httpOnly": true
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://luma.com/privacy-policy",
+    "https://luma.com/terms",
+    "https://luma.com/dpa",
+    "https://luma.com/security",
+    "https://help.luma.com/p/embed-luma-on-your-website",
+    "https://embed.luma.com/checkout-button.js",
+    "https://embed.lu.ma/checkout-button.js",
+    "https://github.com/luma-team/examples",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

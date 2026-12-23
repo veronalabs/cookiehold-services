@@ -1,0 +1,80 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "marker-io",
+  "version": 1,
+  "name": "Marker.io",
+  "provider": "Marker.io SRL",
+  "category": "functional",
+  "purpose": "Collects visual website bug reports and feedback.",
+  "privacyUrl": "https://marker.io/privacy",
+  "dataCountry": "EU (Ireland), USA, UK and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "edge.marker.io",
+      "api.marker.io",
+      "ssr.marker.io",
+      "media.marker.io",
+      "app.marker.io",
+      "s3.eu-west-1.amazonaws.com/marker.sessions.prod/",
+      "cdn.jsdelivr.net/npm/@marker.io/browser",
+      "unpkg.com/@marker.io/browser"
+    ],
+    "inline": [
+      "edge.marker.io/latest/shim.js",
+      "window.markerConfig",
+      "window.__Marker"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "marker_id_*",
+      "lifetime": "270 days",
+      "purpose": "Identifies an anonymous feedback reporter."
+    },
+    {
+      "name": "marker_session_*",
+      "lifetime": "14 days",
+      "purpose": "Keeps the anonymous feedback session active."
+    }
+  ],
+  "storage": [
+    "mrkrui",
+    "mrkrui:visibility-override",
+    "mrkrui:custom-url-param",
+    "mrkr:has-seen-btn-callout",
+    "mkr-sr-chunks-min",
+    "mkr-sr-tmp-min"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "marker-io/marker-io.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://marker.io/privacy",
+    "https://marker.io/cookie-policy",
+    "https://marker.io/dpa",
+    "https://marker.io/security",
+    "https://help.marker.io/en/articles/8034584-list-of-sub-processors",
+    "https://help.marker.io/en/articles/8034624-gdpr",
+    "https://help.marker.io/en/articles/4667238-install-the-widget",
+    "https://help.marker.io/en/articles/4621840-widget-javascript-sdk",
+    "https://help.marker.io/en/articles/4438000-content-security-policy-csp",
+    "https://help.marker.io/en/articles/6467575-wordpress-plugin",
+    "https://edge.marker.io/latest/shim.js",
+    "https://edge.marker.io/latest/86.v3.0.0.f90aa7a01351a23a5b6b.js",
+    "https://cdn.jsdelivr.net/npm/@marker.io/browser",
+    "https://unpkg.com/@marker.io/browser",
+    "https://wordpress.org/plugins/marker-io/",
+    "https://plugins.svn.wordpress.org/marker-io/trunk/marker-io.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

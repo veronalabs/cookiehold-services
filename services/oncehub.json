@@ -1,0 +1,66 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "oncehub",
+  "version": 1,
+  "name": "OnceHub",
+  "provider": "OnceHub Inc.",
+  "category": "functional",
+  "purpose": "Lets visitors book appointments.",
+  "privacyUrl": "https://www.oncehub.com/trustcenter/legal/privacynotice",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.oncehub.com",
+      "cdn3.onceplatform.com",
+      "assets.oncehub.com",
+      "ccgw.oncehub.com"
+    ],
+    "frames": [
+      "oncehub.com",
+      "scheduleonce.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "oh_conversation",
+      "lifetime": "30 minutes",
+      "purpose": "Keeps the visitor's chat or form session history."
+    },
+    {
+      "name": "oh_identify",
+      "lifetime": "90 days",
+      "purpose": "Remembers analytics consent and an anonymous visitor ID."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.oncehub.com/trustcenter/legal/privacynotice",
+    "https://www.oncehub.com/trustcenter/legal/cookienotice/",
+    "https://www.oncehub.com/trustcenter/legal/msa",
+    "https://www.oncehub.com/trustcenter/legal/dpa",
+    "https://www.oncehub.com/trustcenter/subprocessors/",
+    "https://help.oncehub.com/security-compliance/privacy/oncehub-cookies/",
+    "https://help.oncehub.com/scheduleonce/sharing-publishing/publishing-on-websites/website-embed/",
+    "https://help.oncehub.com/product/booking-calendars/sharing-embedding/how-to-embed-your-booking-calendar-on-your-website/",
+    "https://help.oncehub.com/product/routing-forms/sharing-embedding/embedding-your-routing-form-on-your-website/",
+    "https://help.oncehub.com/product/chatbots/embedding-your-chatbots-on-your-website/",
+    "https://cdn.oncehub.com/mergedjs/so.js",
+    "https://cdn.oncehub.com/mergedjs/ScheduleOnceEmbed.js",
+    "https://cdn.oncehub.com/cal/embed.js",
+    "https://cdn.oncehub.com/co/widget.js",
+    "https://cdn.oncehub.com/fo/form.js",
+    "https://cdn3.onceplatform.com/cal/embed.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

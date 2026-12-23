@@ -1,4 +1,12 @@
 {
+  "123formbuilder": {
+    "purpose": "يعرض النماذج المضمّنة.",
+    "cookies": {
+      "PHPSESSID-US": "يحافظ على الجلسة للنماذج المستضافة في الولايات المتحدة.",
+      "PHPSESSID-EU": "يحافظ على الجلسة للنماذج المستضافة في الاتحاد الأوروبي."
+    },
+    "machine": true
+  },
   "3bmeteo": {
     "purpose": "يعرض توقعات الطقس المضمّنة.",
     "machine": true
@@ -291,6 +299,13 @@
     },
     "machine": true
   },
+  "ashby": {
+    "purpose": "يعرض قوائم الوظائف المضمّنة.",
+    "cookies": {
+      "ashby_jb_cookie_consent_*": "يحفظ تفضيلات الموافقة على ملفات تعريف الارتباط للوحة الوظائف."
+    },
+    "machine": true
+  },
   "atome": {
     "purpose": "يعرض عروض الدفع لاحقا.",
     "machine": true
@@ -386,6 +401,10 @@
     },
     "machine": true
   },
+  "bamboohr": {
+    "purpose": "يعرض قوائم الوظائف المضمّنة.",
+    "machine": true
+  },
   "bandcamp": {
     "purpose": "يشغّل المقاطع الصوتية المضمّنة.",
     "machine": true
@@ -414,6 +433,20 @@
       "bv_metrics": "يقيس أداء ميزات آراء العملاء.",
       "BVBRANDID": "يقيس تفاعلات الزائر على هذا الموقع.",
       "BVBRANDSID": "يقيس التفاعلات خلال جلسة التصفح."
+    },
+    "machine": true
+  },
+  "beamer": {
+    "purpose": "يعرض تحديثات المنتج والإعلانات.",
+    "cookies": {
+      "_BEAMER_USER_ID_*": "يحدد الزائر للتحديثات والاستبيانات.",
+      "_BEAMER_FIRST_VISIT_*": "يسجل تاريخ أول زيارة للزائر.",
+      "_BEAMER_DATE_*": "يسجل آخر وقت فتح فيه الزائر موجز التحديثات.",
+      "_BEAMER_BOOSTED_ANNOUNCEMENT_DATE_*": "يسجل وقت مشاهدة الإعلانات المميزة.",
+      "_BEAMER_LAST_UPDATE_*": "يسجل آخر مرة تم فيها التحقق من التحديثات.",
+      "_BEAMER_LAST_POST_SHOWN_*": "يتذكر آخر معاينة إعلان تم عرضها.",
+      "_BEAMER_LAST_PUSH_PROMPT_INTERACTION_*": "يتذكر آخر تفاعل مع طلب الإشعارات.",
+      "_BEAMER_SOUND_PLAYED_*": "يتذكر ما إذا تم تشغيل صوت الإشعار."
     },
     "machine": true
   },
@@ -455,6 +488,13 @@
     "purpose": "يعالج المدفوعات ويمنع الاحتيال.",
     "cookies": {
       "clientside-cookie": "يحدد الجهاز لمنع الاحتيال في الدفع."
+    },
+    "machine": true
+  },
+  "bokun": {
+    "purpose": "يتيح للزوار حجز الجولات والأنشطة.",
+    "cookies": {
+      "bokunSessionId_*": "يحافظ على جلسة أداة الحجز."
     },
     "machine": true
   },
@@ -592,6 +632,13 @@
     "purpose": "يعرض نماذج الاشتراك في رسائل البريد الإلكتروني.",
     "cookies": {
       "campaignMonitorViewedIds": "يتذكر نماذج الاشتراك التي عرضت من قبل."
+    },
+    "machine": true
+  },
+  "canny": {
+    "purpose": "يضمّن لوحات ملاحظات المنتج وسجلات التغييرات.",
+    "cookies": {
+      "__canny__browserTheme": "يحفظ المظهر المفضل الفاتح أو الداكن."
     },
     "machine": true
   },
@@ -797,8 +844,25 @@
     },
     "machine": true
   },
+  "cliniko": {
+    "purpose": "يتيح للزوار حجز مواعيد العيادات.",
+    "cookies": {
+      "_cliniko_app_session": "يحافظ على جلسة حجز الزائر.",
+      "onlineBookingsLocalDataConsent": "يتذكر موافقة ملفات تعريف الارتباط على صفحات حجز Cliniko."
+    },
+    "machine": true
+  },
   "clip": {
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
+  "cloudbeds": {
+    "purpose": "يتيح للزوار البحث عن الغرف وحجزها.",
+    "cookies": {
+      "csrf_accessa_cookie": "يحمي نماذج الحجز من تزوير الطلبات.",
+      "acessa_session": "يحافظ على جلسة محرك الحجز.",
+      "acessa_session_enabled": "يتحقق من نشاط جلسة الحجز."
+    },
     "machine": true
   },
   "cloudflare-stream": {
@@ -1277,6 +1341,16 @@
     "purpose": "يقيس الزيارات دون ملفات تعريف الارتباط.",
     "machine": true
   },
+  "featurebase": {
+    "purpose": "يضمّن أدوات الملاحظات وسجل التغييرات والدعم.",
+    "cookies": {
+      "featurebase_*": "يدير الجلسات والمصادقة وميزات الأداة الأساسية.",
+      "featurebase-anon-id-*": "يحدد الزوار المجهولين المتفاعلين مع الأدوات.",
+      "featurebase-access-*": "يحفظ رمز مصادقة الزائر.",
+      "__Host-featurebase-sdk-access-*": "يحفظ رمز مصادقة SDK على البوابات."
+    },
+    "machine": true
+  },
   "feedaty": {
     "purpose": "يعرض آراء العملاء وتقييماتهم.",
     "machine": true
@@ -1310,6 +1384,10 @@
       "__Host-figma.did": "يحدد المتصفح لملفات Figma المضمّنة.",
       "figma.session": "يحافظ على نشاط جلسة Figma."
     },
+    "machine": true
+  },
+  "fillout": {
+    "purpose": "يعرض النماذج المضمّنة.",
     "machine": true
   },
   "firstpromoter": {
@@ -1517,6 +1595,14 @@
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
   },
+  "gloriafood": {
+    "purpose": "يتيح للزوار طلب الطعام وحجز الطاولات.",
+    "cookies": {
+      "gf.functionality.consent": "يحفظ تفضيلات الموافقة على ملفات تعريف الارتباط.",
+      "glf.functionality_consent": "يحفظ تفضيلات الموافقة على ملفات تعريف الارتباط."
+    },
+    "machine": true
+  },
   "gls": {
     "purpose": "يتيح اختيار نقطة لاستلام الطرود.",
     "machine": true
@@ -1686,6 +1772,10 @@
     },
     "machine": true
   },
+  "greenhouse": {
+    "purpose": "يعرض قوائم الوظائف المضمّنة.",
+    "machine": true
+  },
   "gtranslate": {
     "purpose": "يترجم الصفحة إلى لغات أخرى.",
     "machine": true
@@ -1716,6 +1806,10 @@
       "hmt_id": "إحصاءات الخدمة ودعم إمكانية الوصول.",
       "hc_accessibility": "يفعّل وضع إمكانية الوصول في hCaptcha."
     },
+    "machine": true
+  },
+  "headway": {
+    "purpose": "يعرض أداة إشعارات سجل تغييرات المنتج.",
     "machine": true
   },
   "heap": {
@@ -1915,6 +2009,10 @@
       "rrCookie_affiliateInfo*": "يتذكر المصدر التسويقي ورقم الهاتف.",
       "invoca_id": "يتذكر الحملة التسويقية المختارة."
     },
+    "machine": true
+  },
+  "involve-me": {
+    "purpose": "يعرض الاختبارات والحاسبات والنماذج المضمّنة.",
     "machine": true
   },
   "islamicfinder": {
@@ -2159,6 +2257,15 @@
     "purpose": "يدير إتمام الشراء ويعالج المدفوعات.",
     "machine": true
   },
+  "lever": {
+    "purpose": "يعرض قوائم الوظائف المضمّنة.",
+    "cookies": {
+      "lever-referer-*": "يحفظ الصفحة المُحيلة لطلبات التوظيف.",
+      "lever-origin-*": "يحفظ مصدر طلب المرشح.",
+      "lever-source-*": "يحفظ مصدر التوظيف للمرشح."
+    },
+    "machine": true
+  },
   "libsyn": {
     "purpose": "يشغّل حلقات البودكاست المضمّنة.",
     "machine": true
@@ -2279,6 +2386,14 @@
     },
     "machine": true
   },
+  "luma": {
+    "purpose": "يتيح للزوار التسجيل في الفعاليات.",
+    "cookies": {
+      "luma.did": "يحدد جهاز الزائر عبر صفحات Luma.",
+      "luma.first-page": "يسجل أول صفحة Luma فتحها الزائر."
+    },
+    "machine": true
+  },
   "mailchimp": {
     "purpose": "يتتبع الزيارات للتسويق عبر البريد الإلكتروني.",
     "cookies": {
@@ -2357,6 +2472,14 @@
     "purpose": "يعرض الخرائط المضمّنة.",
     "cookies": {
       "User-Id": "يختبر التغييرات في مظهر الخريطة وميزاتها."
+    },
+    "machine": true
+  },
+  "marker-io": {
+    "purpose": "يجمع تقارير الأخطاء المرئية والملاحظات.",
+    "cookies": {
+      "marker_id_*": "يحدد مُرسِل الملاحظات المجهول.",
+      "marker_session_*": "يحافظ على نشاط جلسة الملاحظات المجهولة."
     },
     "machine": true
   },
@@ -2739,6 +2862,14 @@
     "purpose": "يشغل حلقات البودكاست المضمّنة.",
     "machine": true
   },
+  "oncehub": {
+    "purpose": "يتيح للزوار حجز المواعيد.",
+    "cookies": {
+      "oh_conversation": "يحفظ سجل محادثة أو نموذج الزائر.",
+      "oh_identify": "يتذكر موافقة التحليلات ومعرّف الزائر المجهول."
+    },
+    "machine": true
+  },
   "onesignal": {
     "purpose": "يرسل إشعارات فورية عبر المتصفح ورسائل داخل التطبيق.",
     "machine": true
@@ -2768,6 +2899,17 @@
     "purpose": "يتيح للزوار حجز طاولة في مطعم.",
     "cookies": {
       "ot_widget_dtp_values": "يتذكر التاريخ والوقت وعدد الأشخاص المختار للحجز."
+    },
+    "machine": true
+  },
+  "opinionstage": {
+    "purpose": "يعرض الاستطلاعات والاختبارات والنماذج المضمّنة.",
+    "cookies": {
+      "_os_session_v2": "يحمي الأدوات المضمّنة من الاستخدام الآلي المسيء.",
+      "anonymous_votes": "يتذكر أصوات الاستطلاع لمنع التكرار.",
+      "osft_full_url": "يسجل رابط الأداة في أول تفاعل.",
+      "osft_user_agent": "يسجل وكيل المتصفح في أول تفاعل.",
+      "osft_time": "يسجل وقت الزيارة الأولى."
     },
     "machine": true
   },
@@ -2859,6 +3001,10 @@
   },
   "pagbank": {
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
+  "paperform": {
+    "purpose": "يعرض النماذج المضمّنة.",
     "machine": true
   },
   "parsely": {
@@ -2963,6 +3109,14 @@
       "_pendo_latestDismissedAutoAt.*": "يتذكر وقت إغلاق الدليل الإرشادي.",
       "_pendo_guides_blocked.*": "يتجنب تكرار طلب الأدلة الإرشادية المحظورة.",
       "_pendo_launcher-closed.*": "يتذكر إغلاق أداة فتح الأدلة الإرشادية."
+    },
+    "machine": true
+  },
+  "personio": {
+    "purpose": "يعرض قوائم الوظائف المضمّنة.",
+    "cookies": {
+      "internal_channel_id": "يحدد قناة التوظيف لطلبات الوظائف.",
+      "external_posting_id": "يحدد إعلان الوظيفة الخارجي للطلبات."
     },
     "machine": true
   },
@@ -3274,6 +3428,10 @@
     "purpose": "يعرض شارات السمعة والتحقق.",
     "machine": true
   },
+  "recruitee": {
+    "purpose": "يعرض قوائم الوظائف المضمّنة.",
+    "machine": true
+  },
   "reddit-embed": {
     "purpose": "يعرض منشورات Reddit وتعليقاته المضمّنة.",
     "machine": true
@@ -3301,6 +3459,10 @@
     "purpose": "يقرأ نصوص الموقع بصوت مسموع.",
     "machine": true
   },
+  "resy": {
+    "purpose": "يتيح للزوار حجز طاولات المطاعم.",
+    "machine": true
+  },
   "reverbnation": {
     "purpose": "يشغّل المقاطع الصوتية المضمّنة.",
     "machine": true
@@ -3320,6 +3482,14 @@
       "revo_hardware_id": "يحدد المتصفح لفحوصات أمان الجهاز.",
       "_rev_pay_client_region": "يحفظ المنطقة المكتشفة للزائر في Revolut Pay."
     },
+    "machine": true
+  },
+  "rezdy": {
+    "purpose": "يتيح للزوار حجز الجولات والأنشطة.",
+    "machine": true
+  },
+  "riddle": {
+    "purpose": "يعرض الاختبارات والاستطلاعات والاستبيانات المضمّنة.",
     "machine": true
   },
   "robokassa": {
@@ -3378,6 +3548,10 @@
     "purpose": "يتيح اختيار خزانة لاستلام الطرود عند إتمام الشراء.",
     "machine": true
   },
+  "savvycal": {
+    "purpose": "يتيح للزوار حجز المواعيد.",
+    "machine": true
+  },
   "scalapay": {
     "purpose": "يعرض خيارات الدفع بالتقسيط.",
     "machine": true
@@ -3434,6 +3608,10 @@
   },
   "setmore": {
     "purpose": "يتيح للزوار حجز المواعيد.",
+    "machine": true
+  },
+  "sevenrooms": {
+    "purpose": "يتيح للزوار حجز الطاولات والفعاليات.",
     "machine": true
   },
   "sezzle": {
@@ -3592,6 +3770,16 @@
   },
   "slideshare": {
     "purpose": "يعرض شرائح مضمّنة.",
+    "machine": true
+  },
+  "slido": {
+    "purpose": "يضمّن الأسئلة والأجوبة المباشرة والاستطلاعات.",
+    "cookies": {
+      "Slido.Privacy": "يحفظ تفضيلات الموافقة على ملفات تعريف الارتباط.",
+      "slido_*": "يحافظ على نشاط جلسة Slido وتسجيل الدخول.",
+      "Slido.*": "يحافظ على نشاط جلسة Slido وإعداداتها.",
+      "currentAccountUuid": "يحدد حساب Slido النشط."
+    },
     "machine": true
   },
   "slimstat": {
@@ -3922,8 +4110,16 @@
     },
     "machine": true
   },
+  "thefork": {
+    "purpose": "يتيح للزوار حجز طاولات المطاعم.",
+    "machine": true
+  },
   "threads": {
     "purpose": "يعرض منشورات مضمّنة.",
+    "machine": true
+  },
+  "ticket-tailor": {
+    "purpose": "يتيح للزوار شراء تذاكر الفعاليات.",
     "machine": true
   },
   "tidio": {
@@ -4085,6 +4281,10 @@
     },
     "machine": true
   },
+  "userback": {
+    "purpose": "يجمع ملاحظات الموقع والاستبيانات والتسجيلات.",
+    "machine": true
+  },
   "userheat": {
     "purpose": "يقيس النقرات والتمرير وحركات الفأرة.",
     "machine": true
@@ -4150,6 +4350,10 @@
     "cookies": {
       "vidalytics_uid": "يحدد المشاهدين العائدين لتحليلات الفيديو وتتبع التحويلات."
     },
+    "machine": true
+  },
+  "videoask": {
+    "purpose": "يعرض نماذج الفيديو التفاعلية المضمّنة.",
     "machine": true
   },
   "videopress": {
@@ -4374,6 +4578,13 @@
   },
   "wordpress-org": {
     "purpose": "يوفر رموز WordPress التعبيرية وصوره.",
+    "machine": true
+  },
+  "workable": {
+    "purpose": "يعرض قوائم الوظائف المضمّنة.",
+    "cookies": {
+      "wmc": "يحدد الزوار عبر قوائم الوظائف المضمّنة."
+    },
     "machine": true
   },
   "worldline": {

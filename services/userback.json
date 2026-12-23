@@ -1,0 +1,64 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "userback",
+  "version": 1,
+  "name": "Userback",
+  "provider": "Userback Pty Ltd",
+  "category": "functional",
+  "purpose": "Collects website feedback, surveys and replays.",
+  "privacyUrl": "https://userback.io/privacy/",
+  "dataCountry": "USA, Australia and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "static.userback.io",
+      "api.userback.io",
+      "events.userback.io",
+      "proxy-screenshot.userback.io",
+      "cdn.jsdelivr.net/npm/@userback/widget",
+      "unpkg.com/@userback/widget"
+    ],
+    "inline": [
+      "static.userback.io/widget/v1.js",
+      "Userback.access_token",
+      "Userback.init("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "ubwc",
+    "userback_finger_print",
+    "_ub_session_id",
+    "_ub_session_sequence",
+    "_ub_session_start_time",
+    "_ub_session_events"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "userback/index.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://userback.io/privacy/",
+    "https://userback.io/dpa/",
+    "https://userback.io/userback-gdpr/",
+    "https://userback.io/userback-subprocessors/",
+    "https://userback.io/security/",
+    "https://support.userback.io/en/articles/11958045-privacy-and-cookies",
+    "https://support.userback.io/en/articles/5209213-install-the-userback-widget-on-your-website",
+    "https://docs.userback.io/docs/widget-installation-methods",
+    "https://static.userback.io/widget/v1.js",
+    "https://cdn.jsdelivr.net/npm/@userback/widget",
+    "https://unpkg.com/@userback/widget",
+    "https://wordpress.org/plugins/userback/",
+    "https://plugins.svn.wordpress.org/userback/trunk/index.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "ticket-tailor",
+  "version": 1,
+  "name": "Ticket Tailor",
+  "provider": "Zimma Ltd",
+  "category": "functional",
+  "purpose": "Lets visitors buy event tickets.",
+  "privacyUrl": "https://www.tickettailor.com/legal/privacy-policy",
+  "dataCountry": "EU (Ireland, France), UK; worldwide CDN and transfers to USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.tickettailor.com",
+      "app.tickettailorassets.com",
+      "uploads.tickettailorassets.com"
+    ],
+    "frames": [
+      "tickettailor.com",
+      "buytickets.at"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "tt_embedder_origin"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "ticket-tailor/ticket-tailor-sell-tickets-online.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.tickettailor.com/legal/privacy-policy",
+    "https://www.tickettailor.com/legal/cookie-policy",
+    "https://www.tickettailor.com/legal/gdpr",
+    "https://www.tickettailor.com/legal/gdpr-third-parties",
+    "https://www.tickettailor.com/legal/ticket-tailor-security",
+    "https://help.tickettailor.com/en/articles/950997-how-to-embed-a-box-office-widget-on-your-website",
+    "https://help.tickettailor.com/en/articles/6453327-can-i-have-a-custom-cookie-banner-on-my-event-page",
+    "https://help.tickettailor.com/en/articles/14288695-how-to-use-the-ticket-tailor-widget-with-a-content-security-policy-csp",
+    "https://cdn.tickettailor.com/js/widgets/min/widget.js",
+    "https://app.tickettailorassets.com/js/TTCheckout.js",
+    "https://wordpress.org/plugins/ticket-tailor/",
+    "https://plugins.svn.wordpress.org/ticket-tailor/trunk/ticket-tailor-sell-tickets-online.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "beamer",
+  "version": 1,
+  "name": "Beamer",
+  "provider": "Joincube, Inc.",
+  "category": "functional",
+  "purpose": "Shows product updates and announcements.",
+  "privacyUrl": "https://www.getbeamer.com/privacy-policy",
+  "dataCountry": "USA or EU by account",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "app.getbeamer.com",
+      "backend.getbeamer.com",
+      "push.getbeamer.com",
+      "static.getbeamer.com",
+      "functions.getbeamer.com"
+    ],
+    "inline": [
+      "app.getbeamer.com/js/beamer-embed.js",
+      "beamer_config"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_BEAMER_USER_ID_*",
+      "lifetime": "300 days",
+      "purpose": "Identifies the visitor for updates and surveys."
+    },
+    {
+      "name": "_BEAMER_FIRST_VISIT_*",
+      "lifetime": "300 days",
+      "purpose": "Records the date of the visitor's first visit."
+    },
+    {
+      "name": "_BEAMER_DATE_*",
+      "lifetime": "300 days",
+      "purpose": "Records when the visitor last opened the feed."
+    },
+    {
+      "name": "_BEAMER_BOOSTED_ANNOUNCEMENT_DATE_*",
+      "lifetime": "300 days",
+      "purpose": "Records when boosted announcements were seen."
+    },
+    {
+      "name": "_BEAMER_LAST_UPDATE_*",
+      "lifetime": "300 days",
+      "purpose": "Records when the feed last checked for updates."
+    },
+    {
+      "name": "_BEAMER_LAST_POST_SHOWN_*",
+      "lifetime": "300 days",
+      "purpose": "Remembers the last announcement preview shown."
+    },
+    {
+      "name": "_BEAMER_LAST_PUSH_PROMPT_INTERACTION_*",
+      "lifetime": "300 days",
+      "purpose": "Remembers the last push prompt interaction."
+    },
+    {
+      "name": "_BEAMER_SOUND_PLAYED_*",
+      "lifetime": "7 days",
+      "purpose": "Remembers whether the notification sound was played."
+    }
+  ],
+  "storage": [
+    "_BEAMER_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "beamer/index.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.getbeamer.com/privacy-policy",
+    "https://www.getbeamer.com/terms-of-service",
+    "https://app.getbeamer.com/js/beamer-embed.js",
+    "https://wordpress.org/plugins/beamer/",
+    "https://plugins.svn.wordpress.org/beamer/trunk/index.php"
+  ],
+  "checked": "2026-12-23"
+}

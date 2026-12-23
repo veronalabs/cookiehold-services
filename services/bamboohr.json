@@ -1,0 +1,48 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "bamboohr",
+  "version": 1,
+  "name": "BambooHR",
+  "provider": "Bamboo HR LLC",
+  "category": "functional",
+  "purpose": "Shows embedded job listings.",
+  "privacyUrl": "https://www.bamboohr.com/legal/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU (Ireland), Canada and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "bamboohr.com/js/embed.js",
+      "bamboohr.com/js/jobs2.php",
+      "bamboohr.com/jobs/embed2.php",
+      "bamboohr.com/jobs/embed.php",
+      "bamboohr.com/css/jobs-embed.css",
+      "resources.bamboohr.com/images/footer-logo.png"
+    ],
+    "frames": [
+      "bamboohr.com/careers",
+      "bamboohr.com/jobs/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.bamboohr.com/legal/privacy-policy",
+    "https://www.bamboohr.com/legal/terms-of-service",
+    "https://www.bamboohr.com/legal/security",
+    "https://www.bamboohr.com/legal/data-processing-agreement",
+    "https://careers.bamboohr.com/js/embed.js",
+    "https://bamboohr.bamboohr.com/js/jobs2.php",
+    "https://zapier.bamboohr.com/jobs/embed2.php?version=1.0.0&format=json",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "123formbuilder",
+  "version": 1,
+  "name": "123FormBuilder",
+  "provider": "123FORMBUILDER S.R.L.",
+  "category": "functional",
+  "purpose": "Shows embedded forms.",
+  "privacyUrl": "https://www.123formbuilder.com/termsofservice.html#data-privacy",
+  "dataCountry": "USA or EU by account (AWS); Romania (EU); other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "form.123formbuilder.com/embed/",
+      "form-eu.123formbuilder.com/embed/",
+      "eu.123formbuilder.com/embed/",
+      "cdn.123formbuilder.com"
+    ],
+    "frames": [
+      "form.123formbuilder.com",
+      "form-eu.123formbuilder.com",
+      "eu.123formbuilder.com",
+      "123formbuilder.com/form-",
+      "123formbuilder.com/my-contact-form-",
+      "123contactform.com/form-"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "PHPSESSID-US",
+      "lifetime": "Session",
+      "purpose": "Maintains the session for US-hosted forms."
+    },
+    {
+      "name": "PHPSESSID-EU",
+      "lifetime": "Session",
+      "purpose": "Maintains the session for EU-hosted forms."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.123formbuilder.com/termsofservice.html#data-privacy",
+    "https://www.123formbuilder.com/cookie-policy/",
+    "https://www.123formbuilder.com/gdpr-compliant-forms/",
+    "https://www.123formbuilder.com/docs/how-to-access-our-eu-datacenter/",
+    "https://www.123formbuilder.com/docs/how-is-data-processed-for-web-forms/",
+    "https://www.123formbuilder.com/docs/how-to-publish-online-forms-on-wordpress/",
+    "https://www.123formbuilder.com/docs/how-to-prefill-fields-when-embedding-a-form/",
+    "https://form.123formbuilder.com/embed/1854118.js",
+    "https://form-eu.123formbuilder.com/embed/1854118.js",
+    "https://form.123formbuilder.com/js-form-username-1854118.html?_embedType_=embed.js"
+  ],
+  "checked": "2026-12-23"
+}

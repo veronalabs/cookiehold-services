@@ -1,0 +1,52 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "paperform",
+  "version": 1,
+  "name": "Paperform",
+  "provider": "Paperform Pty. Ltd.",
+  "category": "functional",
+  "purpose": "Shows embedded forms.",
+  "privacyUrl": "https://paperform.com/privacy/",
+  "dataCountry": "USA, Australia, Singapore and other countries; EU optional on Enterprise",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "paperform.co/__embed",
+      "paperform.co/__embed.min.js",
+      "paperform.com/__embed",
+      "paperform.com/__embed.min.js"
+    ],
+    "frames": [
+      "paperform.co",
+      "paperform.com"
+    ],
+    "inline": [
+      "Paperform.popup("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "paperform-form-builder/plugin.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://paperform.com/privacy/",
+    "https://paperform.com/terms/",
+    "https://paperform.com/help/articles/paperform-and-gdpr/",
+    "https://paperform.com/help/articles/embedding-guide/",
+    "https://paperform.com/help/articles/iframe-embeds/",
+    "https://paperform.co/__embed.min.js",
+    "https://paperform.co/__embed",
+    "https://wordpress.org/plugins/paperform-form-builder/",
+    "https://plugins.svn.wordpress.org/paperform-form-builder/trunk/plugin.php"
+  ],
+  "checked": "2026-12-23"
+}

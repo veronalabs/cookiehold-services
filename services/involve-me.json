@@ -1,0 +1,74 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "involve-me",
+  "version": 1,
+  "name": "involve.me",
+  "provider": "stereosense GmbH",
+  "category": "functional",
+  "purpose": "Shows embedded quizzes, calculators and forms.",
+  "privacyUrl": "https://www.involve.me/privacy",
+  "dataCountry": "EU (Germany and Austria); USA and other countries for some features",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "involve.me/embed",
+      "assets.involve.me",
+      "cdn.ivlv.me",
+      "quizzes.cx/embed",
+      "surveys.so/embed",
+      "forms.ac/embed",
+      "calculators.cx/embed",
+      "researched.cx/embed",
+      "paynow.cx/embed",
+      "tests.cx/embed",
+      "assessments.cx/embed",
+      "feedback.ac/embed",
+      "funnels.cx/embed"
+    ],
+    "frames": [
+      "involve.me",
+      "quizzes.cx",
+      "surveys.so",
+      "forms.ac",
+      "calculators.cx",
+      "researched.cx",
+      "paynow.cx",
+      "tests.cx",
+      "assessments.cx",
+      "feedback.ac",
+      "funnels.cx"
+    ],
+    "inline": [
+      "involvemeEmbedPopup.createTriggerEvent("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "iv:*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "involve-me/involveme.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.involve.me/privacy",
+    "https://www.involve.me/imprint",
+    "https://help.involve.me/en/articles/1567355-share-embed-your-funnel",
+    "https://help.involve.me/en/articles/5488416-using-generic-domains",
+    "https://help.involve.me/en/articles/6839897-hide-popup-once-it-has-been-viewed",
+    "https://help.involve.me/en/articles/6124754-involve-me-wordpress-plugin",
+    "https://app.involve.me/embed",
+    "https://app.involve.me/embed?type=popup",
+    "https://wordpress.org/plugins/involve-me/",
+    "https://plugins.svn.wordpress.org/involve-me/trunk/involveme.php",
+    "https://plugins.svn.wordpress.org/involve-me/trunk/views/embed.php"
+  ],
+  "checked": "2026-12-23"
+}

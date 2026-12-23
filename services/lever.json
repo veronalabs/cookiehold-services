@@ -1,0 +1,65 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "lever",
+  "version": 1,
+  "name": "Lever",
+  "provider": "Employ, Inc.",
+  "category": "functional",
+  "purpose": "Shows embedded job listings.",
+  "privacyUrl": "https://www.employinc.com/privacy",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "api.lever.co/v0/postings/",
+      "api.eu.lever.co/v0/postings/"
+    ],
+    "frames": [
+      "jobs.lever.co",
+      "jobs.eu.lever.co"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "lever-referer-*",
+      "lifetime": "2 hours",
+      "purpose": "Stores the referring page for job applications."
+    },
+    {
+      "name": "lever-origin-*",
+      "lifetime": "2 hours",
+      "purpose": "Stores the candidate's application origin."
+    },
+    {
+      "name": "lever-source-*",
+      "lifetime": "2 hours",
+      "purpose": "Stores the candidate's recruitment source."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "wp-lever/wp-lever.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.employinc.com/privacy",
+    "https://www.employinc.com/privacy-notice-general",
+    "https://www.employinc.com/privacy-notice-services",
+    "https://www.employinc.com/cookie-policy",
+    "https://github.com/lever/postings-api",
+    "https://api.lever.co/v0/postings/leverdemo?mode=iframe",
+    "https://api.eu.lever.co/v0/postings/leverdemo?mode=iframe",
+    "https://jobs.lever.co/leverdemo",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/wp-lever/",
+    "https://plugins.svn.wordpress.org/wp-lever/trunk/wp-lever.php"
+  ],
+  "checked": "2026-12-23"
+}

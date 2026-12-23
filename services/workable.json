@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "workable",
+  "version": 1,
+  "name": "Workable",
+  "provider": "Workable Software Limited",
+  "category": "functional",
+  "purpose": "Shows embedded job listings.",
+  "privacyUrl": "https://www.workable.com/privacy",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "workable.com/assets/embed.js",
+      "dcvxs6ggqztsa.cloudfront.net/widget/",
+      "apply.workable.com/api/v1/widget/"
+    ],
+    "frames": [
+      "apply.workable.com"
+    ],
+    "inline": [
+      "whr_embed("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "wmc",
+      "lifetime": "10 years",
+      "purpose": "Identifies visitors across embedded job listings."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "job-board-for-workable/job-board-for-workable.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.workable.com/privacy",
+    "https://www.workable.com/cookies",
+    "https://www.workable.com/cookies-list",
+    "https://www.workable.com/terms",
+    "https://www.workable.com/subprocessors",
+    "https://www.workable.com/assets/embed.js",
+    "https://dcvxs6ggqztsa.cloudfront.net/widget/production/embed.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/job-board-for-workable/",
+    "https://plugins.svn.wordpress.org/job-board-for-workable/trunk/job-board-for-workable.php"
+  ],
+  "checked": "2026-12-23"
+}
