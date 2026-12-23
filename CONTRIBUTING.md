@@ -88,9 +88,13 @@ Texts are in `translations/<locale>.json`, using WordPress locale names (`de`,
 `fr`, `pt_BR`). They follow each language's established WordPress
 terminology and its polite form where it has one (German "Sie").
 
-Never translate a service's name, a cookie name or a web address. If you speak
-the language and an entry reads well, remove its `"machine": true`; if it
-doesn't, fix it and remove the flag.
+Never translate a service's name, a vendor's company name, a cookie name or a
+web address (only the generic `"This website"` provider gets a `provider`
+entry). `country` translates `dataCountry`, and `lifetimes` translates
+non-standard cookie durations (standard durations like `Session`, `1 year`,
+and `Up to 30 days` are formatted by plugins directly). If you speak the
+language and an entry reads well, remove its `"machine": true`; if it doesn't,
+fix it and remove the flag.
 
 ## Service guidance
 

@@ -12,10 +12,17 @@
       "required": ["purpose"],
       "properties": {
         "purpose": { "type": "string", "minLength": 1, "maxLength": 200, "description": "The service's purpose in this language." },
+        "provider": { "type": "string", "minLength": 1, "maxLength": 100, "description": "Translation of a generic non-brand provider such as \"This website\". Vendor company names are never translated." },
+        "country": { "type": "string", "minLength": 1, "maxLength": 160, "description": "Where the data is processed or stored, in this language." },
         "cookies": {
           "type": "object",
           "description": "Each cookie's purpose in this language, keyed by the cookie name exactly as the service lists it.",
           "additionalProperties": { "type": "string", "minLength": 1, "maxLength": 150 }
+        },
+        "lifetimes": {
+          "type": "object",
+          "description": "Each non-standard cookie lifetime in this language, keyed by the cookie name.",
+          "additionalProperties": { "type": "string", "minLength": 1, "maxLength": 80 }
         },
         "machine": {
           "const": true,

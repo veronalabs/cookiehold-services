@@ -215,6 +215,14 @@ export function checkCommon({ text, data }, services) {
   return problems;
 }
 
+// Generic non-brand provider labels that should be translated per language.
+// Real vendor legal names are never translated.
+export const TRANSLATABLE_PROVIDERS = new Set(['This website']);
+
+// Standard cookie lifetimes that plugins format directly with native plurals.
+// Only lifetimes outside this set belong in translations/<locale>.json's lifetimes map.
+export const STANDARD_LIFETIME = /^(Session|(?:Up to )?\d+ (?:second|minute|hour|day|week|month|year)s?)$/;
+
 /**
  * @param {string} locale
  * @param {{text: string, data: unknown}} file translations/<locale>.json
@@ -236,11 +244,29 @@ export function checkTranslation(locale, { text, data }, services) {
       continue;
     }
     if (firstSentence(entry.purpose).length > CARD_TEXT_TRANSLATED) problems.push(`${where}: ${id}'s purpose's first sentence is longer than ${CARD_TEXT_TRANSLATED} characters.`);
-    const cookies = new Set(service.cookies.map((c) => c.name));
-    for (const name of Object.keys(entry.cookies ?? {})) {
-      if (!cookies.has(name)) problems.push(`${where}: ${id} has no cookie "${name}".`);
+    if (entry.provider !== undefined && !TRANSLATABLE_PROVIDERS.has(service.provider)) {
+      problems.push(`${where}: ${id} has vendor provider "${service.provider}"; do not translate brand names.`);
     }
-    for (const value of [entry.purpose, ...Object.values(entry.cookies ?? {})]) {
+    if (entry.country !== undefined && service.dataCountry === '') {
+      problems.push(`${where}: ${id} has no dataCountry to translate.`);
+    }
+    const cookieMap = new Map(service.cookies.map((c) => [c.name, c]));
+    for (const name of Object.keys(entry.cookies ?? {})) {
+      if (!cookieMap.has(name)) problems.push(`${where}: ${id} has no cookie "${name}".`);
+    }
+    for (const name of Object.keys(entry.lifetimes ?? {})) {
+      const cookie = cookieMap.get(name);
+      if (cookie === undefined) problems.push(`${where}: ${id} has no cookie "${name}".`);
+      else if (STANDARD_LIFETIME.test(cookie.lifetime)) problems.push(`${where}: ${id}'s cookie "${name}" has standard lifetime "${cookie.lifetime}"; omit it from lifetimes.`);
+    }
+    const texts = [
+      entry.purpose,
+      ...(entry.provider === undefined ? [] : [entry.provider]),
+      ...(entry.country === undefined ? [] : [entry.country]),
+      ...Object.values(entry.cookies ?? {}),
+      ...Object.values(entry.lifetimes ?? {}),
+    ];
+    for (const value of texts) {
       if (/[<>]/.test(value)) problems.push(`${where}: ${id} contains HTML: "${value}".`);
       if (/https?:\/\//.test(value)) problems.push(`${where}: ${id} contains a web address: "${value}".`);
     }
@@ -250,11 +276,12 @@ export function checkTranslation(locale, { text, data }, services) {
 }
 
 /**
- * Checks that a translation covers every live service and cookie.
+ * Checks that a translation covers every live service, cookie, generic provider,
+ * dataCountry and non-standard cookie lifetime.
  * Run before releases (`npm run check:i18n`) rather than blocking contributor PRs.
  *
  * @param {string} locale
- * @param {{data: Record<string, {cookies?: Record<string, string>}>}} file
+ * @param {{data: Record<string, {provider?: string, country?: string, cookies?: Record<string, string>, lifetimes?: Record<string, string>}>}} file
  * @param {Map<string, object>} services valid services, keyed by id
  * @returns {string[]}
  */
@@ -271,9 +298,19 @@ export function checkTranslationCompleteness(locale, { data }, services) {
     }
     const entry = data[id];
     if (!entry || typeof entry !== 'object' || Array.isArray(entry)) continue;
+    if (TRANSLATABLE_PROVIDERS.has(service.provider) && !Object.hasOwn(entry, 'provider')) {
+      problems.push(`${where}: ${id} is missing provider translation.`);
+    }
+    if (service.dataCountry !== '' && !Object.hasOwn(entry, 'country')) {
+      problems.push(`${where}: ${id} is missing country translation.`);
+    }
     const cookies = entry.cookies && typeof entry.cookies === 'object' && !Array.isArray(entry.cookies) ? entry.cookies : {};
+    const lifetimes = entry.lifetimes && typeof entry.lifetimes === 'object' && !Array.isArray(entry.lifetimes) ? entry.lifetimes : {};
     for (const cookie of service.cookies) {
       if (!Object.hasOwn(cookies, cookie.name)) problems.push(`${where}: ${id} is missing cookie "${cookie.name}".`);
+      if (!STANDARD_LIFETIME.test(cookie.lifetime) && !Object.hasOwn(lifetimes, cookie.name)) {
+        problems.push(`${where}: ${id} is missing lifetime translation for "${cookie.name}".`);
+      }
     }
   }
 
