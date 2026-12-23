@@ -1,0 +1,71 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "substack",
+  "version": 1,
+  "name": "Substack",
+  "provider": "Substack Inc.",
+  "category": "marketing",
+  "purpose": "Shows newsletter sign-up forms and posts.",
+  "privacyUrl": "https://substack.com/privacy",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "substack.com/embedjs/",
+      "substackcdn.com"
+    ],
+    "frames": [
+      "substack.com/embed"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "substack.sid",
+      "lifetime": "Up to 90 days",
+      "purpose": "Maintains the Substack session."
+    },
+    {
+      "name": "_substack.lli_",
+      "lifetime": "Up to 90 days",
+      "purpose": "Communicates login state across Substack domains."
+    },
+    {
+      "name": "substack.oauth_interaction",
+      "lifetime": "1 hour",
+      "purpose": "Manages steps in an OAuth sign-in flow."
+    },
+    {
+      "name": "substack.oauth_session",
+      "lifetime": "Up to 90 days",
+      "purpose": "Keeps OAuth sign-ins active."
+    },
+    {
+      "name": "substack.oauth_resume",
+      "lifetime": "1 hour",
+      "purpose": "Resumes an OAuth flow after sign-in."
+    },
+    {
+      "name": "ab_experiment_sampled",
+      "lifetime": "1 year",
+      "purpose": "Records experiment sampling for analytics.",
+      "httpOnly": true
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://substack.com/privacy",
+    "https://substack.com/embedjs/embed.js",
+    "https://on.substack.com/embed",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

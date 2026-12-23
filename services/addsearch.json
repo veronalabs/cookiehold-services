@@ -1,0 +1,65 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "addsearch",
+  "version": 1,
+  "name": "AddSearch",
+  "provider": "AddSearch Oy",
+  "category": "functional",
+  "purpose": "Provides site search.",
+  "privacyUrl": "https://www.addsearch.com/privacy/",
+  "dataCountry": "EU and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.addsearch.com",
+      "api.addsearch.com",
+      "addsearch.com/js/",
+      "cdn.jsdelivr.net/npm/addsearch-js-client",
+      "cdn.jsdelivr.net/npm/addsearch-search-ui"
+    ],
+    "inline": [
+      "addsearch_settings",
+      "new AddSearchClient(",
+      "new AddSearchUI("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "addsearchUserToken",
+      "lifetime": "180 days",
+      "purpose": "Identifies visitors for personalized search."
+    }
+  ],
+  "storage": [
+    "addSearch-isAiAnswersHidden",
+    "addsearch-searchParameters"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "addsearch-instant-search/addsearch.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.addsearch.com/privacy/",
+    "https://www.addsearch.com/legal/dpa/",
+    "https://www.addsearch.com/legal/subprocessors/",
+    "https://www.addsearch.com/security/",
+    "https://www.addsearch.com/docs/installation/configurable-widget/",
+    "https://www.addsearch.com/docs/installation/configurable-srp/",
+    "https://cdn.addsearch.com/v5/addsearch-ui.min.js",
+    "https://cdn.jsdelivr.net/npm/addsearch-js-client/dist/addsearch-js-client.min.js",
+    "https://cdn.jsdelivr.net/npm/addsearch-search-ui/dist/addsearch-search-ui.min.js",
+    "https://raw.githubusercontent.com/AddSearch/js-client-library/master/README.md",
+    "https://raw.githubusercontent.com/AddSearch/search-ui/master/README.md",
+    "https://wordpress.org/plugins/addsearch-instant-search/",
+    "https://plugins.svn.wordpress.org/addsearch-instant-search/trunk/addsearch.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

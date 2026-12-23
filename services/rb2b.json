@@ -1,0 +1,125 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "rb2b",
+  "version": 1,
+  "name": "RB2B",
+  "provider": "GetEmails, LLC",
+  "category": "marketing",
+  "purpose": "Identifies visitors and companies on the site.",
+  "privacyUrl": "https://www.rb2b.com/privacy-policy",
+  "dataCountry": "USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "ddwl4m2hdecbv.cloudfront.net",
+      "s3-us-west-2.amazonaws.com/b2bjsstore/",
+      "b2bjsstore.s3.us-west-2.amazonaws.com",
+      "9xgnrndqve.execute-api.us-west-2.amazonaws.com",
+      "app.rb2b.com"
+    ],
+    "inline": [
+      "window.reb2b",
+      "reb2b.load(",
+      "reb2b.identify(",
+      "reb2b.collect(",
+      "reb2b.assignIdentity("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_reb2buid",
+      "lifetime": "360 days",
+      "purpose": "Identifies returning visitors across sessions."
+    },
+    {
+      "name": "_reb2bsessionID",
+      "lifetime": "30 minutes",
+      "purpose": "Identifies the current browsing session."
+    },
+    {
+      "name": "_reb2bgeo",
+      "lifetime": "20 days",
+      "purpose": "Stores visitor geolocation for matching."
+    },
+    {
+      "name": "_reb2bref",
+      "lifetime": "30 days",
+      "purpose": "Stores the referring URL for visit attribution."
+    },
+    {
+      "name": "_reb2bloaded",
+      "lifetime": "1 second",
+      "purpose": "Prevents duplicate script execution."
+    },
+    {
+      "name": "_reb2bfxf",
+      "lifetime": "30 days",
+      "purpose": "Stores identity resolution data."
+    },
+    {
+      "name": "_reb2btd",
+      "lifetime": "30 days",
+      "purpose": "Stores identity resolution data."
+    },
+    {
+      "name": "_reb2bli",
+      "lifetime": "30 days",
+      "purpose": "Links the session to identity resolution records."
+    },
+    {
+      "name": "_reb2bsha",
+      "lifetime": "30 days",
+      "purpose": "Stores a hashed identifier for identity resolution."
+    },
+    {
+      "name": "_reb2butk",
+      "lifetime": "1 year",
+      "purpose": "Stores a cross-session token for identification."
+    },
+    {
+      "name": "_reb2bec",
+      "lifetime": "360 days",
+      "purpose": "Stores an email hash from campaign links."
+    },
+    {
+      "name": "_reb2beid",
+      "lifetime": "360 days",
+      "purpose": "Stores an assigned visitor identifier."
+    },
+    {
+      "name": "_reb2bignorerepeats",
+      "lifetime": "30 days",
+      "purpose": "Suppresses repeat identification events."
+    },
+    {
+      "name": "_reb2bresolve",
+      "lifetime": "2 days",
+      "purpose": "Buffers visitor data pending identity resolution."
+    }
+  ],
+  "storage": [
+    "_reb2buid",
+    "_reb2bref",
+    "_reb2bec",
+    "_reb2butk",
+    "_reb2beid"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.rb2b.com/privacy-policy",
+    "https://support.rb2b.com/en/articles/9910029-rb2b-cookie-information",
+    "https://support.rb2b.com/en/articles/10126115-installing-your-rb2b-tracking-script",
+    "https://support.rb2b.com/en/articles/8795972-updating-your-privacy-policy",
+    "https://support.rb2b.com/en/articles/10032477-troubleshooting-malformed-tracking-snippets",
+    "https://s3-us-west-2.amazonaws.com/b2bjsstore/b/1VN080HQL06J/1VN080HQL06J.js.gz"
+  ],
+  "checked": "2026-12-23"
+}

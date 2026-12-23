@@ -1,0 +1,62 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "beehiiv",
+  "version": 1,
+  "name": "beehiiv",
+  "provider": "beehiiv Inc.",
+  "category": "marketing",
+  "purpose": "Shows sign-up forms and tracks referral sources.",
+  "privacyUrl": "https://www.beehiiv.com/privacy",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "embeds.beehiiv.com",
+      "subscribe-forms.beehiiv.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "bhv_attribution",
+      "lifetime": "30 days",
+      "purpose": "Stores campaign and referral data for sign-ups."
+    },
+    {
+      "name": "bhv_*",
+      "lifetime": "1 year",
+      "purpose": "Remembers dismissed or submitted sign-up forms."
+    },
+    {
+      "name": "beehiiv_gate_unlocked",
+      "lifetime": "30 days",
+      "purpose": "Remembers that gated content was unlocked."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "beehiiv/beehiiv.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.beehiiv.com/privacy",
+    "https://www.beehiiv.com/dpa",
+    "https://subprocessors.beehiiv.com/sub-processor-list",
+    "https://subscribe-forms.beehiiv.com/embed.js",
+    "https://subscribe-forms.beehiiv.com/attribution.js",
+    "https://subscribe-forms.beehiiv.com/v3/loader.js",
+    "https://embeds.beehiiv.com/attribution.js",
+    "https://wordpress.org/plugins/beehiiv/",
+    "https://plugins.svn.wordpress.org/beehiiv/trunk/beehiiv.php",
+    "https://plugins.svn.wordpress.org/beehiiv/trunk/includes/Blocks/GatedContent.php",
+    "https://plugins.svn.wordpress.org/beehiiv/trunk/includes/Admin/Options.php",
+    "https://plugins.svn.wordpress.org/beehiiv/trunk/build/blocks/subscribe-form/render.php"
+  ],
+  "checked": "2026-12-23"
+}

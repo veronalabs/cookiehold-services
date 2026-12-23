@@ -1,0 +1,60 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "flockler",
+  "version": 1,
+  "name": "Flockler",
+  "provider": "Flockler Commerce, Inc.",
+  "category": "media",
+  "purpose": "Shows embedded social media feeds.",
+  "privacyUrl": "https://flockler.com/privacy-policy",
+  "dataCountry": "EU (Germany) and USA (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "plugins.flockler.com",
+      "cdn.flockler.com",
+      "api.flockler.app",
+      "stats-api.flockler.app",
+      "media-api.flockler.com"
+    ],
+    "inline": [
+      "flcklr.Embeds.create(",
+      "_flocklerOverride"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "_flocklerEmbedAnonymousSessionID"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "social",
+  "wordpress": {
+    "plugins": [
+      "flockler/flockler.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://flockler.com/",
+    "https://flockler.com/privacy-policy",
+    "https://flockler.com/cookie-policy",
+    "https://flockler.com/gdpr",
+    "https://flockler.com/subprocessors",
+    "https://flockler.com/data-processing-agreement",
+    "https://help.flockler.com/article/112-what-data-does-flockler-store-from-users",
+    "https://developers.flockler.com/docs/embed",
+    "https://developers.flockler.com/docs/embed/manual-initialization",
+    "https://plugins.flockler.com/embed/16e88f68c280078e6c3cc65257156295/16ea79d892f0a038af66109643d7479f",
+    "https://plugins.flockler.com/embed/v3/embed-grid.js",
+    "https://plugins.flockler.com/embed/preview/16e88f68c280078e6c3cc65257156295/16ea79d892f0a038af66109643d7479f?resize_events=true",
+    "https://fl-1.cdn.flockler.com/embed/flockler-iframe-resize-listener.js",
+    "https://wordpress.org/plugins/flockler/",
+    "https://plugins.svn.wordpress.org/flockler/trunk/",
+    "https://plugins.svn.wordpress.org/flockler/trunk/flockler.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

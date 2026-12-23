@@ -1,0 +1,62 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "voiceflow",
+  "version": 1,
+  "name": "Voiceflow",
+  "provider": "Voiceflow, Inc.",
+  "category": "functional",
+  "purpose": "Provides an AI chat widget.",
+  "privacyUrl": "https://www.voiceflow.com/privacy",
+  "dataCountry": "USA, EU or Australia by cloud region; Canada and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.voiceflow.com",
+      "general-runtime.voiceflow.com",
+      "general-runtime.eu.voiceflow.com",
+      "runtime-api.voiceflow.com",
+      "runtime-api.eu.voiceflow.com",
+      "realtime-api.voiceflow.com",
+      "realtime-http-api.eu.voiceflow.com"
+    ],
+    "inline": [
+      "window.voiceflow.chat",
+      "voiceflow.chat."
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "voiceflow-client-id",
+    "voiceflow-session-*",
+    "voiceflow-chat-widget:*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "vf2wp-simple-voiceflow-integration-by-tessa-ai/wp-voiceflow-plugin.php",
+      "voiceflow-by-tbp/wp-voiceflow-plugin.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.voiceflow.com/privacy",
+    "https://www.voiceflow.com/legal/dpa",
+    "https://www.voiceflow.com/legal/gdpr",
+    "https://www.voiceflow.com/docs/documentation/deploy/widget/embedding-the-chat-widget",
+    "https://www.voiceflow.com/docs/documentation/deploy/widget/web-chat-api",
+    "https://www.voiceflow.com/docs/documentation/deploy/agent-hosting-options",
+    "https://www.voiceflow.com/docs/guides/migrate-from-us-to-eu-public-cloud",
+    "https://cdn.voiceflow.com/widget-next/bundle.mjs",
+    "https://cdn.voiceflow.com/widget/bundle.mjs",
+    "https://wordpress.org/plugins/vf2wp-simple-voiceflow-integration-by-tessa-ai/",
+    "https://plugins.svn.wordpress.org/vf2wp-simple-voiceflow-integration-by-tessa-ai/trunk/wp-voiceflow-plugin.php",
+    "https://wordpress.org/plugins/voiceflow-by-tbp/",
+    "https://plugins.svn.wordpress.org/voiceflow-by-tbp/trunk/wp-voiceflow-plugin.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

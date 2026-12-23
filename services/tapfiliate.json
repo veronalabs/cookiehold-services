@@ -1,0 +1,74 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "tapfiliate",
+  "version": 1,
+  "name": "Tapfiliate",
+  "provider": "Tapfiliate B.V.",
+  "category": "marketing",
+  "purpose": "Tracks clicks and sales from affiliate links.",
+  "privacyUrl": "https://tapfiliate.com/privacy/",
+  "dataCountry": "EU (Ireland and Germany); some sub-processors in USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "script.tapfiliate.com",
+      "frstre.com",
+      "tapi.tapfiliate.com"
+    ],
+    "inline": [
+      "TapfiliateObject",
+      "tap('create'",
+      "tap(\"create\"",
+      "tap('detect'",
+      "tap(\"detect\"",
+      "tap('conversion'",
+      "tap(\"conversion\"",
+      "tap('conversionMulti'",
+      "tap(\"conversionMulti\"",
+      "tap('customer'",
+      "tap(\"customer\"",
+      "tap('trial'",
+      "tap(\"trial\"",
+      "tap('lead'",
+      "tap(\"lead\""
+    ]
+  },
+  "cookies": [
+    {
+      "name": "tap_vid",
+      "lifetime": "1 year",
+      "purpose": "Remembers the affiliate click to credit a sale."
+    },
+    {
+      "name": "tap_debug",
+      "lifetime": "1 year",
+      "purpose": "Enables Tapfiliate tracking debug mode."
+    }
+  ],
+  "storage": [
+    "tap_vid"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "tapfiliate/tapfiliate.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://tapfiliate.com/privacy/",
+    "https://tapfiliate.com/dpa/",
+    "https://tapfiliate.com/subprocessors/",
+    "https://developers.tapfiliate.com/tracking/javascript",
+    "https://script.tapfiliate.com/tapfiliate.js",
+    "https://b.frstre.com/?v1.4",
+    "https://wordpress.org/plugins/tapfiliate/",
+    "https://plugins.svn.wordpress.org/tapfiliate/trunk/tapfiliate.php",
+    "https://plugins.svn.wordpress.org/tapfiliate/trunk/snippet/tracking-snippet.php"
+  ],
+  "checked": "2026-12-23"
+}

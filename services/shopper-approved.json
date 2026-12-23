@@ -1,0 +1,94 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "shopper-approved",
+  "version": 1,
+  "name": "Shopper Approved",
+  "provider": "Shopper Approved, LLC",
+  "category": "functional",
+  "purpose": "Displays review seals, ratings and surveys.",
+  "privacyUrl": "https://results.shopperapproved.com/privacy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "shopperapproved.com/seal/",
+      "shopperapproved.com/seals/",
+      "shopperapproved.com/widgets/",
+      "shopperapproved.com/merchant/",
+      "shopperapproved.com/thankyou/",
+      "shopperapproved.com/product/",
+      "shopperapproved.com/award/images/",
+      "shopperapproved.com/page/images3_0/",
+      "shopperapproved.com/account/fonts/",
+      "sa-events.shopperapproved.com",
+      "api.shopperapproved.com"
+    ],
+    "inline": [
+      "saLoadScript(",
+      "openshopperapproved(",
+      "sa_values",
+      "sa_products"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "sarated*",
+      "lifetime": "20 days",
+      "purpose": "Prevents repeat rating popups after a purchase."
+    },
+    {
+      "name": "Sa_rated",
+      "lifetime": "30 days",
+      "purpose": "Prevents repeat rating popups after a purchase."
+    },
+    {
+      "name": "sealCookie",
+      "lifetime": "Persistent",
+      "purpose": "Supports the Shopper Approved review seal."
+    },
+    {
+      "name": "shopperapproved_watch",
+      "lifetime": "Session",
+      "purpose": "Enables Shopper Approved widget debug mode."
+    },
+    {
+      "name": "shopper_setup_*",
+      "lifetime": "7 days",
+      "purpose": "Enables Shopper Approved setup test mode."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "shopperapproved-reviews/shopperapproved.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.shopperapproved.com/",
+    "https://results.shopperapproved.com/privacy",
+    "https://results.shopperapproved.com/termsofservice",
+    "https://help.shopperapproved.com/en/articles/3160613-shopper-approved-and-gdpr",
+    "https://help.shopperapproved.com/en/articles/12036953-new-svg-seals",
+    "https://help.shopperapproved.com/en/articles/3952466-how-do-i-add-the-initial-checkout-survey-code-to-my-site",
+    "https://www.shopperapproved.com/seals/certificate.js",
+    "https://www.shopperapproved.com/seal/default.css",
+    "https://www.shopperapproved.com/widgets/10887/merchant/review-page/default.js",
+    "https://www.shopperapproved.com/widgets/10887/merchant/rotating-widget/default.js?v=1",
+    "https://www.shopperapproved.com/thankyou/rate/10887.js",
+    "https://www.shopperapproved.com/merchant/10887.js",
+    "https://www.shopperapproved.com/widgets/group2.0/10887.js",
+    "https://wordpress.org/plugins/shopperapproved-reviews/",
+    "https://plugins.svn.wordpress.org/shopperapproved-reviews/trunk/",
+    "https://plugins.svn.wordpress.org/shopperapproved-reviews/trunk/shopperapproved.php",
+    "https://plugins.svn.wordpress.org/shopperapproved-reviews/trunk/admin/class-shopperapproved-admin-menus.php",
+    "https://plugins.svn.wordpress.org/shopperapproved-reviews/trunk/public/class-shopperapproved-survey.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

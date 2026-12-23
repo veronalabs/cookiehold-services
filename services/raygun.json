@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "raygun",
+  "version": 1,
+  "name": "Raygun",
+  "provider": "Raygun Limited",
+  "category": "statistics",
+  "purpose": "Tracks site errors and performance.",
+  "privacyUrl": "https://raygun.com/privacy",
+  "dataCountry": "USA and New Zealand",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.raygun.io",
+      "api.raygun.io",
+      "api.raygun.com"
+    ],
+    "inline": [
+      "rg4js(",
+      "RaygunObject",
+      "Raygun.init(",
+      "Raygun.attach("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "raygun4js-userid",
+      "lifetime": "31 days",
+      "purpose": "Identifies anonymous users when storage is unavailable."
+    },
+    {
+      "name": "raygun4js-sid",
+      "lifetime": "Session",
+      "purpose": "Groups performance data within one session."
+    }
+  ],
+  "storage": [
+    "raygun4js-userid",
+    "raygun4js-sid",
+    "raygunjs*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "raygun4wp/raygun4wp.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://raygun.com/privacy",
+    "https://raygun.com/gdpr",
+    "https://raygun.com/security",
+    "https://downloads.raygun.com/DPA/RAYGUN%20Data%20Processing%20Addendum.pdf",
+    "https://raygun.com/documentation/language-guides/javascript/crash-reporting/installation/",
+    "https://raygun.com/documentation/language-guides/javascript/real-user-monitoring/installation/",
+    "https://raygun.com/documentation/language-guides/javascript/advanced-setup/",
+    "https://raygun.com/documentation/product-guides/crash-reporting/api/",
+    "https://cdn.raygun.io/raygun4js/raygun.min.js",
+    "https://wordpress.org/plugins/raygun4wp/",
+    "https://plugins.svn.wordpress.org/raygun4wp/trunk/raygun4wp.php"
+  ],
+  "checked": "2026-12-23"
+}

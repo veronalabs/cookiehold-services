@@ -1,0 +1,70 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "clerk-io",
+  "version": 1,
+  "name": "Clerk.io",
+  "provider": "Clerk.io ApS",
+  "category": "functional",
+  "purpose": "Provides shop search and recommendations.",
+  "privacyUrl": "https://trust.clerk.io/privacy",
+  "dataCountry": "EU (Germany, Ireland) and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.clerk.io",
+      "custom.clerk.io",
+      "api.clerk.io",
+      "chat.clerk.io"
+    ],
+    "inline": [
+      "__clerk_q",
+      "Clerk('config'",
+      "Clerk(\"config\"",
+      "Clerk('call'",
+      "Clerk(\"call\"",
+      "Clerk('cart'",
+      "Clerk(\"cart\"",
+      "Clerk('content'",
+      "Clerk(\"content\""
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "clerk-visitor-id",
+    "clerk_email",
+    "clerk-splittest-*",
+    "__clerk-popup-*",
+    "__clerk-exit-intent-triggered-time",
+    "clerk_content_mode",
+    "clerk-chat-uid",
+    "clerk-chat-open",
+    "clerk-chat-toast-closed",
+    "clerk_productids"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "clerkio/class-clerk.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://trust.clerk.io/privacy",
+    "https://trust.clerk.io/terms",
+    "https://trust.clerk.io/gdpr/data-processing-agreement",
+    "https://trust.clerk.io/gdpr/sub-processors",
+    "https://docs.clerk.io/docs/clerkjs-quick-start",
+    "https://docs.clerk.io/docs/clerkjs-configuration",
+    "https://cdn.clerk.io/clerk.js",
+    "https://cdn.clerk.io/chat/clerkChat.js",
+    "https://wordpress.org/plugins/clerkio/",
+    "https://plugins.svn.wordpress.org/clerkio/trunk/class-clerk.php",
+    "https://plugins.svn.wordpress.org/clerkio/trunk/includes/class-clerk-visitor-tracking.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

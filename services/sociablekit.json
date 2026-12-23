@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "sociablekit",
+  "version": 1,
+  "name": "SociableKIT",
+  "provider": "Codalify Software Development",
+  "category": "media",
+  "purpose": "Shows embedded social media and review feeds.",
+  "privacyUrl": "https://www.sociablekit.com/privacy-policy/",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "widgets.sociablekit.com",
+      "sociablekit.com/app/embed/",
+      "data.accentapi.com",
+      "api.accentapi.com",
+      "instagram.accentapi.com",
+      "api.sociablekit.com",
+      "images.sociablekit.com",
+      "data-image.sociablekit.com",
+      "views.sociablekit.com",
+      "clicks.sociablekit.com",
+      "scrolls.sociablekit.com",
+      "facebook-sync.sociablekit.com",
+      "youtube-sync.sociablekit.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "sk-seen-*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "social",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.sociablekit.com/",
+    "https://www.sociablekit.com/privacy-policy/",
+    "https://www.sociablekit.com/terms-of-service/",
+    "https://codalify.com/about/",
+    "https://www.sociablekit.com/tutorials/embed-google-reviews-wordpress/",
+    "https://widgets.sociablekit.com/google-reviews/widget.js",
+    "https://widgets.sociablekit.com/google-reviews/new/dist/widget.4063578722.js",
+    "https://widgets.sociablekit.com/google-reviews/iframe/25368421",
+    "https://widgets.sociablekit.com/instagram-feed/widget.js",
+    "https://widgets.sociablekit.com/instagram-feed/new/dist/widget.f90f955f9e.js",
+    "https://www.sociablekit.com/app/embed/google-reviews/widget.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

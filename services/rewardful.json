@@ -1,0 +1,51 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "rewardful",
+  "version": 1,
+  "name": "Rewardful",
+  "provider": "Rewardful Inc.",
+  "category": "marketing",
+  "purpose": "Tracks referrals and sales from affiliate links.",
+  "privacyUrl": "https://www.rewardful.com/privacy",
+  "dataCountry": "USA and Canada; some sub-processors in EU (Ireland)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "r.wdfl.co",
+      "api.getrewardful.com"
+    ],
+    "inline": [
+      "._rwq=",
+      "rewardful(",
+      "Rewardful."
+    ]
+  },
+  "cookies": [
+    {
+      "name": "rewardful.referral",
+      "lifetime": "Set by campaign settings",
+      "purpose": "Remembers the affiliate referral to credit a sale."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.rewardful.com/privacy",
+    "https://www.rewardful.com/cookie-policy",
+    "https://www.rewardful.com/trust-center",
+    "https://developers.rewardful.com/javascript-api/overview",
+    "https://help.rewardful.com/en/articles/9094146-does-rewardful-use-third-party-cookies",
+    "https://help.rewardful.com/en/articles/9014098-javascript-browser-integration-method",
+    "https://help.rewardful.com/en/articles/14148863-campaign-settings-overview",
+    "https://r.wdfl.co/rw.js"
+  ],
+  "checked": "2026-12-23"
+}

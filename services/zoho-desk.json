@@ -1,0 +1,58 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "zoho-desk",
+  "version": 1,
+  "name": "Zoho Desk",
+  "provider": "Zoho Corporation B.V. or Zoho Corporation GmbH (depends on customer country)",
+  "category": "functional",
+  "purpose": "Provides a help center and support widget.",
+  "privacyUrl": "https://www.zoho.com/privacy.html",
+  "dataCountry": "EU for EU accounts; other Zoho regions; India support and optional transfers",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "desk.zoho.com/portal/api/web/inapp",
+      "desk.zoho.eu/portal/api/web/inapp",
+      "desk.zoho.in/portal/api/web/inapp",
+      "desk.zoho.com.au/portal/api/web/inapp",
+      "desk.zoho.jp/portal/api/web/inapp",
+      "desk.zohocloud.ca/portal/api/web/inapp",
+      "desk.zoho.com.cn/portal/api/web/inapp",
+      "desk.zoho.sa/portal/api/web/inapp",
+      "desk.zoho.uk/portal/api/web/inapp",
+      "desk.zoho.ae/portal/api/web/inapp",
+      "static.zohocdn.com/desk",
+      "static.zohocdn.com/zohodeskstatic",
+      "static.zohocdn.com/helpcenter"
+    ],
+    "inline": [
+      "ZohoHCAsap"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.zoho.com/desk/asap.html",
+    "https://www.zoho.com/desk/gdpr.html",
+    "https://help.zoho.com/portal/en/kb/desk/for-administrators/self-service-asap/articles/setting-up-asap-web-add-on",
+    "https://help.zoho.com/portal/en/kb/desk/for-administrators/self-service-asap/articles/working-with-the-asap-web-add-on",
+    "https://desk.zoho.com/DeskAPIDocument",
+    "https://www.zoho.com/privacy.html",
+    "https://www.zoho.com/privacy/cookie-policy.html",
+    "https://www.zoho.com/privacy/privacy-faq.html",
+    "https://www.zoho.com/privacy/zoho-group.html",
+    "https://www.zoho.com/legal/zoho-contracting-entities.html",
+    "https://www.zoho.com/know-your-datacenter.html",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

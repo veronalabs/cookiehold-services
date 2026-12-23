@@ -1,0 +1,74 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "front",
+  "version": 1,
+  "name": "Front",
+  "provider": "FrontApp, Inc.",
+  "category": "functional",
+  "purpose": "Live chat and customer support widget.",
+  "privacyUrl": "https://front.com/legal/privacy-notice",
+  "dataCountry": "USA (EU-US Data Privacy Framework) or EEA by account; other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "chat-assets.frontapp.com",
+      "chat.frontapp.com",
+      "chat-server.frontapp.com",
+      "us-west-1-chat-server.frontapp.com",
+      "us-west-2-chat-server.frontapp.com",
+      "eu-west-1-chat-server.frontapp.com",
+      "chat-webhook.frontapp.com",
+      "chat-assets.frontusercontent.com",
+      "companion.frontapp.com"
+    ],
+    "inline": [
+      "FrontChat(",
+      "window.FrontCompanion",
+      "FrontCompanion."
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "frontChat:status",
+    "frontChat:store",
+    "frontChat:wms",
+    "frontChat:hasPlayedStartAnimation",
+    "frontChat:tabId",
+    "fcuid",
+    "fccid",
+    "frontChatChannelToken",
+    "fcgdpr",
+    "fcce",
+    "fcaacg",
+    "front-companion-visitor-id",
+    "froyo:root-*",
+    "froyo.locale"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "front-connector/frontapp.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://front.com/legal/privacy-notice",
+    "https://front.com/legal/front-products-and-services-privacy-notice",
+    "https://front.com/legal/cookie-policy",
+    "https://front.com/legal/privacy-framework-certification-notice",
+    "https://dev.frontapp.com/docs/chat-overview",
+    "https://dev.frontapp.com/docs/chat-sdk-reference",
+    "https://dev.frontapp.com/docs/content-security-policy",
+    "https://help.front.com/en/articles/2049",
+    "https://chat-assets.frontapp.com/v1/chat.bundle.js",
+    "https://companion.frontapp.com/assets/boot.bundle.js",
+    "https://wordpress.org/plugins/front-connector/",
+    "https://plugins.svn.wordpress.org/front-connector/trunk/frontapp.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

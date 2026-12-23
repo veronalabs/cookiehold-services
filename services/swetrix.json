@@ -1,0 +1,53 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "swetrix",
+  "version": 1,
+  "name": "Swetrix",
+  "provider": "Swetrix Ltd",
+  "category": "statistics",
+  "purpose": "Measures visits without cookies.",
+  "privacyUrl": "https://swetrix.com/privacy",
+  "dataCountry": "EU (Germany); UK and USA via service providers",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "swetrix.org",
+      "api.swetrix.com",
+      "cdn.jsdelivr.net/npm/swetrix"
+    ],
+    "inline": [
+      "swetrix.init(",
+      "swetrix.trackViews(",
+      "swetrix.track(",
+      "swetrix.trackErrors(",
+      "swetrix.startSessionReplay("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://swetrix.com/privacy",
+    "https://swetrix.com/terms",
+    "https://swetrix.com/dpa",
+    "https://swetrix.com/cookie-policy",
+    "https://swetrix.com/security",
+    "https://swetrix.com/docs/install-script",
+    "https://swetrix.com/docs/swetrix-js-reference",
+    "https://swetrix.com/docs/visitor-identification",
+    "https://swetrix.com/docs/wordpress-integration",
+    "https://swetrix.com/docs/adblockers/managed-proxy",
+    "https://swetrix.org/swetrix.js",
+    "https://cdn.jsdelivr.net/npm/swetrix@latest/dist/swetrix.js",
+    "https://cdn.jsdelivr.net/npm/swetrix@latest/dist/replaylibrary.min.js"
+  ],
+  "checked": "2026-12-23"
+}

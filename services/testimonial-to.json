@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "testimonial-to",
+  "version": 1,
+  "name": "Testimonial.to",
+  "provider": "Lonely Dev Inc",
+  "category": "functional",
+  "purpose": "Displays customer testimonials and review forms.",
+  "privacyUrl": "https://testimonial.to/privacy",
+  "dataCountry": "USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "testimonial.to/js/",
+      "cdn.testimonial.to",
+      "testimonial.to/__public/image/resize"
+    ],
+    "frames": [
+      "embed-v2.testimonial.to",
+      "embed.testimonial.to"
+    ],
+    "inline": [
+      "#testimonialto-"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://testimonial.to/",
+    "https://testimonial.to/privacy",
+    "https://testimonial.to/terms",
+    "https://testimonial.to/static/js/Privacy.c3071dfb.js",
+    "https://testimonial.to/static/js/Terms.fcac4192.js",
+    "https://testimonial.to/guide/articles/embed-a-wall-of-love",
+    "https://testimonial.to/guide/articles/how-to-embed-the-same-wall-of-love-more-than-once-on-the-same-page",
+    "https://testimonial.to/guide/articles/how-to-embed-your-wall-of-love-in-wordpress",
+    "https://testimonial.to/guide/articles/collecting-widget",
+    "https://testimonial.to/js/iframeResizer.min.js",
+    "https://testimonial.to/js/widget-embed.js",
+    "https://testimonial.to/js/embed.js",
+    "https://testimonial.to/js/seo-embed.js",
+    "https://embed-v2.testimonial.to/w/wall-of-love-for-testimonial?theme=light&card=base",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

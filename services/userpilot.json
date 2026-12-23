@@ -1,0 +1,82 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "userpilot",
+  "version": 1,
+  "name": "Userpilot",
+  "provider": "Userpilot, Inc.",
+  "category": "functional",
+  "purpose": "Shows product tours and onboarding tips.",
+  "privacyUrl": "https://userpilot.com/privacy-policy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework) or EU",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "js.userpilot.io",
+      "deploy.userpilot.io",
+      "api.userpilot.io",
+      "uploads.userpilot.io",
+      "find.userpilot.io",
+      "find-w.userpilot.io",
+      "find-x.userpilot.io",
+      "find-y.userpilot.io",
+      "find-z.userpilot.io",
+      "analytex.userpilot.io",
+      "analytex-us.userpilot.io",
+      "analytex-eu.userpilot.io",
+      "analytex-in.userpilot.io",
+      "reporting.userpilot.io",
+      "playground.userpilot.io",
+      "fonts.userpilot.io",
+      "media.userpilot.io",
+      "gifs.userpilot.io",
+      "videos.userpilot.io"
+    ],
+    "inline": [
+      "userpilotSettings",
+      "userpilot.identify(",
+      "userpilot.anonymous(",
+      "userpilot.reload(",
+      "userpilot.track(",
+      "Userpilot.initialize("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "userpilotUser*",
+    "userpilotSDK*",
+    "userpilotSettings*",
+    "userpilot:session_id",
+    "userpilot:sessions",
+    "userpilot:seen-once-flows",
+    "userpilot:checklist:manual",
+    "userpilot:event-based-content-trigger",
+    "_userpilot_TrackData*",
+    "userpilot_session_id",
+    "userpilot_tab_state",
+    "userpilot_uturn_ring"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "userpilot/userpilot.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://userpilot.com/privacy-policy/",
+    "https://userpilot.com/security/",
+    "https://docs.userpilot.com/developer/installation/web",
+    "https://docs.userpilot.com/developer/installation/SDK-APIs",
+    "https://docs.userpilot.com/developer/security/csp",
+    "https://docs.userpilot.com/developer/security/storage-inventory",
+    "https://js.userpilot.io/sdk/latest.js",
+    "https://wordpress.org/plugins/userpilot/",
+    "https://plugins.svn.wordpress.org/userpilot/trunk/userpilot.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}
