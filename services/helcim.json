@@ -1,0 +1,49 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "helcim",
+  "version": 1,
+  "name": "Helcim",
+  "provider": "Helcim Inc.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://legal.helcim.com/ca/privacy-policy/",
+  "dataCountry": "Canada, USA and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "secure.helcim.app",
+      "secure.myhelcim.com/js/"
+    ],
+    "inline": [
+      "appendHelcimPayIframe(",
+      "removeHelcimPayIframe(",
+      "helcimProcess("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "helcim-commerce-for-woocommerce/helcim-commerce-for-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://legal.helcim.com/ca/privacy-policy/",
+    "https://legal.helcim.com/us/privacy-policy/",
+    "https://devdocs.helcim.com/docs/overview-of-helcimpayjs",
+    "https://devdocs.helcim.com/docs/initialize-a-helcimpayjs-checkout-session",
+    "https://secure.helcim.app/helcim-pay/services/start.js",
+    "https://secure.myhelcim.com/js/version2.js",
+    "https://wordpress.org/plugins/helcim-commerce-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/helcim-commerce-for-woocommerce/trunk/helcim-commerce-for-woocommerce.php",
+    "https://plugins.svn.wordpress.org/helcim-commerce-for-woocommerce/trunk/includes/Assets.php",
+    "https://plugins.svn.wordpress.org/helcim-commerce-for-woocommerce/trunk/includes/Scripts.php"
+  ],
+  "checked": "2026-12-23"
+}

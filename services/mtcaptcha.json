@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "mtcaptcha",
+  "version": 1,
+  "name": "MTCaptcha",
+  "provider": "Sun Spray Technologies LLC",
+  "category": "essential",
+  "purpose": "Protects forms from spam and bots.",
+  "privacyUrl": "https://www.mtcaptcha.com/legal-privacy-captcha",
+  "dataCountry": "EU (Ireland), USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "service.mtcaptcha.com",
+      "service2.mtcaptcha.com"
+    ],
+    "inline": [
+      "mtcaptchaConfig"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "mtv1Pulse",
+      "lifetime": "Session",
+      "purpose": "Detects bots and verifies human visitors."
+    },
+    {
+      "name": "mtv1ConfSum",
+      "lifetime": "Session",
+      "purpose": "Stores captcha widget configuration for bot detection."
+    },
+    {
+      "name": "mtv1Pong",
+      "lifetime": "Session",
+      "purpose": "Maintains captcha challenge state for bot detection."
+    },
+    {
+      "name": "mtv1*",
+      "lifetime": "Session",
+      "purpose": "Supports bot detection and captcha verification."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.mtcaptcha.com/legal-privacy-captcha",
+    "https://www.mtcaptcha.com/legal-dpa",
+    "https://www.mtcaptcha.com/legals",
+    "https://www.mtcaptcha.com/gdpr-captcha",
+    "https://www.dataprivacyframework.gov/list",
+    "https://docs.mtcaptcha.com/dev-guide-quickstart",
+    "https://docs.mtcaptcha.com/faq-cookie-declaration",
+    "https://docs.mtcaptcha.com/faq-no-third-party-cookies",
+    "https://service.mtcaptcha.com/mtcv1/client/mtcaptcha.min.js",
+    "https://service2.mtcaptcha.com/mtcv1/client/mtcaptcha2.min.js",
+    "https://service.mtcaptcha.com/mtcv1/client/iframe.html"
+  ],
+  "checked": "2026-12-23"
+}

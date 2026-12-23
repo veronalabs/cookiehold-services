@@ -1,0 +1,48 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "mondial-relay",
+  "version": 1,
+  "name": "Mondial Relay",
+  "provider": "Mondial Relay SASU",
+  "category": "essential",
+  "purpose": "Shows pickup-point selection at checkout.",
+  "privacyUrl": "https://terms.inpost-group.com/en/privacy-policy",
+  "dataCountry": "EU/EEA; possible transfers outside EU/EEA",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "widget.mondialrelay.com",
+      "www.mondialrelay.com/ww2/img/"
+    ],
+    "inline": [
+      ".MR_ParcelShopPicker("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "wc-multishipping/wc-multishipping.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://terms.inpost-group.com/en/privacy-policy",
+    "https://terms.inpost-group.com/cookie-policy",
+    "https://widget.mondialrelay.com/parcelshop-picker/v4_0/codesamples/Sample-LightImplementation.aspx",
+    "https://widget.mondialrelay.com/parcelshop-picker/jquery.plugin.mondialrelay.parcelshoppicker.min.js",
+    "https://widget.mondialrelay.com/parcelshop-picker/version",
+    "https://widget.mondialrelay.com/parcelshop-picker/js?v=4.0.11",
+    "https://widget.mondialrelay.com/parcelshop-picker/v4_0/services/widget.aspx?allowedCountries=FR&Language=FR",
+    "https://www.mondialrelay.com/ww2/img/dynamique/pr.aspx?id=FR000001",
+    "https://wordpress.org/plugins/wc-multishipping/",
+    "https://plugins.svn.wordpress.org/wc-multishipping/trunk/wc-multishipping.php",
+    "https://plugins.svn.wordpress.org/wc-multishipping/trunk/inc/helpers/classes/wms_asset_manager.php"
+  ],
+  "checked": "2026-12-23"
+}

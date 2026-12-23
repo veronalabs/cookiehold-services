@@ -1,0 +1,44 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "postnord",
+  "version": 1,
+  "name": "PostNord",
+  "provider": "PostNord Group AB",
+  "category": "essential",
+  "purpose": "Shows shipping and pickup options at checkout.",
+  "privacyUrl": "https://group.postnord.com/privacy-notice/",
+  "dataCountry": "EU/EEA; possible transfers outside EU/EEA",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "portal.postnord.com/pn-shipping-module/",
+      "api2.postnord.com",
+      "atapi2.postnord.com"
+    ],
+    "inline": [
+      "postnord-shipping-module",
+      "initPostnordShippingModules"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://group.postnord.com/privacy-notice/",
+    "https://group.postnord.com/cookies/",
+    "https://www.postnord.com/privacy-policy/",
+    "https://developer.postnord.com/apis/details?systemName=servicepoints-v5",
+    "https://portal.postnord.com/pn-shipping-module/releases/stable/postnord-shipping-module.es",
+    "https://portal.postnord.com/pn-shipping-module/releases/stable/postnord-shipping-module.cjs",
+    "https://portal.postnord.com/pn-shipping-module/releases/stable/avarda-adapter.es"
+  ],
+  "checked": "2026-12-23"
+}

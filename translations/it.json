@@ -262,6 +262,10 @@
     "purpose": "Mostra mappe incorporate.",
     "machine": true
   },
+  "arkose-labs": {
+    "purpose": "Protegge moduli e accessi da bot e frodi.",
+    "machine": true
+  },
   "arukereso": {
     "purpose": "Misura le vendite e raccoglie recensioni sul negozio.",
     "cookies": {
@@ -297,6 +301,26 @@
   },
   "audioeye": {
     "purpose": "Aggiunge funzioni di accessibilità al sito.",
+    "machine": true
+  },
+  "auth0": {
+    "purpose": "Gestisce accesso e account dei visitatori.",
+    "cookies": {
+      "auth0": "Mantiene la sessione di accesso unico Auth0.",
+      "auth0_compat": "Cookie di riserva per l'accesso unico sui browser meno recenti.",
+      "auth0-mfa-v2": "Registra l'affidabilità del dispositivo per l'autenticazione MFA.",
+      "auth0-mfa-v2_compat": "Cookie di riserva MFA per browser meno recenti.",
+      "auth0-mf": "Memorizza lo stato della precedente autenticazione MFA.",
+      "auth0-mf_compat": "Cookie di riserva per la precedente autenticazione MFA.",
+      "did": "Identifica il dispositivo per proteggere dagli attacchi.",
+      "did_compat": "Identificatore di dispositivo di riserva contro gli attacchi.",
+      "auth0.*": "Memorizza stato di autenticazione e indicazioni dell'organizzazione.",
+      "_legacy_auth0.*": "Cookie di riserva per lo stato di autenticazione sui vecchi browser.",
+      "a0.spajs.txs.*": "Memorizza lo stato temporaneo della transazione di accesso.",
+      "com.auth0.auth.*": "Memorizza lo stato temporaneo della transazione OAuth.",
+      "auth0_state": "Verifica lo stato della richiesta di accesso contro attacchi CSRF.",
+      "auth0_nonce": "Verifica i codici di accesso contro attacchi di ripetizione."
+    },
     "machine": true
   },
   "authorize-net": {
@@ -401,6 +425,13 @@
     "purpose": "Mostra post incorporati.",
     "machine": true
   },
+  "bluesnap": {
+    "purpose": "Elabora pagamenti e previene le frodi.",
+    "cookies": {
+      "clientside-cookie": "Identifica il dispositivo per prevenire frodi nei pagamenti."
+    },
+    "machine": true
+  },
   "bold": {
     "purpose": "Elabora i pagamenti online.",
     "machine": true
@@ -430,6 +461,13 @@
   },
   "box-now": {
     "purpose": "Permette di scegliere un armadietto per la consegna dei pacchi.",
+    "machine": true
+  },
+  "bpost": {
+    "purpose": "Mostra la scelta del punto di ritiro al checkout.",
+    "cookies": {
+      "bpost_addr_caller": "Limita le richieste di ricerca degli indirizzi."
+    },
     "machine": true
   },
   "braintree": {
@@ -671,6 +709,20 @@
     },
     "machine": true
   },
+  "clerk": {
+    "purpose": "Gestisce accesso e account dei visitatori.",
+    "cookies": {
+      "__client": "Memorizza il token firmato di autenticazione del client.",
+      "__session": "Memorizza il token di sessione breve dell'utente connesso.",
+      "__session_*": "Memorizza il token di sessione breve per più istanze.",
+      "__client_uat": "Rileva gli aggiornamenti dello stato di sessione del client.",
+      "__client_uat_*": "Rileva gli aggiornamenti di sessione per più istanze.",
+      "__clerk_db_jwt": "Mantiene lo stato di autenticazione in ambiente di sviluppo.",
+      "__clerk_db_jwt_*": "Mantiene lo stato di sviluppo per più istanze.",
+      "clerk_active_context": "Memorizza l'account o l'organizzazione attiva."
+    },
+    "machine": true
+  },
   "cleverpush": {
     "purpose": "Invia notifiche push e mostra storie web.",
     "machine": true
@@ -757,6 +809,10 @@
   },
   "cognito-forms": {
     "purpose": "Mostra moduli incorporati.",
+    "machine": true
+  },
+  "colissimo": {
+    "purpose": "Mostra la scelta del punto di ritiro al checkout.",
     "machine": true
   },
   "collect-chat": {
@@ -918,6 +974,10 @@
   },
   "datatables": {
     "purpose": "Fornisce il codice per le tabelle interattive.",
+    "machine": true
+  },
+  "datatrans": {
+    "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
   "digiaccess": {
@@ -1129,6 +1189,14 @@
     },
     "machine": true
   },
+  "eway": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
+  "ewww-easy-io": {
+    "purpose": "Fornisce più velocemente immagini e file del sito.",
+    "machine": true
+  },
   "eye-able": {
     "purpose": "Offre impostazioni per l'accessibilità del sito.",
     "machine": true
@@ -1285,6 +1353,14 @@
     "purpose": "Mostra moduli di contatto e widget di chat.",
     "machine": true
   },
+  "geetest": {
+    "purpose": "Protegge i moduli da spam e bot.",
+    "cookies": {
+      "captcha_v4_user": "Identifica il browser per rilevare i bot in CAPTCHA v4.",
+      "GeeTestUser": "Identifica il browser per rilevare i bot in CAPTCHA v3."
+    },
+    "machine": true
+  },
   "geidea": {
     "purpose": "Elabora i pagamenti online.",
     "machine": true
@@ -1354,8 +1430,19 @@
     },
     "machine": true
   },
+  "global-payments": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
   "gls": {
     "purpose": "Permette di scegliere un punto di ritiro dei pacchi.",
+    "machine": true
+  },
+  "gocardless": {
+    "purpose": "Elabora pagamenti bancari e addebiti diretti.",
+    "cookies": {
+      "gocardless_ajs_user_id": "Identifica la sessione per la telemetria di GoCardless Components."
+    },
     "machine": true
   },
   "godaddy-analytics": {
@@ -1364,6 +1451,14 @@
       "_tccl_visitor": "Distingue i visitatori.",
       "_tccl_visit": "Distingue le visite.",
       "_scc_session": "Conta le pagine e registra le attività durante una visita."
+    },
+    "machine": true
+  },
+  "gofundme": {
+    "purpose": "Mostra moduli per donazioni e widget per la raccolta fondi.",
+    "cookies": {
+      "visitor": "Memorizza le preferenze di lingua e paese del visitatore.",
+      "gdid": "Identifica il browser tra una visita e l'altra."
     },
     "machine": true
   },
@@ -1537,6 +1632,10 @@
     },
     "machine": true
   },
+  "helcim": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
   "hello-bar": {
     "purpose": "Mostra barre promozionali e pop-up.",
     "machine": true
@@ -1629,6 +1728,14 @@
       "ihf_remember_me": "Ricorda l'accesso allo strumento di gestione degli immobili.",
       "ihf_lead_capture_user_id": "Identifica un visitatore per la raccolta di contatti commerciali."
     },
+    "machine": true
+  },
+  "imagekit": {
+    "purpose": "Fornisce più velocemente immagini e video del sito.",
+    "machine": true
+  },
+  "imgix": {
+    "purpose": "Fornisce più velocemente immagini e video del sito.",
     "machine": true
   },
   "imgur": {
@@ -2322,6 +2429,10 @@
     "purpose": "Mostra un orario dei corsi con link di prenotazione.",
     "machine": true
   },
+  "mondial-relay": {
+    "purpose": "Mostra la scelta del punto di ritiro al checkout.",
+    "machine": true
+  },
   "monsido": {
     "purpose": "Misura le visite e le interazioni dei visitatori.",
     "cookies": {
@@ -2363,6 +2474,16 @@
   },
   "moyasar": {
     "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
+  "mtcaptcha": {
+    "purpose": "Protegge i moduli da spam e bot.",
+    "cookies": {
+      "mtv1Pulse": "Rileva i bot e verifica i visitatori umani.",
+      "mtv1ConfSum": "Memorizza la configurazione del widget per rilevare i bot.",
+      "mtv1Pong": "Mantiene lo stato della verifica captcha per rilevare i bot.",
+      "mtv1*": "Supporta il rilevamento dei bot e la verifica captcha."
+    },
     "machine": true
   },
   "multisafepay": {
@@ -2429,6 +2550,13 @@
     },
     "machine": true
   },
+  "nmi": {
+    "purpose": "Elabora i pagamenti online.",
+    "cookies": {
+      "clientside-cookie": "Identifica il browser per prevenire frodi nei pagamenti."
+    },
+    "machine": true
+  },
   "novalnet": {
     "purpose": "Elabora i pagamenti online.",
     "machine": true
@@ -2449,6 +2577,10 @@
       "_okck": "Verifica se i cookie persistenti funzionano.",
       "_okcs": "Verifica se i cookie di sessione funzionano."
     },
+    "machine": true
+  },
+  "omise": {
+    "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
   "omnisend": {
@@ -2503,6 +2635,10 @@
       "optimizelyRedirectData": "Trasferisce i dati durante un reindirizzamento di test.",
       "optimizelyOptOut": "Ricorda che il visitatore ha rinunciato ai test."
     },
+    "machine": true
+  },
+  "optimole": {
+    "purpose": "Fornisce più velocemente le immagini del sito.",
     "machine": true
   },
   "optimonk": {
@@ -2591,6 +2727,10 @@
     "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
+  "payfast": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
   "paymob": {
     "purpose": "Elabora i pagamenti online.",
     "machine": true
@@ -2634,6 +2774,10 @@
     "machine": true
   },
   "paytabs": {
+    "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
+  "paytm": {
     "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
@@ -2800,6 +2944,10 @@
     "cookies": {
       "ph_phc_*": "Distingue i visitatori."
     },
+    "machine": true
+  },
+  "postnord": {
+    "purpose": "Mostra opzioni di spedizione e ritiro al checkout.",
     "machine": true
   },
   "postpay": {
@@ -3001,6 +3149,15 @@
     "purpose": "Mostra recensioni e valutazioni dei clienti.",
     "machine": true
   },
+  "revolut-pay": {
+    "purpose": "Elabora i pagamenti online.",
+    "cookies": {
+      "revo_device_id": "Identifica il dispositivo durante il pagamento e i controlli antifrode.",
+      "revo_hardware_id": "Identifica il browser per i controlli di sicurezza del dispositivo.",
+      "_rev_pay_client_region": "Memorizza la regione rilevata del visitatore per Revolut Pay."
+    },
+    "machine": true
+  },
   "robokassa": {
     "purpose": "Elabora i pagamenti online.",
     "machine": true
@@ -3196,6 +3353,10 @@
     "cookies": {
       "sb_widget": "Registra l’uso del widget di prenotazione."
     },
+    "machine": true
+  },
+  "sirv": {
+    "purpose": "Fornisce immagini e visualizzatori multimediali del sito.",
     "machine": true
   },
   "siteimprove": {
@@ -3649,6 +3810,10 @@
     "purpose": "Mostra recensioni da Google e altri siti.",
     "machine": true
   },
+  "trustly": {
+    "purpose": "Elabora pagamenti bancari online.",
+    "machine": true
+  },
   "trustmate": {
     "purpose": "Mostra recensioni e valutazioni dei clienti.",
     "machine": true
@@ -3708,6 +3873,10 @@
   },
   "unzer": {
     "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
+  "uploadcare": {
+    "purpose": "Gestisce il caricamento file e accelera i contenuti multimediali.",
     "machine": true
   },
   "usabilla": {
@@ -3828,6 +3997,10 @@
       "_wingify_s": "Conta le sessioni del browser del visitatore.",
       "_wingify_exp_*": "Ricorda la versione del test mostrata."
     },
+    "machine": true
+  },
+  "wallee": {
+    "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
   "walley": {
@@ -4060,6 +4233,13 @@
     },
     "machine": true
   },
+  "xendit": {
+    "purpose": "Elabora i pagamenti online.",
+    "cookies": {
+      "forterToken": "Identifica il browser per prevenire frodi nei pagamenti."
+    },
+    "machine": true
+  },
   "xing": {
     "purpose": "Mostra pulsanti per condividere le pagine su XING.",
     "machine": true
@@ -4129,6 +4309,10 @@
   },
   "zarinpal": {
     "purpose": "Mostra il sigillo di fiducia ZarinPal.",
+    "machine": true
+  },
+  "zeffy": {
+    "purpose": "Mostra moduli per donazioni e widget per la raccolta fondi.",
     "machine": true
   },
   "zenchef": {

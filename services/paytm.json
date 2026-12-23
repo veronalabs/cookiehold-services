@@ -1,0 +1,66 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "paytm",
+  "version": 1,
+  "name": "Paytm",
+  "provider": "Paytm Payments Services Limited",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.paytmpayments.com/policies",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "secure.paytmpayments.com",
+      "securestage.paytmpayments.com",
+      "staticpg.paytmpayments.com",
+      "static-staging.paytmpayments.com",
+      "securegw.paytm.in",
+      "securegw-stage.paytm.in",
+      "staticpg.paytm.in",
+      "staticgw1.paytm.in",
+      "apiproxy.paytm.com",
+      "accounts.paytm.com/oauth-js-sdk/"
+    ],
+    "inline": [
+      "window.Paytm.CheckoutJS",
+      "Paytm.CheckoutJS.init(",
+      "Paytm.CheckoutJS.invoke("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "MERCHANT_STATIC_CONFIG",
+    "checkoutjs_user_entered_card_manually",
+    "checkoutjs_first_reload_done",
+    "PROMOCODE_PAYMODE_SUPPORTED",
+    "tenuresForOrOffers"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "paytm-payments/woo-paytm.php",
+      "paytm-donation/paytm-donation.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.paytmpayments.com/policies",
+    "https://www.paytmpayments.com/docs/js-checkout",
+    "https://secure.paytmpayments.com/merchantpgpui/checkoutjs/merchants/test.js",
+    "https://securegw.paytm.in/merchantpgpui/checkoutjs/merchants/test.js",
+    "https://staticpg.paytmpayments.com/checkoutjs/2603/paytm.checkout.js",
+    "https://staticpg.paytm.in/checkoutjs/3116/paytm.checkout.js",
+    "https://wordpress.org/plugins/paytm-payments/",
+    "https://plugins.svn.wordpress.org/paytm-payments/trunk/woo-paytm.php",
+    "https://plugins.svn.wordpress.org/paytm-payments/trunk/class.paytm.php",
+    "https://plugins.svn.wordpress.org/paytm-payments/trunk/includes/PaytmConstants.php",
+    "https://wordpress.org/plugins/paytm-donation/",
+    "https://plugins.svn.wordpress.org/paytm-donation/trunk/paytm-donation.php"
+  ],
+  "checked": "2026-12-23"
+}

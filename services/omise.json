@@ -1,0 +1,52 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "omise",
+  "version": 1,
+  "name": "Omise",
+  "provider": "",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://docs.omise.co/privacy",
+  "dataCountry": "Thailand, Japan, Singapore, Malaysia and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "cdn.omise.co",
+      "vault.omise.co",
+      "api.omise.co"
+    ],
+    "inline": [
+      "Omise.setPublicKey(",
+      "Omise.createToken(",
+      "OmiseCard.configure(",
+      "OmiseCard.open("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "omise/omise-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.omise.co/privacy",
+    "https://docs.omise.co/privacy",
+    "https://assets-cdn.omise.co/assets/privacy/040226_Omise%20New%20Privacy%20Policy_28-Sep-2026-%5BEN%5D.pdf",
+    "https://docs.omise.co/omise-js",
+    "https://cdn.omise.co/omise.js",
+    "https://cdn.omise.co/card.js",
+    "https://cdn.omise.co/pay.html",
+    "https://wordpress.org/plugins/omise/",
+    "https://plugins.svn.wordpress.org/omise/trunk/omise-woocommerce.php",
+    "https://plugins.svn.wordpress.org/omise/trunk/includes/gateway/abstract-omise-payment-base-card.php",
+    "https://plugins.svn.wordpress.org/omise/trunk/assets/javascripts/omise-embedded-card.js"
+  ],
+  "checked": "2026-12-23"
+}

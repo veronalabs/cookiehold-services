@@ -1,0 +1,49 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "payfast",
+  "version": 1,
+  "name": "Payfast",
+  "provider": "Payfast (Pty) Ltd",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://payfast.io/privacy-policy/",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "payment.payfast.io",
+      "www.payfast.co.za/onsite/engine.js",
+      "sandbox.payfast.co.za/onsite/",
+      "content.payfast.io/widgets/"
+    ],
+    "frames": [
+      "sandbox.payfast.co.za/eng/process/payment/"
+    ],
+    "inline": [
+      "payfast_do_onsite_payment(",
+      "payfast_do_onsite_card_update("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "payfast_payment"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://payfast.io/privacy-policy/",
+    "https://developers.payfast.co.za/docs",
+    "https://www.payfast.co.za/onsite/engine.js",
+    "https://payment.payfast.io/onsite/engine.js",
+    "https://sandbox.payfast.co.za/onsite/engine.js",
+    "https://content.payfast.io/widgets/moretyme/widget.min.js"
+  ],
+  "checked": "2026-12-23"
+}

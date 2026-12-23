@@ -1,0 +1,45 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "ewww-easy-io",
+  "version": 1,
+  "name": "Easy IO",
+  "provider": "Exactly WWW LLC",
+  "category": "essential",
+  "purpose": "Serves the site's images and files faster.",
+  "privacyUrl": "https://ewww.io/privacy-policy/",
+  "dataCountry": "USA, EU (Germany) and worldwide (global CDN)",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "exactdn.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "ewww-image-optimizer/ewww-image-optimizer.php",
+      "easy-image-optimizer/easy-image-optimizer.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://ewww.io/easy/",
+    "https://ewww.io/privacy-policy/",
+    "https://ewww.io/dpa/",
+    "https://docs.ewww.io/article/44-introduction-to-exactdn",
+    "https://docs.ewww.io/article/47-getting-more-from-exactdn",
+    "https://wordpress.org/plugins/ewww-image-optimizer/",
+    "https://plugins.svn.wordpress.org/ewww-image-optimizer/trunk/ewww-image-optimizer.php",
+    "https://plugins.svn.wordpress.org/ewww-image-optimizer/trunk/classes/class-exactdn.php",
+    "https://wordpress.org/plugins/easy-image-optimizer/",
+    "https://plugins.svn.wordpress.org/easy-image-optimizer/trunk/easy-image-optimizer.php",
+    "https://plugins.svn.wordpress.org/easy-image-optimizer/trunk/classes/class-exactdn.php"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "sirv",
+  "version": 1,
+  "name": "Sirv",
+  "provider": "Sirv Limited",
+  "category": "essential",
+  "purpose": "Serves the site's images and media viewers.",
+  "privacyUrl": "https://sirv.com/privacy/",
+  "dataCountry": "EU (Germany), UK and worldwide (global CDN)",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "sirv.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "sirv/sirv.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://sirv.com/privacy/",
+    "https://sirv.com/cookies/",
+    "https://sirv.com/data/",
+    "https://sirv.com/features/cdn/",
+    "https://sirv.com/help/sirv-media-viewer/overview/",
+    "https://sirv.com/help/getting-started/custom-domain/",
+    "https://scripts.sirv.com/sirv.js",
+    "https://scripts.sirv.com/sirvjs/v3/sirv.js",
+    "https://wordpress.org/plugins/sirv/",
+    "https://plugins.svn.wordpress.org/sirv/trunk/sirv.php"
+  ],
+  "checked": "2026-12-23"
+}

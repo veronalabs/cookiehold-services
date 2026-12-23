@@ -1,0 +1,127 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "auth0",
+  "version": 1,
+  "name": "Auth0",
+  "provider": "Okta, Inc.",
+  "category": "essential",
+  "purpose": "Handles visitor sign-in and accounts.",
+  "privacyUrl": "https://www.okta.com/legal/privacy-policy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU, UK, Canada, Australia and Japan",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "auth0.com"
+    ],
+    "inline": [
+      "new Auth0Lock(",
+      "new Auth0LockPasswordless(",
+      "new auth0.WebAuth("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "auth0",
+      "lifetime": "Session or up to 365 days",
+      "purpose": "Maintains the Auth0 single sign-on session."
+    },
+    {
+      "name": "auth0_compat",
+      "lifetime": "Session or up to 365 days",
+      "purpose": "Fallback single sign-on cookie for older browsers."
+    },
+    {
+      "name": "auth0-mfa-v2",
+      "lifetime": "Session or up to 365 days",
+      "purpose": "Tracks device trust for multi-factor authentication."
+    },
+    {
+      "name": "auth0-mfa-v2_compat",
+      "lifetime": "Session or up to 365 days",
+      "purpose": "Fallback multi-factor authentication cookie for older browsers."
+    },
+    {
+      "name": "auth0-mf",
+      "lifetime": "Session or up to 365 days",
+      "purpose": "Stores legacy multi-factor authentication state."
+    },
+    {
+      "name": "auth0-mf_compat",
+      "lifetime": "Session or up to 365 days",
+      "purpose": "Fallback legacy multi-factor cookie for older browsers."
+    },
+    {
+      "name": "did",
+      "lifetime": "Session or up to 365 days",
+      "purpose": "Identifies the device for attack protection."
+    },
+    {
+      "name": "did_compat",
+      "lifetime": "Session or up to 365 days",
+      "purpose": "Fallback device identifier for attack protection."
+    },
+    {
+      "name": "auth0.*",
+      "lifetime": "1 day",
+      "purpose": "Stores authentication status and organization hints."
+    },
+    {
+      "name": "_legacy_auth0.*",
+      "lifetime": "1 day",
+      "purpose": "Fallback authentication state cookie for older browsers."
+    },
+    {
+      "name": "a0.spajs.txs.*",
+      "lifetime": "1 day",
+      "purpose": "Stores temporary sign-in transaction state."
+    },
+    {
+      "name": "com.auth0.auth.*",
+      "lifetime": "30 minutes",
+      "purpose": "Stores temporary OAuth transaction state."
+    },
+    {
+      "name": "auth0_state",
+      "lifetime": "1 hour",
+      "purpose": "Verifies login request state against CSRF attacks."
+    },
+    {
+      "name": "auth0_nonce",
+      "lifetime": "1 hour",
+      "purpose": "Verifies login token nonces against replay attacks."
+    }
+  ],
+  "storage": [
+    "a0.spajs.txs.*",
+    "auth0.lock.getTokenSilently*",
+    "auth0.ssodata"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "auth0/WP_Auth0.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.okta.com/legal/privacy-policy/",
+    "https://www.dataprivacyframework.gov/list",
+    "https://auth0.com/docs/manage-users/cookies/authentication-api-cookies",
+    "https://auth0.com/docs/manage-users/cookies/samesite-cookie-attribute-changes",
+    "https://auth0.com/docs/manage-users/sessions/session-lifecycle",
+    "https://auth0.com/docs/get-started/auth0-overview/create-tenants",
+    "https://auth0.com/docs/libraries/lock",
+    "https://auth0.com/docs/libraries/auth0js",
+    "https://cdn.auth0.com/js/auth0-spa-js/2.1/auth0-spa-js.production.js",
+    "https://cdn.auth0.com/js/auth0/9.26/auth0.min.js",
+    "https://wordpress.org/plugins/auth0/",
+    "https://plugins.svn.wordpress.org/auth0/trunk/WP_Auth0.php",
+    "https://plugins.svn.wordpress.org/auth0/trunk/lib/WP_Auth0_State_Handler.php",
+    "https://plugins.svn.wordpress.org/auth0/trunk/lib/WP_Auth0_Nonce_Handler.php"
+  ],
+  "checked": "2026-12-23"
+}

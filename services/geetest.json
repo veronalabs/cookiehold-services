@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "geetest",
+  "version": 1,
+  "name": "GeeTest",
+  "provider": "Wuhan Jiyi Network Technology Co., Ltd.",
+  "category": "essential",
+  "purpose": "Protects forms from spam and bots.",
+  "privacyUrl": "https://www.geetest.com/en/legal/privacy-policy",
+  "dataCountry": "China and other countries",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "static.geetest.com",
+      "gcaptcha4.geetest.com",
+      "api.geetest.com",
+      "api-na.geetest.com",
+      "monitor.geetest.com",
+      "static.geevisit.com",
+      "gcaptcha4.geevisit.com",
+      "gcaptcha4.gsensebot.com"
+    ],
+    "inline": [
+      "initGeetest4(",
+      "initGeetest("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "captcha_v4_user",
+      "lifetime": "1 year",
+      "purpose": "Identifies the browser for CAPTCHA v4 bot detection."
+    },
+    {
+      "name": "GeeTestUser",
+      "lifetime": "1 year",
+      "purpose": "Identifies the browser for CAPTCHA v3 bot detection."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "geetest/geetest.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.geetest.com/en/legal/privacy-policy",
+    "https://www.geetest.com/en/legal/privacy-policy/captcha-v4",
+    "https://www.geetest.com/en/legal/privacy-policy/captcha-v3",
+    "https://www.geetest.com/en/legal/data-processing-agreement",
+    "https://docs.geetest.com/gt4/apirefer/api/web",
+    "https://docs.geetest.com/sensebot/apirefer/api/web",
+    "https://static.geetest.com/v4/gt4.js",
+    "https://static.geetest.com/static/js/gt.0.5.0.js",
+    "https://static.geetest.com/static/tools/gt.js",
+    "https://wordpress.org/plugins/geetest/",
+    "https://plugins.svn.wordpress.org/geetest/trunk/geetest.php",
+    "https://plugins.svn.wordpress.org/geetest/trunk/GeetestActions.php"
+  ],
+  "checked": "2026-12-23"
+}

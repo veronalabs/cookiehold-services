@@ -1,0 +1,76 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "revolut-pay",
+  "version": 1,
+  "name": "Revolut Pay",
+  "provider": "Revolut Bank UAB",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.revolut.com/legal/revolut-pay-checkout-privacy-notice/",
+  "dataCountry": "EU/EEA; possible transfers outside EU/EEA",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "merchant.revolut.com",
+      "sandbox-merchant.revolut.com",
+      "merchant-mgmt.revolut.com",
+      "sandbox-merchant-mgmt.revolut.com",
+      "merchant-redirect.revolut.com",
+      "sandbox-merchant-redirect.revolut.com"
+    ],
+    "frames": [
+      "checkout.revolut.com",
+      "sandbox-checkout.revolut.com"
+    ],
+    "inline": [
+      "RevolutCheckout(",
+      "RevolutCheckout.payments(",
+      "RevolutCheckout.embeddedCheckout("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "revo_device_id",
+      "lifetime": "1 year",
+      "purpose": "Identifies the device during checkout and fraud checks."
+    },
+    {
+      "name": "revo_hardware_id",
+      "lifetime": "1 year",
+      "purpose": "Identifies the browser for device security checks."
+    },
+    {
+      "name": "_rev_pay_client_region",
+      "lifetime": "Session",
+      "purpose": "Stores the visitor's detected region for Revolut Pay."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "revolut-gateway-for-woocommerce/gateway-revolut.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.revolut.com/legal/revolut-pay-checkout-privacy-notice/",
+    "https://www.revolut.com/legal/privacy/",
+    "https://developer.revolut.com/docs/guides/accept-payments/online-payments/revolut-pay/web",
+    "https://merchant.revolut.com/embed.js",
+    "https://sandbox-merchant.revolut.com/embed.js",
+    "https://merchant.revolut.com/upsell/embed.js",
+    "https://sandbox-merchant.revolut.com/upsell/embed.js",
+    "https://checkout.revolut.com/static/js/main.9431f8c2.js",
+    "https://wordpress.org/plugins/revolut-gateway-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/revolut-gateway-for-woocommerce/trunk/gateway-revolut.php",
+    "https://plugins.svn.wordpress.org/revolut-gateway-for-woocommerce/trunk/includes/abstract/class-wc-payment-gateway-revolut.php",
+    "https://plugins.svn.wordpress.org/revolut-gateway-for-woocommerce/trunk/includes/api/class-wc-revolut-api-client.php",
+    "https://plugins.svn.wordpress.org/revolut-gateway-for-woocommerce/trunk/assets/js/revolut.js"
+  ],
+  "checked": "2026-12-23"
+}

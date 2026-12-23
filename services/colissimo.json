@@ -1,0 +1,47 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "colissimo",
+  "version": 1,
+  "name": "Colissimo",
+  "provider": "La Poste SA",
+  "category": "essential",
+  "purpose": "Shows pickup-point selection at checkout.",
+  "privacyUrl": "https://www.colissimo.entreprise.laposte.fr/donnees-personnelles",
+  "dataCountry": "EU; possible transfers outside EU/EEA",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "ws.colissimo.fr"
+    ],
+    "inline": [
+      ".frameColissimoOpen("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "colissimo-shipping-methods-for-woocommerce/index.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.colissimo.entreprise.laposte.fr/donnees-personnelles",
+    "https://www.colissimo.entreprise.laposte.fr/cookies",
+    "https://www.colissimo.entreprise.laposte.fr/mentions-legales",
+    "https://ws.colissimo.fr/widget-colissimo/js/jquery.plugin.colissimo.min.js",
+    "https://ws.colissimo.fr/widget-colissimo/js/jquery.plugin.colissimo.js",
+    "https://ws.colissimo.fr/widget-colissimo/js/jquery.plugin.colissimo.pdd.min.js",
+    "https://ws.colissimo.fr/widget-colissimo/images/Colissimo.svg",
+    "https://wordpress.org/plugins/colissimo-shipping-methods-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/colissimo-shipping-methods-for-woocommerce/trunk/index.php",
+    "https://plugins.svn.wordpress.org/colissimo-shipping-methods-for-woocommerce/trunk/src/Classes/Pickup/PickupWidget.php",
+    "https://plugins.svn.wordpress.org/colissimo-shipping-methods-for-woocommerce/trunk/src/Init/ReturnProducts.php"
+  ],
+  "checked": "2026-12-23"
+}

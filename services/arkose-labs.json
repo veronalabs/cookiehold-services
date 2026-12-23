@@ -1,0 +1,42 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "arkose-labs",
+  "version": 1,
+  "name": "Arkose Labs",
+  "provider": "Arkose Labs, Inc.",
+  "category": "essential",
+  "purpose": "Protects forms and logins from bots and fraud.",
+  "privacyUrl": "https://www.arkoselabs.com/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework)",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "arkoselabs.com",
+      "funcaptcha.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.arkoselabs.com/privacy-policy",
+    "https://www.dataprivacyframework.gov/list",
+    "https://developer.arkoselabs.com/docs/standard-setup",
+    "https://developer.arkoselabs.com/docs/domain-policy",
+    "https://developer.arkoselabs.com/docs/client-api",
+    "https://developer.arkoselabs.com/docs/iframe-setup-guide",
+    "https://client-api.arkoselabs.com/v2/api.js",
+    "https://client-api.arkoselabs.com/fc/api/",
+    "https://api.funcaptcha.com/fc/api/",
+    "https://cdn.funcaptcha.com/fc/api/"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,48 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "datatrans",
+  "version": 1,
+  "name": "Datatrans",
+  "provider": "Datatrans AG",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.weareplanet.com/legal/privacy-policy",
+  "dataCountry": "Switzerland, EU/EEA and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "pay.datatrans.com",
+      "pay.sandbox.datatrans.com"
+    ],
+    "inline": [
+      "Datatrans.startPayment(",
+      "new SecureFields(",
+      "datatransPaymentConfig"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://datatrans.weareplanet.com/",
+    "https://www.weareplanet.com/legal/privacy-policy",
+    "https://www.weareplanet.com/legal/specific-legal-notices?id=datatrans",
+    "https://www.weareplanet.com/legal/cookies-policy",
+    "https://docs.datatrans.ch/docs/redirect-lightbox.md",
+    "https://docs.datatrans.ch/docs/secure-fields.md",
+    "https://docs.datatrans.ch/docs/api-endpoints.md",
+    "https://pay.datatrans.com/upp/payment/js/datatrans-2.0.0.js",
+    "https://pay.sandbox.datatrans.com/upp/payment/js/datatrans-2.0.0.js",
+    "https://pay.datatrans.com/upp/payment/js/secure-fields-2.0.0.js",
+    "https://pay.sandbox.datatrans.com/upp/payment/js/secure-fields-2.0.0.js"
+  ],
+  "checked": "2026-12-23"
+}

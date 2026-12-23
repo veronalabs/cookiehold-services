@@ -1,0 +1,64 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "gocardless",
+  "version": 1,
+  "name": "GoCardless",
+  "provider": "GoCardless SAS",
+  "category": "essential",
+  "purpose": "Processes bank and Direct Debit payments.",
+  "privacyUrl": "https://gocardless.com/privacy/payers",
+  "dataCountry": "UK, EU, Australia and USA",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "pay.gocardless.com/billing/static/dropin/",
+      "pay-sandbox.gocardless.com/billing/static/dropin/",
+      "ui-components.gocardless.com",
+      "api.gocardless.com",
+      "api-sandbox.gocardless.com"
+    ],
+    "frames": [
+      "pay.gocardless.com/billing/static/flow",
+      "pay-sandbox.gocardless.com/billing/static/flow"
+    ],
+    "inline": [
+      "GoCardlessDropin.create(",
+      "GcComponents("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "gocardless_ajs_user_id",
+      "lifetime": "1 year",
+      "purpose": "Identifies the session for GoCardless Components telemetry."
+    }
+  ],
+  "storage": [
+    "gocardless_ajs_user_traits"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "wc-gocardless-instant-bank-payments/wc-gocardless-instant-bank-payments.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://gocardless.com/privacy",
+    "https://gocardless.com/privacy/payers",
+    "https://gocardless.com/privacy/details",
+    "https://gocardless.com/privacy/cookies",
+    "https://pay.gocardless.com/billing/static/dropin/v2/initialise.js",
+    "https://pay-sandbox.gocardless.com/billing/static/dropin/v2/initialise.js",
+    "https://pay.gocardless.com/billing/static/flow",
+    "https://ui-components.gocardless.com/v2/index.js",
+    "https://wordpress.org/plugins/wc-gocardless-instant-bank-payments/",
+    "https://plugins.svn.wordpress.org/wc-gocardless-instant-bank-payments/trunk/wc-gocardless-instant-bank-payments.php",
+    "https://plugins.svn.wordpress.org/wc-gocardless-instant-bank-payments/trunk/js/gc-ob-wc-gateway.js"
+  ],
+  "checked": "2026-12-23"
+}

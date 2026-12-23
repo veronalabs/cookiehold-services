@@ -1,0 +1,70 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "global-payments",
+  "version": 1,
+  "name": "Global Payments",
+  "provider": "",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.globalpayments.com/privacy-statement",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "js.globalpay.com",
+      "js-cert.globalpay.com",
+      "apis.globalpay.com",
+      "apis.sandbox.globalpay.com",
+      "apis.eu.globalpay.com",
+      "apis.sandbox.eu.globalpay.com",
+      "js.paygateway.com",
+      "js.test.paygateway.com",
+      "api.paygateway.com",
+      "pay.realexpayments.com",
+      "pay.sandbox.realexpayments.com",
+      "api.heartlandportico.com",
+      "api2.heartlandportico.com",
+      "cert.api2.heartlandportico.com",
+      "ctps-cdn.gpapiservices.com",
+      "ctpscert-cdn.gpapiservices.com"
+    ],
+    "inline": [
+      "GlobalPayments.configure(",
+      "GlobalPayments.ui.form(",
+      "GlobalPayments.creditCard.form(",
+      "GlobalPayments.ThreeDSecure."
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "validationRoundCounter",
+    "dccAvailabilityStatus"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "global-payments-woocommerce/globalpayments-gateway-provider-for-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://developer.globalpayments.com/",
+    "https://www.globalpayments.com/privacy-statement",
+    "https://developer.globalpayments.com/docs/integration-options/sdk/javascript.md",
+    "https://developer.globalpayments.com/docs/payments/online/hosted-fields-guide.md",
+    "https://developer.globalpayments.com/docs/payments/online/drop-in-ui-guide.md",
+    "https://js.globalpay.com/4.1.11/globalpayments.js",
+    "https://js.paygateway.com/secure_payment/v1/globalpayments.js",
+    "https://wordpress.org/plugins/global-payments-woocommerce/",
+    "https://plugins.svn.wordpress.org/global-payments-woocommerce/trunk/globalpayments-gateway-provider-for-woocommerce.php",
+    "https://plugins.svn.wordpress.org/global-payments-woocommerce/trunk/src/Gateways/AbstractGateway.php",
+    "https://plugins.svn.wordpress.org/global-payments-woocommerce/trunk/src/Gateways/GpApiGateway.php",
+    "https://plugins.svn.wordpress.org/global-payments-woocommerce/trunk/src/Gateways/GpiTransactionApiGateway.php",
+    "https://plugins.svn.wordpress.org/global-payments-woocommerce/trunk/assets/frontend/js/globalpayments-secure-payment-fields.js"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "gofundme",
+  "version": 1,
+  "name": "GoFundMe",
+  "provider": "GoFundMe Ireland, Limited",
+  "category": "essential",
+  "purpose": "Shows donation forms and fundraising widgets.",
+  "privacyUrl": "https://www.gofundme.com/c/privacy",
+  "dataCountry": "USA, India, Poland, Argentina and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "gofundme.com/static/js/embed.js",
+      "cdn.gofundme.com",
+      "giving.gofundme.com",
+      "giving.classy.org"
+    ],
+    "frames": [
+      "gofundme.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "visitor",
+      "lifetime": "Session",
+      "purpose": "Stores visitor language and country preferences."
+    },
+    {
+      "name": "gdid",
+      "lifetime": "10 years",
+      "purpose": "Identifies the browser across visits."
+    }
+  ],
+  "storage": [
+    "cl-nudge-tray"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "classy-wp/classy-wp.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.gofundme.com/c/privacy",
+    "https://www.gofundme.com/c/gofundme-cookie-policy",
+    "https://www.gofundme.com/static/js/embed.js",
+    "https://giving.classy.org/embedded/api/sdk/js/1",
+    "https://giving.gofundme.com/api/checkout/sdk/js/1",
+    "https://wordpress.org/plugins/classy-wp/",
+    "https://plugins.svn.wordpress.org/classy-wp/trunk/classy-wp.php",
+    "https://plugins.svn.wordpress.org/classy-wp/trunk/public/class-classy-wp-public.php"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,61 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "eway",
+  "version": 1,
+  "name": "Eway",
+  "provider": "Web Active Corporation Pty Ltd",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.eway.com.au/privacy-policy/",
+  "dataCountry": "Australia, USA and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "secure.ewaypayments.com",
+      "secure-au.sandbox.ewaypayments.com",
+      "static.assets.eway.io",
+      "cerberus.prodcde.ewaylabs.cloud",
+      "cerberus.prod.ewaylabs.cloud"
+    ],
+    "inline": [
+      "eWAY.setupSecureField(",
+      "eWAY.saveAllFields(",
+      "eCrypt.encryptValue(",
+      "eCrypt.showModalPayment("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "woocommerce-gateway-eway/woocommerce-gateway-eway.php",
+      "eway-payment-gateway/eway-payment-gateway.php",
+      "gravityforms-eway/gravityforms-eway.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.eway.com.au/privacy-policy/",
+    "https://www.eway.com.au/privacy-policy-2025/",
+    "https://secure.ewaypayments.com/scripts/eWAY.min.js",
+    "https://secure.ewaypayments.com/scripts/eCrypt.js",
+    "https://secure.ewaypayments.com/scripts/eCrypt.min.js",
+    "https://static.assets.eway.io/cerberus/6.6.2.54470/assets/sdk/cerberus.bundle.js",
+    "https://static.assets.eway.io/cerberus/6.6.2.54470/assets/sdk/cerberus-sandbox.bundle.js",
+    "https://wordpress.org/plugins/woocommerce-gateway-eway/",
+    "https://plugins.svn.wordpress.org/woocommerce-gateway-eway/trunk/woocommerce-gateway-eway.php",
+    "https://plugins.svn.wordpress.org/woocommerce-gateway-eway/trunk/includes/class-wc-gateway-eway.php",
+    "https://wordpress.org/plugins/eway-payment-gateway/",
+    "https://plugins.svn.wordpress.org/eway-payment-gateway/trunk/eway-payment-gateway.php",
+    "https://plugins.svn.wordpress.org/eway-payment-gateway/trunk/includes/class.Plugin.php",
+    "https://wordpress.org/plugins/gravityforms-eway/",
+    "https://plugins.svn.wordpress.org/gravityforms-eway/trunk/gravityforms-eway.php",
+    "https://plugins.svn.wordpress.org/gravityforms-eway/trunk/includes/class.GFEwayPlugin.php"
+  ],
+  "checked": "2026-12-23"
+}

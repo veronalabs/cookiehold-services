@@ -1,0 +1,66 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "bluesnap",
+  "version": 1,
+  "name": "BlueSnap",
+  "provider": "BlueSnap Payment Services Ireland Limited",
+  "category": "essential",
+  "purpose": "Processes payments and prevents fraud.",
+  "privacyUrl": "https://www.bluesnap.com/legal/privacy-policy/",
+  "dataCountry": "UK and USA (EU-US Data Privacy Framework)",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "pay.bluesnap.com",
+      "sandpay.bluesnap.com",
+      "ws.bluesnap.com",
+      "ws1.bluesnap.com",
+      "ws2.bluesnap.com",
+      "sandbox.bluesnap.com"
+    ],
+    "inline": [
+      "bluesnap.hostedPaymentFieldsCreate(",
+      "bluesnap.hostedPaymentFieldsSubmitData("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "clientside-cookie",
+      "lifetime": "1 year",
+      "purpose": "Identifies the device to prevent payment fraud."
+    }
+  ],
+  "storage": [
+    "clientside-local",
+    "kountCookie",
+    "KountSessionID"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "bluesnap-payment-gateway-for-woocommerce/bluesnap-for-woocommerce.php",
+      "bluesnap-payments/bs-forms.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.bluesnap.com/legal/privacy-policy/",
+    "https://www.bluesnap.com/legal/cookie-policy/",
+    "https://www.dataprivacyframework.gov/list",
+    "https://pay.bluesnap.com/web-sdk/5/bluesnap.js",
+    "https://sandpay.bluesnap.com/web-sdk/5/bluesnap.js",
+    "https://wordpress.org/plugins/bluesnap-payment-gateway-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/bluesnap-payment-gateway-for-woocommerce/trunk/bluesnap-for-woocommerce.php",
+    "https://plugins.svn.wordpress.org/bluesnap-payment-gateway-for-woocommerce/trunk/includes/class-wc-bluesnap-api.php",
+    "https://plugins.svn.wordpress.org/bluesnap-payment-gateway-for-woocommerce/trunk/includes/payment-methods/abstract-wc-bluesnap-payment-gateway.php",
+    "https://plugins.svn.wordpress.org/bluesnap-payment-gateway-for-woocommerce/trunk/assets/js/frontend/woocommerce-bluesnap-gateway.js",
+    "https://wordpress.org/plugins/bluesnap-payments/",
+    "https://plugins.svn.wordpress.org/bluesnap-payments/trunk/bs-forms.php",
+    "https://plugins.svn.wordpress.org/bluesnap-payments/trunk/includes/shortcodes.php"
+  ],
+  "checked": "2026-12-23"
+}
