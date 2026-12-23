@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "landbot",
-  "version": 1,
+  "version": 2,
   "name": "Landbot",
   "provider": "Hello Umi, S.L.",
   "category": "functional",
@@ -35,7 +35,7 @@
     "google": false,
     "advanced": false
   },
-  "placeholder": null,
+  "placeholder": "generic",
   "wordpress": {
     "plugins": [],
     "handles": []

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "inspectlet",
-  "version": 1,
+  "version": 2,
   "name": "Inspectlet",
   "provider": "Inspectlet, Inc.",
   "category": "statistics",
@@ -20,7 +20,7 @@
   "cookies": [
     {
       "name": "__insp_*",
-      "lifetime": "Session to 1 year",
+      "lifetime": "Up to 1 year",
       "purpose": "Recognises visitors and keeps the recording session."
     }
   ],

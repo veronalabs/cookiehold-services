@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "dynatrace",
-  "version": 1,
+  "version": 2,
   "name": "Dynatrace",
   "provider": "Dynatrace, LLC",
   "category": "statistics",
@@ -40,7 +40,7 @@
     },
     {
       "name": "rxVisitor*",
-      "lifetime": "Session or 2 years",
+      "lifetime": "Up to 2 years",
       "purpose": "Recognizes returning visitors."
     },
     {
@@ -60,7 +60,7 @@
     },
     {
       "name": "dtUSR_*",
-      "lifetime": "Session or 2 years",
+      "lifetime": "Up to 2 years",
       "purpose": "Recognizes returning visitors."
     },
     {

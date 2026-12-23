@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "wunderkind",
-  "version": 1,
+  "version": 2,
   "name": "Wunderkind",
   "provider": "Wunderkind Corporation",
   "category": "marketing",
@@ -31,7 +31,7 @@
   "cookies": [
     {
       "name": "bounceClientVisit*",
-      "lifetime": "30 minutes to 1 year",
+      "lifetime": "Up to 1 year",
       "purpose": "Remembers visitors, sessions and browsing activity."
     },
     {

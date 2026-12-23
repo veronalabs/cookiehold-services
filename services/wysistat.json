@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "wysistat",
-  "version": 1,
+  "version": 2,
   "name": "Wysistat",
   "provider": "IDfr",
   "category": "statistics",
@@ -28,7 +28,7 @@
     },
     {
       "name": "WysistatAC",
-      "lifetime": "Deleted immediately",
+      "lifetime": "Deleted after check",
       "purpose": "Checks whether cookies can be set."
     },
     {

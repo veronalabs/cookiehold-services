@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "fomo",
-  "version": 1,
+  "version": 2,
   "name": "Fomo",
   "provider": "Solstice Equity Partners Inc.",
   "category": "marketing",
@@ -22,7 +22,7 @@
   "cookies": [
     {
       "name": "Fomo._g.*",
-      "lifetime": "72 minutes to 7 days",
+      "lifetime": "Up to 7 days",
       "purpose": "Links notifications to conversions."
     },
     {

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "attentive",
-  "version": 1,
+  "version": 2,
   "name": "Attentive",
   "provider": "Attentive Mobile Inc.",
   "category": "marketing",
@@ -27,7 +27,7 @@
     },
     {
       "name": "__attentive_dv",
-      "lifetime": "2 hours or 24 hours",
+      "lifetime": "Up to 24 hours",
       "purpose": "Limits checks for deleted visitor identifiers."
     },
     {

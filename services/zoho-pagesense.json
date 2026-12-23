@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "zoho-pagesense",
-  "version": 2,
+  "version": 3,
   "name": "Zoho PageSense",
   "provider": "Zoho Corporation B.V. or Zoho Corporation GmbH (depends on customer country)",
   "category": "statistics",
@@ -154,7 +154,7 @@
     },
     {
       "name": "zpssr*",
-      "lifetime": "Deleted at once",
+      "lifetime": "Deleted after check",
       "purpose": "Finds the site's main domain."
     },
     {

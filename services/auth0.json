@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "auth0",
-  "version": 1,
+  "version": 2,
   "name": "Auth0",
   "provider": "Okta, Inc.",
   "category": "essential",
@@ -22,42 +22,42 @@
   "cookies": [
     {
       "name": "auth0",
-      "lifetime": "Session or up to 365 days",
+      "lifetime": "Up to 365 days",
       "purpose": "Maintains the Auth0 single sign-on session."
     },
     {
       "name": "auth0_compat",
-      "lifetime": "Session or up to 365 days",
+      "lifetime": "Up to 365 days",
       "purpose": "Fallback single sign-on cookie for older browsers."
     },
     {
       "name": "auth0-mfa-v2",
-      "lifetime": "Session or up to 365 days",
+      "lifetime": "Up to 365 days",
       "purpose": "Tracks device trust for multi-factor authentication."
     },
     {
       "name": "auth0-mfa-v2_compat",
-      "lifetime": "Session or up to 365 days",
+      "lifetime": "Up to 365 days",
       "purpose": "Fallback multi-factor authentication cookie for older browsers."
     },
     {
       "name": "auth0-mf",
-      "lifetime": "Session or up to 365 days",
+      "lifetime": "Up to 365 days",
       "purpose": "Stores legacy multi-factor authentication state."
     },
     {
       "name": "auth0-mf_compat",
-      "lifetime": "Session or up to 365 days",
+      "lifetime": "Up to 365 days",
       "purpose": "Fallback legacy multi-factor cookie for older browsers."
     },
     {
       "name": "did",
-      "lifetime": "Session or up to 365 days",
+      "lifetime": "Up to 365 days",
       "purpose": "Identifies the device for attack protection."
     },
     {
       "name": "did_compat",
-      "lifetime": "Session or up to 365 days",
+      "lifetime": "Up to 365 days",
       "purpose": "Fallback device identifier for attack protection."
     },
     {
