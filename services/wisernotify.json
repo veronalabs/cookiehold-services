@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "wisernotify",
-  "version": 1,
+  "version": 2,
   "name": "WiserNotify",
   "provider": "Tatvam Cloud Solutions Inc.",
   "category": "marketing",
@@ -95,7 +95,9 @@
   },
   "placeholder": null,
   "wordpress": {
-    "plugins": [],
+    "plugins": [
+      "wiser-notify/Wiser.php"
+    ],
     "handles": []
   },
   "sources": [
@@ -118,5 +120,5 @@
     "https://plugins.svn.wordpress.org/wiser-notify/trunk/Wiser.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-23"
 }

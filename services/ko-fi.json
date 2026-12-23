@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "ko-fi",
-  "version": 1,
+  "version": 2,
   "name": "Ko-fi",
   "provider": "Ko-Fi Labs Limited",
   "category": "functional",
@@ -26,7 +26,9 @@
   },
   "placeholder": "generic",
   "wordpress": {
-    "plugins": [],
+    "plugins": [
+      "ko-fi-button/Ko_fi.php"
+    ],
     "handles": []
   },
   "sources": [
@@ -45,5 +47,5 @@
     "https://www.dataprivacyframework.gov/list",
     "https://plugins.svn.wordpress.org/ko-fi-button/trunk/js/widget.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-23"
 }

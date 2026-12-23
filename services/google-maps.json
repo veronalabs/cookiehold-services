@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "google-maps",
-  "version": 7,
+  "version": 8,
   "name": "Google Maps",
   "provider": "Google Ireland Limited",
   "category": "media",
@@ -71,7 +71,8 @@
       "map-block-gutenberg/map-block-gutenberg.php",
       "gmap-embed/srm_gmap_embed.php",
       "simple-map/simple-map.php",
-      "gmap-block/gmap-block.php"
+      "gmap-block/gmap-block.php",
+      "wp-google-maps/wpGoogleMaps.php"
     ],
     "handles": [
       "wpgmza_canvas_layer",
@@ -103,7 +104,9 @@
     "https://plugins.svn.wordpress.org/wp-google-maps/tags/10.1.11/includes/class.script-loader.php",
     "https://maps.google.de/maps/api/js",
     "https://maps.google.it/maps/api/js",
-    "https://maps.google.at/maps/api/js"
+    "https://maps.google.at/maps/api/js",
+    "https://wordpress.org/plugins/wp-google-maps/",
+    "https://plugins.svn.wordpress.org/wp-google-maps/trunk/wpGoogleMaps.php"
   ],
-  "checked": "2026-12-12"
+  "checked": "2026-12-23"
 }
