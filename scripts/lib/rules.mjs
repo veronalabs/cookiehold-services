@@ -24,17 +24,64 @@ export const CARD_TEXT = 50;
 // Other languages run longer than English; two card lines still hold this.
 export const CARD_TEXT_TRANSLATED = 70;
 
-// A name pattern with a trailing * matches any suffix; otherwise it must be equal.
-export const nameMatches = (name, pattern) => (pattern.endsWith('*') ? name.startsWith(pattern.slice(0, -1)) : name === pattern);
+// Two cookie or storage patterns overlap when they can match the same name.
+// A trailing * matches any suffix; otherwise the name must be equal.
+export const nameMatches = (a, b) => {
+  if (a.endsWith('*') && b.endsWith('*')) {
+    const [x, y] = [a.slice(0, -1), b.slice(0, -1)];
+    return x.startsWith(y) || y.startsWith(x);
+  }
+  if (a.endsWith('*')) return b.startsWith(a.slice(0, -1));
+  if (b.endsWith('*')) return a.startsWith(b.slice(0, -1));
+  return a === b;
+};
 
 // What WooCommerce keeps in the browser for the cart and checkout. A shop must
 // work before the visitor chooses, so no service may claim any of these.
-const SHOP_KEYS = ['wc_fragments_0f3c', 'wc_cart_hash_0f3c', 'wc_cart_created', 'woocommerce_items_in_cart', 'woocommerce_cart_hash', 'wp_woocommerce_session_0f3c', 'storeApiNonce', 'storeApiCartHash', 'storeApiCartData', 'wc'];
+const SHOP_KEYS = [
+  'wc_fragments_*',
+  'wc_cart_hash_*',
+  'wc_cart_created',
+  'woocommerce_items_in_cart',
+  'woocommerce_cart_hash',
+  'wp_woocommerce_session_*',
+  'storeApiNonce',
+  'storeApiCartHash',
+  'storeApiCartData',
+  'wc',
+];
 
 // Names set by infrastructure many sites share (Cloudflare, load balancers,
 // PHP, WordPress itself). A site that doesn't use a service still has these, so
 // naming one would pin the site's own cookie on that service.
-const SHARED_NAMES = ['__cf_bm', '_cf_bm', '_cfuvid', 'cf_clearance', '__cflb', 'cf_chl_rc_m', 'INGRESSCOOKIE', 'AWSALB', 'AWSALBCORS', 'PHPSESSID', 'wordpress_test_cookie', 'wordpress_logged_in_0f3c', 'wp-settings-1', 'wp_lang'];
+const SHARED_NAMES = [
+  '__cf_bm',
+  '_cf_bm',
+  '_cfuvid',
+  'cf_clearance',
+  '__cflb',
+  'cf_chl_*',
+  'INGRESSCOOKIE',
+  'AWSALB',
+  'AWSALBCORS',
+  'PHPSESSID',
+  'wordpress_test_cookie',
+  'wordpress_logged_in_*',
+  'wordpress_sec_*',
+  'wordpress_rec_*',
+  'wp-settings-*',
+  'wp-postpass_*',
+  'wp-resetpass-*',
+  'wp-saving-post',
+  'wp-autosave-*',
+  'WP_DATA_USER_*',
+  'wp_lang',
+  'comment_author_*',
+];
+
+// WordPress's HTTP auth cookie is wordpress_<md5>, which can't use a plain
+// wordpress_* prefix because plugins like Kit set wordpress_ck_subscriber_id.
+const WP_AUTH_COOKIE = /^wordpress_(?:[0-9a-f]{32}|[0-9a-f]{1,32}\*)$/i;
 
 // Whether a pattern with a * segment and another pattern claim the same
 // addresses. A * stands for exactly one non-empty path segment, never the query.
@@ -87,6 +134,9 @@ export function checkServices(files) {
     for (const pattern of [...data.storage, ...cookieNames]) {
       for (const name of SHARED_NAMES.filter((n) => nameMatches(n, pattern))) {
         problems.push(`${where}: "${pattern}" names "${name}", which many sites set without this service.`);
+      }
+      if (WP_AUTH_COOKIE.test(pattern)) {
+        problems.push(`${where}: "${pattern}" names "wordpress_<hash>", which many sites set without this service.`);
       }
     }
 

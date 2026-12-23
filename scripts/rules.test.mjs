@@ -106,10 +106,43 @@ test('files must be in the canonical layout', () => {
 
 test('no service may hold back what a WooCommerce shop needs', () => {
   assert.equal(only(checkServices(files(service({ storage: ['wc_*'] }))), 'WooCommerce').length, 3);
+  for (const name of ['wc_fragments_9a8b7c6d', 'wc_cart_hash_9a8b7c6d', 'wp_woocommerce_session_9a8b7c6d', 'wp_woocommerce_session_*']) {
+    assert.equal(only(checkServices(files(service({ cookies: [{ name, lifetime: 'Session', purpose: 'Cart.' }] }))), 'WooCommerce').length, 1, name);
+  }
+  assert.deepEqual(checkServices(files(service({ cookies: [{ name: 'wc_visitor', lifetime: 'Session', purpose: 'Visits.' }] }))), []);
 });
 
 test('no service may claim a name many sites share, or a very short one', () => {
-  assert.equal(only(checkServices(files(service({ cookies: [{ name: '__cf_bm', lifetime: '30 minutes', purpose: 'Bot checks.' }] }))), 'many sites').length, 1);
+  for (const name of [
+    '__cf_bm',
+    'cf_chl_rc_m',
+    'cf_chl_rc_i',
+    'cf_chl_2',
+    'wp-settings-1',
+    'wp-settings-42',
+    'wp-settings-*',
+    'wp-settings-time-42',
+    'wp-settings-time-*',
+    'wordpress_logged_in_9a8b7c6d',
+    'wordpress_sec_9a8b7c6d',
+    'wordpress_rec_9a8b7c6d',
+    'wordpress_86a9106ae65537651a8e456835b316ab',
+    'wordpress_86*',
+    'wp-postpass_9a8b7c6d',
+    'wp-resetpass-9a8b7c6d',
+    'wp-saving-post',
+    'comment_author_9a8b7c6d',
+    'comment_author_email_9a8b7c6d',
+    'comment_author_url_*',
+  ]) {
+    assert.equal(only(checkServices(files(service({ cookies: [{ name, lifetime: 'Session', purpose: 'Shared.' }] }))), 'many sites').length, 1, name);
+  }
+  for (const key of ['wp-autosave-1', 'WP_DATA_USER_42']) {
+    assert.equal(only(checkServices(files(service({ storage: [key] }))), 'many sites').length, 1, key);
+  }
+  for (const name of ['wordpress_ck_subscriber_id', 'wordpress_ck*']) {
+    assert.deepEqual(checkServices(files(service({ cookies: [{ name, lifetime: '1 year', purpose: 'Subscriber.' }] }))), [], name);
+  }
   assert.equal(only(checkServices(files(service({ storage: ['zz'] }))), 'too short').length, 1);
 });
 
