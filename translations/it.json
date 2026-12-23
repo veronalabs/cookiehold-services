@@ -1534,6 +1534,10 @@
   },
   "fullstory": {
     "purpose": "Registrazioni delle sessioni e analisi di utilizzo.",
+    "cookies": {
+      "fs_uid": "Distingue i visitatori.",
+      "fs_lua": "Memorizza l'orario dell'ultima attività."
+    },
     "machine": true
   },
   "fundraise-up": {
@@ -1717,6 +1721,10 @@
     "cookies": {
       "NID": "Ricorda le preferenze."
     },
+    "machine": true
+  },
+  "google-customer-reviews": {
+    "purpose": "Mostra le recensioni del negozio e ne chiede una agli acquirenti.",
     "machine": true
   },
   "google-docs": {
@@ -1938,7 +1946,9 @@
   "hubspot-forms": {
     "purpose": "Mostra i moduli HubSpot e la chat dal vivo.",
     "cookies": {
-      "messagesUtk": "Riconosce il visitatore nella chat."
+      "messagesUtk": "Riconosce il visitatore nella chat.",
+      "hs-messages-is-open": "Ricorda se la finestra della chat è aperta.",
+      "hs-messages-hide-welcome-message": "Ricorda la chiusura del messaggio di benvenuto nella chat."
     },
     "machine": true
   },
@@ -2171,7 +2181,8 @@
     "cookies": {
       "ck_subscriber_id": "Ricorda l'iscritto per i contenuti riservati ai membri.",
       "ck_subscriber_id_signature": "Verifica che l'ID dell'iscritto non sia stato modificato.",
-      "ck_non_inline_form_displayed": "Mostra al massimo un modulo pop-up per visita."
+      "ck_non_inline_form_displayed": "Mostra al massimo un modulo pop-up per visita.",
+      "wordpress_ck_subscriber_id": "Ricorda l'iscritto per i contenuti riservati ai membri."
     },
     "machine": true
   },
@@ -2242,6 +2253,9 @@
   },
   "kustom": {
     "purpose": "Gestisce il checkout ed elabora i pagamenti.",
+    "cookies": {
+      "kdid": "Ricorda i dati di compilazione automatica e le preferenze."
+    },
     "machine": true
   },
   "kuula": {
@@ -2671,7 +2685,8 @@
     "cookies": {
       "_uetsid": "Misurazione degli annunci.",
       "_uetvid": "Misurazione degli annunci.",
-      "MUID": "Distingue i browser."
+      "MUID": "Distingue i browser.",
+      "_uetmsclkid": "Memorizza il clic sull'annuncio Microsoft."
     },
     "machine": true
   },
@@ -2967,6 +2982,10 @@
     },
     "machine": true
   },
+  "openfreemap": {
+    "purpose": "Mostra mappe incorporate.",
+    "machine": true
+  },
   "openpay": {
     "purpose": "Elabora i pagamenti con carta e previene le frodi.",
     "machine": true
@@ -3244,7 +3263,8 @@
     "cookies": {
       "_pin_unauth": "Distingue i visitatori.",
       "_epik": "Memorizza il clic sull'annuncio.",
-      "_derived_epik": "Misurazione degli annunci."
+      "_derived_epik": "Misurazione degli annunci.",
+      "_pin_aem": "Memorizza dati con hash per l'abbinamento degli annunci."
     },
     "machine": true
   },
@@ -3937,6 +3957,9 @@
   },
   "smartlook": {
     "purpose": "Registrazioni delle sessioni e analisi di utilizzo.",
+    "cookies": {
+      "SL_C_*": "Memorizza gli ID di visitatore e sessione o verifica il dominio dei cookie."
+    },
     "machine": true
   },
   "smartsupp": {
