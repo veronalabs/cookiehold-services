@@ -138,7 +138,7 @@ added other entries only where vendor documentation supports useful notes.
 ## Contributing
 
 The [service review ledger](docs/reviews/README.md) records researched
-corrections and unresolved findings for all 210 services. See the
+corrections and unresolved findings from the initial 210-service review. See the
 [review summary](docs/reviews/2026-11-06-completion.md) for scope and validation.
 
 Corrections and new services are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md),

@@ -92,6 +92,12 @@ export const sameAddresses = (a, b) => {
   return x.length === y.length && x.every((segment, i) => segment === y[i] || (i > 0 && (segment === '*' || y[i] === '*')));
 };
 
+// Deliberate cross-service inline overlaps that cannot be disambiguated by a
+// single substring alone. Each pair is stored in sorted order as "id:pattern".
+const ALLOWED_INLINE_OVERLAPS = new Set([
+  'matomo:_paq.push(|piano-analytics:_paq.push(["sendEvent",',
+]);
+
 /**
  * @param {Map<string, {text: string, data: unknown}>} files services/<id>.json, keyed by id
  * @returns {string[]} problems, each naming the file
@@ -99,6 +105,8 @@ export const sameAddresses = (a, b) => {
 export function checkServices(files) {
   const problems = [];
   const hosts = new Map();
+  const inlines = new Map();
+  const handles = new Map();
   const services = new Map();
 
   for (const [id, { text, data }] of files) {
@@ -115,6 +123,16 @@ export function checkServices(files) {
     for (const host of [...(data.match.hosts ?? []), ...(data.match.frames ?? [])]) {
       if (hosts.has(host)) problems.push(`${where}: the host "${host}" is already claimed by ${hosts.get(host)}.`);
       hosts.set(host, id);
+    }
+
+    for (const pattern of data.match.inline ?? []) {
+      if (inlines.has(pattern)) problems.push(`${where}: the inline pattern "${pattern}" is already claimed by ${inlines.get(pattern)}.`);
+      inlines.set(pattern, id);
+    }
+
+    for (const handle of data.wordpress.handles) {
+      if (handles.has(handle)) problems.push(`${where}: the WordPress handle "${handle}" is already claimed by ${handles.get(handle)}.`);
+      handles.set(handle, id);
     }
 
     const cookieNames = data.cookies.map((c) => c.name);
@@ -149,6 +167,16 @@ export function checkServices(files) {
     if (!pattern.includes('/*')) continue;
     for (const [other, owner] of hosts) {
       if (owner !== id && sameAddresses(pattern, other)) problems.push(`services/${id}.json: the host "${pattern}" also covers "${other}", already claimed by ${owner}.`);
+    }
+  }
+
+  // Inline patterns match by substring, so one service's pattern must not be
+  // contained inside another's.
+  for (const [pattern, id] of inlines) {
+    for (const [other, owner] of inlines) {
+      if (owner === id || pattern === other || !other.includes(pattern)) continue;
+      const pair = [`${id}:${pattern}`, `${owner}:${other}`].sort().join('|');
+      if (!ALLOWED_INLINE_OVERLAPS.has(pair)) problems.push(`services/${id}.json: the inline pattern "${pattern}" also matches ${owner}'s "${other}".`);
     }
   }
 
@@ -219,6 +247,62 @@ export function checkTranslation(locale, { text, data }, services) {
   }
 
   return problems;
+}
+
+/**
+ * Checks that a translation covers every live service and cookie.
+ * Run before releases (`npm run check:i18n`) rather than blocking contributor PRs.
+ *
+ * @param {string} locale
+ * @param {{data: Record<string, {cookies?: Record<string, string>}>}} file
+ * @param {Map<string, object>} services valid services, keyed by id
+ * @returns {string[]}
+ */
+export function checkTranslationCompleteness(locale, { data }, services) {
+  const where = `translations/${locale}.json`;
+  const problems = [];
+  if (!data || typeof data !== 'object' || Array.isArray(data)) return problems;
+
+  for (const [id, service] of services) {
+    if (service.retired) continue;
+    if (!Object.hasOwn(data, id)) {
+      problems.push(`${where}: missing service "${id}".`);
+      continue;
+    }
+    const entry = data[id];
+    if (!entry || typeof entry !== 'object' || Array.isArray(entry)) continue;
+    const cookies = entry.cookies && typeof entry.cookies === 'object' && !Array.isArray(entry.cookies) ? entry.cookies : {};
+    for (const cookie of service.cookies) {
+      if (!Object.hasOwn(cookies, cookie.name)) problems.push(`${where}: ${id} is missing cookie "${cookie.name}".`);
+    }
+  }
+
+  return problems;
+}
+
+/**
+ * Checks that every logo in logos/ is credited under "## Logos" in CREDITS.md.
+ *
+ * @param {Iterable<string>} logoIds
+ * @param {string} creditsText
+ * @returns {string[]}
+ */
+export function checkLogoCredits(logoIds, creditsText) {
+  const start = creditsText.search(/^## Logos\b/m);
+  if (start < 0) return [...logoIds].map((id) => `logos/${id}.svg: not credited under "## Logos" in CREDITS.md.`);
+  const rest = creditsText.slice(start + '## Logos'.length);
+  const end = rest.search(/^## /m);
+  const section = end < 0 ? rest : rest.slice(0, end);
+  const credited = new Set();
+  for (const [, list] of section.matchAll(/^- ([a-z0-9-]+(?:,\s*[a-z0-9-]+)*):/gm)) {
+    for (const id of list.split(',')) credited.add(id.trim());
+  }
+  for (const [, id] of section.matchAll(/(?:^|,\s*)([a-z0-9]+(?:-[a-z0-9]+)*)\s+\(`[^`]+`\)/gm)) {
+    credited.add(id);
+  }
+  return [...logoIds]
+    .filter((id) => !credited.has(id))
+    .map((id) => `logos/${id}.svg: not credited under "## Logos" in CREDITS.md.`);
 }
 
 // A logo is one colour on a 24×24 grid, made of path data only, so a site can

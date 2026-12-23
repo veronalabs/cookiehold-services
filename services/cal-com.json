@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "cal-com",
-  "version": 2,
+  "version": 3,
   "name": "Cal.com",
   "provider": "Cal.com, Inc.",
   "category": "functional",
@@ -17,7 +17,26 @@
     "inline": [
       "C.Cal = C.Cal || function",
       "C.Cal=C.Cal || function",
-      "Cal(\"init\"",
+      "C.Cal=C.Cal||function",
+      " Cal(\"init\"",
+      "\nCal(\"init\"",
+      "\tCal(\"init\"",
+      ";Cal(\"init\"",
+      "{Cal(\"init\"",
+      ">Cal(\"init\"",
+      "window.Cal(\"init\"",
+      " Cal('init'",
+      "\nCal('init'",
+      "\tCal('init'",
+      ";Cal('init'",
+      "{Cal('init'",
+      ">Cal('init'",
+      "window.Cal('init'",
+      " Cal(\"inline\"",
+      "window.Cal(\"inline\"",
+      "Cal(\"floatingButton\"",
+      "Cal(\"ui\"",
+      "\"calLink\":",
       "Cal.ns[\"",
       "Cal.ns."
     ]
@@ -52,5 +71,5 @@
     "https://cal.com/europe",
     "https://plugins.svn.wordpress.org/cal-com/trunk/cal.com.php"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-23"
 }

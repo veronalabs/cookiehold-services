@@ -5,17 +5,15 @@
 //     npm run release -- 1.4.0
 //
 // Writes the version and today's date to release.json, builds dist/, and adds
-// the pull requests merged since the last release to CHANGELOG.md (using the
-// GitHub CLI when it is signed in). Commit the result on a branch, open a pull
-// request, and once it is merged, tag the merge commit v1.4.0. The tag starts
-// .github/workflows/release.yml.
+// the commits merged since the last release tag to CHANGELOG.md. Commit the
+// result on a branch, open a pull request, and once it is merged, tag the merge
+// commit v1.4.0. The tag starts .github/workflows/release.yml.
 
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const ROOT = resolve(import.meta.dirname, '..');
-const REPO = 'veronalabs/cookiehold-services';
 
 const parse = (v) => v.split('.').map(Number);
 const newer = (a, b) => {
@@ -39,7 +37,7 @@ if (!newer(version, current.version) && !(current.version === version && !tagExi
 const date = new Date().toISOString().slice(0, 10);
 writeFileSync(resolve(ROOT, 'release.json'), `${JSON.stringify({ version, date }, null, 2)}\n`);
 
-execFileSync('node', ['scripts/check.mjs'], { cwd: ROOT, stdio: 'inherit' });
+execFileSync('node', ['scripts/check.mjs', '--i18n'], { cwd: ROOT, stdio: 'inherit' });
 execFileSync('node', ['scripts/build.mjs'], { cwd: ROOT, stdio: 'inherit' });
 writeChangelog(version, date);
 
@@ -61,9 +59,11 @@ function writeChangelog(version, date) {
 
   try {
     const last = execFileSync('git', ['describe', '--tags', '--abbrev=0', '--match', 'v*'], { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
-    const since = execFileSync('git', ['log', '-1', '--format=%cI', last], { cwd: ROOT, encoding: 'utf8' }).trim();
-    const prs = JSON.parse(execFileSync('gh', ['pr', 'list', '--repo', REPO, '--state', 'merged', '--search', `merged:>${since}`, '--json', 'number,title', '--limit', '200'], { cwd: ROOT, encoding: 'utf8' }));
-    lines = prs.map((pr) => `- ${pr.title} (#${pr.number})`);
+    const subjects = execFileSync('git', ['log', `${last}..HEAD`, '--format=%s'], { cwd: ROOT, encoding: 'utf8' })
+      .split('\n')
+      .map((line) => line.trim())
+      .filter((line) => line !== '' && !/^Bump\s+\S+\s+from\s/i.test(line));
+    lines = subjects.map((subject) => `- ${subject}`);
   } catch {
     lines = ['- First release.'];
   }

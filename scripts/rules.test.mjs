@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { convert } from './convert-cookies.mjs';
 import { parseCsv } from './lib/csv.mjs';
-import { checkCommon, checkLogo, checkPublic, checkServices, checkTranslation, format } from './lib/rules.mjs';
+import { checkCommon, checkLogo, checkLogoCredits, checkPublic, checkServices, checkTranslation, checkTranslationCompleteness, format } from './lib/rules.mjs';
 
 const service = (overrides = {}) => ({
   $schema: 'https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json',
@@ -57,6 +58,47 @@ test('the id must match the file name', () => {
 test('two services may not claim one host', () => {
   const problems = checkServices(files(service(), service({ id: 'second' })));
   assert.equal(only(problems, 'already claimed by example').length, 1);
+});
+
+test('two services may not claim the same inline pattern or WordPress handle', () => {
+  const first = service({ match: { hosts: ['a.example.com'], inline: ['window.FooInit('] }, wordpress: { plugins: [], handles: ['foo-sdk'] } });
+  const second = service({ id: 'second', match: { hosts: ['b.example.com'], inline: ['window.FooInit('] }, wordpress: { plugins: [], handles: ['foo-sdk'] } });
+  const problems = checkServices(files(first, second));
+  assert.equal(only(problems, 'inline pattern "window.FooInit(" is already claimed by example').length, 1);
+  assert.equal(only(problems, 'WordPress handle "foo-sdk" is already claimed by example').length, 1);
+});
+
+test('an inline pattern may not be a substring of another service\'s inline pattern', () => {
+  const cal = service({ id: 'cal-com', match: { hosts: ['cal.com'], inline: ['Cal("init"'] } });
+  const savvy = service({ id: 'savvycal', match: { hosts: ['savvycal.com'], inline: ['SavvyCal("init"'] } });
+  assert.equal(only(checkServices(files(cal, savvy)), 'also matches savvycal\'s "SavvyCal("init""').length, 1);
+  assert.equal(only(checkServices(files(savvy, cal)), 'also matches savvycal\'s "SavvyCal("init""').length, 1);
+});
+
+test('cal-com and savvycal inline patterns match their own snippets without colliding', () => {
+  const cal = JSON.parse(readFileSync(new URL('../services/cal-com.json', import.meta.url), 'utf8'));
+  const savvy = JSON.parse(readFileSync(new URL('../services/savvycal.json', import.meta.url), 'utf8'));
+  const matches = (svc, snippet) => (svc.match.inline ?? []).some((p) => snippet.includes(p));
+  for (const snippet of [
+    'window.Cal("init", {});',
+    'document.addEventListener("DOMContentLoaded", () => Cal("init", {}));',
+    '\nCal("init", {origin:"https://cal.example"});',
+    'fn();Cal(\'init\', {});',
+    '()=>Cal("init", {});',
+    'window.Cal("inline", {elementOrSelector:"#booking"});',
+  ]) {
+    assert.equal(matches(cal, snippet), true, snippet);
+    assert.equal(matches(savvy, snippet), false, snippet);
+  }
+  const savvySnippet = 'SavvyCal("init"); SavvyCal("inline", {link:"team/intro", selector:"#booking"});';
+  assert.equal(matches(savvy, savvySnippet), true);
+  assert.equal(matches(cal, savvySnippet), false);
+  for (const unrelated of [
+    'const options = {canonicalLink: location.href};',
+    'const options = {localLink: "/booking"};',
+  ]) {
+    assert.equal(matches(cal, unrelated), false, unrelated);
+  }
 });
 
 test('a frame pattern is claimed like a host, across both lists', () => {
@@ -182,6 +224,51 @@ test('a valid translation passes', () => {
 test('a translation must match a real service and cookie', () => {
   assert.equal(only(checkTranslation('de', translation({ nope: { purpose: 'X.' } }), services), 'not a service').length, 1);
   assert.equal(only(checkTranslation('de', translation({ example: { purpose: 'X.', cookies: { _other: 'Y.' } } }), services), 'no cookie').length, 1);
+});
+
+test('translation completeness flags missing live services and cookies', () => {
+  const catalog = new Map([
+    ['example', service()],
+    ['retired-one', service({ id: 'retired-one', match: { hosts: ['old.example.com'] }, retired: true })],
+  ]);
+  assert.deepEqual(checkTranslationCompleteness('de', translation({ example: { purpose: 'Misst Besuche.', cookies: { _ex: 'Unterscheidet Besucher.' } } }), catalog), []);
+  assert.equal(only(checkTranslationCompleteness('de', translation({}), catalog), 'missing service "example"').length, 1);
+  assert.equal(only(checkTranslationCompleteness('de', translation({ example: { purpose: 'Misst Besuche.' } }), catalog), 'missing cookie "_ex"').length, 1);
+  assert.deepEqual(checkTranslationCompleteness('de', translation({ example: null }), catalog), []);
+  assert.equal(only(checkTranslationCompleteness('de', translation({ example: { purpose: 'Misst Besuche.', cookies: 'bad' } }), catalog), 'missing cookie "_ex"').length, 1);
+  const protoCatalog = new Map([
+    ['constructor', service({ id: 'constructor', match: { hosts: ['ctor.example.com'] }, cookies: [] })],
+    ['example', service({ cookies: [{ name: 'toString', lifetime: 'Session', purpose: 'Test.' }] })],
+  ]);
+  const protoProblems = checkTranslationCompleteness('de', translation({ example: { purpose: 'Misst Besuche.' } }), protoCatalog);
+  assert.equal(only(protoProblems, 'missing service "constructor"').length, 1);
+  assert.equal(only(protoProblems, 'missing cookie "toString"').length, 1);
+});
+
+test('every logo must be credited under Logos in CREDITS.md', () => {
+  const credits = [
+    '# Credits',
+    '',
+    '## Intro',
+    '',
+    'ignored-id (`ignored`)',
+    '',
+    '## Logos',
+    '',
+    '### Simple Icons',
+    '',
+    'example (`example-slug`), second-one (`second`)',
+    '',
+    '### Press kits',
+    '',
+    '- group-a, group-b: Press kit https://reviews.io/front/brand-guidelines',
+    '',
+    '## Other',
+    '',
+    '- outside-id: https://example.com',
+  ].join('\n');
+  assert.deepEqual(checkLogoCredits(['example', 'second-one', 'group-a', 'group-b'], credits), []);
+  assert.equal(only(checkLogoCredits(['front', 'example-slug', 'missing-logo', 'ignored-id', 'outside-id'], credits), 'not credited').length, 5);
 });
 
 test('a translation holds no HTML or links', () => {

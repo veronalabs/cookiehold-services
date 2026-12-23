@@ -10,11 +10,12 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { checkCommon, checkLogo, checkPublic, checkServices, checkTranslation, format } from './lib/rules.mjs';
+import { checkCommon, checkLogo, checkLogoCredits, checkPublic, checkServices, checkTranslation, checkTranslationCompleteness, format } from './lib/rules.mjs';
 import { checkGuidance, parseGuidance } from './lib/guidance.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const fix = process.argv.includes('--fix');
+const strictI18n = process.argv.includes('--i18n');
 
 function read(dir) {
   const files = new Map();
@@ -62,17 +63,26 @@ try {
 
 const translations = read('translations');
 for (const [locale, file] of translations) {
-  problems.push(...('error' in file.data ? [`translations/${locale}.json: ${file.data.error}`] : checkTranslation(locale, file, valid)));
+  if ('error' in file.data) {
+    problems.push(`translations/${locale}.json: ${file.data.error}`);
+    continue;
+  }
+  problems.push(...checkTranslation(locale, file, valid));
+  if (strictI18n) problems.push(...checkTranslationCompleteness(locale, file, valid));
 }
 
 const logos = existsSync(resolve(ROOT, 'logos')) ? readdirSync(resolve(ROOT, 'logos')).filter((f) => f !== '.gitkeep') : [];
+const logoIds = [];
 for (const name of logos) {
   if (!name.endsWith('.svg')) {
     problems.push(`logos/${name}: only <id>.svg files belong here.`);
     continue;
   }
-  problems.push(...checkLogo(name.replace(/\.svg$/, ''), readFileSync(resolve(ROOT, 'logos', name), 'utf8'), new Set(services.keys())).problems);
+  const id = name.replace(/\.svg$/, '');
+  logoIds.push(id);
+  problems.push(...checkLogo(id, readFileSync(resolve(ROOT, 'logos', name), 'utf8'), new Set(services.keys())).problems);
 }
+problems.push(...checkLogoCredits(logoIds, readFileSync(resolve(ROOT, 'CREDITS.md'), 'utf8')));
 
 // Every file that is or would be committed. The rules file names the words it
 // looks for, so it is the one file left out.
