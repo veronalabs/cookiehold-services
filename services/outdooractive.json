@@ -15,7 +15,11 @@
       "oastatic.com",
       "outdooractive.com/oam_head.js",
       "outdooractive.com/oax_head.js",
-      "outdooractive.com/alpportal/"
+      "outdooractive.com/alpportal/",
+      "outdooractive.com/en/embed/*/js",
+      "outdooractive.com/de/embed/*/js",
+      "outdooractive.com/*/embed/*/js",
+      "regio.outdooractive.com/*/*/embed/*/js"
     ],
     "frames": [
       "outdooractive.com/en/embed/",
