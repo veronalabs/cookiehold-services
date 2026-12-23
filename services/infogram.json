@@ -1,0 +1,53 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "infogram",
+  "version": 1,
+  "name": "Infogram",
+  "provider": "Prezi Inc.",
+  "category": "media",
+  "purpose": "Shows embedded charts and infographics.",
+  "privacyUrl": "https://infogram.com/privacy",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "e.infogram.com",
+      "e.infogr.am",
+      "s.infogram.com",
+      "cdn.jifo.co"
+    ],
+    "inline": [
+      "InfogramEmbeds"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "oembed-infogram/oembed-infogram.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://e.infogram.com/js/dist/embed-loader-min.js",
+    "https://e.infogr.am/js/dist/embed-loader-min.js",
+    "https://e.infogram.com/dd9b834c-20c6-48bb-92c3-1d5877850f65?src=embed",
+    "https://s.infogram.com/t.js?v3",
+    "https://infogram.com/oembed/?format=json&url=https%3A%2F%2Finfogram.com%2Fdd9b834c-20c6-48bb-92c3-1d5877850f65",
+    "https://infogram.com/privacy",
+    "https://infogram.com/terms",
+    "https://prezi.com/legal/privacy-policy/",
+    "https://prezi.com/legal/cookie-policy/",
+    "https://prezi.com/legal/subprocessors/",
+    "https://prezi.com/legal/company-information/",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/oembed-infogram/",
+    "https://plugins.svn.wordpress.org/oembed-infogram/trunk/oembed-infogram.php"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "prezi",
+  "version": 1,
+  "name": "Prezi",
+  "provider": "Prezi Inc.",
+  "category": "media",
+  "purpose": "Shows embedded presentations and videos.",
+  "privacyUrl": "https://prezi.com/legal/privacy-policy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "prezi.com/p/embed/",
+      "prezi.com/embed/",
+      "prezi.com/v/embed/",
+      "prezi.com/view/*/embed"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "__putma",
+      "lifetime": "20 years",
+      "purpose": "Identifies visitors for usage analytics."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "preziwp/preziwp.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://prezi.com/legal/privacy-policy/",
+    "https://prezi.com/legal/cookie-policy/",
+    "https://prezi.com/legal/company-information/",
+    "https://prezi.com/embed/08mdipypuvj3/",
+    "https://prezi.com/view/08mdipypuvj3/embed",
+    "https://prezi.com/v/oembed?url=https%3A%2F%2Fprezi.com%2Fv%2Fdqzbf4er4cd_%2F",
+    "https://prezi.com/v/embed/dqzbf4er4cd_/",
+    "https://package-bundles.prezi.com/viewer-container/viewer-container.0.2.10171/viewer-container.js",
+    "https://oembed.com/providers.json",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/preziwp/",
+    "https://plugins.svn.wordpress.org/preziwp/trunk/preziwp.php"
+  ],
+  "checked": "2026-12-23"
+}

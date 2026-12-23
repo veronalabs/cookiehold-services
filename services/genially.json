@@ -1,0 +1,48 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "genially",
+  "version": 1,
+  "name": "Genially",
+  "provider": "Genially Web, S.L.",
+  "category": "media",
+  "purpose": "Shows embedded interactive presentations.",
+  "privacyUrl": "https://genially.com/privacy/",
+  "dataCountry": "EEA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "view.genially.com/static/embed/",
+      "view.genial.ly/static/embed/",
+      "statics-view.genially.com",
+      "statics-view.genial.ly"
+    ],
+    "frames": [
+      "view.genially.com",
+      "view.genial.ly"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "genially.user_tracking.*",
+    "genially.individual_activity_magic_link.*",
+    "genially.individual_activity_reloaded_for_another_reader.*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://genially.com/privacy/",
+    "https://genially.com/cookies/",
+    "https://help.genially.com/en_us/how-to-get-the-code-to-embed-your-genially-on-a-website-rJG0qvBni",
+    "https://view.genially.com/5a65d901b3efb90ecf405c67",
+    "https://view.genially.com/static/embed/embed.js",
+    "https://statics-view.genially.com/view/static/js/main.5706a0fd.js"
+  ],
+  "checked": "2026-12-23"
+}

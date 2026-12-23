@@ -1,0 +1,38 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "simplecast",
+  "version": 1,
+  "name": "Simplecast",
+  "provider": "Audio Ventures Inc.",
+  "category": "media",
+  "purpose": "Plays embedded podcasts.",
+  "privacyUrl": "https://www.simplecast.com/privacy",
+  "dataCountry": "USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "player.simplecast.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "audio",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.simplecast.com/privacy",
+    "https://www.simplecast.com/cookie-declaration",
+    "https://www.simplecast.com/dpa",
+    "https://player.simplecast.com/",
+    "https://player.simplecast.com/4a64cc76-fe4a-4858-b34d-d6b61e6eccef",
+    "https://player.simplecast.com/assets/index.99f19a69.js",
+    "https://api.simplecast.com/episodes/4a64cc76-fe4a-4858-b34d-d6b61e6eccef"
+  ],
+  "checked": "2026-12-23"
+}

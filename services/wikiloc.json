@@ -1,0 +1,35 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "wikiloc",
+  "version": 1,
+  "name": "Wikiloc",
+  "provider": "Wikiloc Outdoor, S.L.",
+  "category": "media",
+  "purpose": "Shows embedded trail maps.",
+  "privacyUrl": "https://www.wikiloc.com/wikiloc/privacy.html",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "wikiloc.com/wikiloc/embedv2.do",
+      "wikiloc.com/wikiloc/spatialArtifacts.do"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "map",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.wikiloc.com/wikiloc/privacy.html",
+    "https://www.wikiloc.com/wikiloc/terms_en.html",
+    "https://help.wikiloc.com/"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,48 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "tenor",
+  "version": 1,
+  "name": "Tenor",
+  "provider": "Google Ireland Limited",
+  "category": "media",
+  "purpose": "Shows embedded GIFs.",
+  "privacyUrl": "https://policies.google.com/privacy",
+  "dataCountry": "Worldwide, including USA (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "tenor.com/embed.js",
+      "tenor.co/embed.js",
+      "media.tenor.com",
+      "media1.tenor.com",
+      "c.tenor.com"
+    ],
+    "frames": [
+      "tenor.com/embed/",
+      "tenor.co/embed/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://tenor.com/embed.js",
+    "https://tenor.co/embed.js",
+    "https://tenor.com/embed/13147383",
+    "https://tenor.com/oembed?url=https://tenor.com/view/good-morning-christmas-blessings-christmas-cookies-cocoa-gif-13147383",
+    "https://tenor.com/legal-terms",
+    "https://tenor.com/legal-privacy",
+    "https://policies.google.com/privacy",
+    "https://policies.google.com/privacy/frameworks",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

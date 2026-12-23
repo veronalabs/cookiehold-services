@@ -1,0 +1,51 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "codesandbox",
+  "version": 1,
+  "name": "CodeSandbox",
+  "provider": "CodeSandbox B.V.",
+  "category": "media",
+  "purpose": "Shows embedded code examples.",
+  "privacyUrl": "https://codesandbox.io/legal/privacy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "sandpack-cdn.codesandbox.io",
+      "nodebox-runtime.codesandbox.io",
+      "stats.codesandbox.io"
+    ],
+    "frames": [
+      "codesandbox.io",
+      "codesandbox.io/embed/",
+      "codesandbox.io/p/",
+      "csb.app"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "codesandbox-anonymous-uid",
+    "csb-last-event-sent"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://codesandbox.io/legal/privacy",
+    "https://sandpack.codesandbox.io/docs/getting-started/usage",
+    "https://raw.githubusercontent.com/codesandbox/codesandbox-client/master/packages/app/src/embed/index.js",
+    "https://raw.githubusercontent.com/codesandbox/codesandbox-client/master/packages/app/src/embed/components/App/index.js",
+    "https://raw.githubusercontent.com/codesandbox/codesandbox-client/master/packages/common/src/utils/url-generator.ts",
+    "https://raw.githubusercontent.com/codesandbox/codesandbox-client/master/packages/common/src/utils/analytics/amplitude.ts",
+    "https://raw.githubusercontent.com/codesandbox/codesandbox-client/master/packages/common/src/utils/analytics/utils.ts",
+    "https://raw.githubusercontent.com/codesandbox/sandpack/main/sandpack-client/src/clients/runtime/index.ts",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

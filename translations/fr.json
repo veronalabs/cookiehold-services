@@ -22,6 +22,10 @@
     },
     "machine": true
   },
+  "acast": {
+    "purpose": "Lit des podcasts embarqués.",
+    "machine": true
+  },
   "accessibe": {
     "purpose": "Ajoute un menu d’accessibilité à la page.",
     "machine": true
@@ -159,6 +163,16 @@
     "purpose": "Mesure les visites et les interactions avec le site.",
     "machine": true
   },
+  "airtable": {
+    "purpose": "Affiche des tableaux, vues et formulaires embarqués.",
+    "cookies": {
+      "__Host-airtable-session": "Maintient la session Airtable active.",
+      "__Host-airtable-session.sig": "Vérifie le cookie de session Airtable.",
+      "brw": "Identifie le navigateur pour le débogage.",
+      "brwConsent": "Mémorise les préférences de consentement aux cookies."
+    },
+    "machine": true
+  },
   "akamai-mpulse": {
     "purpose": "Mesure les performances du site.",
     "cookies": {
@@ -180,6 +194,10 @@
     "cookies": {
       "_ALGOLIA": "Identifie les visiteurs pour analyser les recherches."
     },
+    "machine": true
+  },
+  "alltrails": {
+    "purpose": "Affiche des cartes d’itinéraires embarquées.",
     "machine": true
   },
   "ally": {
@@ -303,6 +321,10 @@
     "purpose": "Ajoute des fonctions d’accessibilité au site.",
     "machine": true
   },
+  "audiomack": {
+    "purpose": "Lit de la musique et des podcasts embarqués.",
+    "machine": true
+  },
   "auth0": {
     "purpose": "Gère la connexion et les comptes des visiteurs.",
     "cookies": {
@@ -366,6 +388,10 @@
   },
   "bandcamp": {
     "purpose": "Lit des contenus audio embarqués.",
+    "machine": true
+  },
+  "bandsintown": {
+    "purpose": "Affiche des dates de tournée et événements embarqués.",
     "machine": true
   },
   "barion-pixel": {
@@ -583,6 +609,10 @@
   },
   "cashfree": {
     "purpose": "Traite les paiements en ligne.",
+    "machine": true
+  },
+  "castos": {
+    "purpose": "Lit des podcasts embarqués.",
     "machine": true
   },
   "cdnjs": {
@@ -807,6 +837,10 @@
     },
     "machine": true
   },
+  "codesandbox": {
+    "purpose": "Affiche des exemples de code embarqués.",
+    "machine": true
+  },
   "cognito-forms": {
     "purpose": "Affiche des formulaires embarqués.",
     "machine": true
@@ -944,6 +978,16 @@
     },
     "machine": true
   },
+  "dacast": {
+    "purpose": "Affiche des vidéos et directs embarqués.",
+    "cookies": {
+      "dc-player-volume": "Mémorise le niveau sonore du lecteur vidéo.",
+      "dc-subtitle": "Mémorise la langue des sous-titres choisie.",
+      "dc-mailcatcher": "Mémorise les formulaires e-mail envoyés.",
+      "dc-player-last-position*": "Reprend la lecture à la dernière position."
+    },
+    "machine": true
+  },
   "dailymotion": {
     "purpose": "Affiche des vidéos embarquées.",
     "cookies": {
@@ -978,6 +1022,17 @@
   },
   "datatrans": {
     "purpose": "Traite les paiements en ligne.",
+    "machine": true
+  },
+  "datawrapper": {
+    "purpose": "Affiche des graphiques et cartes interactifs embarqués.",
+    "machine": true
+  },
+  "deezer": {
+    "purpose": "Lit de la musique et des podcasts embarqués.",
+    "cookies": {
+      "dzr_uniq_id": "Identifie le navigateur pour le lecteur Deezer."
+    },
     "machine": true
   },
   "digiaccess": {
@@ -1249,6 +1304,14 @@
     },
     "machine": true
   },
+  "figma": {
+    "purpose": "Affiche des maquettes et prototypes embarqués.",
+    "cookies": {
+      "__Host-figma.did": "Identifie le navigateur pour les fichiers Figma embarqués.",
+      "figma.session": "Maintient la session Figma active."
+    },
+    "machine": true
+  },
   "firstpromoter": {
     "purpose": "Suit les inscriptions et les ventes issues de liens d’affiliation.",
     "cookies": {
@@ -1265,6 +1328,18 @@
   },
   "flickr": {
     "purpose": "Affiche des photos embarquées.",
+    "machine": true
+  },
+  "fliphtml5": {
+    "purpose": "Affiche des brochures interactives embarquées.",
+    "machine": true
+  },
+  "flipsnack": {
+    "purpose": "Affiche des brochures interactives embarquées.",
+    "machine": true
+  },
+  "flourish": {
+    "purpose": "Affiche des graphiques interactifs embarqués.",
     "machine": true
   },
   "flutterwave": {
@@ -1378,6 +1453,10 @@
     "cookies": {
       "_genesysJsCanary": "Vérifie le domaine utilisé pour le stockage de la discussion."
     },
+    "machine": true
+  },
+  "genially": {
+    "purpose": "Affiche des présentations interactives embarquées.",
     "machine": true
   },
   "getbutton": {
@@ -1603,6 +1682,14 @@
     "purpose": "Traduit la page dans d’autres langues.",
     "machine": true
   },
+  "gumlet": {
+    "purpose": "Affiche des vidéos embarquées.",
+    "cookies": {
+      "gm_analytics_user_id": "Identifie les spectateurs récurrents pour les statistiques vidéo Gumlet.",
+      "gm_analytics_session_id": "Regroupe les événements de lecture vidéo dans une session."
+    },
+    "machine": true
+  },
   "gumroad": {
     "purpose": "Affiche les produits et ouvre le paiement.",
     "machine": true
@@ -1665,6 +1752,10 @@
   },
   "heyflow": {
     "purpose": "Affiche des formulaires et des tunnels embarqués.",
+    "machine": true
+  },
+  "heyzine": {
+    "purpose": "Affiche des brochures interactives embarquées.",
     "machine": true
   },
   "hitpay": {
@@ -1754,6 +1845,10 @@
   "independent-analytics": {
     "purpose": "Compte les visites sur ce site.",
     "cookies": {},
+    "machine": true
+  },
+  "infogram": {
+    "purpose": "Affiche des graphiques et infographies embarqués.",
     "machine": true
   },
   "infolinks": {
@@ -1876,6 +1971,10 @@
     "purpose": "Fournit les bibliothèques de code utilisées par le site.",
     "machine": true
   },
+  "jsfiddle": {
+    "purpose": "Affiche des exemples de code embarqués.",
+    "machine": true
+  },
   "judge-me": {
     "purpose": "Affiche les avis des clients.",
     "machine": true
@@ -1893,6 +1992,10 @@
     "cookies": {
       "_kclid": "Mémorise le clic sur une publicité pour mesurer les conversions."
     },
+    "machine": true
+  },
+  "kaltura": {
+    "purpose": "Affiche des vidéos embarquées.",
     "machine": true
   },
   "kameleoon": {
@@ -2122,12 +2225,23 @@
     },
     "machine": true
   },
+  "looker-studio": {
+    "purpose": "Affiche des rapports interactifs embarqués.",
+    "cookies": {
+      "NID": "Mémorise les préférences."
+    },
+    "machine": true
+  },
   "loom": {
     "purpose": "Affiche des enregistrements d’écran embarqués.",
     "machine": true
   },
   "loqate": {
     "purpose": "Suggère des adresses pendant la saisie.",
+    "machine": true
+  },
+  "lottiefiles": {
+    "purpose": "Affiche des animations Lottie embarquées.",
     "machine": true
   },
   "loyaltylion": {
@@ -2302,6 +2416,10 @@
     },
     "machine": true
   },
+  "megaphone": {
+    "purpose": "Lit des podcasts embarqués.",
+    "machine": true
+  },
   "memberful": {
     "purpose": "Permet l’adhésion et l’accès au compte.",
     "machine": true
@@ -2389,6 +2507,15 @@
   },
   "mindbody": {
     "purpose": "Permet de réserver des cours et des rendez-vous.",
+    "machine": true
+  },
+  "miro": {
+    "purpose": "Affiche des tableaux blancs interactifs embarqués.",
+    "cookies": {
+      "X-MR-Browser-ID": "Identifie les requêtes du navigateur pour la journalisation et le débogage.",
+      "mr-anon-id-1": "Attribue un identifiant visiteur anonyme.",
+      "openBoardId": "Mémorise le tableau à ouvrir après connexion."
+    },
     "machine": true
   },
   "mixcloud": {
@@ -2685,6 +2812,10 @@
     },
     "machine": true
   },
+  "outdooractive": {
+    "purpose": "Affiche des cartes et itinéraires de plein air embarqués.",
+    "machine": true
+  },
   "packeta": {
     "purpose": "Permet de choisir un lieu de livraison ou de retrait.",
     "cookies": {
@@ -2698,6 +2829,10 @@
   },
   "paddle-retain": {
     "purpose": "Affiche des offres de facturation et suit l’utilisation.",
+    "machine": true
+  },
+  "padlet": {
+    "purpose": "Affiche des tableaux collaboratifs embarqués.",
     "machine": true
   },
   "pagar-me": {
@@ -2961,6 +3096,13 @@
     "purpose": "Affiche du contenu embarqué et des widgets interactifs.",
     "cookies": {
       "powr_form_*": "Empêche les envois répétés de formulaires."
+    },
+    "machine": true
+  },
+  "prezi": {
+    "purpose": "Affiche des présentations et vidéos embarquées.",
+    "cookies": {
+      "__putma": "Identifie les visiteurs pour les statistiques d’utilisation."
     },
     "machine": true
   },
@@ -3351,6 +3493,10 @@
     "purpose": "Mesure les visites sans cookies.",
     "machine": true
   },
+  "simplecast": {
+    "purpose": "Lit des podcasts embarqués.",
+    "machine": true
+  },
   "simplybook": {
     "purpose": "Affiche un calendrier de réservation embarqué.",
     "cookies": {
@@ -3505,6 +3651,10 @@
     "purpose": "Affiche les avis et notes des clients.",
     "machine": true
   },
+  "songkick": {
+    "purpose": "Affiche des dates de tournée et événements embarqués.",
+    "machine": true
+  },
   "soundcloud": {
     "purpose": "Lit de l’audio embarqué.",
     "machine": true
@@ -3538,6 +3688,15 @@
   },
   "spreaker": {
     "purpose": "Lit des épisodes de podcast embarqués.",
+    "machine": true
+  },
+  "sproutvideo": {
+    "purpose": "Affiche des vidéos embarquées.",
+    "cookies": {
+      "svid": "Identifie les spectateurs récurrents pour les statistiques vidéo.",
+      "_s_id": "Mémorise le nom et l’e-mail du spectateur pour la collecte de contacts.",
+      "privacyMode": "Mémorise l’activation du mode confidentialité du lecteur."
+    },
     "machine": true
   },
   "square": {
@@ -3645,6 +3804,13 @@
     },
     "machine": true
   },
+  "tableau": {
+    "purpose": "Affiche des visualisations interactives embarquées.",
+    "cookies": {
+      "tableau_public_negotiated_locale": "Mémorise la langue préférée pour les vues embarquées."
+    },
+    "machine": true
+  },
   "taboola": {
     "purpose": "Affiche du contenu sponsorisé et le mesure.",
     "cookies": {
@@ -3722,6 +3888,10 @@
     "purpose": "Traite les paiements en ligne.",
     "machine": true
   },
+  "tenor": {
+    "purpose": "Affiche des GIF embarqués.",
+    "machine": true
+  },
   "the-trade-desk": {
     "purpose": "Affiche des publicités aux anciens visiteurs et les mesure.",
     "cookies": {
@@ -3790,6 +3960,10 @@
       "__tdat*": "Mémorise le clic d’affiliation pour attribuer la vente.",
       "__bctdat": "Mémorise les détails d’un clic."
     },
+    "machine": true
+  },
+  "transistor": {
+    "purpose": "Lit des podcasts embarqués.",
     "machine": true
   },
   "tripadvisor": {
@@ -3949,6 +4123,13 @@
     "purpose": "Compte les lectures des textes pour rémunérer les auteurs.",
     "machine": true
   },
+  "vidalytics": {
+    "purpose": "Affiche des vidéos embarquées.",
+    "cookies": {
+      "vidalytics_uid": "Identifie les spectateurs pour les statistiques vidéo et le suivi des conversions."
+    },
+    "machine": true
+  },
   "videopress": {
     "purpose": "Affiche des vidéos embarquées.",
     "machine": true
@@ -4071,6 +4252,10 @@
       "nta-wa-gdpr": "Mémorise l’acceptation de l’avis de confidentialité de la discussion.",
       "qlwapp_box_closed": "Mémorise que la fenêtre de discussion a été fermée."
     },
+    "machine": true
+  },
+  "wikiloc": {
+    "purpose": "Affiche des cartes d’itinéraires embarquées.",
     "machine": true
   },
   "wikimedia-commons": {

@@ -1,0 +1,65 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "airtable",
+  "version": 1,
+  "name": "Airtable",
+  "provider": "Formagrid Inc.",
+  "category": "media",
+  "purpose": "Shows embedded tables, views and forms.",
+  "privacyUrl": "https://www.airtable.com/company/privacy",
+  "dataCountry": "USA, EU and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "static.airtable.com/js/embed/"
+    ],
+    "frames": [
+      "airtable.com/embed/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "__Host-airtable-session",
+      "lifetime": "1 year",
+      "purpose": "Keeps the Airtable session active.",
+      "httpOnly": true
+    },
+    {
+      "name": "__Host-airtable-session.sig",
+      "lifetime": "1 year",
+      "purpose": "Verifies the Airtable session cookie.",
+      "httpOnly": true
+    },
+    {
+      "name": "brw",
+      "lifetime": "1 year",
+      "purpose": "Identifies the browser for debugging."
+    },
+    {
+      "name": "brwConsent",
+      "lifetime": "5 minutes",
+      "purpose": "Stores cookie consent preferences."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.airtable.com/company/privacy",
+    "https://www.airtable.com/company/cookie-policy",
+    "https://www.airtable.com/company/tos",
+    "https://www.airtable.com/company/trust-and-security",
+    "https://support.airtable.com/articles/6973404921-embedding-airtable-views-and-bases",
+    "https://static.airtable.com/js/embed/embed_snippet_v1.js",
+    "https://airtable.com/appp603mt0A1sw2Ge/shrFlHNunBVYxVram/tbl7lUeYwgaPX1cBR",
+    "https://airtable.com/embed/appmP5KgnPlmKHR0R/shrgw3E693Mpwy541"
+  ],
+  "checked": "2026-12-23"
+}

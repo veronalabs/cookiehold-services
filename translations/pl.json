@@ -22,6 +22,10 @@
     },
     "machine": true
   },
+  "acast": {
+    "purpose": "Odtwarza osadzone podcasty.",
+    "machine": true
+  },
   "accessibe": {
     "purpose": "Dodaje do strony menu ułatwień dostępu.",
     "machine": true
@@ -159,6 +163,16 @@
     "purpose": "Mierzy wizyty i interakcje w witrynie.",
     "machine": true
   },
+  "airtable": {
+    "purpose": "Wyświetla osadzone tabele, widoki i formularze.",
+    "cookies": {
+      "__Host-airtable-session": "Utrzymuje aktywną sesję Airtable.",
+      "__Host-airtable-session.sig": "Weryfikuje ciasteczko sesji Airtable.",
+      "brw": "Identyfikuje przeglądarkę na potrzeby debugowania.",
+      "brwConsent": "Zapisuje preferencje dotyczące zgody na ciasteczka."
+    },
+    "machine": true
+  },
   "akamai-mpulse": {
     "purpose": "Mierzy wydajność witryny.",
     "cookies": {
@@ -180,6 +194,10 @@
     "cookies": {
       "_ALGOLIA": "Identyfikuje odwiedzających na potrzeby analizy wyszukiwań."
     },
+    "machine": true
+  },
+  "alltrails": {
+    "purpose": "Wyświetla osadzone mapy szlaków.",
     "machine": true
   },
   "ally": {
@@ -303,6 +321,10 @@
     "purpose": "Dodaje do witryny funkcje ułatwień dostępu.",
     "machine": true
   },
+  "audiomack": {
+    "purpose": "Odtwarza osadzoną muzykę i podcasty.",
+    "machine": true
+  },
   "auth0": {
     "purpose": "Obsługuje logowanie i konta odwiedzających.",
     "cookies": {
@@ -366,6 +388,10 @@
   },
   "bandcamp": {
     "purpose": "Odtwarza osadzone nagrania audio.",
+    "machine": true
+  },
+  "bandsintown": {
+    "purpose": "Wyświetla osadzone trasy koncertowe i wydarzenia.",
     "machine": true
   },
   "barion-pixel": {
@@ -583,6 +609,10 @@
   },
   "cashfree": {
     "purpose": "Przetwarza płatności online.",
+    "machine": true
+  },
+  "castos": {
+    "purpose": "Odtwarza osadzone podcasty.",
     "machine": true
   },
   "cdnjs": {
@@ -807,6 +837,10 @@
     },
     "machine": true
   },
+  "codesandbox": {
+    "purpose": "Wyświetla osadzone przykłady kodu.",
+    "machine": true
+  },
   "cognito-forms": {
     "purpose": "Wyświetla osadzone formularze.",
     "machine": true
@@ -944,6 +978,16 @@
     },
     "machine": true
   },
+  "dacast": {
+    "purpose": "Wyświetla osadzone filmy wideo i transmisje na żywo.",
+    "cookies": {
+      "dc-player-volume": "Zapamiętuje poziom głośności odtwarzacza wideo.",
+      "dc-subtitle": "Zapamiętuje wybrany język napisów.",
+      "dc-mailcatcher": "Zapamiętuje wysłane formularze e-mail.",
+      "dc-player-last-position*": "Wznawia odtwarzanie od ostatniej pozycji."
+    },
+    "machine": true
+  },
   "dailymotion": {
     "purpose": "Wyświetla osadzone filmy wideo.",
     "cookies": {
@@ -978,6 +1022,17 @@
   },
   "datatrans": {
     "purpose": "Przetwarza płatności online.",
+    "machine": true
+  },
+  "datawrapper": {
+    "purpose": "Wyświetla osadzone interaktywne wykresy i mapy.",
+    "machine": true
+  },
+  "deezer": {
+    "purpose": "Odtwarza osadzoną muzykę i podcasty.",
+    "cookies": {
+      "dzr_uniq_id": "Identyfikuje przeglądarkę dla odtwarzacza Deezer."
+    },
     "machine": true
   },
   "digiaccess": {
@@ -1249,6 +1304,14 @@
     },
     "machine": true
   },
+  "figma": {
+    "purpose": "Wyświetla osadzone projekty i prototypy.",
+    "cookies": {
+      "__Host-figma.did": "Identyfikuje przeglądarkę dla osadzonych plików Figma.",
+      "figma.session": "Utrzymuje aktywną sesję Figma."
+    },
+    "machine": true
+  },
   "firstpromoter": {
     "purpose": "Śledzi rejestracje i sprzedaż z linków partnerskich.",
     "cookies": {
@@ -1265,6 +1328,18 @@
   },
   "flickr": {
     "purpose": "Wyświetla osadzone zdjęcia.",
+    "machine": true
+  },
+  "fliphtml5": {
+    "purpose": "Wyświetla osadzone publikacje z przewracanymi stronami.",
+    "machine": true
+  },
+  "flipsnack": {
+    "purpose": "Wyświetla osadzone publikacje z przewracanymi stronami.",
+    "machine": true
+  },
+  "flourish": {
+    "purpose": "Wyświetla osadzone interaktywne wykresy.",
     "machine": true
   },
   "flutterwave": {
@@ -1378,6 +1453,10 @@
     "cookies": {
       "_genesysJsCanary": "Sprawdza domenę używaną do przechowywania danych czatu."
     },
+    "machine": true
+  },
+  "genially": {
+    "purpose": "Wyświetla osadzone interaktywne prezentacje.",
     "machine": true
   },
   "getbutton": {
@@ -1603,6 +1682,14 @@
     "purpose": "Tłumaczy stronę na inne języki.",
     "machine": true
   },
+  "gumlet": {
+    "purpose": "Wyświetla osadzone filmy wideo.",
+    "cookies": {
+      "gm_analytics_user_id": "Identyfikuje powracających widzów w analityce wideo Gumlet.",
+      "gm_analytics_session_id": "Grupuje zdarzenia odtwarzania wideo w jedną sesję."
+    },
+    "machine": true
+  },
   "gumroad": {
     "purpose": "Wyświetla produkty i otwiera stronę płatności.",
     "machine": true
@@ -1665,6 +1752,10 @@
   },
   "heyflow": {
     "purpose": "Wyświetla osadzone formularze i lejki.",
+    "machine": true
+  },
+  "heyzine": {
+    "purpose": "Wyświetla osadzone publikacje z przewracanymi stronami.",
     "machine": true
   },
   "hitpay": {
@@ -1754,6 +1845,10 @@
   "independent-analytics": {
     "purpose": "Liczy odwiedziny tej witryny.",
     "cookies": {},
+    "machine": true
+  },
+  "infogram": {
+    "purpose": "Wyświetla osadzone wykresy i infografiki.",
     "machine": true
   },
   "infolinks": {
@@ -1876,6 +1971,10 @@
     "purpose": "Dostarcza biblioteki kodu używane przez witrynę.",
     "machine": true
   },
+  "jsfiddle": {
+    "purpose": "Wyświetla osadzone przykłady kodu.",
+    "machine": true
+  },
   "judge-me": {
     "purpose": "Wyświetla opinie klientów.",
     "machine": true
@@ -1893,6 +1992,10 @@
     "cookies": {
       "_kclid": "Zapisuje kliknięcie reklamy na potrzeby pomiaru konwersji."
     },
+    "machine": true
+  },
+  "kaltura": {
+    "purpose": "Wyświetla osadzone filmy wideo.",
     "machine": true
   },
   "kameleoon": {
@@ -2122,12 +2225,23 @@
     },
     "machine": true
   },
+  "looker-studio": {
+    "purpose": "Wyświetla osadzone interaktywne raporty.",
+    "cookies": {
+      "NID": "Zapamiętuje preferencje."
+    },
+    "machine": true
+  },
   "loom": {
     "purpose": "Wyświetla osadzone nagrania ekranu.",
     "machine": true
   },
   "loqate": {
     "purpose": "Podpowiada adresy podczas wpisywania.",
+    "machine": true
+  },
+  "lottiefiles": {
+    "purpose": "Wyświetla osadzone animacje Lottie.",
     "machine": true
   },
   "loyaltylion": {
@@ -2302,6 +2416,10 @@
     },
     "machine": true
   },
+  "megaphone": {
+    "purpose": "Odtwarza osadzone podcasty.",
+    "machine": true
+  },
   "memberful": {
     "purpose": "Umożliwia rejestrację członkostwa i dostęp do konta.",
     "machine": true
@@ -2389,6 +2507,15 @@
   },
   "mindbody": {
     "purpose": "Umożliwia rezerwowanie zajęć i wizyt.",
+    "machine": true
+  },
+  "miro": {
+    "purpose": "Wyświetla osadzone interaktywne tablice.",
+    "cookies": {
+      "X-MR-Browser-ID": "Identyfikuje żądania przeglądarki do logowania i debugowania.",
+      "mr-anon-id-1": "Przypisuje anonimowy identyfikator odwiedzającego.",
+      "openBoardId": "Zapamiętuje tablicę do otwarcia po zalogowaniu."
+    },
     "machine": true
   },
   "mixcloud": {
@@ -2685,6 +2812,10 @@
     },
     "machine": true
   },
+  "outdooractive": {
+    "purpose": "Wyświetla osadzone mapy i trasy turystyczne.",
+    "machine": true
+  },
   "packeta": {
     "purpose": "Umożliwia wybór miejsca dostawy lub odbioru.",
     "cookies": {
@@ -2698,6 +2829,10 @@
   },
   "paddle-retain": {
     "purpose": "Wyświetla oferty rozliczeniowe i śledzi korzystanie.",
+    "machine": true
+  },
+  "padlet": {
+    "purpose": "Wyświetla osadzone tablice do współpracy.",
     "machine": true
   },
   "pagar-me": {
@@ -2961,6 +3096,13 @@
     "purpose": "Wyświetla osadzone treści i interaktywne widżety.",
     "cookies": {
       "powr_form_*": "Zapobiega ponownemu przesyłaniu formularza."
+    },
+    "machine": true
+  },
+  "prezi": {
+    "purpose": "Wyświetla osadzone prezentacje i filmy wideo.",
+    "cookies": {
+      "__putma": "Identyfikuje odwiedzających do analityki użytkowania."
     },
     "machine": true
   },
@@ -3351,6 +3493,10 @@
     "purpose": "Mierzy wizyty bez ciasteczek.",
     "machine": true
   },
+  "simplecast": {
+    "purpose": "Odtwarza osadzone podcasty.",
+    "machine": true
+  },
   "simplybook": {
     "purpose": "Wyświetla osadzony kalendarz rezerwacji.",
     "cookies": {
@@ -3505,6 +3651,10 @@
     "purpose": "Wyświetla opinie i oceny klientów.",
     "machine": true
   },
+  "songkick": {
+    "purpose": "Wyświetla osadzone trasy koncertowe i wydarzenia.",
+    "machine": true
+  },
   "soundcloud": {
     "purpose": "Odtwarza osadzone treści audio.",
     "machine": true
@@ -3538,6 +3688,15 @@
   },
   "spreaker": {
     "purpose": "Odtwarza osadzone odcinki podcastów.",
+    "machine": true
+  },
+  "sproutvideo": {
+    "purpose": "Wyświetla osadzone filmy wideo.",
+    "cookies": {
+      "svid": "Identyfikuje powracających widzów na potrzeby analityki wideo.",
+      "_s_id": "Zapamiętuje imię i e-mail widza do zbierania kontaktów.",
+      "privacyMode": "Zapamiętuje włączenie trybu prywatności odtwarzacza."
+    },
     "machine": true
   },
   "square": {
@@ -3645,6 +3804,13 @@
     },
     "machine": true
   },
+  "tableau": {
+    "purpose": "Wyświetla osadzone interaktywne wizualizacje.",
+    "cookies": {
+      "tableau_public_negotiated_locale": "Zapamiętuje preferowany język osadzonych widoków."
+    },
+    "machine": true
+  },
   "taboola": {
     "purpose": "Wyświetla treści sponsorowane i mierzy je.",
     "cookies": {
@@ -3722,6 +3888,10 @@
     "purpose": "Przetwarza płatności online.",
     "machine": true
   },
+  "tenor": {
+    "purpose": "Wyświetla osadzone GIF-y.",
+    "machine": true
+  },
   "the-trade-desk": {
     "purpose": "Wyświetla reklamy dawnym odwiedzającym i mierzy ich skuteczność.",
     "cookies": {
@@ -3790,6 +3960,10 @@
       "__tdat*": "Zapamiętuje kliknięcie linku partnerskiego, aby przypisać sprzedaż.",
       "__bctdat": "Zapisuje szczegóły kliknięcia."
     },
+    "machine": true
+  },
+  "transistor": {
+    "purpose": "Odtwarza osadzone podcasty.",
     "machine": true
   },
   "tripadvisor": {
@@ -3949,6 +4123,13 @@
     "purpose": "Zlicza odczyty tekstów, aby autorzy otrzymali wynagrodzenie.",
     "machine": true
   },
+  "vidalytics": {
+    "purpose": "Wyświetla osadzone filmy wideo.",
+    "cookies": {
+      "vidalytics_uid": "Identyfikuje widzów do analityki wideo i śledzenia konwersji."
+    },
+    "machine": true
+  },
   "videopress": {
     "purpose": "Wyświetla osadzone filmy wideo.",
     "machine": true
@@ -4071,6 +4252,10 @@
       "nta-wa-gdpr": "Zapamiętuje akceptację informacji o prywatności na czacie.",
       "qlwapp_box_closed": "Zapamiętuje, że okno czatu zostało zamknięte."
     },
+    "machine": true
+  },
+  "wikiloc": {
+    "purpose": "Wyświetla osadzone mapy szlaków.",
     "machine": true
   },
   "wikimedia-commons": {

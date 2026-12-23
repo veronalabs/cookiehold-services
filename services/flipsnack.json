@@ -1,0 +1,46 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "flipsnack",
+  "version": 1,
+  "name": "Flipsnack",
+  "provider": "Flipsnack, Inc.",
+  "category": "media",
+  "purpose": "Shows embedded flipbooks.",
+  "privacyUrl": "https://legal.flipsnack.com/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and EU (Romania, Germany)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "player.flipsnack.com",
+      "cdn.flipsnack.com/widget/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "flipsnack.commentAuthorName",
+    "flipsnack.commentSession:*",
+    "flipsnack.readerOtpJwt:*",
+    "fsAiAssistantChats"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://player.flipsnack.com/",
+    "https://player.flipsnack.com/reader.gz.js",
+    "https://cdn.flipsnack.com/widget/v2/widget.html",
+    "https://cdn.flipsnack.com/widget/v2/main.min.gz.js",
+    "https://legal.flipsnack.com/privacy-policy",
+    "https://legal.flipsnack.com/cookie-policy",
+    "https://legal.flipsnack.com/terms-of-service",
+    "https://legal.flipsnack.com/flipsnack-sub-processors",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

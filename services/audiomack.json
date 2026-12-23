@@ -1,0 +1,44 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "audiomack",
+  "version": 1,
+  "name": "Audiomack",
+  "provider": "Audiomack Inc.",
+  "category": "media",
+  "purpose": "Plays embedded music and podcasts.",
+  "privacyUrl": "https://audiomack.com/about/privacy-policy",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "audiomack.com/embed/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "am-pending-playlist",
+    "audiomack_mixes_seed"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "audio",
+  "wordpress": {
+    "plugins": [
+      "audiomack/audiomack.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://audiomack.com/about/privacy-policy",
+    "https://audiomack.com/world/post/how-to-embed-an-audiomack-player-on-medium-and-wordpress",
+    "https://audiomack.com/oembed?url=https://audiomack.com/nas/song/let-nas-down-remix-feat-nas&format=json",
+    "https://audiomack.com/embed/song/nas/let-nas-down-remix-feat-nas",
+    "https://audiomack.com/embed/audiomack/playlist/riseandgrind",
+    "https://audiomack.com/_next/static/chunks/app/%5Blocale%5D/(bare)/embed/%5B...slug%5D/page-1425fdd7e54df2fd.js",
+    "https://wordpress.org/plugins/audiomack/",
+    "https://plugins.svn.wordpress.org/audiomack/trunk/audiomack.php"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "flourish",
+  "version": 1,
+  "name": "Flourish",
+  "provider": "Canva UK Operations Limited",
+  "category": "media",
+  "purpose": "Shows embedded interactive charts.",
+  "privacyUrl": "https://flourish.studio/privacy/",
+  "dataCountry": "EU/EEA, UK and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "flo.uri.sh",
+      "public.flourish.studio"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://public.flourish.studio/resources/embed.js",
+    "https://app.flourish.studio/api/v1/oembed?url=https%3A%2F%2Fpublic.flourish.studio%2Fvisualisation%2F1571387%2F",
+    "https://flo.uri.sh/visualisation/27794995/embed",
+    "https://flourish.studio/privacy/",
+    "https://flourish.studio/cookies/"
+  ],
+  "checked": "2026-12-23"
+}

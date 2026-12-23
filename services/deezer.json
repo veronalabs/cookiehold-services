@@ -1,0 +1,53 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "deezer",
+  "version": 1,
+  "name": "Deezer",
+  "provider": "Deezer SA",
+  "category": "media",
+  "purpose": "Plays embedded music and podcasts.",
+  "privacyUrl": "https://www.deezer.com/legal/personal-datas",
+  "dataCountry": "EU (France) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "widget.deezer.com"
+    ],
+    "frames": [
+      "deezer.com/plugins/player"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "dzr_uniq_id",
+      "lifetime": "180 days",
+      "purpose": "Identifies the browser for the Deezer player."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "audio",
+  "wordpress": {
+    "plugins": [
+      "nlangle-deezer-widget-block/deezer-widget-block.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.deezer.com/legal/personal-datas",
+    "https://www.deezer.com/legal/legal",
+    "https://support.deezer.com/hc/en-gb/articles/23502343097757-Cookies-on-Deezer-websites",
+    "https://widget.deezer.com/",
+    "https://widget.deezer.com/widget/dark/track/3135556",
+    "https://api.deezer.com/oembed?url=https://www.deezer.com/track/3135556",
+    "https://api.deezer.com/track/3135556",
+    "https://www.deezer.com/plugins/player?type=tracks&id=3135556",
+    "https://cdn-assets.dzcdn.net/widget/_next/static/chunks/1ss5u46imzu3s.js",
+    "https://wordpress.org/plugins/nlangle-deezer-widget-block/",
+    "https://plugins.svn.wordpress.org/nlangle-deezer-widget-block/trunk/deezer-widget-block.php"
+  ],
+  "checked": "2026-12-23"
+}

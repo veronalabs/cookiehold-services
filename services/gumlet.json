@@ -1,0 +1,72 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "gumlet",
+  "version": 1,
+  "name": "Gumlet",
+  "provider": "Gumlet Pte. Ltd.",
+  "category": "media",
+  "purpose": "Shows embedded videos.",
+  "privacyUrl": "https://www.gumlet.com/privacy/",
+  "dataCountry": "USA (EU or India optional on enterprise plans)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "play.gumlet.io",
+      "video.gumlet.io",
+      "assets.gumlet.io",
+      "ingest.gumlytics.com",
+      "nel.gumlytics.com",
+      "cdn.jsdelivr.net/npm/@gumlet/player.js"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "gm_analytics_user_id",
+      "lifetime": "30 days",
+      "purpose": "Identifies returning viewers for Gumlet video analytics."
+    },
+    {
+      "name": "gm_analytics_session_id",
+      "lifetime": "30 minutes",
+      "purpose": "Groups video playback events into a viewing session."
+    }
+  ],
+  "storage": [
+    "gm_analytics_user_id",
+    "gm_analytics_session_id",
+    "gumlet_embed_playback_rate"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "video",
+  "wordpress": {
+    "plugins": [
+      "gumlet-video/gumlet-video.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.gumlet.com/privacy/",
+    "https://www.gumlet.com/terms/",
+    "https://docs.gumlet.com/video/embed-stream",
+    "https://docs.gumlet.com/video/embed-stream/content-security-policy-csp",
+    "https://docs.gumlet.com/video/embed-stream/oembed-embedly-iframely",
+    "https://docs.gumlet.com/video/embed-stream/gumlet-wordpress-video-plugin",
+    "https://docs.gumlet.com/video/player-customization",
+    "https://docs.gumlet.com/video/channels/embed-playlists",
+    "https://docs.gumlet.com/video/getting-started/faqs",
+    "https://docs.gumlet.com/developers/video-player/playerjs",
+    "https://api.gumlet.com/v1/oembed?url=https://gumlet.tv/watch/650981c2e61360f23fe1aeda/",
+    "https://play.gumlet.io/embed/650981c2e61360f23fe1aeda",
+    "https://play.gumlet.io/_next/static/chunks/03u09kjt67_bb.js",
+    "https://play.gumlet.io/_next/static/chunks/2htos3qyghf2z.js",
+    "https://play.gumlet.io/_next/static/chunks/2uxp1_m4c1zyz.js",
+    "https://cdn.jsdelivr.net/npm/@gumlet/player.js@3.0/dist/main.global.js",
+    "https://wordpress.org/plugins/gumlet-video/",
+    "https://plugins.svn.wordpress.org/gumlet-video/trunk/gumlet-video.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

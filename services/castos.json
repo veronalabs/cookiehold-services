@@ -1,0 +1,50 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "castos",
+  "version": 1,
+  "name": "Castos",
+  "provider": "Castos, Inc.",
+  "category": "media",
+  "purpose": "Plays embedded podcasts.",
+  "privacyUrl": "https://castos.com/privacy/",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "episodes.castos.com"
+    ],
+    "frames": [
+      "castos.com/player/",
+      "castos.com/playlist-player/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "audio",
+  "wordpress": {
+    "plugins": [
+      "seriously-simple-podcasting/seriously-simple-podcasting.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://castos.com/privacy/",
+    "https://castos.com/cookie-policy/",
+    "https://support.castos.com/article/181-add-an-episode-to-your-website",
+    "https://support.castos.com/article/186-add-a-podcast-playlist-to-your-website-using-the-iframe-embed-code",
+    "https://support.castos.com/article/471-sharing-your-castos-episode-page-url",
+    "https://castos.com/introducing-playlist-player/",
+    "https://oembed.castos.com/oembed.json?url=https%3A%2F%2Faudience.castos.com%2Fepisodes%2Fhonoring-a-legacy-with-joe-skinner",
+    "https://audience.castos.com/player/1474688",
+    "https://audience.castos.com/assets/player/scripts.js",
+    "https://3clips.castos.com/playlist-player/23592",
+    "https://3clips.castos.com/assets/playlist-player/scripts.js",
+    "https://wordpress.org/plugins/seriously-simple-podcasting/",
+    "https://plugins.svn.wordpress.org/seriously-simple-podcasting/trunk/seriously-simple-podcasting.php"
+  ],
+  "checked": "2026-12-23"
+}

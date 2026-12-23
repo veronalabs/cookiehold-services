@@ -1,0 +1,40 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "megaphone",
+  "version": 1,
+  "name": "Megaphone",
+  "provider": "Spotify AB",
+  "category": "media",
+  "purpose": "Plays embedded podcasts.",
+  "privacyUrl": "https://megaphone.spotify.com/legal#privacy-policy",
+  "dataCountry": "Worldwide",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "playlist.megaphone.fm",
+      "player.megaphone.fm"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "audio",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://megaphone.spotify.com/legal#privacy-policy",
+    "https://support.megaphone.fm/en/articles/71376-embeddable-player-single-episode",
+    "https://support.megaphone.fm/en/articles/2809097-embeddable-player-playlist-version",
+    "https://player.megaphone.fm/DEM1119155060",
+    "https://playlist.megaphone.fm/?e=DEM1119155060",
+    "https://player.megaphone.fm/services/oembed?url=https%3A%2F%2Fplaylist.megaphone.fm%2F%3Fe%3DDEM1119155060",
+    "https://assets.megaphone.fm/packs/js/player-1370053f29b02a2de360.js",
+    "https://playlist.megaphone.fm/assets/application-074cef3cb6ccd789e0cd20f9151c2be19832401a95caa97117a8550d0f29b4de.js"
+  ],
+  "checked": "2026-12-23"
+}

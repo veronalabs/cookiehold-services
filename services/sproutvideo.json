@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "sproutvideo",
+  "version": 1,
+  "name": "SproutVideo",
+  "provider": "SproutVideo, LLC",
+  "category": "media",
+  "purpose": "Shows embedded videos.",
+  "privacyUrl": "https://sproutvideo.com/privacy",
+  "dataCountry": "USA; global CDN",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "videos.sproutvideo.com",
+      "c.sproutvideo.com/player_api.js",
+      "c.sproutvideo.com/lightbox/",
+      "cdn-thumbnails.sproutvideo.com",
+      "images.sproutvideo.com"
+    ],
+    "inline": [
+      "new SV.Player("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "svid",
+      "lifetime": "1 year",
+      "purpose": "Identifies returning viewers for video analytics."
+    },
+    {
+      "name": "_s_id",
+      "lifetime": "1 year",
+      "purpose": "Remembers a viewer's name and email for lead capture."
+    },
+    {
+      "name": "privacyMode",
+      "lifetime": "1 year",
+      "purpose": "Remembers that player privacy mode was enabled."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "video",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://sproutvideo.com/privacy",
+    "https://sproutvideo.com/cookies",
+    "https://sproutvideo.com/terms",
+    "https://sproutvideo.com/help/articles/217-privacy-and-data-protection",
+    "https://sproutvideo.com/help/articles/173-enable-the-player-privacy-mode",
+    "https://sproutvideo.com/help/articles/16-how_to_embed_a_video_or_live_stream",
+    "https://sproutvideo.com/help/articles/27-javascript-player-api",
+    "https://sproutvideo.com/help/articles/61-embed_code_parameters",
+    "https://sproutvideo.com/help/articles/105-how_to_generate_or_customize_a_lightbox_embed_code",
+    "https://c.sproutvideo.com/player_api.js",
+    "https://c.sproutvideo.com/lightbox/v1.0.0.js",
+    "https://videos.sproutvideo.com/embed/4c9bdab01a19e6c7c4/1d2b5cff69b06e0d",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

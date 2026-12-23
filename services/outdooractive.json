@@ -1,0 +1,62 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "outdooractive",
+  "version": 1,
+  "name": "Outdooractive",
+  "provider": "Outdooractive AG",
+  "category": "media",
+  "purpose": "Shows embedded outdoor maps and routes.",
+  "privacyUrl": "https://www.outdooractive.com/en/privacy.html",
+  "dataCountry": "EU (Germany); possible transfers outside EEA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "api-oa.com",
+      "oastatic.com",
+      "outdooractive.com/oam_head.js",
+      "outdooractive.com/oax_head.js",
+      "outdooractive.com/alpportal/",
+      "outdooractive.com/en/embed/*/js",
+      "outdooractive.com/de/embed/*/js",
+      "outdooractive.com/*/embed/*/js",
+      "regio.outdooractive.com/*/*/embed/*/js"
+    ],
+    "frames": [
+      "outdooractive.com/en/embed/",
+      "outdooractive.com/de/embed/",
+      "outdooractive.com/*/embed/",
+      "regio.outdooractive.com/*/*/embed/"
+    ],
+    "inline": [
+      "oa.api.flexviewpage(",
+      "oa.api.detailpage("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "map",
+  "wordpress": {
+    "plugins": [
+      "outdooractive-embed/outdooractive.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.outdooractive.com/en/privacy.html",
+    "https://www.outdooractive.com/en/cookies.html",
+    "https://www.outdooractive.com/en/imprint.html",
+    "https://corporate.outdooractive.com/en/imprint/",
+    "https://developers.outdooractive.com/API-Reference/FlexView-API.html",
+    "https://developers.outdooractive.com/Examples/FlexView-API/Basic-Usage/FlexView.Standard.html",
+    "https://www.outdooractive.com/en/embed/1373510/js",
+    "https://www.outdooractive.com/en/embed/1373510/iframe",
+    "https://wordpress.org/plugins/outdooractive-embed/",
+    "https://plugins.svn.wordpress.org/outdooractive-embed/trunk/outdooractive.php",
+    "https://plugins.svn.wordpress.org/outdooractive-embed/trunk/shortcodes.php"
+  ],
+  "checked": "2026-12-23"
+}

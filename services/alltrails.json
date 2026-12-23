@@ -1,0 +1,36 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "alltrails",
+  "version": 1,
+  "name": "AllTrails",
+  "provider": "AllTrails, LLC",
+  "category": "media",
+  "purpose": "Shows embedded trail maps.",
+  "privacyUrl": "https://privacy.alltrails.com/policies/en-US",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "alltrails.com/widget/",
+      "alltrails.com/*/widget/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "map",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.alltrails.com/privacy",
+    "https://privacy.alltrails.com/policies/en-US",
+    "https://privacy.alltrails.com/static/privacy.alltrails.com/privacyCenterMessages-en-US.json",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

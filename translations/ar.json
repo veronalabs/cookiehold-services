@@ -22,6 +22,10 @@
     },
     "machine": true
   },
+  "acast": {
+    "purpose": "يشغّل حلقات البودكاست المضمّنة.",
+    "machine": true
+  },
   "accessibe": {
     "purpose": "يضيف إلى الصفحة قائمة لخيارات إمكانية الوصول.",
     "machine": true
@@ -159,6 +163,16 @@
     "purpose": "يقيس الزيارات والتفاعلات مع الموقع.",
     "machine": true
   },
+  "airtable": {
+    "purpose": "يعرض جداول وطرق عرض ونماذج مضمّنة.",
+    "cookies": {
+      "__Host-airtable-session": "يحافظ على نشاط جلسة Airtable.",
+      "__Host-airtable-session.sig": "يتحقق من صحة ملف جلسة Airtable.",
+      "brw": "يحدد المتصفح لتشخيص الأخطاء.",
+      "brwConsent": "يحفظ تفضيلات الموافقة على ملفات تعريف الارتباط."
+    },
+    "machine": true
+  },
   "akamai-mpulse": {
     "purpose": "يقيس أداء الموقع.",
     "cookies": {
@@ -180,6 +194,10 @@
     "cookies": {
       "_ALGOLIA": "يتعرف على الزوار لتحليل عمليات البحث."
     },
+    "machine": true
+  },
+  "alltrails": {
+    "purpose": "يعرض خرائط المسارات المضمّنة.",
     "machine": true
   },
   "ally": {
@@ -303,6 +321,10 @@
     "purpose": "يضيف إلى الموقع ميزات لإمكانية الوصول.",
     "machine": true
   },
+  "audiomack": {
+    "purpose": "يشغّل الموسيقى والبودكاست المضمّن.",
+    "machine": true
+  },
   "auth0": {
     "purpose": "يدير تسجيل دخول الزوار وحساباتهم.",
     "cookies": {
@@ -366,6 +388,10 @@
   },
   "bandcamp": {
     "purpose": "يشغّل المقاطع الصوتية المضمّنة.",
+    "machine": true
+  },
+  "bandsintown": {
+    "purpose": "يعرض مواعيد الجولات والفعاليات المضمّنة.",
     "machine": true
   },
   "barion-pixel": {
@@ -583,6 +609,10 @@
   },
   "cashfree": {
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
+  "castos": {
+    "purpose": "يشغّل حلقات البودكاست المضمّنة.",
     "machine": true
   },
   "cdnjs": {
@@ -807,6 +837,10 @@
     },
     "machine": true
   },
+  "codesandbox": {
+    "purpose": "يعرض أمثلة برمجية مضمّنة.",
+    "machine": true
+  },
   "cognito-forms": {
     "purpose": "يعرض نماذج مضمّنة.",
     "machine": true
@@ -944,6 +978,16 @@
     },
     "machine": true
   },
+  "dacast": {
+    "purpose": "يعرض مقاطع الفيديو والبث المباشر المضمّن.",
+    "cookies": {
+      "dc-player-volume": "يتذكر مستوى صوت مشغّل الفيديو.",
+      "dc-subtitle": "يتذكر لغة الترجمة المختارة.",
+      "dc-mailcatcher": "يتذكر نماذج البريد الإلكتروني المرسلة.",
+      "dc-player-last-position*": "يستأنف التشغيل من آخر موضع مشاهدة."
+    },
+    "machine": true
+  },
   "dailymotion": {
     "purpose": "يعرض مقاطع الفيديو المضمّنة.",
     "cookies": {
@@ -978,6 +1022,17 @@
   },
   "datatrans": {
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
+  "datawrapper": {
+    "purpose": "يعرض الرسوم البيانية والخرائط التفاعلية المضمّنة.",
+    "machine": true
+  },
+  "deezer": {
+    "purpose": "يشغّل الموسيقى والبودكاست المضمّن.",
+    "cookies": {
+      "dzr_uniq_id": "يحدد المتصفح لمشغّل Deezer."
+    },
     "machine": true
   },
   "digiaccess": {
@@ -1249,6 +1304,14 @@
     },
     "machine": true
   },
+  "figma": {
+    "purpose": "يعرض التصاميم والنماذج الأولية المضمّنة.",
+    "cookies": {
+      "__Host-figma.did": "يحدد المتصفح لملفات Figma المضمّنة.",
+      "figma.session": "يحافظ على نشاط جلسة Figma."
+    },
+    "machine": true
+  },
   "firstpromoter": {
     "purpose": "يتتبع التسجيلات والمبيعات الناتجة عن روابط التسويق بالعمولة.",
     "cookies": {
@@ -1265,6 +1328,18 @@
   },
   "flickr": {
     "purpose": "يعرض الصور المضمّنة.",
+    "machine": true
+  },
+  "fliphtml5": {
+    "purpose": "يعرض الكتب التفاعلية المضمّنة.",
+    "machine": true
+  },
+  "flipsnack": {
+    "purpose": "يعرض الكتب التفاعلية المضمّنة.",
+    "machine": true
+  },
+  "flourish": {
+    "purpose": "يعرض الرسوم البيانية التفاعلية المضمّنة.",
     "machine": true
   },
   "flutterwave": {
@@ -1382,6 +1457,10 @@
     "cookies": {
       "_genesysJsCanary": "يتحقق من النطاق المستخدم لتخزين بيانات الدردشة."
     },
+    "machine": true
+  },
+  "genially": {
+    "purpose": "يعرض العروض التفاعلية المضمّنة.",
     "machine": true
   },
   "getbutton": {
@@ -1611,6 +1690,14 @@
     "purpose": "يترجم الصفحة إلى لغات أخرى.",
     "machine": true
   },
+  "gumlet": {
+    "purpose": "يعرض مقاطع الفيديو المضمّنة.",
+    "cookies": {
+      "gm_analytics_user_id": "يحدد المشاهدين العائدين لتحليلات فيديو Gumlet.",
+      "gm_analytics_session_id": "يجمع أحداث تشغيل الفيديو ضمن جلسة مشاهدة."
+    },
+    "machine": true
+  },
   "gumroad": {
     "purpose": "يعرض المنتجات ويفتح نافذة إتمام الشراء.",
     "machine": true
@@ -1673,6 +1760,10 @@
   },
   "heyflow": {
     "purpose": "يعرض نماذج ومسارات تفاعلية مضمّنة.",
+    "machine": true
+  },
+  "heyzine": {
+    "purpose": "يعرض الكتب التفاعلية المضمّنة.",
     "machine": true
   },
   "hitpay": {
@@ -1763,6 +1854,10 @@
   },
   "independent-analytics": {
     "purpose": "يحصي زيارات هذا الموقع.",
+    "machine": true
+  },
+  "infogram": {
+    "purpose": "يعرض الرسوم البيانية والإنفوجرافيك المضمّن.",
     "machine": true
   },
   "infolinks": {
@@ -1885,6 +1980,10 @@
     "purpose": "يوفر مكتبات برمجية يستخدمها الموقع.",
     "machine": true
   },
+  "jsfiddle": {
+    "purpose": "يعرض أمثلة برمجية مضمّنة.",
+    "machine": true
+  },
   "judge-me": {
     "purpose": "يعرض تقييمات العملاء.",
     "machine": true
@@ -1902,6 +2001,10 @@
     "cookies": {
       "_kclid": "يخزن النقرة على الإعلان لقياس التحويلات."
     },
+    "machine": true
+  },
+  "kaltura": {
+    "purpose": "يعرض مقاطع الفيديو المضمّنة.",
     "machine": true
   },
   "kameleoon": {
@@ -2135,12 +2238,23 @@
     },
     "machine": true
   },
+  "looker-studio": {
+    "purpose": "يعرض التقارير التفاعلية المضمّنة.",
+    "cookies": {
+      "NID": "يتذكر التفضيلات."
+    },
+    "machine": true
+  },
   "loom": {
     "purpose": "يعرض تسجيلات الشاشة المضمّنة.",
     "machine": true
   },
   "loqate": {
     "purpose": "يقترح العناوين أثناء الكتابة.",
+    "machine": true
+  },
+  "lottiefiles": {
+    "purpose": "يعرض رسوم Lottie المتحركة المضمّنة.",
     "machine": true
   },
   "loyaltylion": {
@@ -2315,6 +2429,10 @@
     },
     "machine": true
   },
+  "megaphone": {
+    "purpose": "يشغّل حلقات البودكاست المضمّنة.",
+    "machine": true
+  },
   "memberful": {
     "purpose": "يتيح الاشتراك في العضوية والدخول إلى الحساب.",
     "machine": true
@@ -2403,6 +2521,15 @@
   },
   "mindbody": {
     "purpose": "يتيح للزوار حجز الحصص والمواعيد.",
+    "machine": true
+  },
+  "miro": {
+    "purpose": "يعرض اللوحات البيضاء التفاعلية المضمّنة.",
+    "cookies": {
+      "X-MR-Browser-ID": "يحدد طلبات المتصفح للتسجيل وتشخيص الأخطاء.",
+      "mr-anon-id-1": "يعيّن معرّف زائر مجهول الهوية.",
+      "openBoardId": "يتذكر اللوحة المطلوب فتحها بعد تسجيل الدخول."
+    },
     "machine": true
   },
   "mixcloud": {
@@ -2703,6 +2830,10 @@
     },
     "machine": true
   },
+  "outdooractive": {
+    "purpose": "يعرض الخرائط والمسارات الخارجية المضمّنة.",
+    "machine": true
+  },
   "packeta": {
     "purpose": "يتيح اختيار مكان التوصيل أو الاستلام.",
     "cookies": {
@@ -2716,6 +2847,10 @@
   },
   "paddle-retain": {
     "purpose": "يعرض عروض الدفع ويتتبع الاستخدام.",
+    "machine": true
+  },
+  "padlet": {
+    "purpose": "يعرض اللوحات التعاونية المضمّنة.",
     "machine": true
   },
   "pagar-me": {
@@ -2980,6 +3115,13 @@
     "purpose": "يعرض محتوى مضمّنا وأدوات تفاعلية.",
     "cookies": {
       "powr_form_*": "يمنع إرسال النموذج أكثر من مرة."
+    },
+    "machine": true
+  },
+  "prezi": {
+    "purpose": "يعرض العروض التقديمية ومقاطع الفيديو المضمّنة.",
+    "cookies": {
+      "__putma": "يحدد الزوار لتحليلات الاستخدام."
     },
     "machine": true
   },
@@ -3370,6 +3512,10 @@
     "purpose": "يقيس الزيارات دون ملفات تعريف الارتباط.",
     "machine": true
   },
+  "simplecast": {
+    "purpose": "يشغّل حلقات البودكاست المضمّنة.",
+    "machine": true
+  },
   "simplybook": {
     "purpose": "يعرض تقويم حجز مضمنا في الصفحة.",
     "cookies": {
@@ -3527,6 +3673,10 @@
     "purpose": "يعرض آراء العملاء وتقييماتهم.",
     "machine": true
   },
+  "songkick": {
+    "purpose": "يعرض مواعيد الجولات والفعاليات المضمّنة.",
+    "machine": true
+  },
   "soundcloud": {
     "purpose": "يشغّل المقاطع الصوتية المضمّنة.",
     "machine": true
@@ -3560,6 +3710,15 @@
   },
   "spreaker": {
     "purpose": "يشغّل حلقات البودكاست المضمّنة.",
+    "machine": true
+  },
+  "sproutvideo": {
+    "purpose": "يعرض مقاطع الفيديو المضمّنة.",
+    "cookies": {
+      "svid": "يحدد المشاهدين العائدين لتحليلات الفيديو.",
+      "_s_id": "يتذكر اسم المشاهد وبريده لجمع العملاء المحتملين.",
+      "privacyMode": "يتذكر تفعيل وضع الخصوصية في المشغّل."
+    },
     "machine": true
   },
   "square": {
@@ -3667,6 +3826,13 @@
     },
     "machine": true
   },
+  "tableau": {
+    "purpose": "يعرض التصورات البيانية التفاعلية المضمّنة.",
+    "cookies": {
+      "tableau_public_negotiated_locale": "يتذكر اللغة المفضلة للعروض المضمّنة."
+    },
+    "machine": true
+  },
   "taboola": {
     "purpose": "يعرض محتوى إعلانيا ويقيس أداءه.",
     "cookies": {
@@ -3744,6 +3910,10 @@
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
   },
+  "tenor": {
+    "purpose": "يعرض صور GIF المضمّنة.",
+    "machine": true
+  },
   "the-trade-desk": {
     "purpose": "يعرض الإعلانات للزوار السابقين ويقيس أداءها.",
     "cookies": {
@@ -3812,6 +3982,10 @@
       "__tdat*": "يتذكر النقرة على رابط التسويق بالعمولة لنسب البيع إلى مصدره.",
       "__bctdat": "يحفظ تفاصيل النقرة."
     },
+    "machine": true
+  },
+  "transistor": {
+    "purpose": "يشغّل حلقات البودكاست المضمّنة.",
     "machine": true
   },
   "tripadvisor": {
@@ -3971,6 +4145,13 @@
     "purpose": "يحصي مرات قراءة النصوص ليحصل مؤلفوها على أجر.",
     "machine": true
   },
+  "vidalytics": {
+    "purpose": "يعرض مقاطع الفيديو المضمّنة.",
+    "cookies": {
+      "vidalytics_uid": "يحدد المشاهدين العائدين لتحليلات الفيديو وتتبع التحويلات."
+    },
+    "machine": true
+  },
   "videopress": {
     "purpose": "يعرض مقاطع الفيديو المضمّنة.",
     "machine": true
@@ -4093,6 +4274,10 @@
       "nta-wa-gdpr": "يتذكر قبول إشعار الخصوصية الخاص بالدردشة.",
       "qlwapp_box_closed": "يتذكر إغلاق نافذة الدردشة."
     },
+    "machine": true
+  },
+  "wikiloc": {
+    "purpose": "يعرض خرائط المسارات المضمّنة.",
     "machine": true
   },
   "wikimedia-commons": {

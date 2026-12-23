@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "kaltura",
+  "version": 1,
+  "name": "Kaltura",
+  "provider": "Kaltura, Inc.",
+  "category": "media",
+  "purpose": "Shows embedded videos.",
+  "privacyUrl": "https://corp.kaltura.com/legal/privacy/privacy-policy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdnapisec.kaltura.com",
+      "cdnapi.kaltura.com",
+      "cdnsecakmi.kaltura.com",
+      "cdn.kaltura.com",
+      "cdnapisec.de.kaltura.com",
+      "cdnapisec.eu.kaltura.com",
+      "cdnapisec.sg.kaltura.com",
+      "cfvod.kaltura.com",
+      "cflive.kaltura.com",
+      "analytics.kaltura.com",
+      "www.kaltura.com/p/",
+      "cdn.jsdelivr.net/npm/@playkit-js/kaltura-player-js"
+    ],
+    "inline": [
+      "KalturaPlayer.setup(",
+      "kWidget.embed("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "cvaaCustomPreset"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "video",
+  "wordpress": {
+    "plugins": [
+      "all-in-one-video-pack/all-in-one-video-pack.php",
+      "kaltura-interactive-video/interactive_video.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://corp.kaltura.com/legal/privacy/privacy-policy/",
+    "https://corp.kaltura.com/legal/privacy/gdpr-faqs/",
+    "https://corp.kaltura.com/legal/privacy/subprocessors-list/",
+    "https://corp.kaltura.com/legal/tos/customer-agreement/",
+    "https://raw.githubusercontent.com/kaltura/kaltura-agents-api-guides/main/KALTURA_PLAYER_EMBED_GUIDE.md",
+    "https://raw.githubusercontent.com/kaltura/kaltura-agents-api-guides/main/KALTURA_API_GETTING_STARTED.md",
+    "https://cdn.jsdelivr.net/npm/@playkit-js/kaltura-player-js@3.17.108/dist/kaltura-ovp-player.js",
+    "https://wordpress.org/plugins/all-in-one-video-pack/",
+    "https://plugins.svn.wordpress.org/all-in-one-video-pack/trunk/all-in-one-video-pack.php",
+    "https://plugins.svn.wordpress.org/all-in-one-video-pack/trunk/settings.php",
+    "https://plugins.svn.wordpress.org/all-in-one-video-pack/trunk/view/embed-code.php",
+    "https://wordpress.org/plugins/kaltura-interactive-video/",
+    "https://plugins.svn.wordpress.org/kaltura-interactive-video/trunk/interactive_video.php",
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.dataprivacyframework.gov/participant/5803",
+    "https://dpfapi.azurewebsites.net/api/participants/5803"
+  ],
+  "checked": "2026-12-23"
+}

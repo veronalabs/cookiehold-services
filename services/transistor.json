@@ -1,0 +1,44 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "transistor",
+  "version": 1,
+  "name": "Transistor",
+  "provider": "Transistor, Inc.",
+  "category": "media",
+  "purpose": "Plays embedded podcasts.",
+  "privacyUrl": "https://transistor.fm/privacy/",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "media.transistor.fm"
+    ],
+    "frames": [
+      "share.transistor.fm/e/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "audio",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://transistor.fm/privacy/",
+    "https://transistor.fm/cookie-policy/",
+    "https://transistor.fm/dpa/",
+    "https://transistor.fm/subprocessors/",
+    "https://transistor.fm/features/embeddable-podcast-player/",
+    "https://share.transistor.fm/oembed?url=https%3A%2F%2Fshare.transistor.fm%2Fs%2Fe83b42d0",
+    "https://share.transistor.fm/e/e83b42d0",
+    "https://share.transistor.fm/e/build-your-saas/playlist",
+    "https://assets.transistor.fm/assets/embed-ff935ad72fbb42df2a2e77d45556710145894584ffbafae1b981d97631abf948.js",
+    "https://feeds.transistor.fm/build-your-saas"
+  ],
+  "checked": "2026-12-23"
+}
