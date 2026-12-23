@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "statcounter",
-  "version": 1,
+  "version": 2,
   "name": "Statcounter",
   "provider": "",
   "category": "statistics",
@@ -42,7 +42,9 @@
   },
   "placeholder": null,
   "wordpress": {
-    "plugins": [],
+    "plugins": [
+      "official-statcounter-plugin-for-wordpress/StatCounter-Wordpress-Plugin.php"
+    ],
     "handles": []
   },
   "sources": [
@@ -59,5 +61,5 @@
     "https://plugins.svn.wordpress.org/official-statcounter-plugin-for-wordpress/trunk/",
     "https://plugins.svn.wordpress.org/official-statcounter-plugin-for-wordpress/trunk/StatCounter-Wordpress-Plugin.php"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-23"
 }

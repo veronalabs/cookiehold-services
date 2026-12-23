@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "adcell",
-  "version": 1,
+  "version": 2,
   "name": "ADCELL",
   "provider": "Firstlead GmbH",
   "category": "marketing",
@@ -50,7 +50,9 @@
   },
   "placeholder": null,
   "wordpress": {
-    "plugins": [],
+    "plugins": [
+      "adcell-tracking-und-remarketing/roleWcAdcellTracking.php"
+    ],
     "handles": []
   },
   "sources": [
@@ -69,5 +71,5 @@
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-23"
 }
