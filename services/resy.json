@@ -1,0 +1,44 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "resy",
+  "version": 1,
+  "name": "Resy",
+  "provider": "Resy Network, Inc.",
+  "category": "functional",
+  "purpose": "Lets visitors reserve restaurant tables.",
+  "privacyUrl": "https://resy.com/privacy",
+  "dataCountry": "USA, EEA, UK, Canada, Australia and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "widgets.resy.com"
+    ],
+    "inline": [
+      "resyWidget.addButton(",
+      "resyWidget.config(",
+      "resyWidget.openModal("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "resy.reservationsChangedAt"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://widgets.resy.com/embed.js",
+    "https://widgets.resy.com/",
+    "https://resy.com/privacy",
+    "https://resy.com/cookie-policy",
+    "https://resy.com/dpa",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "fillout",
+  "version": 1,
+  "name": "Fillout",
+  "provider": "Restly, Inc.",
+  "category": "functional",
+  "purpose": "Shows embedded forms.",
+  "privacyUrl": "https://www.fillout.com/privacy",
+  "dataCountry": "USA; optional EU hosting on Team and Enterprise plans",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "server.fillout.com"
+    ],
+    "frames": [
+      "embed.fillout.com",
+      "forms.fillout.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.fillout.com/privacy",
+    "https://www.fillout.com/help/security",
+    "https://www.fillout.com/help/gdpr",
+    "https://www.fillout.com/help/subprocessors",
+    "https://www.fillout.com/help/deployment-region",
+    "https://www.fillout.com/help/sharing",
+    "https://www.fillout.com/help/embed-form-in-wordpress",
+    "https://www.fillout.com/help/cookie-banner",
+    "https://server.fillout.com/embed/v1/"
+  ],
+  "checked": "2026-12-23"
+}

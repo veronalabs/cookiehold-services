@@ -1,0 +1,52 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "bokun",
+  "version": 1,
+  "name": "Bókun",
+  "provider": "Tripadvisor LLC",
+  "category": "functional",
+  "purpose": "Lets visitors book tours and activities.",
+  "privacyUrl": "https://www.bokun.io/privacy-policy",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "widgets.bokun.io",
+      "static.bokun.io"
+    ],
+    "frames": [
+      "bookings.bokun.io"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "bokunSessionId_*",
+      "lifetime": "20 minutes",
+      "purpose": "Keeps the booking widget session."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "embed-bokun/embed-bokun.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js",
+    "https://static.bokun.io/BokunWidgets.d1e4ecaea9c30667df4e28c831852e1f2eede7c1.js",
+    "https://www.bokun.io/sell/online-booking",
+    "https://docs.bokun.io/en/online-sales-tools/booking-widgets",
+    "https://www.bokun.io/privacy-policy",
+    "https://wordpress.org/plugins/embed-bokun/",
+    "https://plugins.svn.wordpress.org/embed-bokun/trunk/embed-bokun.php",
+    "https://plugins.svn.wordpress.org/embed-bokun/trunk/includes/embed-bokun-functions.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

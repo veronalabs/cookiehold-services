@@ -1,0 +1,69 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "cloudbeds",
+  "version": 1,
+  "name": "Cloudbeds",
+  "provider": "Digital Arbitrage, Inc.",
+  "category": "functional",
+  "purpose": "Lets visitors search and book rooms.",
+  "privacyUrl": "https://www.cloudbeds.com/privacy-policy/",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cloudbeds.com/booking-engine/",
+      "cloudbeds.com/widget/",
+      "cloudbeds.com/mybookings/"
+    ],
+    "frames": [
+      "cloudbeds.com/reservation/",
+      "cloudbeds.com/*/reservation/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "csrf_accessa_cookie",
+      "lifetime": "Session",
+      "purpose": "Protects booking forms against request forgery.",
+      "httpOnly": true
+    },
+    {
+      "name": "acessa_session",
+      "lifetime": "8 hours",
+      "purpose": "Keeps the booking engine session.",
+      "httpOnly": true
+    },
+    {
+      "name": "acessa_session_enabled",
+      "lifetime": "8 hours",
+      "purpose": "Checks whether the booking session is active.",
+      "httpOnly": true
+    }
+  ],
+  "storage": [
+    "cb-bookingengine-payment-page",
+    "cb-bookingengine-payment-page-return-url"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://static1.cloudbeds.com/booking-engine/latest/loader.js",
+    "https://static1.cloudbeds.com/booking-engine/latest/remote-entries.json",
+    "https://static1.cloudbeds.com/booking-engine/latest/static/js/immersive-experience/cb-immersive-experience.js",
+    "https://hotels.cloudbeds.com/widget/load/t7v9Am/horiz?newWindow=1",
+    "https://hotels.cloudbeds.com/reservation/MS6cGP",
+    "https://www.cloudbeds.com/booking-engine/",
+    "https://www.cloudbeds.com/privacy-policy/",
+    "https://www.cloudbeds.com/cookie-policy/",
+    "https://www.cloudbeds.com/terms/dpa/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

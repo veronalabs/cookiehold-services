@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "ashby",
+  "version": 1,
+  "name": "Ashby",
+  "provider": "Ashby, Inc.",
+  "category": "functional",
+  "purpose": "Shows embedded job listings.",
+  "privacyUrl": "https://www.ashbyhq.com/resources/privacy",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "jobs.ashbyhq.com/*/embed",
+      "api.ashbyhq.com/posting-api/",
+      "cdn.ashbyprd.com"
+    ],
+    "frames": [
+      "jobs.ashbyhq.com"
+    ],
+    "inline": [
+      "window.__ashbyBaseJobBoardUrl",
+      "window.__Ashby"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "ashby_jb_cookie_consent_*",
+      "lifetime": "1 year",
+      "purpose": "Stores job board cookie consent preferences."
+    }
+  ],
+  "storage": [
+    "ashby_utm_source"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.ashbyhq.com/resources/privacy",
+    "https://www.ashbyhq.com/resources/security",
+    "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "https://jobs.ashbyhq.com/ashby/embed?version=2",
+    "https://jobs.ashbyhq.com/ashby/embed",
+    "https://jobs.ashbyhq.com/ashby",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "thefork",
+  "version": 1,
+  "name": "TheFork",
+  "provider": "La Fourchette SAS",
+  "category": "functional",
+  "purpose": "Lets visitors reserve restaurant tables.",
+  "privacyUrl": "https://www.thefork.com/legal",
+  "dataCountry": "EU and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "widget.thefork.com",
+      "module.thefork.com",
+      "module.lafourchette.com",
+      "module.eltenedor.es",
+      "module.thefork.be"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.theforkmanager.com/en/restaurant-booking-management",
+    "https://support.theforkmanager.com/en-GB/",
+    "https://docs.thefork.io/",
+    "https://www.thefork.com/legal",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,92 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "featurebase",
+  "version": 1,
+  "name": "Featurebase",
+  "provider": "CORDNET OÜ",
+  "category": "functional",
+  "purpose": "Embeds feedback, changelog and support widgets.",
+  "privacyUrl": "https://help.featurebase.app/en/articles/4744036-privacy-policy",
+  "dataCountry": "EU and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "do.featurebase.app",
+      "sdk.featurebase.app",
+      "featurebase-attachments.com",
+      "cdn.jsdelivr.net/npm/featurebase-js",
+      "unpkg.com/featurebase-js"
+    ],
+    "frames": [
+      "featurebase.app"
+    ],
+    "inline": [
+      "do.featurebase.app/js/sdk.js",
+      "featurebase-sdk",
+      "Featurebase("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "featurebase_*",
+      "lifetime": "Varies",
+      "purpose": "Manages sessions, authentication and core widget features."
+    },
+    {
+      "name": "featurebase-anon-id-*",
+      "lifetime": "1 year",
+      "purpose": "Identifies anonymous visitors interacting with widgets."
+    },
+    {
+      "name": "featurebase-access-*",
+      "lifetime": "Up to 1 year",
+      "purpose": "Stores the visitor authentication token."
+    },
+    {
+      "name": "__Host-featurebase-sdk-access-*",
+      "lifetime": "Up to 1 year",
+      "purpose": "Stores the SDK authentication token on portals."
+    }
+  ],
+  "storage": [
+    "FBVisitedChangelogsTracker*",
+    "featurebaseGlobalAuth",
+    "featurebaseIdentifyData",
+    "featurebaseRespondedSurveys",
+    "featurebaseSurveyInteractedAt",
+    "featurebaseSurveyProgress",
+    "featurebaseSeriesChat*",
+    "fb-org-appid-*",
+    "fb-changelog-tb-session-id",
+    "fb.surveyViewed",
+    "fb.tourBuilder.*",
+    "fb:*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://help.featurebase.app/en/articles/4744036-privacy-policy",
+    "https://help.featurebase.app/en/articles/1850646-cookie-policy",
+    "https://help.featurebase.app/en/articles/5917992-terms-of-service",
+    "https://help.featurebase.app/en/articles/6556750-data-processing-agreement",
+    "https://help.featurebase.app/en/articles/2733677-subprocessors",
+    "https://help.featurebase.app/en/articles/2796697-installation-overview",
+    "https://help.featurebase.app/en/articles/0950893-embedded-web-portal-view",
+    "https://help.featurebase.app/en/articles/1261560-feedback-widget-installation",
+    "https://help.featurebase.app/en/articles/3449376-updates-widget-installation",
+    "https://help.featurebase.app/en/articles/8570614-using-featurebase-with-content-security-policy",
+    "https://do.featurebase.app/js/sdk.js",
+    "https://sdk.featurebase.app/sdk.js",
+    "https://cdn.jsdelivr.net/npm/featurebase-js",
+    "https://unpkg.com/featurebase-js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

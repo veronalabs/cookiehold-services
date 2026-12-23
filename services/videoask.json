@@ -1,0 +1,53 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "videoask",
+  "version": 1,
+  "name": "VideoAsk",
+  "provider": "Typeform SL",
+  "category": "functional",
+  "purpose": "Shows embedded interactive video forms.",
+  "privacyUrl": "https://www.typeform.com/legal/privacy-policy",
+  "dataCountry": "USA; EU and UK depending on features",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "videoask.com/embed/",
+      "static.videoask.com",
+      "api.videoask.com",
+      "media.videoask.com"
+    ],
+    "frames": [
+      "videoask.com",
+      "videoask.it"
+    ],
+    "inline": [
+      "VIDEOASK_EMBED_CONFIG",
+      "videoask.loadEmbed(",
+      "videoask.loadModal("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.typeform.com/legal/privacy-policy",
+    "https://www.typeform.com/legal/cookie-policy",
+    "https://www.videoask.com/help/how-it-works/4405905082260-what-companies-do-we-share-data-with",
+    "https://www.videoask.com/help/how-it-works/4418668424340-gdpr-rights-for-respondents",
+    "https://www.videoask.com/help/embed/360058597472-embed-a-videoask-as-an-iframe-in-a-webpage",
+    "https://www.videoask.com/help/embed/360059030911-embed-a-videoask-widget",
+    "https://www.videoask.com/help/embed/360048142672-advanced-embed-options",
+    "https://www.videoask.com/embed/embed.js",
+    "https://static.videoask.com/embed/embed.js",
+    "https://www.videoask.com/f3fsusbwj"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "opinionstage",
+  "version": 1,
+  "name": "Opinion Stage",
+  "provider": "Opinion Stage Ltd.",
+  "category": "functional",
+  "purpose": "Shows embedded polls, quizzes and forms.",
+  "privacyUrl": "https://www.opinionstage.com/privacy",
+  "dataCountry": "USA (AWS) and Israel",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "opinionstage.com/assets/loader.js",
+      "opinionstage.com/api/v1/",
+      "opinionstage.com/api/v2/widgets/",
+      "assets.opinionstage.com",
+      "opinionstage-res.cloudinary.com"
+    ],
+    "frames": [
+      "opinionstage.com/page/",
+      "opinionstage.com/polls/"
+    ],
+    "inline": [
+      "os-widget-jssdk",
+      "opinionstage:v1:widget:"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_os_session_v2",
+      "lifetime": "14 days",
+      "purpose": "Protects embedded widgets from automated abuse.",
+      "httpOnly": true
+    },
+    {
+      "name": "anonymous_votes",
+      "lifetime": "Set by the service",
+      "purpose": "Remembers poll votes to prevent repeat voting."
+    },
+    {
+      "name": "osft_full_url",
+      "lifetime": "20 years",
+      "purpose": "Records the first-touch widget URL."
+    },
+    {
+      "name": "osft_user_agent",
+      "lifetime": "20 years",
+      "purpose": "Records the first-touch browser user agent."
+    },
+    {
+      "name": "osft_time",
+      "lifetime": "20 years",
+      "purpose": "Records the first-touch visit timestamp."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "social-polls-by-opinionstage/plugin.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.opinionstage.com/privacy",
+    "https://www.opinionstage.com/cookie-policy/",
+    "https://help.opinionstage.com/en/articles/4035631-which-cookies-do-opinion-stage-items-use",
+    "https://help.opinionstage.com/en/articles/2136322-where-is-the-data-stored",
+    "https://help.opinionstage.com/en/articles/1937021-opinion-stage-gdpr-compliant-quiz-maker",
+    "https://help.opinionstage.com/en/articles/2656446-how-to-embed-add-an-item-to-your-site",
+    "https://help.opinionstage.com/en/articles/12701845-how-to-add-an-item-to-your-site-using-iframe",
+    "https://help.opinionstage.com/en/articles/12702056-how-to-add-an-item-to-your-site-using-general-embed",
+    "https://help.opinionstage.com/en/articles/5341443-widgets-embed-iframe-apis-advanced",
+    "https://www.opinionstage.com/assets/loader.js",
+    "https://www.opinionstage.com/api/v1/widgets/367734d3-7b0f-41b0-bdb7-d046ba234f30/iframe",
+    "https://wordpress.org/plugins/social-polls-by-opinionstage/",
+    "https://plugins.svn.wordpress.org/social-polls-by-opinionstage/trunk/plugin.php",
+    "https://plugins.svn.wordpress.org/social-polls-by-opinionstage/trunk/src/Modules/Shortcodes.php"
+  ],
+  "checked": "2026-12-23"
+}

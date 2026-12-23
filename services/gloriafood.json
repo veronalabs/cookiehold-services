@@ -1,0 +1,60 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "gloriafood",
+  "version": 1,
+  "name": "GloriaFood",
+  "provider": "Oracle Romania SRL and Oracle America, Inc.",
+  "category": "functional",
+  "purpose": "Lets visitors order food and reserve tables.",
+  "privacyUrl": "https://www.oracle.com/legal/privacy/oracle-restaurants-estore-privacy-policy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework), Romania and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "fbgcdn.com",
+      "foodbooking.com/embedder/",
+      "foodbooking.com/api/widget_setup",
+      "foodbooking.com/api/widget_redirect"
+    ],
+    "frames": [
+      "foodbooking.com/ordering/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "gf.functionality.consent",
+      "lifetime": "2 years",
+      "purpose": "Stores cookie consent preferences."
+    },
+    {
+      "name": "glf.functionality_consent",
+      "lifetime": "2 years",
+      "purpose": "Stores cookie consent preferences."
+    }
+  ],
+  "storage": [
+    "glf:favorite"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "menu-ordering-reservations/restaurant-system.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.fbgcdn.com/embedder/js/ewm2.js",
+    "https://www.foodbooking.com/embedder/js/ewm2.js",
+    "https://www.gloriafood.com/wordpress-restaurant-plugin",
+    "https://www.oracle.com/legal/privacy/oracle-restaurants-estore-privacy-policy/",
+    "https://www.oracle.com/legal/privacy/services-privacy-policy/",
+    "https://wordpress.org/plugins/menu-ordering-reservations/",
+    "https://plugins.svn.wordpress.org/menu-ordering-reservations/trunk/restaurant-system.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,4 +1,12 @@
 {
+  "123formbuilder": {
+    "purpose": "Mostra moduli incorporati.",
+    "cookies": {
+      "PHPSESSID-US": "Mantiene la sessione per i moduli ospitati negli Stati Uniti.",
+      "PHPSESSID-EU": "Mantiene la sessione per i moduli ospitati nell'UE."
+    },
+    "machine": true
+  },
   "3bmeteo": {
     "purpose": "Mostra previsioni meteo incorporate.",
     "machine": true
@@ -291,6 +299,13 @@
     },
     "machine": true
   },
+  "ashby": {
+    "purpose": "Mostra annunci di lavoro incorporati.",
+    "cookies": {
+      "ashby_jb_cookie_consent_*": "Memorizza le preferenze di consenso della bacheca lavori."
+    },
+    "machine": true
+  },
   "atome": {
     "purpose": "Mostra offerte di pagamento posticipato.",
     "machine": true
@@ -386,6 +401,10 @@
     },
     "machine": true
   },
+  "bamboohr": {
+    "purpose": "Mostra annunci di lavoro incorporati.",
+    "machine": true
+  },
   "bandcamp": {
     "purpose": "Riproduce audio incorporati.",
     "machine": true
@@ -414,6 +433,20 @@
       "bv_metrics": "Misura le prestazioni delle funzioni di recensione.",
       "BVBRANDID": "Misura le interazioni di un visitatore su questo sito.",
       "BVBRANDSID": "Misura le interazioni durante una sessione di navigazione."
+    },
+    "machine": true
+  },
+  "beamer": {
+    "purpose": "Mostra aggiornamenti e annunci di prodotto.",
+    "cookies": {
+      "_BEAMER_USER_ID_*": "Identifica il visitatore per aggiornamenti e sondaggi.",
+      "_BEAMER_FIRST_VISIT_*": "Registra la data della prima visita.",
+      "_BEAMER_DATE_*": "Registra quando il visitatore ha aperto il feed l'ultima volta.",
+      "_BEAMER_BOOSTED_ANNOUNCEMENT_DATE_*": "Registra quando sono stati visti gli annunci in evidenza.",
+      "_BEAMER_LAST_UPDATE_*": "Registra l'ultimo controllo degli aggiornamenti del feed.",
+      "_BEAMER_LAST_POST_SHOWN_*": "Ricorda l'ultima anteprima di annuncio mostrata.",
+      "_BEAMER_LAST_PUSH_PROMPT_INTERACTION_*": "Ricorda l'ultima interazione con l'avviso push.",
+      "_BEAMER_SOUND_PLAYED_*": "Ricorda se il suono di notifica è già stato riprodotto."
     },
     "machine": true
   },
@@ -455,6 +488,13 @@
     "purpose": "Elabora pagamenti e previene le frodi.",
     "cookies": {
       "clientside-cookie": "Identifica il dispositivo per prevenire frodi nei pagamenti."
+    },
+    "machine": true
+  },
+  "bokun": {
+    "purpose": "Consente di prenotare tour e attività.",
+    "cookies": {
+      "bokunSessionId_*": "Mantiene la sessione del widget di prenotazione."
     },
     "machine": true
   },
@@ -592,6 +632,13 @@
     "purpose": "Mostra moduli di iscrizione via email.",
     "cookies": {
       "campaignMonitorViewedIds": "Ricorda quali moduli di iscrizione sono stati mostrati."
+    },
+    "machine": true
+  },
+  "canny": {
+    "purpose": "Incorpora bacheche di feedback e changelog.",
+    "cookies": {
+      "__canny__browserTheme": "Memorizza il tema chiaro o scuro preferito."
     },
     "machine": true
   },
@@ -797,8 +844,25 @@
     },
     "machine": true
   },
+  "cliniko": {
+    "purpose": "Consente di prenotare appuntamenti in clinica.",
+    "cookies": {
+      "_cliniko_app_session": "Mantiene la sessione di prenotazione del visitatore.",
+      "onlineBookingsLocalDataConsent": "Ricorda il consenso ai cookie sulle pagine Cliniko."
+    },
+    "machine": true
+  },
   "clip": {
     "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
+  "cloudbeds": {
+    "purpose": "Consente di cercare e prenotare camere.",
+    "cookies": {
+      "csrf_accessa_cookie": "Protegge i moduli di prenotazione da richieste contraffatte.",
+      "acessa_session": "Mantiene la sessione del motore di prenotazione.",
+      "acessa_session_enabled": "Verifica se la sessione di prenotazione è attiva."
+    },
     "machine": true
   },
   "cloudflare-stream": {
@@ -1277,6 +1341,16 @@
     "purpose": "Misura le visite senza cookie.",
     "machine": true
   },
+  "featurebase": {
+    "purpose": "Incorpora widget di feedback, changelog e supporto.",
+    "cookies": {
+      "featurebase_*": "Gestisce sessioni, autenticazione e funzioni principali del widget.",
+      "featurebase-anon-id-*": "Identifica i visitatori anonimi che interagiscono con i widget.",
+      "featurebase-access-*": "Memorizza il token di autenticazione del visitatore.",
+      "__Host-featurebase-sdk-access-*": "Memorizza il token di autenticazione SDK sui portali."
+    },
+    "machine": true
+  },
   "feedaty": {
     "purpose": "Mostra recensioni e valutazioni dei clienti.",
     "machine": true
@@ -1310,6 +1384,10 @@
       "__Host-figma.did": "Identifica il browser per i file Figma incorporati.",
       "figma.session": "Mantiene attiva la sessione Figma."
     },
+    "machine": true
+  },
+  "fillout": {
+    "purpose": "Mostra moduli incorporati.",
     "machine": true
   },
   "firstpromoter": {
@@ -1513,6 +1591,14 @@
     "purpose": "Elabora i pagamenti online.",
     "machine": true
   },
+  "gloriafood": {
+    "purpose": "Consente di ordinare cibo e prenotare tavoli.",
+    "cookies": {
+      "gf.functionality.consent": "Memorizza le preferenze di consenso ai cookie.",
+      "glf.functionality_consent": "Memorizza le preferenze di consenso ai cookie."
+    },
+    "machine": true
+  },
   "gls": {
     "purpose": "Permette di scegliere un punto di ritiro dei pacchi.",
     "machine": true
@@ -1678,6 +1764,10 @@
     },
     "machine": true
   },
+  "greenhouse": {
+    "purpose": "Mostra annunci di lavoro incorporati.",
+    "machine": true
+  },
   "gtranslate": {
     "purpose": "Traduce la pagina in altre lingue.",
     "machine": true
@@ -1708,6 +1798,10 @@
       "hmt_id": "Statistiche del servizio e supporto all'accessibilità.",
       "hc_accessibility": "Attiva la modalità di accessibilità di hCaptcha."
     },
+    "machine": true
+  },
+  "headway": {
+    "purpose": "Mostra un widget di notifica degli aggiornamenti.",
     "machine": true
   },
   "heap": {
@@ -1906,6 +2000,10 @@
       "rrCookie_affiliateInfo*": "Ricorda la fonte di marketing e il numero di telefono.",
       "invoca_id": "Ricorda una campagna di marketing selezionata."
     },
+    "machine": true
+  },
+  "involve-me": {
+    "purpose": "Mostra quiz, calcolatori e moduli incorporati.",
     "machine": true
   },
   "islamicfinder": {
@@ -2146,6 +2244,15 @@
     "purpose": "Gestisce il pagamento ed elabora le transazioni.",
     "machine": true
   },
+  "lever": {
+    "purpose": "Mostra annunci di lavoro incorporati.",
+    "cookies": {
+      "lever-referer-*": "Memorizza la pagina di provenienza per le candidature.",
+      "lever-origin-*": "Memorizza l'origine della candidatura.",
+      "lever-source-*": "Memorizza la fonte di selezione della candidatura."
+    },
+    "machine": true
+  },
   "libsyn": {
     "purpose": "Riproduce episodi di podcast incorporati.",
     "machine": true
@@ -2266,6 +2373,14 @@
     },
     "machine": true
   },
+  "luma": {
+    "purpose": "Consente di registrarsi agli eventi.",
+    "cookies": {
+      "luma.did": "Identifica il dispositivo del visitatore tra le pagine Luma.",
+      "luma.first-page": "Registra la prima pagina Luma aperta dal visitatore."
+    },
+    "machine": true
+  },
   "mailchimp": {
     "purpose": "Traccia le visite per l'email marketing.",
     "cookies": {
@@ -2344,6 +2459,14 @@
     "purpose": "Mostra mappe incorporate.",
     "cookies": {
       "User-Id": "Verifica le modifiche all'aspetto e alle funzioni della mappa."
+    },
+    "machine": true
+  },
+  "marker-io": {
+    "purpose": "Raccoglie segnalazioni visive di bug e feedback.",
+    "cookies": {
+      "marker_id_*": "Identifica un segnalatore anonimo di feedback.",
+      "marker_session_*": "Mantiene attiva la sessione anonima di feedback."
     },
     "machine": true
   },
@@ -2725,6 +2848,14 @@
     "purpose": "Riproduce podcast incorporati.",
     "machine": true
   },
+  "oncehub": {
+    "purpose": "Consente di prenotare appuntamenti.",
+    "cookies": {
+      "oh_conversation": "Conserva la cronologia chat o modulo del visitatore.",
+      "oh_identify": "Ricorda il consenso alle analisi e un ID visitatore anonimo."
+    },
+    "machine": true
+  },
   "onesignal": {
     "purpose": "Invia notifiche push web e messaggi in-app.",
     "machine": true
@@ -2750,6 +2881,17 @@
     "purpose": "Permette ai visitatori di prenotare un tavolo al ristorante.",
     "cookies": {
       "ot_widget_dtp_values": "Ricorda la data, l'ora e il numero di persone scelti."
+    },
+    "machine": true
+  },
+  "opinionstage": {
+    "purpose": "Mostra sondaggi, quiz e moduli incorporati.",
+    "cookies": {
+      "_os_session_v2": "Protegge i widget incorporati da abusi automatizzati.",
+      "anonymous_votes": "Ricorda i voti nei sondaggi per evitare voti ripetuti.",
+      "osft_full_url": "Registra l'URL del widget al primo contatto.",
+      "osft_user_agent": "Registra lo user agent del browser al primo contatto.",
+      "osft_time": "Registra l'orario della prima visita."
     },
     "machine": true
   },
@@ -2841,6 +2983,10 @@
   },
   "pagbank": {
     "purpose": "Elabora i pagamenti online.",
+    "machine": true
+  },
+  "paperform": {
+    "purpose": "Mostra moduli incorporati.",
     "machine": true
   },
   "parsely": {
@@ -2945,6 +3091,14 @@
       "_pendo_latestDismissedAutoAt.*": "Ricorda quando una guida è stata chiusa.",
       "_pendo_guides_blocked.*": "Evita richieste ripetute per le guide bloccate.",
       "_pendo_launcher-closed.*": "Ricorda che il pulsante di avvio delle guide è stato chiuso."
+    },
+    "machine": true
+  },
+  "personio": {
+    "purpose": "Mostra annunci di lavoro incorporati.",
+    "cookies": {
+      "internal_channel_id": "Identifica il canale di selezione per le candidature.",
+      "external_posting_id": "Identifica l'annuncio esterno per le candidature."
     },
     "machine": true
   },
@@ -3255,6 +3409,10 @@
     "purpose": "Mostra sigilli di reputazione e verifica.",
     "machine": true
   },
+  "recruitee": {
+    "purpose": "Mostra annunci di lavoro incorporati.",
+    "machine": true
+  },
   "reddit-embed": {
     "purpose": "Mostra post e commenti di Reddit incorporati.",
     "machine": true
@@ -3282,6 +3440,10 @@
     "purpose": "Legge ad alta voce i testi del sito.",
     "machine": true
   },
+  "resy": {
+    "purpose": "Consente di prenotare tavoli al ristorante.",
+    "machine": true
+  },
   "reverbnation": {
     "purpose": "Riproduce audio incorporati.",
     "machine": true
@@ -3301,6 +3463,14 @@
       "revo_hardware_id": "Identifica il browser per i controlli di sicurezza del dispositivo.",
       "_rev_pay_client_region": "Memorizza la regione rilevata del visitatore per Revolut Pay."
     },
+    "machine": true
+  },
+  "rezdy": {
+    "purpose": "Consente di prenotare tour e attività.",
+    "machine": true
+  },
+  "riddle": {
+    "purpose": "Mostra quiz e sondaggi incorporati.",
     "machine": true
   },
   "robokassa": {
@@ -3359,6 +3529,10 @@
     "purpose": "Seleziona un armadietto per la consegna durante il checkout.",
     "machine": true
   },
+  "savvycal": {
+    "purpose": "Consente di prenotare appuntamenti.",
+    "machine": true
+  },
   "scalapay": {
     "purpose": "Mostra opzioni per pagare a rate.",
     "machine": true
@@ -3415,6 +3589,10 @@
   },
   "setmore": {
     "purpose": "Permette di prenotare appuntamenti.",
+    "machine": true
+  },
+  "sevenrooms": {
+    "purpose": "Consente di prenotare tavoli ed eventi.",
     "machine": true
   },
   "sezzle": {
@@ -3573,6 +3751,16 @@
   },
   "slideshare": {
     "purpose": "Mostra diapositive incorporate.",
+    "machine": true
+  },
+  "slido": {
+    "purpose": "Incorpora domande, sondaggi e quiz dal vivo.",
+    "cookies": {
+      "Slido.Privacy": "Memorizza le preferenze di consenso ai cookie.",
+      "slido_*": "Mantiene attivi la sessione e l'accesso Slido.",
+      "Slido.*": "Mantiene attivi la sessione e le impostazioni Slido.",
+      "currentAccountUuid": "Identifica l'account Slido attivo."
+    },
     "machine": true
   },
   "slimstat": {
@@ -3900,8 +4088,16 @@
     },
     "machine": true
   },
+  "thefork": {
+    "purpose": "Consente di prenotare tavoli al ristorante.",
+    "machine": true
+  },
   "threads": {
     "purpose": "Mostra post incorporati.",
+    "machine": true
+  },
+  "ticket-tailor": {
+    "purpose": "Consente di acquistare biglietti per eventi.",
     "machine": true
   },
   "tidio": {
@@ -4063,6 +4259,10 @@
     },
     "machine": true
   },
+  "userback": {
+    "purpose": "Raccoglie feedback, sondaggi e registrazioni del sito.",
+    "machine": true
+  },
   "userheat": {
     "purpose": "Misura i clic, lo scorrimento e i movimenti del mouse.",
     "machine": true
@@ -4128,6 +4328,10 @@
     "cookies": {
       "vidalytics_uid": "Identifica gli spettatori per analisi video e tracciamento conversioni."
     },
+    "machine": true
+  },
+  "videoask": {
+    "purpose": "Mostra moduli video interattivi incorporati.",
     "machine": true
   },
   "videopress": {
@@ -4352,6 +4556,13 @@
   },
   "wordpress-org": {
     "purpose": "Fornisce emoji e immagini di WordPress.",
+    "machine": true
+  },
+  "workable": {
+    "purpose": "Mostra annunci di lavoro incorporati.",
+    "cookies": {
+      "wmc": "Identifica i visitatori negli annunci di lavoro incorporati."
+    },
     "machine": true
   },
   "worldline": {

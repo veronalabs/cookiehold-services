@@ -1,0 +1,73 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "canny",
+  "version": 1,
+  "name": "Canny",
+  "provider": "Canny Inc.",
+  "category": "functional",
+  "purpose": "Embeds product feedback boards and changelogs.",
+  "privacyUrl": "https://canny.io/privacy",
+  "dataCountry": "USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "sdk.canny.io",
+      "canny.io/sdk.js",
+      "api.canny.io",
+      "assets.canny.io",
+      "canny-assets.io"
+    ],
+    "frames": [
+      "widget.canny.io",
+      "changelog-widget.canny.io"
+    ],
+    "inline": [
+      "sdk.canny.io/sdk.js",
+      "canny.io/sdk.js",
+      "canny-jssdk",
+      "Canny('render'",
+      "Canny(\"render\"",
+      "Canny('initChangelog'",
+      "Canny(\"initChangelog\""
+    ]
+  },
+  "cookies": [
+    {
+      "name": "__canny__browserTheme",
+      "lifetime": "10 years",
+      "purpose": "Stores the preferred light or dark theme."
+    }
+  ],
+  "storage": [
+    "canny-changelog-read",
+    "canny-changelog-seen",
+    "canny-identify-hash",
+    "canny-sso-token"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://canny.io/privacy",
+    "https://canny.io/terms",
+    "https://canny.io/security",
+    "https://help.canny.io/en/articles/1876821-is-canny-gdpr-compliant",
+    "https://help.canny.io/en/articles/18772436-what-are-canny-s-subprocessors",
+    "https://developers.canny.io/install",
+    "https://developers.canny.io/install/widget/web",
+    "https://developers.canny.io/install/changelog",
+    "https://developers.canny.io/install/changelog/customizations",
+    "https://sdk.canny.io/sdk.js",
+    "https://canny.io/sdk.js",
+    "https://widget.canny.io/",
+    "https://assets.canny.io/91b06ea4e3eac0c2c8a32ce647fb0fe6fc8f1bc9/WidgetBundle.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

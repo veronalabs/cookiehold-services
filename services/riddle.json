@@ -1,0 +1,58 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "riddle",
+  "version": 1,
+  "name": "Riddle",
+  "provider": "Riddle Technologies AG",
+  "category": "functional",
+  "purpose": "Shows embedded quizzes, polls and surveys.",
+  "privacyUrl": "https://www.riddle.com/legal/privacy",
+  "dataCountry": "EU (Germany and Luxembourg)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "riddle.com/embed/build-embedjs/",
+      "riddle.com/files/js/embed.js",
+      "riddle.com/files/css/embed.css",
+      "cdn.riddle.com"
+    ],
+    "frames": [
+      "riddle.com/embed/",
+      "riddle.com/a/",
+      "riddle.com/view/",
+      "riddle.com/showcase/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "riddleStorage",
+    "hasSeenOrderOnboarding",
+    "hasSeenSwiperOnboarding",
+    "hasSeenFlashcardOnboarding"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "riddle-playful-content-on-the-go/riddle-plugin.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.riddle.com/legal/privacy",
+    "https://www.riddle.com/legal/cookies",
+    "https://www.riddle.com/legal/imprint",
+    "https://www.riddle.com/resources/data-privacy",
+    "https://www.riddle.com/help/embedding/embed-your-riddle",
+    "https://www.riddle.com/help/embedding/embed-a-riddle-on-wordpress",
+    "https://www.riddle.com/embed/build-embedjs/embedV2.js",
+    "https://www.riddle.com/files/js/embed.js",
+    "https://www.riddle.com/embed/a/SpbPIORs",
+    "https://wordpress.org/plugins/riddle-playful-content-on-the-go/",
+    "https://plugins.svn.wordpress.org/riddle-playful-content-on-the-go/trunk/riddle-plugin.php"
+  ],
+  "checked": "2026-12-23"
+}

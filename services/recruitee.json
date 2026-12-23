@@ -1,0 +1,48 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "recruitee",
+  "version": 1,
+  "name": "Recruitee",
+  "provider": "Recruitee B.V.",
+  "category": "functional",
+  "purpose": "Shows embedded job listings.",
+  "privacyUrl": "https://recruitee.com/privacy-policy",
+  "dataCountry": "EU; possible transfers to USA, UK and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "d10zminp1cyta8.cloudfront.net/widget.js",
+      "career.recruitee.com/api/",
+      "recruitee.com/api/offers"
+    ],
+    "frames": [
+      "recruitee.com"
+    ],
+    "inline": [
+      "new RTWidget("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "jobs-from-recruitee/recruitee-jobs.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://recruitee.com/privacy-policy",
+    "https://recruitee.com/security-gdpr",
+    "https://support.recruitee.com/en/articles/1066275-jobs-widget",
+    "https://support.recruitee.com/en/articles/8386746-faq-jobs-widget",
+    "https://d10zminp1cyta8.cloudfront.net/widget.js",
+    "https://wordpress.org/plugins/jobs-from-recruitee/",
+    "https://plugins.svn.wordpress.org/jobs-from-recruitee/trunk/recruitee-jobs.php"
+  ],
+  "checked": "2026-12-23"
+}
