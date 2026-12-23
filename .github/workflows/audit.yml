@@ -1,0 +1,49 @@
+name: Audit
+
+# Monthly report-only check for aging verification dates and dead privacy policy
+# links. Writes a Markdown summary to the workflow run; never blocks pull requests.
+
+on:
+  schedule:
+    - cron: '0 6 1 * *'
+  workflow_dispatch:
+    inputs:
+      stale_days:
+        description: 'Flag services whose checked date is older than this many days'
+        type: string
+        default: '365'
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    name: Privacy links and verification freshness
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - name: Check verification freshness and export privacy URLs
+        env:
+          STALE_DAYS: ${{ inputs.stale_days || '365' }}
+        run: node scripts/audit.mjs --stale-days "$STALE_DAYS" --out freshness-report.md --urls-out privacy-urls.txt
+      - name: Check privacy policy links
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: --no-progress --timeout 20 --max-retries 2 --accept '200..=399,401,403,429,503' 'privacy-urls.txt'
+          fail: false
+          jobSummary: false
+          checkbox: false
+          output: lychee-report.md
+      - name: Publish audit summary
+        run: |
+          cat freshness-report.md >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "## Privacy policy links" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          cat lychee-report.md >> "$GITHUB_STEP_SUMMARY"
