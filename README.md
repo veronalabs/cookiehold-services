@@ -83,15 +83,19 @@ main ones:
 {
   "hotjar": {
     "purpose": "Heatmaps und Sitzungsaufzeichnungen.",
+    "country": "EU (Irland)",
     "cookies": { "_hjSessionUser_*": "Unterscheidet Besucher." },
     "machine": true
   }
 }
 ```
 
-Names, cookie names and web addresses are never translated. `"machine": true`
-marks a machine translation that no native speaker has confirmed yet; it is
-left out of the built files.
+Names, vendor company names, cookie names and web addresses are never
+translated (only the generic `"This website"` provider is translated, via
+`provider`). `country` translates `dataCountry`, and `lifetimes` translates
+non-standard cookie lifetimes that plugins cannot format from numbers alone.
+`"machine": true` marks a machine translation that no native speaker has
+confirmed yet; it is left out of the built files.
 
 ## Using the data
 

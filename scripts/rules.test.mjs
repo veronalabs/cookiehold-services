@@ -218,31 +218,52 @@ const services = new Map([['example', service()]]);
 const translation = (data) => ({ text: format(data), data });
 
 test('a valid translation passes', () => {
-  assert.deepEqual(checkTranslation('de', translation({ example: { purpose: 'Misst Besuche.', cookies: { _ex: 'Unterscheidet Besucher.' }, machine: true } }), services), []);
+  assert.deepEqual(checkTranslation('de', translation({ example: { purpose: 'Misst Besuche.', country: 'EU (Irland)', cookies: { _ex: 'Unterscheidet Besucher.' }, machine: true } }), services), []);
+  const selfHosted = new Map([['local', service({ id: 'local', provider: 'This website', dataCountry: '', cookies: [{ name: '_x', lifetime: 'Until cleared', purpose: 'Stores setting.' }] })]]);
+  assert.deepEqual(checkTranslation('de', translation({ local: { provider: 'Diese Website', purpose: 'Misst Besuche.', cookies: { _x: 'Speichert Einstellung.' }, lifetimes: { _x: 'Bis zum Löschen' }, machine: true } }), selfHosted), []);
 });
 
-test('a translation must match a real service and cookie', () => {
+test('a translation must match a real service, cookie, generic provider, country and non-standard lifetime', () => {
   assert.equal(only(checkTranslation('de', translation({ nope: { purpose: 'X.' } }), services), 'not a service').length, 1);
   assert.equal(only(checkTranslation('de', translation({ example: { purpose: 'X.', cookies: { _other: 'Y.' } } }), services), 'no cookie').length, 1);
+  assert.equal(only(checkTranslation('de', translation({ example: { purpose: 'X.', provider: 'Beispiel GmbH' } }), services), 'brand names').length, 1);
+  assert.equal(only(checkTranslation('de', translation({ example: { purpose: 'X.', lifetimes: { _ex: '1 Jahr' } } }), services), 'standard lifetime').length, 1);
+  assert.equal(only(checkTranslation('de', translation({ example: { purpose: 'X.', lifetimes: { _other: 'Bis zum Löschen' } } }), services), 'no cookie').length, 1);
+  const noCountry = new Map([['example', service({ dataCountry: '' })]]);
+  assert.equal(only(checkTranslation('de', translation({ example: { purpose: 'X.', country: 'EU' } }), noCountry), 'no dataCountry').length, 1);
 });
 
-test('translation completeness flags missing live services and cookies', () => {
+test('translation completeness flags missing live services, cookies, generic providers, countries and non-standard lifetimes', () => {
   const catalog = new Map([
     ['example', service()],
+    ['local', service({ id: 'local', match: { hosts: ['local.example.com'] }, provider: 'This website', dataCountry: '', cookies: [{ name: '_x', lifetime: 'Until cleared', purpose: 'Stores setting.' }] })],
     ['retired-one', service({ id: 'retired-one', match: { hosts: ['old.example.com'] }, retired: true })],
   ]);
-  assert.deepEqual(checkTranslationCompleteness('de', translation({ example: { purpose: 'Misst Besuche.', cookies: { _ex: 'Unterscheidet Besucher.' } } }), catalog), []);
-  assert.equal(only(checkTranslationCompleteness('de', translation({}), catalog), 'missing service "example"').length, 1);
-  assert.equal(only(checkTranslationCompleteness('de', translation({ example: { purpose: 'Misst Besuche.' } }), catalog), 'missing cookie "_ex"').length, 1);
-  assert.deepEqual(checkTranslationCompleteness('de', translation({ example: null }), catalog), []);
-  assert.equal(only(checkTranslationCompleteness('de', translation({ example: { purpose: 'Misst Besuche.', cookies: 'bad' } }), catalog), 'missing cookie "_ex"').length, 1);
+  const full = {
+    example: { purpose: 'Misst Besuche.', country: 'EU (Irland)', cookies: { _ex: 'Unterscheidet Besucher.' } },
+    local: { provider: 'Diese Website', purpose: 'Misst Besuche.', cookies: { _x: 'Speichert Einstellung.' }, lifetimes: { _x: 'Bis zum Löschen' } },
+  };
+  assert.deepEqual(checkTranslationCompleteness('de', translation(full), catalog), []);
+  assert.equal(only(checkTranslationCompleteness('de', translation({}), catalog), 'missing service').length, 2);
+  const partial = {
+    example: { purpose: 'Misst Besuche.' },
+    local: { purpose: 'Misst Besuche.', cookies: { _x: 'Speichert Einstellung.' } },
+  };
+  const missing = checkTranslationCompleteness('de', translation(partial), catalog);
+  assert.equal(only(missing, 'missing cookie "_ex"').length, 1);
+  assert.equal(only(missing, 'missing country translation').length, 1);
+  assert.equal(only(missing, 'missing provider translation').length, 1);
+  assert.equal(only(missing, 'missing lifetime translation for "_x"').length, 1);
+  assert.deepEqual(checkTranslationCompleteness('de', translation({ example: null, local: null }), catalog), []);
+  assert.equal(only(checkTranslationCompleteness('de', translation({ example: { purpose: 'Misst Besuche.', country: 'EU (Irland)', cookies: 'bad' }, local: full.local }), catalog), 'missing cookie "_ex"').length, 1);
   const protoCatalog = new Map([
-    ['constructor', service({ id: 'constructor', match: { hosts: ['ctor.example.com'] }, cookies: [] })],
-    ['example', service({ cookies: [{ name: 'toString', lifetime: 'Session', purpose: 'Test.' }] })],
+    ['constructor', service({ id: 'constructor', match: { hosts: ['ctor.example.com'] }, dataCountry: '', cookies: [] })],
+    ['example', service({ dataCountry: '', cookies: [{ name: 'toString', lifetime: 'Until cleared', purpose: 'Test.' }] })],
   ]);
   const protoProblems = checkTranslationCompleteness('de', translation({ example: { purpose: 'Misst Besuche.' } }), protoCatalog);
   assert.equal(only(protoProblems, 'missing service "constructor"').length, 1);
   assert.equal(only(protoProblems, 'missing cookie "toString"').length, 1);
+  assert.equal(only(protoProblems, 'missing lifetime translation for "toString"').length, 1);
 });
 
 test('every logo must be credited under Logos in CREDITS.md', () => {
@@ -274,6 +295,10 @@ test('every logo must be credited under Logos in CREDITS.md', () => {
 test('a translation holds no HTML or links', () => {
   assert.equal(only(checkTranslation('de', translation({ example: { purpose: '<b>X</b>.' } }), services), 'HTML').length, 1);
   assert.equal(only(checkTranslation('de', translation({ example: { purpose: 'Siehe https://x.example.' } }), services), 'web address').length, 1);
+  assert.equal(only(checkTranslation('de', translation({ example: { purpose: 'X.', country: '<b>EU</b>' } }), services), 'HTML').length, 1);
+  const custom = new Map([['local', service({ id: 'local', provider: 'This website', dataCountry: '', cookies: [{ name: '_x', lifetime: 'Until cleared', purpose: 'X.' }] })]]);
+  assert.equal(only(checkTranslation('de', translation({ local: { purpose: 'X.', provider: 'https://x.example', lifetimes: { _x: '<i>Nie</i>' } } }), custom), 'web address').length, 1);
+  assert.equal(only(checkTranslation('de', translation({ local: { purpose: 'X.', provider: 'https://x.example', lifetimes: { _x: '<i>Nie</i>' } } }), custom), 'HTML').length, 1);
 });
 
 test('a translation file is named after a WordPress locale', () => {
