@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "fundraise-up",
-  "version": 1,
+  "version": 2,
   "name": "Fundraise Up",
   "provider": "Fundraise Up Inc.",
   "category": "essential",
@@ -46,7 +46,7 @@
     },
     {
       "name": "fundraiseup_tld_probe",
-      "lifetime": "Deleted immediately",
+      "lifetime": "Deleted after check",
       "purpose": "Checks which site domain can store cookies."
     },
     {

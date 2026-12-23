@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "privy",
-  "version": 1,
+  "version": 2,
   "name": "Privy",
   "provider": "Privy Operations, LLC",
   "category": "marketing",
@@ -20,7 +20,7 @@
   "cookies": [
     {
       "name": "_privy_*",
-      "lifetime": "30 minutes to 2 years",
+      "lifetime": "Up to 2 years",
       "purpose": "Remembers visitors and display interactions."
     }
   ],

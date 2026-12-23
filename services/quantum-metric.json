@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "quantum-metric",
-  "version": 1,
+  "version": 2,
   "name": "Quantum Metric",
   "provider": "Quantum Metric, Inc.",
   "category": "statistics",
@@ -35,7 +35,7 @@
     },
     {
       "name": "QuantumMetricEnabled",
-      "lifetime": "Until 31 December 2099",
+      "lifetime": "More than 10 years",
       "purpose": "Remembers a choice to stop tracking."
     }
   ],

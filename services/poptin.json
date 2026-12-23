@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "poptin",
-  "version": 1,
+  "version": 2,
   "name": "Poptin",
   "provider": "Poptin Ltd.",
   "category": "marketing",
@@ -17,7 +17,7 @@
   "cookies": [
     {
       "name": "poptin_*",
-      "lifetime": "Session to 1 year",
+      "lifetime": "Up to 1 year",
       "purpose": "Remembers visits, pop-ups shown and sign-ups."
     }
   ],

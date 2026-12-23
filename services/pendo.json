@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "pendo",
-  "version": 1,
+  "version": 2,
   "name": "Pendo",
   "provider": "Pendo.io, Inc.",
   "category": "statistics",
@@ -63,7 +63,7 @@
     },
     {
       "name": "_pendo_guides_blocked.*",
-      "lifetime": "30 minutes to 4 hours",
+      "lifetime": "Up to 4 hours",
       "purpose": "Avoids repeated requests for blocked guides."
     },
     {

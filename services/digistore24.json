@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "digistore24",
-  "version": 1,
+  "version": 2,
   "name": "Digistore24",
   "provider": "Digistore24 GmbH",
   "category": "marketing",
@@ -20,7 +20,7 @@
   "cookies": [
     {
       "name": "ds24c.v1",
-      "lifetime": "7 days or Session",
+      "lifetime": "Up to 7 days",
       "purpose": "Remembers affiliate and campaign details."
     }
   ],
