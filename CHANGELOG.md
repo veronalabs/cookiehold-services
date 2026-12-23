@@ -2,6 +2,23 @@
 
 Every release, newest first. Sites pick up a release within a week.
 
+## 1.18.1 (2026-12-23)
+
+- Cal.com's inline rules no longer match SavvyCal snippets (#84).
+- All eight languages now cover all 796 services and every cookie
+  description, filling Google Customer Reviews, OpenFreeMap and nine cookie
+  entries across German, Spanish, French, Italian, Dutch, Polish and
+  Portuguese (#84).
+- Open Cookie Database refreshed to commit `f4c74cb` (2,301 cookies, +23),
+  Landbot iframe embeds now show a consent placeholder, and 34 cookie
+  lifetimes across 25 services were normalized so more durations translate
+  automatically (#88, #57).
+- Validator guardrails now reject duplicate inline patterns and WordPress
+  handles, cross-service inline substring collisions, uncredited logos in
+  `CREDITS.md`, and wildcard/dynamic WordPress, WooCommerce and Cloudflare
+  shared cookie patterns (#83, #79, #84). Releases also enforce complete
+  translations across every language (`npm run check:i18n`).
+
 ## 1.18.0 (2026-12-23)
 
 - 135 new services across four themed batches (#76, #77, #80, #81),
