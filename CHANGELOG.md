@@ -2,6 +2,50 @@
 
 Every release, newest first. Sites pick up a release within a week.
 
+## 1.18.0 (2026-12-23)
+
+- 135 new services across four themed batches (#76, #77, #80, #81),
+  bringing the catalog to 796 services, with machine translations in all
+  eight languages and 28 new CC0 logos from Simple Icons (288 logos).
+- Checkout, pickup maps, donations, auth, captchas and image CDNs (#76):
+  31 Essential entries (Revolut Pay, GoCardless, BlueSnap, Global Payments,
+  Datatrans, wallee, Trustly, NMI, Helcim, Eway, Payfast, Xendit, Omise,
+  Paytm, Mondial Relay, Colissimo, bpost, PostNord, Zeffy, GoFundMe, Auth0,
+  Clerk, GeeTest, MTCaptcha, Arkose Labs, Optimole, Easy IO, imgix,
+  ImageKit, Uploadcare and Sirv), plus Payfast's separate MoreTyme pay-later
+  widget in Marketing.
+- Media and interactive embeds (#77): 35 External media entries covering
+  design and whiteboards (Figma, Miro, Airtable, Prezi, Genially, Padlet,
+  LottieFiles), charts and flipbooks (Flourish, Datawrapper, Infogram,
+  Tableau Public, Google Data Studio / Looker Studio, Flipsnack, Heyzine,
+  FlipHTML5), audio and podcasts (Deezer, Transistor, Castos, Simplecast,
+  Acast, Megaphone, Audiomack), video and code embeds (SproutVideo,
+  Kaltura, Vidalytics, Gumlet, Dacast, CodeSandbox, JSFiddle) and maps,
+  events and GIFs (AllTrails, Wikiloc, Outdooractive, Bandsintown,
+  Songkick, Tenor).
+- Forms, booking, job boards and feedback (#80): 33 Functional entries
+  covering forms and quizzes (Fillout, Paperform, 123FormBuilder, VideoAsk,
+  involve.me, Riddle, Opinion Stage), scheduling and ticketing (SavvyCal,
+  OnceHub, Cliniko, Ticket Tailor, Luma), hospitality and tours (Resy,
+  TheFork, SevenRooms, GloriaFood, Cloudbeds, Bókun, Rezdy), embedded ATS
+  job boards (Greenhouse, Lever, Workable, BambooHR, Ashby, Recruitee,
+  Personio) and feedback, changelogs and live polls (Beamer, Canny,
+  Headway, Featurebase, Userback, Marker.io, Slido).
+- Chat, reviews, analytics, search and marketing (#81): 35 entries
+  covering AI/live chat and call tracking (Voiceflow, Ada, Zoho Desk,
+  Front, Landbot, Trengo, Nimbata), reviews and social feeds
+  (Testimonial.to, SociableKIT, Taggbox, Flockler, Walls.io, Common Ninja,
+  Shopper Approved), analytics and monitoring (Pirsch Analytics,
+  GoatCounter, Swetrix, Cabin Analytics, Rollbar, Raygun, OpenReplay),
+  site search and product tours (Klevu, Clerk.io, Nosto, AddSearch,
+  Luigi's Box, Userpilot, Stonly) and newsletters, affiliate and B2B
+  tracking (beehiiv, Substack, Flodesk, Webgains, Tapfiliate, Rewardful,
+  RB2B).
+- WordPress plugin hints now allow mixed-case main PHP filenames while
+  keeping the plugin slug lowercase (#75, #9), adding verified hints for
+  Zoho Forms, Pinterest embeds, Google Maps, OpenStreetMap, Statcounter,
+  iHomefinder, Ko-fi, WiserNotify, ADCELL and Wolfram Cloud.
+
 ## 1.17.0 (2026-12-16)
 
 - Pay-later promos that have their own script wait for a yes to
