@@ -1,0 +1,44 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "padlet",
+  "version": 1,
+  "name": "Padlet",
+  "provider": "Wallwisher, Inc.",
+  "category": "media",
+  "purpose": "Shows embedded collaborative boards.",
+  "privacyUrl": "https://legal.padlet.com/privacy",
+  "dataCountry": "USA (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "padlet.net/embeds/"
+    ],
+    "frames": [
+      "padlet.com/embed/",
+      "padlet.org/embed/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://legal.padlet.com/privacy",
+    "https://padlet.help/l/en/article/kuuwb35811-how-to-embed-padlet",
+    "https://padlet.help/l/en/article/2becxvn3dw-what-is-padlet-s-privacy-policy",
+    "https://padlet.help/l/en/article/8js9ntkruy-is-padlet-gdpr-compliant",
+    "https://padlet.help/l/en/article/xgdrlwdzp0-what-are-cookies-and-how-do-i-enable-them",
+    "https://padlet.help/l/en/article/kl421e5wy6-which-padlet-s-domains-should-my-network-whitelist",
+    "https://padlet.net/embeds/made_with_padlet_2022.png",
+    "https://oembed.com/providers.json",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "bandsintown",
+  "version": 1,
+  "name": "Bandsintown",
+  "provider": "Bandsintown, LLC",
+  "category": "media",
+  "purpose": "Shows embedded tour dates and events.",
+  "privacyUrl": "https://corp.bandsintown.com/privacy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "widgetv3.bandsintown.com",
+      "widget.bandsintown.com",
+      "rest.bandsintown.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "bit-widget-user-location"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "bandsintown/bandsintown.php",
+      "better-bandsintown/index.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.bandsintown.company/",
+    "https://corp.bandsintown.com/privacy",
+    "https://corp.bandsintown.com/cookie-policy",
+    "https://help.artists.bandsintown.com/en/articles/7053415-set-up-your-widget",
+    "https://help.artists.bandsintown.com/en/articles/7053413-customize-your-widget",
+    "https://widgetv3.bandsintown.com/main.min.js",
+    "https://widget.bandsintown.com/main.min.js",
+    "https://wordpress.org/plugins/bandsintown/",
+    "https://plugins.svn.wordpress.org/bandsintown/trunk/bandsintown.php",
+    "https://wordpress.org/plugins/better-bandsintown/",
+    "https://plugins.svn.wordpress.org/better-bandsintown/trunk/index.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

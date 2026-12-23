@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "figma",
+  "version": 1,
+  "name": "Figma",
+  "provider": "Figma, Inc.",
+  "category": "media",
+  "purpose": "Shows embedded designs and prototypes.",
+  "privacyUrl": "https://www.figma.com/legal/privacy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "embed.figma.com",
+      "figma.com/embed"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "__Host-figma.did",
+      "lifetime": "1 year",
+      "purpose": "Identifies the browser for embedded Figma files.",
+      "httpOnly": true
+    },
+    {
+      "name": "figma.session",
+      "lifetime": "40 days",
+      "purpose": "Keeps the Figma session active.",
+      "httpOnly": true
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "embed-block-figma/embed-block-figma.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.figma.com/legal/privacy/",
+    "https://www.figma.com/sub-processors/",
+    "https://developers.figma.com/docs/embeds/",
+    "https://developers.figma.com/docs/embeds/embed-figma-file/",
+    "https://developers.figma.com/docs/embeds/embed-figma-prototype/",
+    "https://www.figma.com/api/oembed?url=https%3A%2F%2Fwww.figma.com%2Fdesign%2FnrPSsILSYjesyc5UHjYYa4",
+    "https://embed.figma.com/design/nrPSsILSYjesyc5UHjYYa4?embed-host=figma-embed-docs",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/embed-block-figma/",
+    "https://plugins.svn.wordpress.org/embed-block-figma/trunk/embed-block-figma.php"
+  ],
+  "checked": "2026-12-23"
+}

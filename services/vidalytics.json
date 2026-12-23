@@ -1,0 +1,70 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "vidalytics",
+  "version": 1,
+  "name": "Vidalytics",
+  "provider": "Vidalytics, LLC",
+  "category": "media",
+  "purpose": "Shows embedded videos.",
+  "privacyUrl": "https://vidalytics.com/privacy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "fast.vidalytics.com",
+      "quick.vidalytics.com",
+      "stats.vidalytics.com",
+      "preview.vidalytics.com/oembed"
+    ],
+    "frames": [
+      "preview.vidalytics.com/vid/",
+      "preview.vidalytics.com/video/"
+    ],
+    "inline": [
+      "fast.vidalytics.com/embeds/",
+      "quick.vidalytics.com/embeds/",
+      "vidalytics_embed_"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "vidalytics_uid",
+      "lifetime": "30 days",
+      "purpose": "Identifies returning viewers for video analytics and conversion tracking."
+    }
+  ],
+  "storage": [
+    "vidalytics_uid",
+    "vidalytics_sid",
+    "vidalytics_video_*",
+    "vidalytics_funnel*",
+    "vidalytics_playGates*",
+    "vidalytics_trigger",
+    "vidalytics_time_remaining_mode",
+    "vidalytics_disable_cookie",
+    "vidalytics_embed_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "video",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://help.vidalytics.com/gdpr-compliance",
+    "https://help.vidalytics.com/how-to-embed-videos-while-using-wordpress",
+    "https://help.vidalytics.com/returning-viewers-vs-new-viewers",
+    "https://help.vidalytics.com/conversion-script",
+    "https://preview.vidalytics.com/vid/Hrj5Wsz6sRC8Iolz",
+    "https://preview.vidalytics.com/oembed?url=http%3A%2F%2Fpreview.vidalytics.com%2Fvid%2FHrj5Wsz6sRC8Iolz",
+    "https://fast.vidalytics.com/embeds/VzyT4Zid/LC9cNWPQJqfFCGjB/loader.min.js",
+    "https://fast.vidalytics.com/players/v.6.9.2.001-vid-prod/player.min.js",
+    "https://fast.vidalytics.com/embeds/ZIosmfug/HZi7OT0tPBDXCewU/player.min.js",
+    "https://api-docs.vidalytics.com/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

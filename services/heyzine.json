@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "heyzine",
+  "version": 1,
+  "name": "Heyzine",
+  "provider": "Heyzine Flipbooks SL",
+  "category": "media",
+  "purpose": "Shows embedded flipbooks.",
+  "privacyUrl": "https://heyzine.com/legal/privacy-policy",
+  "dataCountry": "EU (Spain, Luxembourg, Ireland), UK and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdnm.heyzine.com",
+      "hzstats.com"
+    ],
+    "frames": [
+      "heyzine.com/flip-book/",
+      "heyzine.com/shelf/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "heyzine-bookmarks-*",
+    "heyzine-draw-settings",
+    "heyzine-form-lead-*",
+    "heyzine-reader-id",
+    "hz_cache_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "pdf-flipbook-heyzine/pdf-flipbook-heyzine.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://heyzine.com/flip-book/2683af5c6b.html",
+    "https://heyzine.com/api1/oembed?url=https%3A%2F%2Fheyzine.com%2Fflip-book%2F2683af5c6b.html&format=json",
+    "https://cdnm.heyzine.com/flipbook/js/prodhzp.min.js?v=800",
+    "https://hzstats.com/js/spl.hz.js?v5",
+    "https://heyzine.com/legal/privacy-policy",
+    "https://heyzine.com/legal/cookie-policy",
+    "https://heyzine.com/legal/dpa",
+    "https://heyzine.com/legal/terms-of-service",
+    "https://wordpress.org/plugins/pdf-flipbook-heyzine/",
+    "https://plugins.svn.wordpress.org/pdf-flipbook-heyzine/trunk/pdf-flipbook-heyzine.php"
+  ],
+  "checked": "2026-12-23"
+}

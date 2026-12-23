@@ -1,0 +1,47 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "looker-studio",
+  "version": 1,
+  "name": "Google Data Studio (Looker Studio)",
+  "provider": "Google Ireland Limited",
+  "category": "media",
+  "purpose": "Shows embedded interactive reports.",
+  "privacyUrl": "https://policies.google.com/privacy",
+  "dataCountry": "Worldwide, including USA (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "lookerstudio.google.com/embed/",
+      "datastudio.google.com/embed/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "NID",
+      "lifetime": "6 months",
+      "purpose": "Remembers preferences.",
+      "httpOnly": true
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://docs.cloud.google.com/data-studio/embed-a-report?hl=en",
+    "https://docs.cloud.google.com/data-studio/welcome?hl=en",
+    "https://lookerstudio.google.com/embed/reporting/0B5FF6JBKbNJxOWItcWo2SVVVeGc/page/DjD",
+    "https://datastudio.google.com/embed/reporting/0B5FF6JBKbNJxOWItcWo2SVVVeGc/page/DjD",
+    "https://policies.google.com/privacy",
+    "https://policies.google.com/technologies/cookies",
+    "https://policies.google.com/privacy/frameworks",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

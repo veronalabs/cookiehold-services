@@ -1,0 +1,49 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "jsfiddle",
+  "version": 1,
+  "name": "JSFiddle",
+  "provider": "Oskar Krawczyk JSFiddle",
+  "category": "media",
+  "purpose": "Shows embedded code examples.",
+  "privacyUrl": "https://jsfiddle.net/privacy/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "jsfiddle.net/*/embed",
+      "jsfiddle.net/*/*/embed",
+      "jsfiddle.net/*/*/*/embed"
+    ],
+    "frames": [
+      "jsfiddle.net/*/embedded",
+      "jsfiddle.net/*/*/embedded",
+      "jsfiddle.net/*/*/*/embedded",
+      "fiddle.jshell.net"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "jsfiddle-shortcode/jsfiddle-shortcode.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://jsfiddle.net/privacy/",
+    "https://jsfiddle.net/terms/",
+    "https://docs.jsfiddle.net/embedding-fiddles",
+    "https://docs.jsfiddle.net/embedding-fiddles.md",
+    "https://docs.jsfiddle.net/getting-started.md",
+    "https://wordpress.org/plugins/jsfiddle-shortcode/",
+    "https://plugins.svn.wordpress.org/jsfiddle-shortcode/trunk/jsfiddle-shortcode.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

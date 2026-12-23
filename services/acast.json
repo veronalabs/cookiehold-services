@@ -1,0 +1,42 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "acast",
+  "version": 1,
+  "name": "Acast",
+  "provider": "Acast AB (publ)",
+  "category": "media",
+  "purpose": "Plays embedded podcasts.",
+  "privacyUrl": "https://www.acast.com/en/privacy/general-data-protection-regulation-gdpr-privacy-policy",
+  "dataCountry": "EU (Sweden) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "embed.acast.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "AcastLang"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "audio",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.acast.com/en/privacy",
+    "https://www.acast.com/en/privacy/general-data-protection-regulation-gdpr-privacy-policy",
+    "https://www.acast.com/en/privacy/cookie-policy",
+    "https://www.acast.com/en/privacy/data-processing-agreement",
+    "https://learn.acast.com/en/articles/4631949-embed-player-faq",
+    "https://learn.acast.com/en/articles/4485460-embed-player-api",
+    "https://learn.acast.com/en/articles/3505409-how-to-embed-the-acast-embed-player-in-wordpress",
+    "https://embed.acast.com/$/61af96a88a38950013f73d12/6a31654a9b6fd8dcabb03519",
+    "https://embed.acast.com/main.9769ba8a.js"
+  ],
+  "checked": "2026-12-23"
+}

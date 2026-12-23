@@ -1,0 +1,47 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "fliphtml5",
+  "version": 1,
+  "name": "FlipHTML5",
+  "provider": "Wonder Idea Technology Limited",
+  "category": "media",
+  "purpose": "Shows embedded flipbooks.",
+  "privacyUrl": "https://fliphtml5.com/privacy-policy.php",
+  "dataCountry": "Hong Kong and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "static.fliphtml5.com",
+      "fliphtml5.com/plugin/LightBox/"
+    ],
+    "frames": [
+      "online.fliphtml5.com",
+      "fliphtml5.com/bookcase/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "flipbook_zoom_shortcut_tip_shown",
+    "logtracking_guid"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://online.fliphtml5.com/flbtl/ffpo/",
+    "https://fliphtml5.com/oembed/?url=https%3A%2F%2Fonline.fliphtml5.com%2Fflbtl%2Fffpo%2F&format=json",
+    "https://static.fliphtml5.com/resourceFiles/html5_templates/template/Metro/resource_skeleton.js",
+    "https://static.fliphtml5.com/resourceFiles/js/statistic.js",
+    "https://static.fliphtml5.com/resourceFiles/js/visitinfo.js",
+    "https://static.fliphtml5.com/resourceFiles/js/writeLog.js",
+    "https://static.fliphtml5.com/web/js/plugin/LightBox/js/fliphtml5-light-box-api-min.js",
+    "https://fliphtml5.com/privacy-policy.php"
+  ],
+  "checked": "2026-12-23"
+}

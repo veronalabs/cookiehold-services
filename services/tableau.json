@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "tableau",
+  "version": 1,
+  "name": "Tableau Public",
+  "provider": "Salesforce, Inc.",
+  "category": "media",
+  "purpose": "Shows embedded interactive visualizations.",
+  "privacyUrl": "https://www.salesforce.com/company/legal/privacy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "public.tableau.com/javascripts/api/",
+      "embedding.tableauusercontent.com"
+    ],
+    "frames": [
+      "public.tableau.com/views/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "tableau_public_negotiated_locale",
+      "lifetime": "Session",
+      "purpose": "Remembers the preferred language for embedded views."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "wptab-tableau-public-viz-block/wptab-tableau-public-viz-block.php"
+    ],
+    "handles": [
+      "tableau-init-viz-js"
+    ]
+  },
+  "sources": [
+    "https://help.tableau.com/current/api/embedding_api/en-us/docs/embedding_api_basic.html",
+    "https://help.tableau.com/current/api/embedding_api/en-us/docs/embedding_api_get.html",
+    "https://help.tableau.com/current/pro/desktop/en-us/embed_code.htm",
+    "https://public.tableau.com/javascripts/api/viz_v1.js",
+    "https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js",
+    "https://embedding.tableauusercontent.com/tableau.embedding.3.1.0.min.js",
+    "https://public.tableau.com/views/WorldIndicators/GDPpercapita?:embed=y&:showVizHome=no",
+    "https://www.salesforce.com/company/legal/privacy/",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/wptab-tableau-public-viz-block/",
+    "https://plugins.svn.wordpress.org/wptab-tableau-public-viz-block/trunk/wptab-tableau-public-viz-block.php",
+    "https://plugins.svn.wordpress.org/wptab-tableau-public-viz-block/trunk/js/wptab-tableau-public-viz-render.js"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "miro",
+  "version": 1,
+  "name": "Miro",
+  "provider": "RealtimeBoard, Inc.",
+  "category": "media",
+  "purpose": "Shows embedded interactive whiteboards.",
+  "privacyUrl": "https://miro.com/legal/privacy-policy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "miro.com/app/static/boardsPicker."
+    ],
+    "frames": [
+      "miro.com/app/live-embed/",
+      "miro.com/app/embed/",
+      "miro.com/app/boards-picker/",
+      "miro.com/video-player/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "X-MR-Browser-ID",
+      "lifetime": "Session",
+      "purpose": "Identifies browser requests for logging and debugging.",
+      "httpOnly": true
+    },
+    {
+      "name": "mr-anon-id-1",
+      "lifetime": "1 year",
+      "purpose": "Assigns an anonymous visitor identifier."
+    },
+    {
+      "name": "openBoardId",
+      "lifetime": "Session",
+      "purpose": "Remembers the board to open after sign-in.",
+      "httpOnly": true
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://miro.com/legal/privacy-policy/",
+    "https://miro.com/legal/cookies-policy/",
+    "https://miro.com/legal/cookie-list/",
+    "https://miro.com/app/static/boardsPicker.1.0.js",
+    "https://miro.com/api/v1/oembed?url=https%3A%2F%2Fmiro.com%2Fapp%2Fboard%2Fo9J_l6jHaVU%3D%2F",
+    "https://miro.com/app/live-embed/o9J_l6jHaVU=/",
+    "https://oembed.com/providers.json",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

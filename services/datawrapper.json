@@ -1,0 +1,50 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "datawrapper",
+  "version": 1,
+  "name": "Datawrapper",
+  "provider": "Datawrapper GmbH",
+  "category": "media",
+  "purpose": "Shows embedded interactive charts and maps.",
+  "privacyUrl": "https://www.datawrapper.de/privacy",
+  "dataCountry": "EU (Germany, Sweden), USA and global CDN",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "datawrapper.dwcdn.net",
+      "static.dwcdn.net"
+    ],
+    "frames": [
+      "datawrapper.de/_/"
+    ],
+    "inline": [
+      "datawrapper-height"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "datawrapper-oembed/datawrapper-oembed.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.datawrapper.de/docs/sharing-and-embedding",
+    "https://api.datawrapper.de/v3/oembed?url=https%3A%2F%2Fdatawrapper.dwcdn.net%2Ft4fiQ%2F3%2F",
+    "https://datawrapper.dwcdn.net/t4fiQ/4/",
+    "https://datawrapper.dwcdn.net/t4fiQ/embed.js",
+    "https://www.datawrapper.de/privacy",
+    "https://www.datawrapper.de/embed-privacy",
+    "https://www.datawrapper.de/security",
+    "https://www.datawrapper.de/imprint",
+    "https://wordpress.org/plugins/datawrapper-oembed/",
+    "https://plugins.svn.wordpress.org/datawrapper-oembed/trunk/datawrapper-oembed.php"
+  ],
+  "checked": "2026-12-23"
+}

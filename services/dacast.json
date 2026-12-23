@@ -1,0 +1,69 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "dacast",
+  "version": 1,
+  "name": "Dacast",
+  "provider": "Dacast Inc.",
+  "category": "media",
+  "purpose": "Shows embedded videos and live streams.",
+  "privacyUrl": "https://www.dacast.com/privacy-policy/",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "player.dacast.com",
+      "iframe.dacast.com",
+      "universe-internal-iframe.dacast.com",
+      "prod-nplayer.dacast.com",
+      "playback.dacast.com",
+      "keys.dacast.com",
+      "universe-polling-counter.dacast.com",
+      "view.dacast.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "dc-player-volume",
+      "lifetime": "Session",
+      "purpose": "Remembers the video player volume level."
+    },
+    {
+      "name": "dc-subtitle",
+      "lifetime": "Session",
+      "purpose": "Remembers the selected subtitle language."
+    },
+    {
+      "name": "dc-mailcatcher",
+      "lifetime": "Session",
+      "purpose": "Remembers submitted email lead-capture forms."
+    },
+    {
+      "name": "dc-player-last-position*",
+      "lifetime": "Session",
+      "purpose": "Resumes playback from the last watched position."
+    }
+  ],
+  "storage": [
+    "dacast-viewer-id"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "video",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.dacast.com/privacy-policy/",
+    "https://www.dacast.com/gdpr-policy/",
+    "https://www.dacast.com/terms-of-service/",
+    "https://www.dacast.com/support/knowledgebase/content-security-policy-csp-requirements/",
+    "https://player.dacast.com/js/player.js",
+    "https://iframe.dacast.com/",
+    "https://universe-internal-iframe.dacast.com/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

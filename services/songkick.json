@@ -1,0 +1,42 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "songkick",
+  "version": 1,
+  "name": "Songkick",
+  "provider": "",
+  "category": "media",
+  "purpose": "Shows embedded tour dates and events.",
+  "privacyUrl": "https://www.songkick.com/info/privacy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "widget.songkick.com",
+      "widget-app.songkick.com",
+      "images.sk-static.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "cvw-songkick-widget/cvw-songkick-widget.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.songkick.com/info/privacy",
+    "https://widget.songkick.com/1/widget.js",
+    "https://widget-app.songkick.com/injector/1",
+    "https://widget-app.songkick.com/env",
+    "https://wordpress.org/plugins/cvw-songkick-widget/",
+    "https://plugins.svn.wordpress.org/cvw-songkick-widget/trunk/cvw-songkick-widget.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,74 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "lottiefiles",
+  "version": 1,
+  "name": "LottieFiles",
+  "provider": "Design Barn, Inc.",
+  "category": "media",
+  "purpose": "Shows embedded Lottie animations.",
+  "privacyUrl": "https://lottiefiles.com/page/privacy-policy",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "lottie.host",
+      "assets.lottiefiles.com",
+      "assets1.lottiefiles.com",
+      "assets2.lottiefiles.com",
+      "assets3.lottiefiles.com",
+      "assets4.lottiefiles.com",
+      "assets5.lottiefiles.com",
+      "assets6.lottiefiles.com",
+      "assets7.lottiefiles.com",
+      "assets8.lottiefiles.com",
+      "assets9.lottiefiles.com",
+      "assets10.lottiefiles.com",
+      "assets-v2.lottiefiles.com",
+      "unpkg.com/@lottiefiles/lottie-player",
+      "unpkg.com/@lottiefiles/dotlottie-wc",
+      "unpkg.com/@lottiefiles/dotlottie-web",
+      "unpkg.com/@lottiefiles/lottie-interactivity",
+      "unpkg.com/@dotlottie/player-component",
+      "cdn.jsdelivr.net/npm/@lottiefiles/lottie-player",
+      "cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-wc",
+      "cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-web",
+      "cdn.jsdelivr.net/npm/@lottiefiles/lottie-interactivity",
+      "cdn.jsdelivr.net/npm/@dotlottie/player-component"
+    ],
+    "frames": [
+      "embed.lottiefiles.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "lottiefiles/host.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://lottiefiles.com/page/privacy-policy",
+    "https://lottiefiles.com/page/cookie-policy",
+    "https://lottiefiles.com/page/terms-and-conditions",
+    "https://lottiefiles.com/security",
+    "https://lottie.host/",
+    "https://lottie.host/embed/4db68bbd-31f6-4cd8-84eb-189de081159a/IGmMCqhzpt.lottie",
+    "https://embed.lottiefiles.com/animation/99297",
+    "https://embed.lottiefiles.com/oembed?url=https%3A%2F%2Flottie.host%2Fembed%2F4db68bbd-31f6-4cd8-84eb-189de081159a%2FIGmMCqhzpt.lottie",
+    "https://unpkg.com/@lottiefiles/dotlottie-wc",
+    "https://unpkg.com/@lottiefiles/lottie-player",
+    "https://unpkg.com/@lottiefiles/dotlottie-web",
+    "https://unpkg.com/@lottiefiles/lottie-interactivity",
+    "https://cdn.jsdelivr.net/npm/@dotlottie/player-component",
+    "https://oembed.com/providers.json",
+    "https://wordpress.org/plugins/lottiefiles/",
+    "https://plugins.svn.wordpress.org/lottiefiles/trunk/host.php"
+  ],
+  "checked": "2026-12-23"
+}
