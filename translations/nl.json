@@ -1457,7 +1457,6 @@
   "gofundme": {
     "purpose": "Toont donatieformulieren en widgets voor fondsenwerving.",
     "cookies": {
-      "visitor": "Slaat taal- en landvoorkeuren van de bezoeker op.",
       "gdid": "Identificeert de browser over meerdere bezoeken."
     },
     "machine": true
@@ -2729,6 +2728,10 @@
   },
   "payfast": {
     "purpose": "Verwerkt online betalingen.",
+    "machine": true
+  },
+  "payfast-promo": {
+    "purpose": "Toont aanbiedingen om later te betalen.",
     "machine": true
   },
   "paymob": {

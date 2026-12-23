@@ -22,11 +22,6 @@
   },
   "cookies": [
     {
-      "name": "visitor",
-      "lifetime": "Session",
-      "purpose": "Stores visitor language and country preferences."
-    },
-    {
       "name": "gdid",
       "lifetime": "10 years",
       "purpose": "Identifies the browser across visits."

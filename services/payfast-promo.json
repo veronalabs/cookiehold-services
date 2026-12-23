@@ -1,0 +1,35 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "payfast-promo",
+  "version": 1,
+  "name": "Payfast pay-later offers",
+  "provider": "Payfast (Pty) Ltd",
+  "category": "marketing",
+  "purpose": "Shows pay-later offers.",
+  "privacyUrl": "https://payfast.io/privacy-policy/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "content.payfast.io/widgets/",
+      "content.payfast.co.za/widgets/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://payfast.io/privacy-policy/",
+    "https://developers.payfast.co.za/docs",
+    "https://content.payfast.io/widgets/moretyme/widget.min.js"
+  ],
+  "checked": "2026-12-23"
+}

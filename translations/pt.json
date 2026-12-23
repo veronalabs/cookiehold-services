@@ -1457,7 +1457,6 @@
   "gofundme": {
     "purpose": "Mostra formulários de doação e widgets de angariação.",
     "cookies": {
-      "visitor": "Guarda preferências de idioma e país do visitante.",
       "gdid": "Identifica o navegador entre visitas."
     },
     "machine": true
@@ -2729,6 +2728,10 @@
   },
   "payfast": {
     "purpose": "Processa pagamentos online.",
+    "machine": true
+  },
+  "payfast-promo": {
+    "purpose": "Mostra ofertas para pagar mais tarde.",
     "machine": true
   },
   "paymob": {

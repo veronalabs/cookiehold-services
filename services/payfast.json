@@ -13,8 +13,7 @@
     "hosts": [
       "payment.payfast.io",
       "www.payfast.co.za/onsite/engine.js",
-      "sandbox.payfast.co.za/onsite/",
-      "content.payfast.io/widgets/"
+      "sandbox.payfast.co.za/onsite/"
     ],
     "frames": [
       "sandbox.payfast.co.za/eng/process/payment/"
@@ -42,8 +41,7 @@
     "https://developers.payfast.co.za/docs",
     "https://www.payfast.co.za/onsite/engine.js",
     "https://payment.payfast.io/onsite/engine.js",
-    "https://sandbox.payfast.co.za/onsite/engine.js",
-    "https://content.payfast.io/widgets/moretyme/widget.min.js"
+    "https://sandbox.payfast.co.za/onsite/engine.js"
   ],
   "checked": "2026-12-23"
 }

@@ -1441,7 +1441,7 @@
   "gocardless": {
     "purpose": "Verarbeitet Bank- und Lastschriftzahlungen.",
     "cookies": {
-      "gocardless_ajs_user_id": "Identifiziert die Sitzung für GoCardless-Komponenten."
+      "gocardless_ajs_user_id": "Identifiziert die Sitzung für die Telemetrie von GoCardless-Komponenten."
     },
     "machine": true
   },
@@ -1457,7 +1457,6 @@
   "gofundme": {
     "purpose": "Zeigt Spendenformulare und Widgets für Spendenaktionen an.",
     "cookies": {
-      "visitor": "Speichert Sprach- und Ländereinstellungen des Besuchers.",
       "gdid": "Identifiziert den Browser über mehrere Besuche hinweg."
     },
     "machine": true
@@ -2729,6 +2728,10 @@
   },
   "payfast": {
     "purpose": "Verarbeitet Online-Zahlungen.",
+    "machine": true
+  },
+  "payfast-promo": {
+    "purpose": "Zeigt Zahlungsoptionen für den Kauf mit späterer Zahlung an.",
     "machine": true
   },
   "paymob": {

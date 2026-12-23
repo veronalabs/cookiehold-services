@@ -12,7 +12,8 @@
   "match": {
     "hosts": [
       "ik.imagekit.io",
-      "upload.imagekit.io"
+      "upload.imagekit.io",
+      "unpkg.com/imagekit-javascript"
     ],
     "frames": [
       "eml.imagekit.io"
