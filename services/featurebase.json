@@ -23,9 +23,7 @@
     "inline": [
       "do.featurebase.app/js/sdk.js",
       "featurebase-sdk",
-      "initialize_feedback_widget",
-      "init_changelog_widget",
-      "init_embed_widget"
+      "Featurebase("
     ]
   },
   "cookies": [

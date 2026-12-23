@@ -24,7 +24,11 @@
     "inline": [
       "sdk.canny.io/sdk.js",
       "canny.io/sdk.js",
-      "canny-jssdk"
+      "canny-jssdk",
+      "Canny('render'",
+      "Canny(\"render\"",
+      "Canny('initChangelog'",
+      "Canny(\"initChangelog\""
     ]
   },
   "cookies": [

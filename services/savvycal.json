@@ -21,8 +21,11 @@
     "inline": [
       "window.SavvyCal=window.SavvyCal||function",
       "SavvyCal('init'",
+      "SavvyCal(\"init\"",
       "SavvyCal('inline'",
+      "SavvyCal(\"inline\"",
       "SavvyCal('open'",
+      "SavvyCal(\"open\"",
       "SavvyCal.openPopup("
     ]
   },
