@@ -1,0 +1,98 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "clerk",
+  "version": 1,
+  "name": "Clerk",
+  "provider": "Clerk, Inc.",
+  "category": "essential",
+  "purpose": "Handles visitor sign-in and accounts.",
+  "privacyUrl": "https://clerk.com/legal/privacy",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "accounts.dev",
+      "img.clerk.com",
+      "images.clerk.dev",
+      "protect.clerk.com",
+      "cdn.jsdelivr.net/npm/@clerk/clerk-js"
+    ],
+    "inline": [
+      "new Clerk(",
+      "Clerk.load("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "__client",
+      "lifetime": "Browser dependent",
+      "purpose": "Stores the signed client authentication token.",
+      "httpOnly": true
+    },
+    {
+      "name": "__session",
+      "lifetime": "1 year",
+      "purpose": "Stores the short-lived session token for signed-in users."
+    },
+    {
+      "name": "__session_*",
+      "lifetime": "1 year",
+      "purpose": "Stores the short-lived session token for multi-instance apps."
+    },
+    {
+      "name": "__client_uat",
+      "lifetime": "1 year",
+      "purpose": "Tracks client session state updates."
+    },
+    {
+      "name": "__client_uat_*",
+      "lifetime": "1 year",
+      "purpose": "Tracks client session state updates for multi-instance apps."
+    },
+    {
+      "name": "__clerk_db_jwt",
+      "lifetime": "1 year",
+      "purpose": "Maintains development browser authentication state."
+    },
+    {
+      "name": "__clerk_db_jwt_*",
+      "lifetime": "1 year",
+      "purpose": "Maintains development browser state for multi-instance apps."
+    },
+    {
+      "name": "clerk_active_context",
+      "lifetime": "Session",
+      "purpose": "Stores the active account or organization context."
+    }
+  ],
+  "storage": [
+    "__clerk_*",
+    "clerk_telemetry_throttler"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "visitor-components-for-clerk/plugin-template.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://clerk.com/legal/privacy",
+    "https://clerk.com/legal/dpa",
+    "https://clerk.com/legal/dpf",
+    "https://www.dataprivacyframework.gov/list",
+    "https://clerk.com/docs/guides/how-clerk-works/overview",
+    "https://clerk.com/docs/guides/how-clerk-works/cookies",
+    "https://clerk.com/docs/guides/secure/best-practices/csp-headers",
+    "https://clerk.com/docs/js-frontend/getting-started/quickstart",
+    "https://cdn.jsdelivr.net/npm/@clerk/clerk-js@latest/dist/clerk.browser.js",
+    "https://wordpress.org/plugins/visitor-components-for-clerk/",
+    "https://plugins.svn.wordpress.org/visitor-components-for-clerk/trunk/plugin-template.php",
+    "https://plugins.svn.wordpress.org/visitor-components-for-clerk/trunk/includes/settings.php"
+  ],
+  "checked": "2026-12-23"
+}

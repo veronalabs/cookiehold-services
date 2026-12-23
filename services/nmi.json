@@ -1,0 +1,75 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "nmi",
+  "version": 1,
+  "name": "NMI",
+  "provider": "Network Merchants, LLC",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.nmi.com/policy/privacy-policy/",
+  "dataCountry": "USA, EU and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "secure.nmi.com",
+      "sandbox.nmi.com",
+      "secure.networkmerchants.com"
+    ],
+    "frames": [
+      "collectcheckout.com"
+    ],
+    "inline": [
+      "CollectJS.configure(",
+      "CollectCheckout.redirectToCheckout(",
+      "mountNmiPayments("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "clientside-cookie",
+      "lifetime": "1 year",
+      "purpose": "Identifies the browser to prevent payment fraud."
+    }
+  ],
+  "storage": [
+    "clientside-local",
+    "kountCookie",
+    "KountSessionID"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "wp-nmi-gateway-pci-woocommerce/gateway.php",
+      "woofunnels-woocommerce-nmi-gateway/woofunnels-woocommerce-nmi-gateway.php",
+      "nmi-for-woocommerce/woonmi.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.nmi.com/policy/privacy-policy/",
+    "https://www.nmi.com/legal/cookie-policy/",
+    "https://docs.nmi.com/docs/collectjs",
+    "https://docs.nmi.com/docs/integration-guide-implement-frontend",
+    "https://docs.nmi.com/docs/hosted-checkout-quick-start",
+    "https://secure.nmi.com/token/Collect.js",
+    "https://sandbox.nmi.com/token/Collect.js",
+    "https://secure.networkmerchants.com/token/Collect.js",
+    "https://secure.nmi.com/token/CollectCheckout.js",
+    "https://secure.nmi.com/js/v1/Gateway.js",
+    "https://secure.networkmerchants.com/js/v1/Gateway.js",
+    "https://registry.npmjs.org/@nmipayments/nmi-pay/latest",
+    "https://wordpress.org/plugins/wp-nmi-gateway-pci-woocommerce/",
+    "https://plugins.svn.wordpress.org/wp-nmi-gateway-pci-woocommerce/trunk/gateway.php",
+    "https://plugins.svn.wordpress.org/wp-nmi-gateway-pci-woocommerce/trunk/includes/class-wc-gateway-nmi.php",
+    "https://wordpress.org/plugins/woofunnels-woocommerce-nmi-gateway/",
+    "https://plugins.svn.wordpress.org/woofunnels-woocommerce-nmi-gateway/trunk/woofunnels-woocommerce-nmi-gateway.php",
+    "https://plugins.svn.wordpress.org/woofunnels-woocommerce-nmi-gateway/trunk/includes/class-nmi-gateway-woocommerce-base.php",
+    "https://wordpress.org/plugins/nmi-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/nmi-for-woocommerce/trunk/woonmi.php"
+  ],
+  "checked": "2026-12-23"
+}

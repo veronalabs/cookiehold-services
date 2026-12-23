@@ -1,0 +1,49 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "optimole",
+  "version": 1,
+  "name": "Optimole",
+  "provider": "Vertigo Studio SA",
+  "category": "essential",
+  "purpose": "Serves the site's images faster.",
+  "privacyUrl": "https://optimole.com/privacy-policy/",
+  "dataCountry": "USA; global CDN",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "i.optimole.com",
+      "d5jmkjjpb7yfg.cloudfront.net"
+    ],
+    "inline": [
+      "w.optimoleData =",
+      "var optimoleDataOptimizer ="
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "optimole-wp/optimole-wp.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://optimole.com/privacy-policy/",
+    "https://optimole.com/cookie-policy/",
+    "https://optimole.com/dpa/",
+    "https://optimole.com/sub-processors/",
+    "https://docs.optimole.com/image-processing/what-content-delivery-network-cdn-do-you-use",
+    "https://docs.optimole.com/image-processing/how-to-use-the-custom-integration-in-optimole",
+    "https://docs.optimole.com/wordpress-plugin/self-hosting-optimole-js",
+    "https://wordpress.org/plugins/optimole-wp/",
+    "https://plugins.svn.wordpress.org/optimole-wp/trunk/optimole-wp.php",
+    "https://plugins.svn.wordpress.org/optimole-wp/trunk/inc/config.php",
+    "https://plugins.svn.wordpress.org/optimole-wp/trunk/inc/admin.php"
+  ],
+  "checked": "2026-12-23"
+}

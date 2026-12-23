@@ -1,0 +1,47 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "uploadcare",
+  "version": 1,
+  "name": "Uploadcare",
+  "provider": "Uploadcare Inc.",
+  "category": "essential",
+  "purpose": "Handles file uploads and delivers media faster.",
+  "privacyUrl": "https://uploadcare.com/about/privacy-policy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework); global CDN",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "ucarecd.net",
+      "ucarecdn.com",
+      "ucr.io",
+      "upload.uploadcare.com",
+      "social.uploadcare.com",
+      "cdn.jsdelivr.net/npm/@uploadcare/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://uploadcare.com/about/privacy-policy/",
+    "https://uploadcare.com/about/cookie-policy/",
+    "https://uploadcare.com/about/terms/",
+    "https://uploadcare.com/docs/delivery/cdn/",
+    "https://uploadcare.com/docs/delivery/proxy/",
+    "https://uploadcare.com/docs/adaptive-image/",
+    "https://uploadcare.com/docs/file-uploader/",
+    "https://uploadcare.com/products/security/",
+    "https://ucarecdn.com/libs/widget/3.x/uploadcare.full.min.js",
+    "https://cdn.jsdelivr.net/npm/@uploadcare/file-uploader@1/web/uc-file-uploader-regular.min.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

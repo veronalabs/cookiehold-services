@@ -1,0 +1,48 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "zeffy",
+  "version": 1,
+  "name": "Zeffy",
+  "provider": "Simplyk France SAS",
+  "category": "essential",
+  "purpose": "Shows donation forms and fundraising widgets.",
+  "privacyUrl": "https://support.zeffy.com/privacy-policy-6d7zh",
+  "dataCountry": "Canada, USA, EU (France), UK and Australia",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "zeffy.com/embed/v2/zeffy-embed.js",
+      "zeffy-scripts.s3.ca-central-1.amazonaws.com"
+    ],
+    "frames": [
+      "zeffy.com",
+      "app.simplyk.io"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "zeffy-donate-button/zeffy-donate-button.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://support.zeffy.com/privacy-policy-6d7zh",
+    "https://support.zeffy.com/legal-notice-5w23q",
+    "https://support.zeffy.com/data-processing-agreement-dpa-pma8j",
+    "https://support.zeffy.com/how-to-embed-your-zeffy-campaign-on-your-website-km0gv",
+    "https://support.zeffy.com/how-to-add-your-zeffy-campaign-to-a-wordpress-website-6r6r5",
+    "https://support.zeffy.com/embed-your-peer-to-peer-campaign-thermometer-or-leaderboard-fkk09",
+    "https://www.zeffy.com/embed/v2/zeffy-embed.js",
+    "https://zeffy-scripts.s3.ca-central-1.amazonaws.com/embed-form-script.min.js",
+    "https://wordpress.org/plugins/zeffy-donate-button/",
+    "https://plugins.svn.wordpress.org/zeffy-donate-button/trunk/zeffy-donate-button.php"
+  ],
+  "checked": "2026-12-23"
+}

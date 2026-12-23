@@ -1,0 +1,45 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "imgix",
+  "version": 1,
+  "name": "imgix",
+  "provider": "Imgix, Inc.",
+  "category": "essential",
+  "purpose": "Serves the site's images and videos faster.",
+  "privacyUrl": "https://www.imgix.com/privacy",
+  "dataCountry": "USA (EU-US Data Privacy Framework); global CDN",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "imgix.net",
+      "imgix.video"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "images-via-imgix/imgix.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.imgix.com/privacy",
+    "https://www.imgix.com/terms",
+    "https://www.imgix.com/data-privacy-framework",
+    "https://docs.imgix.com/en-US/getting-started/setup/creating-sources",
+    "https://docs.imgix.com/en-US/apis/rendering/overview",
+    "https://docs.imgix.com/en-US/apis/video/overview",
+    "https://docs.imgix.com/en-US/getting-started/tutorials/developer-guides/migrating-from-imgix-video",
+    "https://wordpress.org/plugins/images-via-imgix/",
+    "https://plugins.svn.wordpress.org/images-via-imgix/trunk/imgix.php",
+    "https://plugins.svn.wordpress.org/images-via-imgix/trunk/includes/class-images-via-imgix.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

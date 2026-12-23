@@ -1,0 +1,46 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "wallee",
+  "version": 1,
+  "name": "wallee",
+  "provider": "Wallee Group AG",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://en.wallee.com/legal/privacy-policy",
+  "dataCountry": "Switzerland and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "app-wallee.com"
+    ],
+    "inline": [
+      "IframeCheckoutHandler(",
+      "LightboxCheckoutHandler.startPayment("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "woo-wallee/wallee.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://en.wallee.com/legal/privacy-policy",
+    "https://en.wallee.com/legal/imprint",
+    "https://wallee.com/legal/datenschutzhinweise",
+    "https://wordpress.org/plugins/woo-wallee/",
+    "https://plugins.svn.wordpress.org/woo-wallee/trunk/wallee.php",
+    "https://plugins.svn.wordpress.org/woo-wallee/trunk/includes/class-wc-wallee-helper.php",
+    "https://plugins.svn.wordpress.org/woo-wallee/trunk/includes/class-wc-wallee-gateway.php",
+    "https://plugins.svn.wordpress.org/woo-wallee/trunk/assets/js/frontend/checkout.js",
+    "https://plugins.svn.wordpress.org/woo-wallee/trunk/wallee-sdk/lib/ApiClient.php"
+  ],
+  "checked": "2026-12-23"
+}

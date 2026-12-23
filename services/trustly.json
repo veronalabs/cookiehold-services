@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "trustly",
+  "version": 1,
+  "name": "Trustly",
+  "provider": "Trustly Group AB",
+  "category": "essential",
+  "purpose": "Processes online bank payments.",
+  "privacyUrl": "https://www.trustly.com/about-us/privacy-policy",
+  "dataCountry": "EU/EEA; access from UK, USA, Canada, Australia and Brazil",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "trustly.one",
+      "sandbox.trustly.one",
+      "paywithmybank.com",
+      "sandbox.paywithmybank.com"
+    ],
+    "frames": [
+      "checkout.trustly.com",
+      "test.trustly.com"
+    ],
+    "inline": [
+      "Trustly.selectBankWidget(",
+      "Trustly.establish(",
+      "PayWithMyBank.establish("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "PayWithMyBank.sessionCid",
+    "PayWithMyBank.grp",
+    "PayWithMyBank.lastUsed",
+    "PayWithMyBank.ik",
+    "PayWithMyBank.logger",
+    "Trustly.content"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.trustly.com/about-us/privacy-policy",
+    "https://www.trustly.com/about-us/cookie-policy",
+    "https://amer.developers.trustly.com/welcome",
+    "https://trustly.one/start/scripts/trustly.js",
+    "https://sandbox.trustly.one/start/scripts/trustly.js"
+  ],
+  "checked": "2026-12-23"
+}

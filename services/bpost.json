@@ -1,0 +1,53 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "bpost",
+  "version": 1,
+  "name": "bpost",
+  "provider": "Bpost SA",
+  "category": "essential",
+  "purpose": "Shows pickup-point selection at checkout.",
+  "privacyUrl": "https://www.bpost.be/en/privacy",
+  "dataCountry": "Belgium (EEA); possible transfers to UK, USA, India and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "plugins.bpost.be"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "bpost_addr_caller",
+      "lifetime": "1 day",
+      "purpose": "Limits address lookup requests.",
+      "httpOnly": true
+    }
+  ],
+  "storage": [
+    "BpostAddress",
+    "BpostPointId",
+    "BpostPointLabel",
+    "BpostPointRate"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "bpost-shipping-platform/Bpost.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.bpost.be/en/privacy",
+    "https://www.bpost.be/en/cookie-policy",
+    "https://plugins.bpost.be/shopsystems/v2/shopify/bpostgeocode?searchText=1000",
+    "https://wordpress.org/plugins/bpost-shipping-platform/",
+    "https://plugins.svn.wordpress.org/bpost-shipping-platform/trunk/Bpost.php",
+    "https://plugins.svn.wordpress.org/bpost-shipping-platform/trunk/includes/class-woo-Bpost.php",
+    "https://plugins.svn.wordpress.org/bpost-shipping-platform/trunk/assets/js/Bpost.js",
+    "https://plugins.svn.wordpress.org/bpost-shipping-platform/trunk/includes/core/class-Bpost-validation-route.php"
+  ],
+  "checked": "2026-12-23"
+}

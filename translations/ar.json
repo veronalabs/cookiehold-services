@@ -262,6 +262,10 @@
     "purpose": "يعرض الخرائط المضمّنة.",
     "machine": true
   },
+  "arkose-labs": {
+    "purpose": "يحمي النماذج وتسجيلات الدخول من الروبوتات والاحتيال.",
+    "machine": true
+  },
   "arukereso": {
     "purpose": "يقيس المبيعات ويجمع تقييمات المتجر.",
     "cookies": {
@@ -297,6 +301,26 @@
   },
   "audioeye": {
     "purpose": "يضيف إلى الموقع ميزات لإمكانية الوصول.",
+    "machine": true
+  },
+  "auth0": {
+    "purpose": "يدير تسجيل دخول الزوار وحساباتهم.",
+    "cookies": {
+      "auth0": "يحافظ على جلسة تسجيل الدخول الموحد في Auth0.",
+      "auth0_compat": "ملف تعريف ارتباط احتياطي لتسجيل الدخول للمتصفحات القديمة.",
+      "auth0-mfa-v2": "يتتبع موثوقية الجهاز للمصادقة متعددة العوامل.",
+      "auth0-mfa-v2_compat": "ملف تعريف ارتباط احتياطي للمصادقة متعددة العوامل.",
+      "auth0-mf": "يحفظ حالة المصادقة متعددة العوامل القديمة.",
+      "auth0-mf_compat": "ملف تعريف ارتباط احتياطي للمصادقة القديمة.",
+      "did": "يحدد الجهاز للحماية من الهجمات.",
+      "did_compat": "معرّف جهاز احتياطي للحماية من الهجمات.",
+      "auth0.*": "يحفظ حالة المصادقة وتلميحات المؤسسة.",
+      "_legacy_auth0.*": "ملف تعريف ارتباط احتياطي لحالة المصادقة للمتصفحات القديمة.",
+      "a0.spajs.txs.*": "يحفظ حالة معاملة تسجيل الدخول المؤقتة.",
+      "com.auth0.auth.*": "يحفظ حالة معاملة OAuth المؤقتة.",
+      "auth0_state": "يتحقق من حالة طلب تسجيل الدخول ضد هجمات CSRF.",
+      "auth0_nonce": "يتحقق من رموز تسجيل الدخول ضد هجمات إعادة الإرسال."
+    },
     "machine": true
   },
   "authorize-net": {
@@ -401,6 +425,13 @@
     "purpose": "يعرض منشورات مضمّنة.",
     "machine": true
   },
+  "bluesnap": {
+    "purpose": "يعالج المدفوعات ويمنع الاحتيال.",
+    "cookies": {
+      "clientside-cookie": "يحدد الجهاز لمنع الاحتيال في الدفع."
+    },
+    "machine": true
+  },
   "bold": {
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
@@ -430,6 +461,13 @@
   },
   "box-now": {
     "purpose": "يتيح اختيار خزانة لاستلام الطرود.",
+    "machine": true
+  },
+  "bpost": {
+    "purpose": "يعرض اختيار نقطة الاستلام عند إتمام الشراء.",
+    "cookies": {
+      "bpost_addr_caller": "يحد من طلبات البحث عن العناوين."
+    },
     "machine": true
   },
   "braintree": {
@@ -671,6 +709,20 @@
     },
     "machine": true
   },
+  "clerk": {
+    "purpose": "يدير تسجيل دخول الزوار وحساباتهم.",
+    "cookies": {
+      "__client": "يحفظ رمز مصادقة العميل الموقّع.",
+      "__session": "يحفظ رمز الجلسة قصير الأمد للمستخدمين المسجلين.",
+      "__session_*": "يحفظ رمز الجلسة قصير الأمد للتطبيقات متعددة النسخ.",
+      "__client_uat": "يتتبع تحديثات حالة جلسة العميل.",
+      "__client_uat_*": "يتتبع تحديثات حالة الجلسة للتطبيقات متعددة النسخ.",
+      "__clerk_db_jwt": "يحافظ على حالة مصادقة المتصفح في بيئة التطوير.",
+      "__clerk_db_jwt_*": "يحافظ على حالة المتصفح في التطوير للنسخ المتعددة.",
+      "clerk_active_context": "يحفظ سياق الحساب أو المؤسسة النشط."
+    },
+    "machine": true
+  },
   "cleverpush": {
     "purpose": "يرسل إشعارات فورية عبر المتصفح ويعرض قصص الويب.",
     "machine": true
@@ -757,6 +809,10 @@
   },
   "cognito-forms": {
     "purpose": "يعرض نماذج مضمّنة.",
+    "machine": true
+  },
+  "colissimo": {
+    "purpose": "يعرض اختيار نقطة الاستلام عند إتمام الشراء.",
     "machine": true
   },
   "collect-chat": {
@@ -918,6 +974,10 @@
   },
   "datatables": {
     "purpose": "يوفر كود الجداول التفاعلية.",
+    "machine": true
+  },
+  "datatrans": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
   },
   "digiaccess": {
@@ -1129,6 +1189,14 @@
     },
     "machine": true
   },
+  "eway": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
+  "ewww-easy-io": {
+    "purpose": "يسرع تحميل صور الموقع وملفاته.",
+    "machine": true
+  },
   "eye-able": {
     "purpose": "يوفر تعديلات لإمكانية الوصول إلى الموقع.",
     "machine": true
@@ -1289,6 +1357,14 @@
     "purpose": "يعرض نماذج الاتصال ونوافذ الدردشة.",
     "machine": true
   },
+  "geetest": {
+    "purpose": "يحمي النماذج من الرسائل المزعجة والروبوتات.",
+    "cookies": {
+      "captcha_v4_user": "يحدد المتصفح لاكتشاف الروبوتات في CAPTCHA v4.",
+      "GeeTestUser": "يحدد المتصفح لاكتشاف الروبوتات في CAPTCHA v3."
+    },
+    "machine": true
+  },
   "geidea": {
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
@@ -1358,8 +1434,19 @@
     },
     "machine": true
   },
+  "global-payments": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
   "gls": {
     "purpose": "يتيح اختيار نقطة لاستلام الطرود.",
+    "machine": true
+  },
+  "gocardless": {
+    "purpose": "يعالج التحويلات البنكية والخصم المباشر.",
+    "cookies": {
+      "gocardless_ajs_user_id": "يحدد الجلسة لقياس أداء مكونات GoCardless."
+    },
     "machine": true
   },
   "godaddy-analytics": {
@@ -1368,6 +1455,13 @@
       "_tccl_visitor": "يميّز بين الزوار.",
       "_tccl_visit": "يميّز بين الزيارات.",
       "_scc_session": "يعد الصفحات ويسجل النشاط أثناء الزيارة."
+    },
+    "machine": true
+  },
+  "gofundme": {
+    "purpose": "يعرض نماذج التبرع وأدوات جمع التبرعات.",
+    "cookies": {
+      "gdid": "يحدد المتصفح عبر الزيارات."
     },
     "machine": true
   },
@@ -1545,6 +1639,10 @@
     },
     "machine": true
   },
+  "helcim": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
   "hello-bar": {
     "purpose": "يعرض أشرطة ونوافذ منبثقة ترويجية.",
     "machine": true
@@ -1639,6 +1737,14 @@
       "ihf_remember_me": "يتذكر تسجيل الدخول إلى أداة تنظيم العقارات.",
       "ihf_lead_capture_user_id": "يحدد هوية الزائر لجمع بيانات العملاء المحتملين."
     },
+    "machine": true
+  },
+  "imagekit": {
+    "purpose": "يسرع تحميل صور الموقع ومقاطع الفيديو.",
+    "machine": true
+  },
+  "imgix": {
+    "purpose": "يسرع تحميل صور الموقع ومقاطع الفيديو.",
     "machine": true
   },
   "imgur": {
@@ -2336,6 +2442,10 @@
     "purpose": "يعرض جدول الحصص مع روابط الحجز.",
     "machine": true
   },
+  "mondial-relay": {
+    "purpose": "يعرض اختيار نقطة الاستلام عند إتمام الشراء.",
+    "machine": true
+  },
   "monsido": {
     "purpose": "يقيس الزيارات وتفاعلات الزوار.",
     "cookies": {
@@ -2377,6 +2487,16 @@
   },
   "moyasar": {
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
+  "mtcaptcha": {
+    "purpose": "يحمي النماذج من الرسائل المزعجة والروبوتات.",
+    "cookies": {
+      "mtv1Pulse": "يكتشف الروبوتات ويتحقق من الزوار البشر.",
+      "mtv1ConfSum": "يحفظ إعدادات أداة التحقق لاكتشاف الروبوتات.",
+      "mtv1Pong": "يحافظ على حالة تحدي التحقق لاكتشاف الروبوتات.",
+      "mtv1*": "يدعم اكتشاف الروبوتات والتحقق الأمني."
+    },
     "machine": true
   },
   "multisafepay": {
@@ -2443,6 +2563,13 @@
     },
     "machine": true
   },
+  "nmi": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "cookies": {
+      "clientside-cookie": "يحدد المتصفح لمنع الاحتيال في الدفع."
+    },
+    "machine": true
+  },
   "novalnet": {
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
@@ -2463,6 +2590,10 @@
       "_okck": "يختبر عمل ملفات تعريف الارتباط الدائمة.",
       "_okcs": "يختبر عمل ملفات تعريف الارتباط للجلسة."
     },
+    "machine": true
+  },
+  "omise": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
   },
   "omnisend": {
@@ -2521,6 +2652,10 @@
       "optimizelyRedirectData": "ينقل البيانات عند إعادة التوجيه ضمن اختبار.",
       "optimizelyOptOut": "يتذكر رفض الزائر للاختبارات."
     },
+    "machine": true
+  },
+  "optimole": {
+    "purpose": "يسرع تحميل صور الموقع.",
     "machine": true
   },
   "optimonk": {
@@ -2609,6 +2744,14 @@
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
   },
+  "payfast": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
+  "payfast-promo": {
+    "purpose": "يعرض عروض الدفع لاحقا.",
+    "machine": true
+  },
   "paymob": {
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
@@ -2652,6 +2795,10 @@
     "machine": true
   },
   "paytabs": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
+  "paytm": {
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
   },
@@ -2819,6 +2966,10 @@
     "cookies": {
       "ph_phc_*": "يميّز بين الزوار."
     },
+    "machine": true
+  },
+  "postnord": {
+    "purpose": "يعرض خيارات الشحن والاستلام عند الشراء.",
     "machine": true
   },
   "postpay": {
@@ -3020,6 +3171,15 @@
     "purpose": "يعرض آراء العملاء وتقييماتهم.",
     "machine": true
   },
+  "revolut-pay": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "cookies": {
+      "revo_device_id": "يحدد الجهاز أثناء الدفع وفحوصات الاحتيال.",
+      "revo_hardware_id": "يحدد المتصفح لفحوصات أمان الجهاز.",
+      "_rev_pay_client_region": "يحفظ المنطقة المكتشفة للزائر في Revolut Pay."
+    },
+    "machine": true
+  },
   "robokassa": {
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
@@ -3215,6 +3375,10 @@
     "cookies": {
       "sb_widget": "يسجل استخدام أداة الحجز."
     },
+    "machine": true
+  },
+  "sirv": {
+    "purpose": "يسرع صور الموقع ويعرض الوسائط.",
     "machine": true
   },
   "siteimprove": {
@@ -3671,6 +3835,10 @@
     "purpose": "يعرض مراجعات من Google ومواقع أخرى.",
     "machine": true
   },
+  "trustly": {
+    "purpose": "يعالج المدفوعات البنكية عبر الإنترنت.",
+    "machine": true
+  },
   "trustmate": {
     "purpose": "يعرض تقييمات العملاء والدرجات التي يمنحونها.",
     "machine": true
@@ -3730,6 +3898,10 @@
   },
   "unzer": {
     "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "machine": true
+  },
+  "uploadcare": {
+    "purpose": "يدير رفع الملفات ويسرع تحميل الوسائط.",
     "machine": true
   },
   "usabilla": {
@@ -3850,6 +4022,10 @@
       "_wingify_s": "يحصي جلسات الزائر في المتصفح.",
       "_wingify_exp_*": "يتذكر نسخة الاختبار المعروضة."
     },
+    "machine": true
+  },
+  "wallee": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
     "machine": true
   },
   "walley": {
@@ -4082,6 +4258,13 @@
     },
     "machine": true
   },
+  "xendit": {
+    "purpose": "يعالج المدفوعات عبر الإنترنت.",
+    "cookies": {
+      "forterToken": "يحدد المتصفح لمنع الاحتيال في الدفع."
+    },
+    "machine": true
+  },
   "xing": {
     "purpose": "يعرض أزرارا لمشاركة الصفحات على XING.",
     "machine": true
@@ -4151,6 +4334,10 @@
   },
   "zarinpal": {
     "purpose": "يعرض شارة الثقة الخاصة بخدمة ZarinPal.",
+    "machine": true
+  },
+  "zeffy": {
+    "purpose": "يعرض نماذج التبرع وأدوات جمع التبرعات.",
     "machine": true
   },
   "zenchef": {

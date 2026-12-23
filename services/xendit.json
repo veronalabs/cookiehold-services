@@ -1,0 +1,58 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "xendit",
+  "version": 1,
+  "name": "Xendit",
+  "provider": "Xendit Payments Singapore Pte. Ltd.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.xendit.co/legal/privacy-policy/",
+  "dataCountry": "Indonesia, Singapore, Philippines, USA and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "assets.xendit.co",
+      "checkout-ui-gateway.xendit.co",
+      "checkout-ui-gateway-prod-dev.xendit.co",
+      "log.xendit.co",
+      "log-dev.xendit.co",
+      "js.xendit.co",
+      "api.xendit.co",
+      "api-integration.xendit.co"
+    ],
+    "inline": [
+      "new XenditComponents(",
+      "Xendit.setPublishableKey(",
+      "Xendit.card.createToken("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "forterToken",
+      "lifetime": "400 days",
+      "purpose": "Identifies the browser to prevent payment fraud."
+    }
+  ],
+  "storage": [
+    "_xfpbid"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.xendit.co/legal/privacy-policy/",
+    "https://docs.xendit.co/docs/components-overview",
+    "https://docs.xendit.co/docs/components-one-time-payment",
+    "https://assets.xendit.co/components/v0.0.48/index.umd.js",
+    "https://assets.xendit.co/components/secure-iframe-v0.0.48.html",
+    "https://registry.npmjs.org/xendit-components-web/latest",
+    "https://js.xendit.co/v1/xendit.min.js"
+  ],
+  "checked": "2026-12-23"
+}

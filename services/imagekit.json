@@ -1,0 +1,51 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "imagekit",
+  "version": 1,
+  "name": "ImageKit",
+  "provider": "ImageKit Inc.",
+  "category": "essential",
+  "purpose": "Serves the site's images and videos faster.",
+  "privacyUrl": "https://imagekit.io/privacy-policy-new/",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU, India and other countries",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "ik.imagekit.io",
+      "upload.imagekit.io",
+      "unpkg.com/imagekit-javascript"
+    ],
+    "frames": [
+      "eml.imagekit.io"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "imagekit/imagekit.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://imagekit.io/privacy-policy-new/",
+    "https://imagekit.io/gdpr/",
+    "https://imagekit.io/terms/",
+    "https://imagekit.io/docs/image-transformation",
+    "https://imagekit.io/docs/api-reference/upload-file/upload-file",
+    "https://imagekit.io/docs/dam/embeddable-media-library-widget",
+    "https://imagekit.io/docs/integration/wordpress",
+    "https://unpkg.com/imagekit-javascript/dist/imagekit.min.js",
+    "https://wordpress.org/plugins/imagekit/",
+    "https://plugins.svn.wordpress.org/imagekit/trunk/imagekit.php",
+    "https://plugins.svn.wordpress.org/imagekit/trunk/php/media/class-rewriter.php",
+    "https://plugins.svn.wordpress.org/imagekit/trunk/php/media/class-asset-rewriter.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}
