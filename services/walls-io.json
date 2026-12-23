@@ -1,0 +1,66 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "walls-io",
+  "version": 1,
+  "name": "Walls.io",
+  "provider": "Walls.io GmbH",
+  "category": "media",
+  "purpose": "Shows embedded social media walls.",
+  "privacyUrl": "https://walls.io/privacy",
+  "dataCountry": "EU (Germany and Austria)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.walls.io",
+      "walls.io/js/",
+      "cached-checkins.walls.io",
+      "broadcaster.walls.io",
+      "fonts-cdn.walls.io",
+      "app.walls.io/record_view",
+      "app.walls.io/oembed",
+      "psthg.walls.io",
+      "d3pelj80y5v5k4.cloudfront.net"
+    ],
+    "frames": [
+      "my.walls.io",
+      "walls.io",
+      "app.walls.io/*/embed"
+    ],
+    "inline": [
+      "Wallsio."
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "social",
+  "wordpress": {
+    "plugins": [
+      "wallsio/wallsio.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://walls.io/",
+    "https://walls.io/privacy",
+    "https://walls.io/terms",
+    "https://walls.io/imprint",
+    "https://walls.io/features/social-feed-embed",
+    "https://help.walls.io/en/articles/5634115-data-privacy-ccpa-gdpr-compliance",
+    "https://help.walls.io/en/articles/1522251-how-to-embed-a-social-wall-on-a-website",
+    "https://help.walls.io/en/articles/1860284-how-to-embed-a-social-wall-on-wordpress",
+    "https://cdn.walls.io/assets/js/wallsio-widget-1.2.js",
+    "https://walls.io/js/wallsio-widget-1.2.js",
+    "https://my.walls.io/fan-wall?nobackground=1",
+    "https://wordpress.org/plugins/wallsio/",
+    "https://plugins.svn.wordpress.org/wallsio/trunk/",
+    "https://plugins.svn.wordpress.org/wallsio/trunk/wallsio.php",
+    "https://plugins.svn.wordpress.org/wallsio/trunk/oembed/index.php",
+    "https://plugins.svn.wordpress.org/wallsio/trunk/shared/WallUrl.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,111 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "luigis-box",
+  "version": 1,
+  "name": "Luigi's Box",
+  "provider": "Luigi's Box, s.r.o.",
+  "category": "functional",
+  "purpose": "Provides shop search and autocomplete.",
+  "privacyUrl": "https://www.luigisbox.com/privacy-policy/",
+  "dataCountry": "EU (EEA)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "scripts.luigisbox.tech",
+      "cdn.luigisbox.tech",
+      "api.luigisbox.tech",
+      "live.luigisbox.tech",
+      "app.luigisbox.tech",
+      "ear.luigisbox.tech",
+      "waive.luigisbox.tech",
+      "scripts.luigisbox.com",
+      "cdn.luigisbox.com",
+      "live.luigisbox.com",
+      "app.luigisbox.com"
+    ],
+    "inline": [
+      "Luigis.Search(",
+      "LBInitAutocomplete",
+      "luigisbox.tech/LBX-",
+      "luigisbox.com/LBX-"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_lb",
+      "lifetime": "Session",
+      "purpose": "Identifies visitors without personalization consent."
+    },
+    {
+      "name": "_lb_id",
+      "lifetime": "13 months",
+      "purpose": "Identifies visitors for personalized search."
+    },
+    {
+      "name": "_lb_ccc",
+      "lifetime": "13 months",
+      "purpose": "Stores cookie consent state for Luigi's Box."
+    },
+    {
+      "name": "lbx_ac_easystorage",
+      "lifetime": "Session",
+      "purpose": "Stores short-term autocomplete interaction data."
+    },
+    {
+      "name": "luigis.env.v2.*",
+      "lifetime": "Session",
+      "purpose": "Stores short-term attribution data."
+    },
+    {
+      "name": "luigisbox_enabled",
+      "lifetime": "Session",
+      "purpose": "Records whether Luigi's Box is active for the session."
+    },
+    {
+      "name": "_lbsa",
+      "lifetime": "3 months",
+      "purpose": "Stores A/B test variant assignment."
+    },
+    {
+      "name": "_lbab",
+      "lifetime": "Session",
+      "purpose": "Stores A/B test variant assignment for the session."
+    }
+  ],
+  "storage": [
+    "lb-options",
+    "lb-state",
+    "lb-facets",
+    "lb-search-scroll-position",
+    "lb-search-first-request-time",
+    "_lb_search_disable_cache",
+    "lb_voicesearch_preview",
+    "_lb_lint",
+    "_lbab"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.luigisbox.com/privacy-policy/",
+    "https://www.luigisbox.com/cookies/",
+    "https://www.luigisbox.com/cookies-list/",
+    "https://www.luigisbox.com/data-processing-agreement/",
+    "https://docs.luigisbox.com/platform-foundations/lbx-script/",
+    "https://docs.luigisbox.com/autocomplete/autocomplete-js/",
+    "https://docs.luigisbox.com/product-listing/search-js/",
+    "https://docs.luigisbox.com/analytics/collector/",
+    "https://cdn.luigisbox.com/autocomplete.js",
+    "https://cdn.luigisbox.com/search.js",
+    "https://cdn.luigisbox.tech/autocomplete.js",
+    "https://cdn.luigisbox.tech/search.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

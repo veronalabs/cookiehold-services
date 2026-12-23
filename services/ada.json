@@ -1,0 +1,59 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "ada",
+  "version": 1,
+  "name": "Ada",
+  "provider": "Ada Support Inc.",
+  "category": "functional",
+  "purpose": "Provides an AI customer support chat widget.",
+  "privacyUrl": "https://www.ada.cx/legal/privacy-policy/",
+  "dataCountry": "USA, EU or Canada by region; model processing in USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "ada.support"
+    ],
+    "inline": [
+      "window.adaSettings",
+      "window.adaEmbed",
+      "adaEmbed.",
+      "createAdaEmbedInterface(",
+      "loadAdaMessaging("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "ada-embed-*",
+    "ada-embed_*",
+    "ada-functional-storage",
+    "ada-messaging-sdk-rollout:*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.ada.cx/legal/privacy-policy/",
+    "https://docs.ada.cx/messaging/web/getting-started",
+    "https://docs.ada.cx/messaging/web/sdk-api-reference",
+    "https://docs.ada.cx/messaging/web/iframe-embed",
+    "https://docs.ada.cx/messaging/web/security-best-practices",
+    "https://docs.ada.cx/chat/web/getting-started",
+    "https://docs.ada.cx/chat/web/sdk-api-reference",
+    "https://docs.ada.cx/docs/channels/chat/chat-configuration/data-controls",
+    "https://docs.ada.cx/docs/optimization/coa/privacy-and-security",
+    "https://static.ada.support/embed2.js",
+    "https://static.ada.support/embed.js",
+    "https://static.ada.support/embed-manifest.json",
+    "https://static.ada.support/chat-manifest.json",
+    "https://static.ada.support/messaging/sdk.js",
+    "https://messaging-assets.ada.support/sdk.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

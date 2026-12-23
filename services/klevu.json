@@ -1,0 +1,82 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "klevu",
+  "version": 1,
+  "name": "Klevu",
+  "provider": "Intelligent Reach Limited or Klevu Oy",
+  "category": "functional",
+  "purpose": "Provides shop search and recommendations.",
+  "privacyUrl": "https://athoscommerce.com/legal/privacy-policy/",
+  "dataCountry": "EU (Finland, France, Sweden), USA, UK, Australia and India",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "js.klevu.com",
+      "stats.klevu.com",
+      "statsjs.klevu.com",
+      "klaviyo.klevu.com",
+      "ksearchnet.com",
+      "unpkg.com/@klevu/core"
+    ],
+    "inline": [
+      "_klvReady",
+      "klevu.interactive(",
+      "klevu({",
+      "KlevuConfig.init(",
+      "klevu_page_meta",
+      "klevu_apiKey"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "klevu_rcp_*",
+      "lifetime": "1 year",
+      "purpose": "Remembers recently clicked products for recommendations."
+    }
+  ],
+  "storage": [
+    "klv_*",
+    "klevu-last-clicks",
+    "klevu-last-clicks-cat",
+    "klevu-last-searches",
+    "klevu-user-sessionId",
+    "klevu-user-session_expiry",
+    "klevu-user-segmentInfo",
+    "klevu-user-v4-id",
+    "klevu-user-v6-id",
+    "klevu-user-v4-v6-expiry",
+    "klevu-user-uuid"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://athoscommerce.com/legal/privacy-policy/",
+    "https://athoscommerce.com/athos-commerce-service-terms-emea/",
+    "https://athoscommerce.com/legal/infrastructure-and-sub-processor-list/",
+    "https://www.klevu.com/data-processing-addendum/",
+    "https://www.klevu.com/sub-processors/",
+    "https://docs.klevu.com/template-js/quick-start-smart-search",
+    "https://docs.klevu.com/template-js/quick-start-smart-recommendations",
+    "https://docs.klevu.com/template-js/configuration",
+    "https://docs.klevu.com/headless-sdk/quickstart",
+    "https://docs.klevu.com/headless-sdk/data-protection",
+    "https://js.klevu.com/core/v2/klevu.js",
+    "https://js.klevu.com/theme/default/v2/quick-search.js",
+    "https://js.klevu.com/recs/v2/klevu-recs.js",
+    "https://unpkg.com/@klevu/core/dist/mjs/config.js",
+    "https://unpkg.com/@klevu/core/dist/mjs/store/lastClickedProducts.js",
+    "https://unpkg.com/@klevu/core/dist/mjs/store/lastSearches.js",
+    "https://unpkg.com/@klevu/core/dist/mjs/resolvers/usersession.js",
+    "https://unpkg.com/@klevu/core/dist/mjs/resolvers/ipresolver.js",
+    "https://raw.githubusercontent.com/klevu/module-m2-frontend/main/etc/csp_whitelist.xml",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

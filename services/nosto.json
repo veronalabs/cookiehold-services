@@ -1,0 +1,97 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "nosto",
+  "version": 1,
+  "name": "Nosto",
+  "provider": "Nosto Solutions Oy",
+  "category": "marketing",
+  "purpose": "Personalizes shop content and recommendations.",
+  "privacyUrl": "https://www.nosto.com/legal/privacy-privacy-notice/",
+  "dataCountry": "USA, Australia, EU and UK",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "connect.nosto.com",
+      "connect.eu.nosto.com",
+      "connect.staging.nosto.com",
+      "thumbs.nosto.com",
+      "my.nosto.com",
+      "unpkg.com/@nosto/nosto-js"
+    ],
+    "inline": [
+      "nostojs(",
+      "window.nostojs",
+      "var name=\"nostojs\"",
+      "var name='nostojs'",
+      "nostojs.init"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "2c.cId",
+      "lifetime": "4 years",
+      "purpose": "Identifies the browser for tracking and personalization."
+    },
+    {
+      "name": "2c.dId",
+      "lifetime": "4 years",
+      "purpose": "Links visitor profiles across devices."
+    },
+    {
+      "name": "2c.dc",
+      "lifetime": "4 years",
+      "purpose": "Remembers pop-up and discount display state."
+    },
+    {
+      "name": "nostojs",
+      "lifetime": "Session",
+      "purpose": "Checks browser cookie support for Nosto scripts."
+    },
+    {
+      "name": "nostodev",
+      "lifetime": "1 hour",
+      "purpose": "Enables Nosto developer mode."
+    },
+    {
+      "name": "nostopreview",
+      "lifetime": "Session",
+      "purpose": "Enables campaign preview mode."
+    },
+    {
+      "name": "nostorecotrace",
+      "lifetime": "Session",
+      "purpose": "Enables recommendation tracing for debugging."
+    },
+    {
+      "name": "nostoskipcache",
+      "lifetime": "Session",
+      "purpose": "Bypasses cached recommendation results."
+    }
+  ],
+  "storage": [
+    "nosto-attribution",
+    "nosto-product-push"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.nosto.com/legal/privacy-privacy-notice/",
+    "https://www.nosto.com/legal/privacy-cookie-notice/",
+    "https://www.nosto.com/legal/privacy-nosto-subprocessors/",
+    "https://www.nosto.com/legal/terms-conditions-dpa/",
+    "https://help.nosto.com/en/articles/617994-adding-embed-script",
+    "https://help.nosto.com/en/articles/643572-nosto-javascript-api-introduction",
+    "https://help.nosto.com/en/articles/1834555-nosto-cookie-summary",
+    "https://unpkg.com/@nosto/nosto-js/dist/index.es.js",
+    "https://raw.githubusercontent.com/Nosto/nosto-magento2/master/etc/csp_whitelist.xml",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

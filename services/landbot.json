@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "landbot",
+  "version": 1,
+  "name": "Landbot",
+  "provider": "Hello Umi, S.L.",
+  "category": "functional",
+  "purpose": "Provides an interactive chatbot widget.",
+  "privacyUrl": "https://landbot.io/privacy-policy",
+  "dataCountry": "EU (Belgium) and outside EEA (including USA)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.landbot.io",
+      "static.landbot.io",
+      "chats.landbot.io",
+      "storage.googleapis.com/landbot.online/"
+    ],
+    "frames": [
+      "landbot.site",
+      "landbot.pro",
+      "landbot.online"
+    ],
+    "inline": [
+      "new Landbot.",
+      "new LandbotLivechat(",
+      "new LandbotPopup(",
+      "new LandbotFullpage(",
+      "new LandbotFrameWidget("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://landbot.io/privacy-policy",
+    "https://landbot.io/cookies-policy",
+    "https://trust.landbot.io/",
+    "https://dev.landbot.io/sdks/widgets/introduction",
+    "https://dev.landbot.io/sdks/widgets/advanced/embedding",
+    "https://help.landbot.io/article/5qv1x2w80b-landbot-privacy-and-security-information",
+    "https://help.landbot.io/category/p2hv761wwi-embed",
+    "https://cdn.landbot.io/landbot-3/landbot-3.0.0.mjs",
+    "https://cdn.landbot.io/landbot-3/chunks/landbot-core.js",
+    "https://static.landbot.io/landbot-widget/landbot-widget-1.0.0.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "nimbata",
+  "version": 1,
+  "name": "Nimbata",
+  "provider": "Nimbata, LLC",
+  "category": "marketing",
+  "purpose": "Tracks which marketing campaigns lead to calls.",
+  "privacyUrl": "https://www.nimbata.com/privacy-policy",
+  "dataCountry": "USA and EU (Greece, Ireland); other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.dni.nimbata.com",
+      "dakvo8z10w4va.cloudfront.net"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "n_ft_*",
+      "lifetime": "21 days by default",
+      "purpose": "Links form submissions to tracked visits."
+    }
+  ],
+  "storage": [
+    "n_ft_*",
+    "nb_hs_handled_*",
+    "nb_hs_sub_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "nimbata-call-tracking/nimbata.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.nimbata.com/privacy-policy",
+    "https://www.nimbata.com/cookie-policy",
+    "https://www.nimbata.com/dpa",
+    "https://www.nimbata.com/subprocessors",
+    "https://help.nimbata.com/tracking/script-installation",
+    "https://help.nimbata.com/tracking/dni-setup",
+    "https://help.nimbata.com/tracking/advanced-settings",
+    "https://help.nimbata.com/tracking/troubleshooting",
+    "https://help.nimbata.com/guides/data-protection",
+    "https://cdn.dni.nimbata.com/26971028045.min.js",
+    "https://wordpress.org/plugins/nimbata-call-tracking/",
+    "https://plugins.svn.wordpress.org/nimbata-call-tracking/trunk/nimbata.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

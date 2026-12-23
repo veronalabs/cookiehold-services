@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "trengo",
+  "version": 1,
+  "name": "Trengo",
+  "provider": "Trengo B.V.",
+  "category": "functional",
+  "purpose": "Provides an omnichannel chat and help widget.",
+  "privacyUrl": "https://trengo.com/privacy-statement",
+  "dataCountry": "EEA (AWS EU) and outside EEA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "widget.trengo.eu",
+      "trengo.s3.eu-central-1.amazonaws.com",
+      "gkkmgz0bw7.execute-api.eu-central-1.amazonaws.com"
+    ],
+    "inline": [
+      "window.Trengo",
+      "Trengo.key",
+      "Trengo.Api.Widget"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "TrengoWidget_is_chatting",
+    "Trengo_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://trengo.com/privacy-statement",
+    "https://trengo.com/terms-and-conditions",
+    "https://trengo.com/security",
+    "https://trengo.com/gdpr",
+    "https://help.trengo.com/article/adding-the-website-widget-to-your-website",
+    "https://developers.trengo.com/docs/widget-appearance",
+    "https://developers.trengo.com/docs/widget-events",
+    "https://developers.trengo.com/docs/methods",
+    "https://developers.trengo.com/docs/code-samples",
+    "https://developers.trengo.com/docs/content-security-policy",
+    "https://static.widget.trengo.eu/embed.js",
+    "https://static.widget.trengo.eu/widget.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

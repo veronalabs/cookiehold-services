@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "webgains",
+  "version": 1,
+  "name": "Webgains",
+  "provider": "Webgains Limited",
+  "category": "marketing",
+  "purpose": "Tracks sales from affiliate links.",
+  "privacyUrl": "https://webgains.com/privacy-2/",
+  "dataCountry": "UK, EU (Ireland, Germany and others) and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "analytics.webgains.io",
+      "api.webgains.io",
+      "track.webgains.com",
+      "tm.container.webgains.link"
+    ],
+    "inline": [
+      "ITCLKQ",
+      "ITCVRQ"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "__CK__WG__",
+      "lifetime": "30 days",
+      "purpose": "Remembers the affiliate click to credit a sale."
+    }
+  ],
+  "storage": [
+    "__LS__WG__"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://webgains.com/privacy-2/",
+    "https://webgains.com/de/datenschutzerklaerung/",
+    "https://webgains.com/privacy-sub-processors/",
+    "https://webgains.com/webgains-company-details/",
+    "https://knowledgehub.webgains.com/home/what-is-the-webgains-cookie",
+    "https://knowledgehub.webgains.com/home/webgains-default-tracking-guide",
+    "https://knowledgehub.webgains.com/home/webgains-container-for-publisher-scripts-integration-guide",
+    "https://analytics.webgains.io/100/main.min.js"
+  ],
+  "checked": "2026-12-23"
+}

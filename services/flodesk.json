@@ -1,0 +1,63 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "flodesk",
+  "version": 1,
+  "name": "Flodesk",
+  "provider": "Flodesk, Inc.",
+  "category": "marketing",
+  "purpose": "Shows email sign-up forms and pop-ups.",
+  "privacyUrl": "https://flodesk.com/legal/privacy-policy",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "assets.flodesk.com",
+      "form.flodesk.com",
+      "usercontent.flodesk.com"
+    ],
+    "frames": [
+      "myflodesk.com",
+      "view.flodesk.com"
+    ],
+    "inline": [
+      "FlodeskObject",
+      "fd('form'",
+      "fd(\"form\""
+    ]
+  },
+  "cookies": [
+    {
+      "name": "fd-form-*",
+      "lifetime": "360 days",
+      "purpose": "Remembers if a sign-up form was submitted or dismissed."
+    },
+    {
+      "name": "fdcookietest",
+      "lifetime": "Session",
+      "purpose": "Checks if cookies can be stored."
+    }
+  ],
+  "storage": [
+    "fd-form-*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://flodesk.com/legal/privacy-policy",
+    "https://flodesk.com/legal/terms-of-service",
+    "https://help.flodesk.com/en/articles/4362177",
+    "https://help.flodesk.com/en/articles/4339713",
+    "https://help.flodesk.com/en/articles/4748353",
+    "https://help.flodesk.com/en/articles/4748801",
+    "https://assets.flodesk.com/universal.mjs",
+    "https://assets.flodesk.com/universal.js"
+  ],
+  "checked": "2026-12-23"
+}

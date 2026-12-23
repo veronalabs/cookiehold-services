@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "taggbox",
+  "version": 1,
+  "name": "Taggbox",
+  "provider": "Social Scape Tech LLP",
+  "category": "media",
+  "purpose": "Shows social media feeds and customer posts.",
+  "privacyUrl": "https://taggbox.com/privacy-policy/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "widget.taggbox.com",
+      "widget-lite.taggbox.com",
+      "api.taggbox.com",
+      "cdn1.taggbox.com",
+      "app.taggbox.com/widget/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "tb_wall_cache:*",
+    "tb_voter_id",
+    "tb_votes_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "social",
+  "wordpress": {
+    "plugins": [
+      "taggbox-widget/taggbox.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://taggbox.com/",
+    "https://taggbox.com/privacy-policy/",
+    "https://taggbox.com/terms-of-service/",
+    "https://taggbox.com/gdpr/",
+    "https://widget.taggbox.com/embed.min.js",
+    "https://widget.taggbox.com/embed-lite.min.js",
+    "https://widget.taggbox.com/embed.json",
+    "https://widget.taggbox.com/widget/static/js/main.DZiGP7e2.js",
+    "https://widget.taggbox.com/widget/static/js/app.DZiGP7e2.js",
+    "https://widget.taggbox.com/widget/static/js/VoteButton.ZdgaDmGu.chunk.js",
+    "https://wordpress.org/plugins/taggbox-widget/",
+    "https://plugins.svn.wordpress.org/taggbox-widget/trunk/",
+    "https://plugins.svn.wordpress.org/taggbox-widget/trunk/taggbox.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,64 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "rollbar",
+  "version": 1,
+  "name": "Rollbar",
+  "provider": "Rollbar, Inc.",
+  "category": "statistics",
+  "purpose": "Tracks site errors and session replays.",
+  "privacyUrl": "https://docs.rollbar.com/docs/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.rollbar.com",
+      "api.rollbar.com",
+      "d37gvrvc0wt4s1.cloudfront.net"
+    ],
+    "inline": [
+      "_rollbarConfig",
+      "new Rollbar(",
+      "Rollbar.configure(",
+      "Rollbar.error(",
+      "Rollbar.warning(",
+      "Rollbar.critical(",
+      "Rollbar.info("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "RollbarSession"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "rollbar/rollbar.php",
+      "rollbar-logging/plugin.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://docs.rollbar.com/docs/privacy-policy",
+    "https://docs.rollbar.com/docs/terms-of-service",
+    "https://docs.rollbar.com/docs/data-subprocessors",
+    "https://docs.rollbar.com/docs/gdpr-rollbar",
+    "https://docs.rollbar.com/docs/security",
+    "https://docs.rollbar.com/docs/browser-js",
+    "https://docs.rollbar.com/docs/session-replay",
+    "https://docs.rollbar.com/docs/setting-the-api-endpoint",
+    "https://docs.rollbar.com/docs/wordpress",
+    "https://cdn.rollbar.com/rollbarjs/refs/tags/v3.1.0/rollbar.min.js",
+    "https://cdn.rollbar.com/rollbarjs/refs/tags/v3.1.0/rollbar.replay.min.js",
+    "https://d37gvrvc0wt4s1.cloudfront.net/js/v1.9/rollbar.min.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/rollbar/",
+    "https://plugins.svn.wordpress.org/rollbar/trunk/rollbar.php",
+    "https://wordpress.org/plugins/rollbar-logging/",
+    "https://plugins.svn.wordpress.org/rollbar-logging/trunk/plugin.php"
+  ],
+  "checked": "2026-12-23"
+}

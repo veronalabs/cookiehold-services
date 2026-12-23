@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "openreplay",
+  "version": 1,
+  "name": "OpenReplay",
+  "provider": "Asayer SAS",
+  "category": "statistics",
+  "purpose": "Records visits for session replay and analytics.",
+  "privacyUrl": "https://openreplay.com/legal/privacy/",
+  "dataCountry": "EU and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "static.openreplay.com",
+      "api.openreplay.com"
+    ],
+    "inline": [
+      "window.OpenReplay",
+      "new OpenReplay(",
+      "OpenReplay.start(",
+      "OpenReplay.setUserID(",
+      "OpenReplay.event("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "__openreplay_*",
+    "__or__watched_tags__",
+    "__or_sdk_analytics_token",
+    "or_buffer_1"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://openreplay.com/legal/privacy/",
+    "https://openreplay.com/legal/terms/",
+    "https://openreplay.com/pricing/",
+    "https://docs.openreplay.com/en/sdk/",
+    "https://docs.openreplay.com/en/sdk/constructor/",
+    "https://docs.openreplay.com/en/sdk/analytics/",
+    "https://raw.githubusercontent.com/openreplay/openreplay/main/tracker/tracker/docs/usage.md",
+    "https://raw.githubusercontent.com/openreplay/openreplay/main/tracker/tracker/docs/api.md",
+    "https://static.openreplay.com/latest/openreplay.js",
+    "https://static.openreplay.com/latest/openreplay-assist.js"
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "goatcounter",
+  "version": 1,
+  "name": "GoatCounter",
+  "provider": "Martin Tournoij",
+  "category": "statistics",
+  "purpose": "Measures visits without cookies.",
+  "privacyUrl": "https://www.goatcounter.com/help/privacy",
+  "dataCountry": "EU (Finland and Germany); operated from Ireland",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "gc.zgo.at",
+      "goatcounter.com/count",
+      "goatcounter.com/counter/"
+    ],
+    "frames": [
+      "goatcounter.com"
+    ],
+    "inline": [
+      "window.goatcounter",
+      "goatcounter.count(",
+      "goatcounter.visit_count("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "skipgc"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "linuxbcn-analytics-for-goatcounter/goatcounter.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.goatcounter.com/help/privacy",
+    "https://www.goatcounter.com/help/terms",
+    "https://www.goatcounter.com/help/gdpr",
+    "https://www.goatcounter.com/help/start",
+    "https://www.goatcounter.com/help/js",
+    "https://www.goatcounter.com/help/pixel",
+    "https://www.goatcounter.com/help/csp",
+    "https://www.goatcounter.com/help/visitor-counter",
+    "https://www.goatcounter.com/help/frame",
+    "https://www.goatcounter.com/help/countjs-versions",
+    "https://gc.zgo.at/count.js",
+    "https://wordpress.org/plugins/linuxbcn-analytics-for-goatcounter/",
+    "https://plugins.svn.wordpress.org/linuxbcn-analytics-for-goatcounter/trunk/goatcounter.php"
+  ],
+  "checked": "2026-12-23"
+}

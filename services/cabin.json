@@ -1,0 +1,46 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "cabin",
+  "version": 1,
+  "name": "Cabin Analytics",
+  "provider": "Nic Mulvaney LTD",
+  "category": "statistics",
+  "purpose": "Measures visits without cookies.",
+  "privacyUrl": "https://withcabin.com/privacy",
+  "dataCountry": "EU (Ireland); endpoints in Sweden, Canada and South Korea",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "scripts.withcabin.com",
+      "ping.withcabin.com"
+    ],
+    "inline": [
+      "cabin.event("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "cabin_blocked"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://withcabin.com/privacy",
+    "https://withcabin.com/terms",
+    "https://withcabin.com/security",
+    "https://docs.withcabin.com/",
+    "https://docs.withcabin.com/install",
+    "https://docs.withcabin.com/events",
+    "https://docs.withcabin.com/block-visits",
+    "https://docs.withcabin.com/bypass-ad-blockers",
+    "https://scripts.withcabin.com/hello.js"
+  ],
+  "checked": "2026-12-23"
+}

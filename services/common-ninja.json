@@ -1,0 +1,69 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "common-ninja",
+  "version": 1,
+  "name": "Common Ninja",
+  "provider": "Common Ninja Ltd.",
+  "category": "functional",
+  "purpose": "Shows embedded interactive website widgets.",
+  "privacyUrl": "https://www.commoninja.com/privacy",
+  "dataCountry": "USA, Europe, Israel and other locations",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.commoninja.com",
+      "website-assets.commoninja.com",
+      "widgets.commoninja.com",
+      "integrations.commoninja.com",
+      "commoninja.com/api/v1/embed/",
+      "commoninja.com/api/v1/event/report/"
+    ],
+    "inline": [
+      "cdn.commoninja.com/sdk/",
+      "CommonNinja."
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "cn_uc__",
+    "cn-sv-id",
+    "cn-session-id"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "brackets-ninja/bracketsninja.php",
+      "feeder-ninja-feed/feederninja-widget.php",
+      "common-ninja-audio-player-for-woocommerce/common-ninja-audio-player-for-woocommerce.php",
+      "common-ninja-info-labels-for-woocommerce/common-ninja-info-labels-for-woocommerce.php",
+      "common-ninja-product-blobs-for-woocommerce/common-ninja-product-blobs-for-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.commoninja.com/",
+    "https://www.commoninja.com/privacy",
+    "https://www.commoninja.com/privacy/dpa",
+    "https://www.commoninja.com/terms",
+    "https://cdn.commoninja.com/sdk/latest/commonninja.js",
+    "https://cdn.commoninja.com/scripts/sdk/main.js",
+    "https://cdn.commoninja.com/api/v1/embed/2e09f426-e4ab-4d7e-bd2c-edc850e2f142",
+    "https://profiles.wordpress.org/commonninja/",
+    "https://wordpress.org/plugins/brackets-ninja/",
+    "https://plugins.svn.wordpress.org/brackets-ninja/trunk/bracketsninja.php",
+    "https://wordpress.org/plugins/feeder-ninja-feed/",
+    "https://plugins.svn.wordpress.org/feeder-ninja-feed/trunk/feederninja-widget.php",
+    "https://wordpress.org/plugins/common-ninja-audio-player-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/common-ninja-audio-player-for-woocommerce/trunk/common-ninja-audio-player-for-woocommerce.php",
+    "https://wordpress.org/plugins/common-ninja-info-labels-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/common-ninja-info-labels-for-woocommerce/trunk/common-ninja-info-labels-for-woocommerce.php",
+    "https://wordpress.org/plugins/common-ninja-product-blobs-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/common-ninja-product-blobs-for-woocommerce/trunk/common-ninja-product-blobs-for-woocommerce.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

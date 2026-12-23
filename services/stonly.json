@@ -1,0 +1,69 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "stonly",
+  "version": 1,
+  "name": "Stonly",
+  "provider": "Stonly SAS",
+  "category": "functional",
+  "purpose": "Shows interactive guides and help widgets.",
+  "privacyUrl": "https://stonly.com/privacy/",
+  "dataCountry": "EU (France), USA and UK",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "stonly.com/js/widget/",
+      "api.stonly.com",
+      "api.us.stonly.com",
+      "s.stonly.com",
+      "s.us.stonly.com",
+      "media.stonly.com",
+      "media.us.stonly.com",
+      "static.stonly.com",
+      "app.stonly.com",
+      "app.us.stonly.com"
+    ],
+    "frames": [
+      "stonly.com/embed/"
+    ],
+    "inline": [
+      "STONLY_WID",
+      "StonlyWidget",
+      "STONLY_WIDGET_CONFIG",
+      "stonlyEmbeddedGuideCompat",
+      "stonly.com/js/widget/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "stonlyWidget_*",
+    "stonlyAnonymousId",
+    "stonly_anonymous_id",
+    "stonly_customer_user_id"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://stonly.com/privacy/",
+    "https://stonly.com/legalnotice",
+    "https://trust.stonly.com/",
+    "https://stonly.com/kb/guide/en/install-the-stonly-widget-on-your-website-627/Steps/84316",
+    "https://stonly.com/kb/guide/en/widget-api-documentation-dZYsbNCUZS/",
+    "https://stonly.com/kb/guide/en/whitelist-stonly-in-your-content-security-policy-csp-uTbOZHLyW0/",
+    "https://stonly.com/kb/guide/en/cookies-and-localstorage-placed-by-stonly-on-behalf-of-their-customers-5DgUfuMAcG/",
+    "https://stonly.com/kb/guide/en/embed-stonly-guides-on-an-external-website-or-help-center-11/",
+    "https://stonly.com/kb/guide/en/pass-data-to-a-guide-inside-an-iframe-zq65PGQw6k/",
+    "https://stonly.com/js/widget/v2/stonly-widget.js",
+    "https://us.stonly.com/js/widget/v2/stonly-widget.js",
+    "https://stonly.com/js/widget/v2/widget-0e27ae33dee005529862.stonly.js",
+    "https://us.stonly.com/js/widget/v2/widget-b82c361fa6debbe209d9.stonly.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-23"
+}

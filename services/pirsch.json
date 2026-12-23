@@ -1,0 +1,58 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "pirsch",
+  "version": 1,
+  "name": "Pirsch Analytics",
+  "provider": "Emvi Software GmbH",
+  "category": "statistics",
+  "purpose": "Measures visits without cookies.",
+  "privacyUrl": "https://pirsch.io/privacy",
+  "dataCountry": "EU (Germany)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "api.pirsch.io"
+    ],
+    "frames": [
+      "dashboard.pirsch.io"
+    ],
+    "inline": [
+      "pirsch(",
+      "pirschClearSession("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "disable_pirsch"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "pirsch-analytics/pirsch-wordpress.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://pirsch.io/privacy",
+    "https://pirsch.io/legal",
+    "https://pirsch.io/terms",
+    "https://docs.pirsch.io/privacy",
+    "https://docs.pirsch.io/get-started/frontend-integration",
+    "https://docs.pirsch.io/get-started/troubleshooting",
+    "https://docs.pirsch.io/advanced/events",
+    "https://docs.pirsch.io/advanced/embedding",
+    "https://docs.pirsch.io/integrations/wordpress",
+    "https://api.pirsch.io/pa.js",
+    "https://api.pirsch.io/pirsch.js",
+    "https://api.pirsch.io/pirsch-extended.js",
+    "https://api.pirsch.io/pirsch-events.js",
+    "https://api.pirsch.io/pirsch-sessions.js",
+    "https://wordpress.org/plugins/pirsch-analytics/",
+    "https://plugins.svn.wordpress.org/pirsch-analytics/tags/2.3.0/pirsch-wordpress.php"
+  ],
+  "checked": "2026-12-23"
+}
