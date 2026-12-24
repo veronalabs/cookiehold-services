@@ -1,0 +1,65 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "mentimeter",
+  "version": 1,
+  "name": "Mentimeter",
+  "provider": "Mentimeter AB (publ)",
+  "category": "media",
+  "purpose": "Shows embedded presentations and poll results.",
+  "privacyUrl": "https://www.mentimeter.com/legal/privacy-policy",
+  "dataCountry": "EU, UK and USA",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "mentimeter.com/app/presentation/",
+      "mentimeter.com/embed/",
+      "menti.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "visitorToken",
+      "lifetime": "30 days",
+      "purpose": "Identifies visitors across embedded presentations."
+    },
+    {
+      "name": "mm-user-locale",
+      "lifetime": "1 year",
+      "purpose": "Remembers the visitor's preferred language."
+    },
+    {
+      "name": "menti_confidence_overrides",
+      "lifetime": "1 year",
+      "purpose": "Stores feature configuration overrides."
+    },
+    {
+      "name": "participant-access-token",
+      "lifetime": "24 hours",
+      "purpose": "Authorizes a participant session on menti.com."
+    }
+  ],
+  "storage": [
+    "last-reported-confidence-error-at"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.mentimeter.com/legal/privacy-policy",
+    "https://www.mentimeter.com/legal/cookie-policy",
+    "https://www.mentimeter.com/legal/subprocessors",
+    "https://www.mentimeter.com/legal/privacy/gdpr-transparency-statement",
+    "https://help.mentimeter.com/en/articles/410896-embed-your-menti-on-a-webpage",
+    "https://www.mentimeter.com/app/presentation/test/embed",
+    "https://www.mentimeter.com/embed/test/view",
+    "https://www.menti.com/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

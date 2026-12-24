@@ -1,0 +1,50 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "fingerprint",
+  "version": 1,
+  "name": "Fingerprint",
+  "provider": "FingerprintJS Inc.",
+  "category": "essential",
+  "purpose": "Identifies devices to detect bots and fraud.",
+  "privacyUrl": "https://docs.fingerprint.com/docs/privacy-policy",
+  "dataCountry": "USA, EU (Germany) or India, according to region",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "fpjscdn.net",
+      "fpnpmcdn.net",
+      "openfpcdn.io",
+      "fpjs.io"
+    ],
+    "inline": [
+      "Fingerprint.start(",
+      "FingerprintJS.load(",
+      "fpjscdn.net",
+      "openfpcdn.io/fingerprintjs"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://docs.fingerprint.com/docs/privacy-policy",
+    "https://docs.fingerprint.com/docs/privacy-and-compliance",
+    "https://docs.fingerprint.com/docs/dpa-gdpr",
+    "https://docs.fingerprint.com/docs/regions",
+    "https://docs.fingerprint.com/docs/js-agent-csp",
+    "https://docs.fingerprint.com/docs/quick-start-guide",
+    "https://docs.fingerprint.com/reference/js-agent",
+    "https://docs.fingerprint.com/reference/migrating-from-v3-to-v4",
+    "https://openfpcdn.io/fingerprintjs/v4",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

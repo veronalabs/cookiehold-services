@@ -1,0 +1,59 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "demandbase",
+  "version": 1,
+  "name": "Demandbase",
+  "provider": "Demandbase, Inc.",
+  "category": "marketing",
+  "purpose": "Identifies visiting companies for marketing.",
+  "privacyUrl": "https://www.demandbase.com/privacy/",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "tag.demandbase.com",
+      "scripts.demandbase.com",
+      "api.demandbase.com",
+      "company-target.com"
+    ],
+    "inline": [
+      "window.Demandbase",
+      "Demandbase.Config",
+      "tag.demandbase.com",
+      "api.company-target.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "tuuid",
+      "lifetime": "396 days",
+      "purpose": "Identifies the browser for B2B ads and analytics.",
+      "httpOnly": true
+    },
+    {
+      "name": "tuuid_lu",
+      "lifetime": "396 days",
+      "purpose": "Records when identifiers were synced with partners."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.demandbase.com/privacy/",
+    "https://www.demandbase.com/cookie-policy/",
+    "https://www.demandbase.com/security-policy/",
+    "https://s.company-target.com/tcf.json",
+    "https://tag.demandbase.com/partnertag.min.js",
+    "https://scripts.demandbase.com/demandbase-sdk.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

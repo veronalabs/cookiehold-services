@@ -1,0 +1,84 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "pretix",
+  "version": 1,
+  "name": "pretix",
+  "provider": "pretix GmbH",
+  "category": "functional",
+  "purpose": "Lets visitors buy event tickets.",
+  "privacyUrl": "https://pretix.eu/about/en/privacy",
+  "dataCountry": "Germany (EU); email routing within the EEA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "pretix.eu/widget/",
+      "pretix.eu/*/widget/",
+      "pretix.eu/*/*/widget/",
+      "cdn.pretix.cloud"
+    ],
+    "frames": [
+      "pretix.eu"
+    ],
+    "inline": [
+      "window.pretixWidgetCallback",
+      "window.PretixWidget"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "pretix_widget_*",
+      "lifetime": "30 days",
+      "purpose": "Remembers the visitor's ticket cart ID in the embedded widget."
+    },
+    {
+      "name": "__Host-pretix_csrftoken",
+      "lifetime": "365 days",
+      "purpose": "Protects ticket shop form submissions against cross-site request forgery."
+    },
+    {
+      "name": "__Host-pretix_session",
+      "lifetime": "14 days",
+      "purpose": "Keeps the visitor's ticket shop session and cart across page loads.",
+      "httpOnly": true
+    },
+    {
+      "name": "pretix_language",
+      "lifetime": "10 years",
+      "purpose": "Remembers the visitor's chosen language in the ticket shop."
+    },
+    {
+      "name": "__proxy_session",
+      "lifetime": "7 days",
+      "purpose": "Manages ticket shop capacity under high load on pretix Hosted."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "pretix-widget/pretix-widget.php"
+    ],
+    "handles": [
+      "pretix-widget-frontend"
+    ]
+  },
+  "sources": [
+    "https://pretix.eu/about/en/privacy",
+    "https://pretix.eu/about/en/imprint",
+    "https://docs.pretix.eu/guides/widget/",
+    "https://docs.pretix.eu/trust/privacy/cookies/",
+    "https://docs.pretix.eu/trust/privacy/gdpr/",
+    "https://pretix.eu/widget/v1.en.js",
+    "https://pretix.eu/widget/v2.en.js",
+    "https://wordpress.org/plugins/pretix-widget/",
+    "https://plugins.svn.wordpress.org/pretix-widget/trunk/pretix-widget.php",
+    "https://plugins.svn.wordpress.org/pretix-widget/trunk/includes/render/shortcode.php",
+    "https://plugins.svn.wordpress.org/pretix-widget/trunk/includes/render/block.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

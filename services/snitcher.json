@@ -1,0 +1,70 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "snitcher",
+  "version": 1,
+  "name": "Snitcher",
+  "provider": "Snitcher B.V.",
+  "category": "marketing",
+  "purpose": "Identifies companies visiting the site.",
+  "privacyUrl": "https://www.snitcher.com/privacy-policy",
+  "dataCountry": "EU (Germany)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.snitcher.com",
+      "radar.snitcher.com"
+    ],
+    "inline": [
+      "radar.snitcher.com",
+      "cdn.snitcher.com",
+      "window.snitcherConfig",
+      "window.SpotterSettings",
+      "Snitcher.giveCookieConsent"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "snitcher_device_id",
+      "lifetime": "1 year",
+      "purpose": "Recognises returning browsers across visits."
+    }
+  ],
+  "storage": [
+    "snitcher_device_id",
+    "snitcher_device_id_expires",
+    "snitcher_session",
+    "snitcher_session_expires",
+    "snitcher_user_traits",
+    "snitcher_user_traits_expires",
+    "spotter_data",
+    "radar_sn_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "snitcher-tracker/snitcher.php"
+    ],
+    "handles": [
+      "snitcher-tracker",
+      "snitcher-consent-watcher"
+    ]
+  },
+  "sources": [
+    "https://www.snitcher.com/privacy-policy",
+    "https://www.snitcher.com/cookie-policy",
+    "https://help.snitcher.com/en/articles/1745067-how-snitcher-complies-with-gdpr",
+    "https://docs.snitcher.com/product/tracker/installation",
+    "https://docs.snitcher.com/product/tracker/cookie-consent",
+    "https://docs.snitcher.com/product/spotter/installation",
+    "https://cdn.snitcher.com/releases/latest/radar.min.js",
+    "https://wordpress.org/plugins/snitcher-tracker/",
+    "https://plugins.svn.wordpress.org/snitcher-tracker/trunk/snitcher.php",
+    "https://plugins.svn.wordpress.org/snitcher-tracker/trunk/includes/class-snitcher-tracker.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

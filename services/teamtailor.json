@@ -1,0 +1,77 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "teamtailor",
+  "version": 1,
+  "name": "Teamtailor",
+  "provider": "Teamtailor AB",
+  "category": "functional",
+  "purpose": "Shows embedded job listings.",
+  "privacyUrl": "https://www.teamtailor.com/en/privacy-policy/",
+  "dataCountry": "EU (Ireland), USA or Australia; possible transfers to other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "scripts.teamtailor-cdn.com",
+      "assets-aws.teamtailor-cdn.com",
+      "fonts.teamtailor-cdn.com",
+      "images.teamtailor-cdn.com",
+      "api.teamtailor.com/v1/",
+      "api.na.teamtailor.com/v1/",
+      "api.eu.teamtailor.com/v1/",
+      "api.au.teamtailor.com/v1/",
+      "tt.teamtailor.com/api/"
+    ],
+    "frames": [
+      "teamtailor.com/jobs/"
+    ],
+    "inline": [
+      "Teamtailor.JobsSource",
+      "Teamtailor.HiringSource",
+      "window.teamtailorSettings"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_tt_session",
+      "lifetime": "2 days",
+      "purpose": "Maintains session state on embedded career pages.",
+      "httpOnly": true
+    },
+    {
+      "name": "_ttCookiePermissions",
+      "lifetime": "6 months",
+      "purpose": "Stores cookie consent preferences."
+    },
+    {
+      "name": "_ttAnalytics",
+      "lifetime": "6 months",
+      "purpose": "Measures visits on embedded career pages."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.teamtailor.com/en/privacy-policy/",
+    "https://www.teamtailor.com/en/cookie-policy/",
+    "https://career.teamtailor.com/privacy-policy",
+    "https://career.teamtailor.com/cookie-policy",
+    "https://support.teamtailor.com/en/articles/129677-integrate-a-job-list-widget",
+    "https://support.teamtailor.com/en/articles/6838683-highlight-your-hiring-on-your-website",
+    "https://support.teamtailor.com/en/articles/8031426-different-regions-for-data-processing",
+    "https://support.teamtailor.com/en/articles/4723968-list-of-subprocessors-for-customers-using-teamtailor-s-europe-eu-region",
+    "https://support.teamtailor.com/en/articles/3792687-inform-and-collect-cookie-consent-from-visitors-on-your-career-site",
+    "https://scripts.teamtailor-cdn.com/widgets/production/jobs.js",
+    "https://scripts.teamtailor-cdn.com/widgets/production/apply.js",
+    "https://scripts.teamtailor-cdn.com/widgets/production/hiring.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

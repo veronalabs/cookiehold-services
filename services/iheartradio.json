@@ -1,0 +1,62 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "iheartradio",
+  "version": 1,
+  "name": "iHeartRadio",
+  "provider": "iHeartMedia, Inc.",
+  "category": "media",
+  "purpose": "Plays embedded live radio and podcasts.",
+  "privacyUrl": "https://www.iheart.com/content/privacy-and-cookie-notice/",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "iheart.com/live/",
+      "iheart.com/podcast/",
+      "iheart.com/artist/",
+      "iheart.com/playlist/",
+      "iheart.com/favorites/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "pid",
+      "lifetime": "180 days",
+      "purpose": "Stores the anonymous iHeartRadio profile ID."
+    },
+    {
+      "name": "aid",
+      "lifetime": "180 days",
+      "purpose": "Stores the anonymous iHeartRadio session ID."
+    },
+    {
+      "name": "auuid",
+      "lifetime": "180 days",
+      "purpose": "Stores the anonymous iHeartRadio user ID."
+    }
+  ],
+  "storage": [
+    "ihr-player-state",
+    "ihr-underage"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "audio",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.iheart.com/content/privacy-and-cookie-notice/",
+    "https://www.iheart.com/oembed?url=https://www.iheart.com/podcast/105-stuff-you-should-know-26940277/",
+    "https://www.iheart.com/live/1469/?embed=true",
+    "https://www.iheart.com/podcast/105-stuff-you-should-know-26940277/?embed=true",
+    "https://www.iheart.com/v19.0.0/c5b4139/bundles/747.widget.js",
+    "https://www.iheart.com/v19.0.0/c5b4139/bundles/liveProfile.widget.js",
+    "https://oembed.com/providers.json",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

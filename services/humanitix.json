@@ -1,0 +1,66 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "humanitix",
+  "version": 1,
+  "name": "Humanitix",
+  "provider": "Humanitix Limited",
+  "category": "functional",
+  "purpose": "Lets visitors buy event tickets.",
+  "privacyUrl": "https://static.humanitix.com/pdfs/privacy_and_cookie_policy.html",
+  "dataCountry": "Australia; transfers to New Zealand, USA and Canada",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "events.humanitix.com/scripts/widgets/"
+    ],
+    "frames": [
+      "events.humanitix.com",
+      "collections.humanitix.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "uf-anonymousId",
+      "lifetime": "365 days",
+      "purpose": "Identifies anonymous visitors for Humanitix analytics."
+    },
+    {
+      "name": "uf-userId",
+      "lifetime": "365 days",
+      "purpose": "Links a visitor's analytics session after they identify themselves."
+    },
+    {
+      "name": "uf-sessionId",
+      "lifetime": "Session",
+      "purpose": "Identifies a visitor's active session for Humanitix analytics."
+    },
+    {
+      "name": "ufeid",
+      "lifetime": "365 days",
+      "purpose": "Identifies a visitor's session for Humanitix analytics."
+    }
+  ],
+  "storage": [
+    "hx-cookie-consent"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://static.humanitix.com/pdfs/privacy_and_cookie_policy.html",
+    "https://static.humanitix.com/pdfs/organiser_terms.html",
+    "https://help.humanitix.com/en/articles/8905589-privacy-and-data-security",
+    "https://help.humanitix.com/en/articles/8889214-sell-tickets-on-your-website-with-an-embedded-checkout",
+    "https://help.humanitix.com/en/articles/9858072-create-a-collection-to-showcase-multiple-events-via-a-link-or-on-your-website",
+    "https://events.humanitix.com/scripts/widgets/popup.js",
+    "https://events.humanitix.com/scripts/widgets/inline.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

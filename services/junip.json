@@ -1,0 +1,65 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "junip",
+  "version": 1,
+  "name": "Junip",
+  "provider": "Junip, Inc.",
+  "category": "media",
+  "purpose": "Shows customer product reviews and ratings.",
+  "privacyUrl": "https://junip.co/legal/privacy-policy",
+  "dataCountry": "Canada, USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "widgets.juniphq.com",
+      "scripts.juniphq.com",
+      "api.juniphq.com",
+      "apid.juniphq.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "junipBreakCache",
+      "lifetime": "7 days",
+      "purpose": "Bypasses review widget caching during theme preview."
+    }
+  ],
+  "storage": [
+    "junip-review-votes",
+    "junipRecentlySubmittedReview",
+    "junip-messages-store",
+    "junip-session-store",
+    "junip-ai-topbar-faqs-dismissed-*",
+    "junip-ai-topbar-faqs-seen-*",
+    "junipPreviewMode",
+    "junipBreakCache",
+    "junipEnabled",
+    "junipMediaGalleryEnabled",
+    "junipSearchEnabled",
+    "junipGridLayout",
+    "junipLocale",
+    "junipAITest"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://junip.co/legal",
+    "https://junip.co/legal/privacy-policy",
+    "https://junip.co/legal/data-processing-addendum",
+    "https://junip.co/legal/sub-processors",
+    "https://help.junip.co/en/articles/4607115-custom-html-installation",
+    "https://help.junip.co/en/articles/10063956-how-to-manually-move-to-v2-widgets",
+    "https://help.junip.co/en/articles/4606706-manually-installing-the-junip-snippets",
+    "https://widgets.juniphq.com/v1/junip_shopify.js",
+    "https://scripts.juniphq.com/v1/junip_shopify.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "pitch",
+  "version": 1,
+  "name": "Pitch",
+  "provider": "Pitch Software GmbH",
+  "category": "media",
+  "purpose": "Shows embedded presentations.",
+  "privacyUrl": "https://pitch.com/privacy-policy",
+  "dataCountry": "EU and USA",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "pitch.com/embed/",
+      "pitch.com/embed-link/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "VIEWER_COUNTRY",
+      "lifetime": "1 day",
+      "purpose": "Stores the visitor's country code."
+    }
+  ],
+  "storage": [
+    "pitch-auth-tab-id"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://pitch.com/privacy-policy",
+    "https://pitch.com/legal-notice",
+    "https://pitch.com/dpa",
+    "https://pitch.com/embed/3f07c6b6-251e-44d3-aa2b-58f6dc464a5b",
+    "https://pitch.com/embed-link/test",
+    "https://pitch.com/static/platform/js/platform.A5648E44087660CE5A6E12B02F69568F.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

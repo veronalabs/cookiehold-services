@@ -1,0 +1,64 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "koalendar",
+  "version": 1,
+  "name": "Koalendar",
+  "provider": "Koalendar LLC",
+  "category": "functional",
+  "purpose": "Shows an embedded booking calendar.",
+  "privacyUrl": "https://koalendar.com/privacy",
+  "dataCountry": "USA, EU/EEA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "koalendar.com/assets/",
+      "api.koalendar.com"
+    ],
+    "frames": [
+      "koalendar.com"
+    ],
+    "inline": [
+      "window.Koalendar=",
+      "window.Koalendar =",
+      "Koalendar('init'",
+      "Koalendar(\"init\"",
+      "Koalendar('widget'",
+      "Koalendar(\"widget\"",
+      "Koalendar('inline'",
+      "Koalendar(\"inline\"",
+      "Koalendar('open'",
+      "Koalendar(\"open\""
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "koalendar-free-booking-widget/koa-wordpress.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://koalendar.com/privacy",
+    "https://koalendar.com/terms",
+    "https://koalendar.com/gdpr",
+    "https://koalendar.com/dpa",
+    "https://koalendar.com/embed-options",
+    "https://koalendar.com/assets/widget.js",
+    "https://help.koalendar.com/article/45-gdpr",
+    "https://help.koalendar.com/article/76-how-to-add-koalendar-to-your-website",
+    "https://help.koalendar.com/article/77-advanced-koalendar-embed-for-developers",
+    "https://help.koalendar.com/article/113-how-to-embed-koalendar-with-an-iframe",
+    "https://help.koalendar.com/article/32-koalendar-wordpress",
+    "https://apps.apple.com/us/app/koalendar-appointment-booking/id6802583748",
+    "https://wordpress.org/plugins/koalendar-free-booking-widget/",
+    "https://plugins.svn.wordpress.org/koalendar-free-booking-widget/trunk/koa-wordpress.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,61 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "behance",
+  "version": 1,
+  "name": "Behance",
+  "provider": "Adobe Systems Software Ireland Limited",
+  "category": "media",
+  "purpose": "Shows embedded creative portfolios and projects.",
+  "privacyUrl": "https://www.adobe.com/privacy/policy.html",
+  "dataCountry": "Worldwide, including USA (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "behance.net/embed/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "gk_suid",
+      "lifetime": "1 year",
+      "purpose": "Identifies the browser session on Behance.",
+      "httpOnly": true
+    },
+    {
+      "name": "gki",
+      "lifetime": "1 year",
+      "purpose": "Stores Behance feature and session state.",
+      "httpOnly": true
+    },
+    {
+      "name": "bcp",
+      "lifetime": "1 day",
+      "purpose": "Protects Behance requests against cross-site forgery."
+    },
+    {
+      "name": "bcp_generated",
+      "lifetime": "1 day",
+      "purpose": "Records when the Behance security token was created."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.adobe.com/privacy/policy.html",
+    "https://www.adobe.com/privacy/eudatatransfers.html",
+    "https://www.behance.net/embed/project/187091157?ilo0=1",
+    "https://a5.behance.net/15568df7723e47dd710ef16d5e6b011603aa5378/js/embed.24545e1eb8126413c0e5.js",
+    "https://help.behance.net/hc/en-us/articles/204484534-Can-I-embed-my-Behance-projects-on-my-website",
+    "https://oembed.com/providers.json",
+    "https://www.dataprivacyframework.gov/participant/5660"
+  ],
+  "checked": "2026-12-24"
+}

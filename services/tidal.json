@@ -1,0 +1,47 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "tidal",
+  "version": 1,
+  "name": "TIDAL",
+  "provider": "TIDAL Music AS",
+  "category": "media",
+  "purpose": "Plays embedded music and videos.",
+  "privacyUrl": "https://tidal.com/privacy",
+  "dataCountry": "EEA, USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "embed.tidal.com/tidal-embed.js"
+    ],
+    "frames": [
+      "embed.tidal.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "audio",
+  "wordpress": {
+    "plugins": [
+      "embed-tidal/embed-tidal.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://tidal.com/privacy",
+    "https://tidal.com/terms",
+    "https://developer.tidal.com/documentation/embed-player",
+    "https://embed.tidal.com/albums/75413011",
+    "https://oembed.tidal.com/?url=https://tidal.com/browse/album/75413011",
+    "https://github.com/tidal-music/embed-player",
+    "https://raw.githubusercontent.com/tidal-music/embed-player/main/src/client/js/playback/auth-provider.js",
+    "https://wordpress.org/plugins/embed-tidal/",
+    "https://plugins.svn.wordpress.org/embed-tidal/trunk/embed-tidal.php",
+    "https://plugins.svn.wordpress.org/embed-tidal/trunk/class-embed-tidal.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

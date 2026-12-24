@@ -1,0 +1,60 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "tito",
+  "version": 1,
+  "name": "Tito",
+  "provider": "Team Tito Limited",
+  "category": "functional",
+  "purpose": "Lets visitors register and buy event tickets.",
+  "privacyUrl": "https://ti.to/privacy",
+  "dataCountry": "EU (Ireland); possible transfers outside EEA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "js.tito.io",
+      "checkout.tito.io",
+      "js-plugins.tito.io",
+      "dashboard.assets.tito.io"
+    ],
+    "frames": [
+      "ti.to"
+    ],
+    "inline": [
+      "window.tito=window.tito||function",
+      "window.tito = window.tito || function",
+      "tito(\"widget.mount\"",
+      "tito('widget.mount'",
+      "tito(\"button.mount\"",
+      "tito('button.mount'",
+      "tito(\"config.set\"",
+      "tito('config.set'",
+      "tito(\"on:widget:loaded\"",
+      "tito('on:widget:loaded'",
+      "tito(\"on:registration:",
+      "tito('on:registration:"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "titoMetadataPassthrough"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://ti.to/privacy",
+    "https://ti.to/terms",
+    "https://ti.to/docs/api/widget/",
+    "https://js.tito.io/v2",
+    "https://js-plugins.tito.io/",
+    "https://github.com/teamtito/tito-gdpr-compliance/blob/master/third-parties.md",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}
