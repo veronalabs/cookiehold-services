@@ -1,0 +1,102 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "travelpayouts",
+  "version": 1,
+  "name": "Travelpayouts",
+  "provider": "Go Travel Un Limited",
+  "category": "marketing",
+  "purpose": "Shows travel widgets and tracks affiliate links.",
+  "privacyUrl": "https://support.travelpayouts.com/hc/en-us/articles/360004121052-Privacy-Policy",
+  "dataCountry": "USA (AWS) and Hong Kong",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "tp.media",
+      "tpwgts.com",
+      "tpemb.com",
+      "tpwidg.com",
+      "tp.st",
+      "emrld.cc",
+      "emrld.ltd",
+      "emrldtp.com",
+      "emrldtp.cc",
+      "emrldco.com",
+      "tpo.gg",
+      "maps.avs.io",
+      "travelpayouts.com/content",
+      "travelpayouts.com/click",
+      "travelpayouts.com/money_script/",
+      "travelpayouts.com/calendar_widget/",
+      "travelpayouts.com/weedle/",
+      "travelpayouts.com/ducklett/",
+      "travelpayouts.com/chansey/",
+      "travelpayouts.com/blissey/",
+      "travelpayouts.com/subscription_widget/"
+    ],
+    "inline": [
+      "TPAM_CONFIG",
+      "__tpam_snippet_node"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "am_user_session",
+      "lifetime": "30 minutes",
+      "purpose": "Links a visitor's actions within one browsing session."
+    },
+    {
+      "name": "bb-session",
+      "lifetime": "30 days",
+      "purpose": "Remembers that a targeted travel offer was shown."
+    },
+    {
+      "name": "bb-session-2",
+      "lifetime": "30 days",
+      "purpose": "Remembers that a second travel offer was shown."
+    },
+    {
+      "name": "bb-mobile-first-opened",
+      "lifetime": "30 minutes",
+      "purpose": "Limits how soon a second offer opens on mobile."
+    },
+    {
+      "name": "bb-second-trigger-delay",
+      "lifetime": "Up to 60 seconds",
+      "purpose": "Delays showing a second targeted travel offer."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "travelpayouts/travelpayouts.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://support.travelpayouts.com/hc/en-us/articles/360004121052-Privacy-Policy",
+    "https://support.travelpayouts.com/hc/en-us/articles/360004121072-Cookie-Policy",
+    "https://support.travelpayouts.com/hc/en-us/articles/41850640397074-Drive-privacy-and-security",
+    "https://support.travelpayouts.com/hc/en-us/articles/360031977872-Getting-started-with-widgets",
+    "https://tpwgts.com/content?trs=63378&shmarker=11501&locale=en&powered_by=true&promo_id=8303&campaign_id=104",
+    "https://www.travelpayouts.com/money_script/money_script.js",
+    "https://www.travelpayouts.com/calendar_widget/iframe.js",
+    "https://www.travelpayouts.com/weedle/widget.js",
+    "https://www.travelpayouts.com/ducklett/scripts_en.js",
+    "https://tpo.gg/entrypoint.js",
+    "https://tpo.gg/chunk.ImKP37xh.js",
+    "https://tp.media/",
+    "https://emrld.cc/",
+    "https://wordpress.org/plugins/travelpayouts/",
+    "https://plugins.svn.wordpress.org/travelpayouts/trunk/travelpayouts.php",
+    "https://plugins.svn.wordpress.org/travelpayouts/trunk/src/frontend/PublicHooks.php",
+    "https://plugins.svn.wordpress.org/travelpayouts/trunk/src/modules/moneyScript/components/MoneyScript.php",
+    "https://plugins.svn.wordpress.org/travelpayouts/trunk/src/admin/templates/script.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

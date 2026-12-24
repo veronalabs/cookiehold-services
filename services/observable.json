@@ -1,0 +1,49 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "observable",
+  "version": 1,
+  "name": "Observable",
+  "provider": "Observable, Inc.",
+  "category": "media",
+  "purpose": "Shows embedded interactive notebooks and charts.",
+  "privacyUrl": "https://observablehq.com/privacy-policy",
+  "dataCountry": "USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "api.observablehq.com",
+      "static.observableusercontent.com",
+      "cdn.jsdelivr.net/npm/@observablehq/runtime",
+      "cdn.jsdelivr.net/npm/@observablehq/inspector",
+      "unpkg.com/@observablehq/runtime",
+      "unpkg.com/@observablehq/inspector"
+    ],
+    "frames": [
+      "observablehq.com/embed/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://observablehq.com/privacy-policy",
+    "https://observablehq.com/terms-of-service",
+    "https://observablehq.com/documentation/embeds/",
+    "https://observablehq.com/documentation/embeds/iframes",
+    "https://observablehq.com/documentation/embeds/javascript",
+    "https://api.observablehq.com/@d3/bar-chart/2.js?v=3",
+    "https://github.com/observablehq/examples/tree/main/standalone",
+    "https://github.com/observablehq/runtime",
+    "https://oembed.com/providers.json",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

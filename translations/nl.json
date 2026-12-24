@@ -380,6 +380,11 @@
     "country": "VS (EU-VS Data Privacy Framework)",
     "machine": true
   },
+  "amazon-music": {
+    "purpose": "Speelt ingesloten muziek en podcasts af.",
+    "country": "VS (EU-VS Data Privacy Framework)",
+    "machine": true
+  },
   "amazon-pay": {
     "purpose": "Verwerkt betalingen via uw Amazon-account.",
     "cookies": {
@@ -452,6 +457,11 @@
   "apple-sign-in": {
     "purpose": "Maakt inloggen met een Apple Account mogelijk.",
     "country": "VS en andere landen",
+    "machine": true
+  },
+  "appointlet": {
+    "purpose": "Toont een ingesloten boekingskalender.",
+    "country": "VS",
     "machine": true
   },
   "arcgis": {
@@ -679,6 +689,17 @@
     },
     "machine": true
   },
+  "behance": {
+    "purpose": "Toont ingesloten creatieve portfolio's en projecten.",
+    "country": "Wereldwijd, waaronder de VS (EU-VS Data Privacy Framework)",
+    "cookies": {
+      "gk_suid": "Identificeert de browsersessie op Behance.",
+      "gki": "Bewaart de functie- en sessiestatus van Behance.",
+      "bcp": "Beschermt Behance-verzoeken tegen CSRF-aanvallen.",
+      "bcp_generated": "Legt vast wanneer het beveiligingstoken van Behance is aangemaakt."
+    },
+    "machine": true
+  },
   "bestprice": {
     "purpose": "Meet verkopen en toont BestPrice-badges.",
     "cookies": {
@@ -713,6 +734,11 @@
   "birdeye": {
     "purpose": "Toont klantbeoordelingen en biedt chat aan.",
     "country": "VS (EU-VS Data Privacy Framework)",
+    "machine": true
+  },
+  "bitpay": {
+    "purpose": "Verwerkt betalingen in cryptovaluta.",
+    "country": "Nederland, VS en andere landen",
     "machine": true
   },
   "bitrix24": {
@@ -857,6 +883,14 @@
     "cookies": {
       "ab.storage.*": "Identificeert bezoekers, apparaten en browsersessies.",
       "ab.optOut": "Onthoudt de afmelding van de bezoeker."
+    },
+    "machine": true
+  },
+  "breezy-hr": {
+    "purpose": "Toont ingesloten vacatures.",
+    "country": "VS (EU-VS Data Privacy Framework) en EU (Duitsland, Ierland, België)",
+    "cookies": {
+      "embed_source": "Identificeert de ingesloten vacaturewidget als verwijzingsbron."
     },
     "machine": true
   },
@@ -1676,6 +1710,15 @@
     },
     "machine": true
   },
+  "demandbase": {
+    "purpose": "Herkent bezoekende bedrijven voor marketing.",
+    "country": "VS en andere landen",
+    "cookies": {
+      "tuuid": "Identificeert de browser voor B2B-advertenties en analyse.",
+      "tuuid_lu": "Legt vast wanneer ID's met partners zijn gesynchroniseerd."
+    },
+    "machine": true
+  },
   "digiaccess": {
     "purpose": "Voegt toegankelijkheidshulpmiddelen toe aan de pagina.",
     "country": "EU (Duitsland)",
@@ -1751,6 +1794,19 @@
     "purpose": "Maakt het kiezen van een pakketafhaalpunt mogelijk.",
     "machine": true
   },
+  "dreamdata": {
+    "purpose": "Meet bezoeken voor B2B-omzettoewijzing.",
+    "country": "EU en VS (EU-VS Data Privacy Framework)",
+    "cookies": {
+      "dd_anonymous_id": "Onderscheidt bezoekers van elkaar over bezoeken heen.",
+      "dd_user_id": "Identificeert een bekende bezoeker over bezoeken heen.",
+      "dd_group_id": "Identificeert het bedrijf van de bezoeker over bezoeken heen.",
+      "ajs_anonymous_id": "Onderscheidt bezoekers van elkaar in compatibiliteitsmodus.",
+      "ajs_user_id": "Identificeert een bekende bezoeker in compatibiliteitsmodus.",
+      "ajs_group_id": "Identificeert het bedrijf van de bezoeker in compatibiliteitsmodus."
+    },
+    "machine": true
+  },
   "drip": {
     "purpose": "Volgt bezoeken voor geautomatiseerde e-mails.",
     "country": "VS en andere landen (EU-VS Data Privacy Framework)",
@@ -1817,6 +1873,11 @@
   },
   "easypay": {
     "purpose": "Verwerkt online betalingen.",
+    "machine": true
+  },
+  "ebanx": {
+    "purpose": "Verwerkt online betalingen.",
+    "country": "Brazilië, VS, Latijns-Amerika en andere landen",
     "machine": true
   },
   "ecomail": {
@@ -1978,6 +2039,14 @@
     "country": "VS (EU-VS Data Privacy Framework)",
     "machine": true
   },
+  "factors-ai": {
+    "purpose": "Herkent bezoekende bedrijven voor toewijzing.",
+    "country": "VS (EU-VS Data Privacy Framework) en andere landen",
+    "cookies": {
+      "_fuid": "Identificeert bezoekers over sessies heen voor toewijzing."
+    },
+    "machine": true
+  },
   "fareharbor": {
     "purpose": "Maakt het boeken van rondleidingen en activiteiten mogelijk.",
     "country": "VS, Malta en de Filipijnen",
@@ -2066,6 +2135,11 @@
   "fillout": {
     "purpose": "Toont ingesloten formulieren.",
     "country": "VS; optionele EU-hosting bij Team- en Enterprise-abonnementen",
+    "machine": true
+  },
+  "fingerprint": {
+    "purpose": "Identificeert apparaten om bots en fraude te detecteren.",
+    "country": "VS, EU (Duitsland) of India, afhankelijk van de regio",
     "machine": true
   },
   "firstpromoter": {
@@ -2792,6 +2866,17 @@
     },
     "machine": true
   },
+  "humanitix": {
+    "purpose": "Laat bezoekers tickets voor evenementen kopen.",
+    "country": "Australië; doorgifte naar Nieuw-Zeeland, de VS en Canada",
+    "cookies": {
+      "uf-anonymousId": "Identificeert anonieme bezoekers voor Humanitix-analyse.",
+      "uf-userId": "Koppelt de analysesessie van een bezoeker na identificatie.",
+      "uf-sessionId": "Identificeert de actieve sessie van een bezoeker voor Humanitix-analyse.",
+      "ufeid": "Identificeert de sessie van een bezoeker voor Humanitix-analyse."
+    },
+    "machine": true
+  },
   "hyperpay": {
     "purpose": "Verwerkt online betalingen.",
     "country": "Saoedi-Arabië en andere landen",
@@ -2826,6 +2911,15 @@
       "IDX-currentPage": "Slaat gegevens van de huidige vastgoedpagina op.",
       "IDX-searchPageViewCount": "Telt het aantal weergaven van vastgoedzoekpagina's.",
       "IDX-currentSearchPage": "Onthoudt de huidige vastgoedzoekpagina."
+    },
+    "machine": true
+  },
+  "iheartradio": {
+    "purpose": "Speelt ingesloten live radio en podcasts af.",
+    "cookies": {
+      "pid": "Bewaart de anonieme profiel-ID van iHeartRadio.",
+      "aid": "Bewaart de anonieme sessie-ID van iHeartRadio.",
+      "auuid": "Bewaart de anonieme gebruikers-ID van iHeartRadio."
     },
     "machine": true
   },
@@ -3040,6 +3134,14 @@
     },
     "machine": true
   },
+  "jazzhr": {
+    "purpose": "Toont ingesloten vacatures.",
+    "country": "VS (EU-VS Data Privacy Framework), EU en andere landen",
+    "cookies": {
+      "SF_PHPSESSID": "Behoudt de sessiestatus voor ingesloten vacaturewidgets."
+    },
+    "machine": true
+  },
   "jentis": {
     "purpose": "Verzamelt analyses via server-side tracking.",
     "country": "EU",
@@ -3100,6 +3202,14 @@
   "juicer": {
     "purpose": "Toont ingesloten feeds van sociale media.",
     "country": "VS",
+    "machine": true
+  },
+  "junip": {
+    "purpose": "Toont productbeoordelingen en scores van klanten.",
+    "country": "Canada, VS en andere landen",
+    "cookies": {
+      "junipBreakCache": "Omzeilt caching van de beoordelingswidget tijdens het themavoorbeeld."
+    },
     "machine": true
   },
   "jw-player": {
@@ -3199,6 +3309,11 @@
   },
   "ko-fi": {
     "purpose": "Toont een widget voor fooien.",
+    "machine": true
+  },
+  "koalendar": {
+    "purpose": "Toont een ingesloten boekingskalender.",
+    "country": "VS, EU/EER en andere landen",
     "machine": true
   },
   "koko-analytics": {
@@ -3728,6 +3843,17 @@
     "country": "VS (EU-VS Data Privacy Framework) en andere landen",
     "machine": true
   },
+  "mentimeter": {
+    "purpose": "Toont ingesloten presentaties en resultaten van peilingen.",
+    "country": "EU, Verenigd Koninkrijk en VS",
+    "cookies": {
+      "visitorToken": "Identificeert bezoekers over ingesloten presentaties heen.",
+      "mm-user-locale": "Onthoudt de voorkeurstaal van de bezoeker.",
+      "menti_confidence_overrides": "Bewaart aanpassingen in de functieconfiguratie.",
+      "participant-access-token": "Autoriseert een deelnemerssessie op menti.com."
+    },
+    "machine": true
+  },
   "mercado-pago": {
     "purpose": "Verwerkt betalingen en voorkomt fraude.",
     "cookies": {
@@ -4114,14 +4240,29 @@
     "country": "EU (Duitsland)",
     "machine": true
   },
+  "nowpayments": {
+    "purpose": "Verwerkt betalingen en donaties in cryptovaluta.",
+    "country": "Saint Vincent en de Grenadines en andere landen",
+    "machine": true
+  },
   "nuvei": {
     "purpose": "Verwerkt online betalingen.",
     "country": "Canada, VS, Verenigd Koninkrijk, EER en andere landen",
     "machine": true
   },
+  "observable": {
+    "purpose": "Toont ingesloten interactieve notebooks en grafieken.",
+    "country": "VS",
+    "machine": true
+  },
   "odysee": {
     "purpose": "Toont ingesloten video's.",
     "country": "VS en andere landen",
+    "machine": true
+  },
+  "okendo": {
+    "purpose": "Toont klantbeoordelingen, scores en beloningen.",
+    "country": "Australië, VS en Canada",
     "machine": true
   },
   "okta": {
@@ -4444,12 +4585,21 @@
     "country": "Europa (datacenters in Nederland)",
     "machine": true
   },
+  "paydock": {
+    "purpose": "Verwerkt online betalingen.",
+    "country": "Verenigd Koninkrijk, EU/EER, Australië, VS en andere landen",
+    "machine": true
+  },
   "payfast": {
     "purpose": "Verwerkt online betalingen.",
     "machine": true
   },
   "payfast-promo": {
     "purpose": "Toont aanbiedingen om later te betalen.",
+    "machine": true
+  },
+  "payhere": {
+    "purpose": "Verwerkt online betalingen.",
     "machine": true
   },
   "paymob": {
@@ -4638,6 +4788,14 @@
     "country": "EU (Duitsland)",
     "machine": true
   },
+  "pitch": {
+    "purpose": "Toont ingesloten presentaties.",
+    "country": "EU en VS",
+    "cookies": {
+      "VIEWER_COUNTRY": "Bewaart de landcode van de bezoeker."
+    },
+    "machine": true
+  },
   "piwik-pro": {
     "purpose": "Meet bezoeken en conversies.",
     "country": "EU (Zweden, Duitsland, Nederland of Frankrijk); VS of Hongkong indien gekozen",
@@ -4762,11 +4920,31 @@
     },
     "machine": true
   },
+  "powerreviews": {
+    "purpose": "Toont klantbeoordelingen, scores en Q&A.",
+    "country": "VS (EU-VS Data Privacy Framework) en andere landen",
+    "cookies": {
+      "__pr.*": "Identificeert bezoekers om interacties met beoordelingen te meten."
+    },
+    "machine": true
+  },
   "powr": {
     "purpose": "Toont ingesloten inhoud en interactieve widgets.",
     "country": "VS en andere landen",
     "cookies": {
       "powr_form_*": "Voorkomt herhaalde formulierinzendingen."
+    },
+    "machine": true
+  },
+  "pretix": {
+    "purpose": "Laat bezoekers tickets voor evenementen kopen.",
+    "country": "Duitsland (EU); e-mailroutering binnen de EER",
+    "cookies": {
+      "pretix_widget_*": "Onthoudt de ID van de ticketwinkelwagen van de bezoeker in de ingesloten widget.",
+      "__Host-pretix_csrftoken": "Beschermt formulierinzendingen in de ticketshop tegen CSRF-aanvallen.",
+      "__Host-pretix_session": "Behoudt de ticketshopsessie en winkelwagen van de bezoeker tussen paginaladingen.",
+      "pretix_language": "Onthoudt de gekozen taal van de bezoeker in de ticketshop.",
+      "__proxy_session": "Beheert de capaciteit van de ticketshop bij hoge belasting op pretix Hosted."
     },
     "machine": true
   },
@@ -5050,6 +5228,14 @@
     "country": "VS, EER, Verenigd Koninkrijk, Canada, Australië en andere landen",
     "machine": true
   },
+  "retently": {
+    "purpose": "Verzamelt feedback via enquêtes op de site.",
+    "country": "EU (Duitsland) en VS; mogelijke doorgifte naar andere landen",
+    "cookies": {
+      "_rt_vid": "Identificeert anonieme bezoekers voor enquêtewidgets."
+    },
+    "machine": true
+  },
   "reverbnation": {
     "purpose": "Speelt ingesloten audio af.",
     "country": "Singapore en VS",
@@ -5206,6 +5392,14 @@
   "sameday": {
     "purpose": "Selecteert een pakketkluis bij het afrekenen.",
     "country": "EU (Roemenië)",
+    "machine": true
+  },
+  "satispay": {
+    "purpose": "Verwerkt online betalingen met Satispay.",
+    "country": "EU; mogelijke doorgifte buiten de EU/EER",
+    "cookies": {
+      "web-button-session-id": "Houdt de betaalsessie bij."
+    },
     "machine": true
   },
   "savvycal": {
@@ -5552,6 +5746,11 @@
     },
     "machine": true
   },
+  "smartrecruiters": {
+    "purpose": "Toont ingesloten vacatures.",
+    "country": "EU (Duitsland), VS (EU-VS Data Privacy Framework) en andere landen",
+    "machine": true
+  },
   "smartsupp": {
     "purpose": "Livechat.",
     "country": "EU, VS en andere landen",
@@ -5608,6 +5807,14 @@
   "snapwidget": {
     "purpose": "Toont sociale feeds en beoordelingen.",
     "country": "VS en andere landen",
+    "machine": true
+  },
+  "snitcher": {
+    "purpose": "Herkent bedrijven die de site bezoeken.",
+    "country": "EU (Duitsland)",
+    "cookies": {
+      "snitcher_device_id": "Herkent terugkerende browsers over bezoeken heen."
+    },
     "machine": true
   },
   "snowplow": {
@@ -6021,6 +6228,16 @@
     },
     "machine": true
   },
+  "teamtailor": {
+    "purpose": "Toont ingesloten vacatures.",
+    "country": "EU (Ierland), VS of Australië; mogelijke doorgifte naar andere landen",
+    "cookies": {
+      "_tt_session": "Behoudt de sessiestatus op ingesloten vacaturepagina's.",
+      "_ttCookiePermissions": "Slaat voorkeuren voor cookietoestemming op.",
+      "_ttAnalytics": "Meet bezoeken op ingesloten vacaturepagina's."
+    },
+    "machine": true
+  },
   "ted": {
     "purpose": "Toont ingesloten TED-talks.",
     "machine": true
@@ -6030,6 +6247,11 @@
     "cookies": {
       "stel_dt": "Onthoudt uw tijdzone."
     },
+    "machine": true
+  },
+  "telemetrydeck": {
+    "purpose": "Meet bezoeken en gebruik zonder cookies.",
+    "country": "EU",
     "machine": true
   },
   "telr": {
@@ -6069,6 +6291,11 @@
     "country": "EU (Ierland, Frankrijk), Verenigd Koninkrijk; wereldwijd CDN en doorgifte naar de VS",
     "machine": true
   },
+  "tidal": {
+    "purpose": "Speelt ingesloten muziek en video's af.",
+    "country": "EER, VS en andere landen",
+    "machine": true
+  },
   "tidio": {
     "purpose": "Livechat.",
     "country": "EER, VS en andere landen",
@@ -6100,6 +6327,11 @@
   "timify": {
     "purpose": "Laat u afspraken maken.",
     "country": "EU (Duitsland) en VS",
+    "machine": true
+  },
+  "tito": {
+    "purpose": "Laat bezoekers zich aanmelden en tickets voor evenementen kopen.",
+    "country": "EU (Ierland); mogelijke doorgifte buiten de EER",
     "machine": true
   },
   "toast": {
@@ -6173,6 +6405,18 @@
   "transistor": {
     "purpose": "Speelt ingesloten podcasts af.",
     "country": "VS en andere landen",
+    "machine": true
+  },
+  "travelpayouts": {
+    "purpose": "Toont reiswidgets en volgt affiliatelinks.",
+    "country": "VS (AWS) en Hongkong",
+    "cookies": {
+      "am_user_session": "Koppelt de acties van een bezoeker binnen één browsersessie.",
+      "bb-session": "Onthoudt dat een gerichte reisaanbieding is getoond.",
+      "bb-session-2": "Onthoudt dat een tweede reisaanbieding is getoond.",
+      "bb-mobile-first-opened": "Beperkt hoe snel een tweede aanbieding op mobiele apparaten opent.",
+      "bb-second-trigger-delay": "Stelt het tonen van een tweede gerichte reisaanbieding uit."
+    },
     "machine": true
   },
   "trengo": {

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "bitpay",
+  "version": 1,
+  "name": "BitPay",
+  "provider": "BitPay B.V.",
+  "category": "essential",
+  "purpose": "Processes cryptocurrency payments.",
+  "privacyUrl": "https://www.bitpay.com/bv/legal/privacy",
+  "dataCountry": "Netherlands, USA and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "bitpay.com/bitpay.min.js",
+      "bitpay.com/bitpay.js",
+      "test.bitpay.com/bitpay.min.js",
+      "test.bitpay.com/bitpay.js",
+      "bitpay.com/cdn/",
+      "test.bitpay.com/cdn/"
+    ],
+    "frames": [
+      "bitpay.com/invoice",
+      "test.bitpay.com/invoice"
+    ],
+    "inline": [
+      "bitpay.showInvoice(",
+      "bitpay.onModalWillEnter(",
+      "bitpay.onModalWillLeave(",
+      "bitpay.enableTestMode("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "bitpay-checkout-for-woocommerce/index.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.bitpay.com/bv/legal/privacy",
+    "https://www.bitpay.com/about/privacy",
+    "https://www.bitpay.com/bv/legal/cookie-policy",
+    "https://developer.bitpay.com/docs/display-invoice",
+    "https://developer.bitpay.com/docs/checkout-page",
+    "https://bitpay.com/bitpay.min.js",
+    "https://test.bitpay.com/bitpay.min.js",
+    "https://bitpay.com/cdn/en_US/bp-btn-pay-currencies.svg",
+    "https://wordpress.org/plugins/bitpay-checkout-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/bitpay-checkout-for-woocommerce/tags/7.1.7/index.php",
+    "https://www.dataprivacyframework.gov/participant/3702"
+  ],
+  "checked": "2026-12-24"
+}

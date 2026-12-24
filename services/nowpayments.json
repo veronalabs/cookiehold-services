@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "nowpayments",
+  "version": 1,
+  "name": "NOWPayments",
+  "provider": "FD Transfers LLC",
+  "category": "essential",
+  "purpose": "Processes cryptocurrency payments and donations.",
+  "privacyUrl": "https://nowpayments.io/doc/fd-privacy-policy.pdf",
+  "dataCountry": "Saint Vincent and the Grenadines and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "nowpayments.io/js/payment-widget.js",
+      "nowpayments.io/js/donation-widget.js",
+      "nowpayments.io/images/embeds/",
+      "api.nowpayments.io",
+      "api-sandbox.nowpayments.io",
+      "account-api.nowpayments.io"
+    ],
+    "frames": [
+      "nowpayments.io/embeds/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "nowpayments-for-woocommerce/nowpayments-for-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://nowpayments.io/doc/fd-privacy-policy.pdf",
+    "https://nowpayments.io/doc/fd-cookie-policy.pdf",
+    "https://nowpayments.io/doc/fd-tos.pdf",
+    "https://nowpayments.io/payment-widget",
+    "https://nowpayments.io/donation-tools",
+    "https://nowpayments.io/embeds/payment-widget",
+    "https://nowpayments.io/embeds/donation-widget",
+    "https://nowpayments.io/embeds/widget-with-inputs",
+    "https://nowpayments.io/js/payment-widget.js",
+    "https://nowpayments.io/js/donation-widget.js",
+    "https://nowpayments.io/images/embeds/donation-button-black.svg",
+    "https://wordpress.org/plugins/nowpayments-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/nowpayments-for-woocommerce/trunk/nowpayments-for-woocommerce.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "appointlet",
+  "version": 1,
+  "name": "Appointlet",
+  "provider": "Appointlet, LLC",
+  "category": "functional",
+  "purpose": "Shows an embedded booking calendar.",
+  "privacyUrl": "https://www.appointlet.com/privacy-policy",
+  "dataCountry": "USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "js.appointlet.com",
+      "www.appointletcdn.com",
+      "dje0x8zlxc38k.cloudfront.net/loaders/s-min.js"
+    ],
+    "frames": [
+      "appt.link",
+      "appointlet.com"
+    ],
+    "inline": [
+      "new Appointlet(",
+      "new window.Appointlet("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "appointlet/appointlet.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.appointlet.com/privacy-policy",
+    "https://www.appointlet.com/terms-and-conditions",
+    "https://intercom.help/appointlet/en/articles/63297-privacy-policy",
+    "https://intercom.help/appointlet/en/articles/63295-terms-conditions",
+    "https://intercom.help/appointlet/en/articles/1898110-gdpr-and-ccpa-compliance",
+    "https://intercom.help/appointlet/en/articles/1996576-share-your-booking-page-on-a-website",
+    "https://intercom.help/appointlet/en/articles/4374520-subprocessors",
+    "https://js.appointlet.com/",
+    "https://js.appointlet.com/styles.css",
+    "https://appt.link/",
+    "https://www.npmjs.com/package/@appointlet/appointlet.js",
+    "https://wordpress.org/plugins/appointlet/",
+    "https://plugins.svn.wordpress.org/appointlet/trunk/appointlet.php",
+    "https://plugins.svn.wordpress.org/appointlet/trunk/views/widget.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

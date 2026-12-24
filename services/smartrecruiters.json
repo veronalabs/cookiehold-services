@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "smartrecruiters",
+  "version": 1,
+  "name": "SmartRecruiters",
+  "provider": "SmartRecruiters, Inc.",
+  "category": "functional",
+  "purpose": "Shows embedded job listings.",
+  "privacyUrl": "https://www.smartrecruiters.com/legal/general-privacy-policy/",
+  "dataCountry": "EU (Germany), USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "static.smartrecruiters.com/job-widget/",
+      "api.smartrecruiters.com/job-api/public/search/",
+      "api.smartrecruiters.com/v1/companies/",
+      "js-www.smartrecruiters.com",
+      "c.smartrecruiters.com"
+    ],
+    "frames": [
+      "jobs.smartrecruiters.com",
+      "careers.smartrecruiters.com"
+    ],
+    "inline": [
+      "static.smartrecruiters.com/job-widget/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "lscache-spl-utils-translate*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.smartrecruiters.com/legal/general-privacy-policy/",
+    "https://www.smartrecruiters.com/legal/candidate-privacy-policy/",
+    "https://www.smartrecruiters.com/legal/cookie-policy/",
+    "https://www.smartrecruiters.com/legal/subprocessors/",
+    "https://www.smartrecruiters.com/legal/further-information-for-users-according-special-regions/",
+    "https://www.smartrecruiters.com/legal/imprint/",
+    "https://developers.smartrecruiters.com/docs/posting-api",
+    "https://static.smartrecruiters.com/job-widget/1.6.10/script/smart_widget.js",
+    "https://static.smartrecruiters.com/job-widget/1.6.10/script/spl.bundle.min.js",
+    "https://api.smartrecruiters.com/job-api/public/search/widgets/SmartRecruiters/postings?dcr_ci=SmartRecruiters",
+    "https://api.smartrecruiters.com/v1/companies/SmartRecruiters/postings?limit=1",
+    "https://www.dataprivacyframework.gov/participant/444"
+  ],
+  "checked": "2026-12-24"
+}

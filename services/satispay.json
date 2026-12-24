@@ -1,0 +1,52 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "satispay",
+  "version": 1,
+  "name": "Satispay",
+  "provider": "Satispay Europe S.A.",
+  "category": "essential",
+  "purpose": "Processes online payments with Satispay.",
+  "privacyUrl": "https://www.satispay.com/en-lu/legal-hub/privacy-policy/general/",
+  "dataCountry": "EU; possible transfers outside EU/EEA",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "online.satispay.com"
+    ],
+    "inline": [
+      "SatispayWebButton.configure("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "web-button-session-id",
+      "lifetime": "Session",
+      "purpose": "Maintains the payment session."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "woo-satispay/woo-satispay.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.satispay.com/en-lu/legal-hub/privacy-policy/general/",
+    "https://www.satispay.com/en-lu/legal-hub/privacy-policy/cookies/",
+    "https://developers.satispay.com/docs/web-button-pay",
+    "https://developers.satispay.com/docs/web-button-auth",
+    "https://online.satispay.com/web-button.js",
+    "https://staging.online.satispay.com/web-button.js",
+    "https://online.satispay.com/images/en-pay-red.svg",
+    "https://wordpress.org/plugins/woo-satispay/",
+    "https://plugins.svn.wordpress.org/woo-satispay/trunk/woo-satispay.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

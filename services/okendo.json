@@ -1,0 +1,70 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "okendo",
+  "version": 1,
+  "name": "Okendo",
+  "provider": "Okendo Pty Ltd",
+  "category": "media",
+  "purpose": "Shows customer reviews, ratings and rewards.",
+  "privacyUrl": "https://okendo.io/legal-end-users/privacy/",
+  "dataCountry": "Australia, USA and Canada",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn-static.okendo.io",
+      "d3hw6dc1ow8pp2.cloudfront.net",
+      "d3g5hqndtiniji.cloudfront.net",
+      "surveys.okendo.io",
+      "api.okendo.io",
+      "media-dynamic.okendo.io",
+      "reviews.okendo.io",
+      "okendo.reviews"
+    ],
+    "inline": [
+      "window.okeWidgetApi",
+      "okeReviewsWidgetOnInit",
+      "okeReferralSettings"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "okeUserId",
+    "okeReviews-widget-votes",
+    "okeReviews-review-helpfulness-votes",
+    "okeLoyalty-member",
+    "okeReferrals-referrals-data",
+    "okeReferrals-impressions",
+    "okeQuizzes",
+    "okeSurveys-*",
+    "okendo-cart-contents"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://okendo.io/legal-end-users/privacy/",
+    "https://okendo.io/legal-merchants/privacy/",
+    "https://okendo.io/legal-merchants/dpa/",
+    "https://okendo.io/legal-merchants/sub-processors/",
+    "https://okendo.io/gdpr-faq/",
+    "https://support.okendo.io/en/articles/7972771-installing-referrals-widget-headless",
+    "https://docs.okendo.io/docs/on-site/advanced-widget-installs/installing-quizzes-on-headless-instances",
+    "https://docs.okendo.io/docs/on-site/advanced-widget-installs/installing-connect-surveys-on-headless-instances",
+    "https://docs.okendo.io/docs/on-site/storefront-javascript-api/widget-plus-window-api",
+    "https://cdn-static.okendo.io/reviews-widget-plus/js/okendo-reviews.js",
+    "https://cdn-static.okendo.io/reviews-widget-plus/js/modules/helpful-voting.3aa5316b.js",
+    "https://cdn-static.okendo.io/referrals/js/referrals-app.js",
+    "https://d3hw6dc1ow8pp2.cloudfront.net/reviewsWidget.min.js",
+    "https://d3hw6dc1ow8pp2.cloudfront.net/referrals/js/referrals-api.js",
+    "https://surveys.okendo.io/js/okendo-connect.quizzes.js",
+    "https://surveys.okendo.io/js/okendo-connect.headless.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

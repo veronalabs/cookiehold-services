@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "retently",
+  "version": 1,
+  "name": "Retently",
+  "provider": "Remsys, Inc.",
+  "category": "functional",
+  "purpose": "Collects feedback through website surveys.",
+  "privacyUrl": "https://www.retently.com/legal/privacy/",
+  "dataCountry": "EU (Germany) and USA; possible transfers to other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.retently.com",
+      "app.retently.com/api/remote/tracking/"
+    ],
+    "inline": [
+      "cdn.retently.com/public/components/embed/sdk.min.js",
+      "retently-jssdk",
+      "window.retently",
+      "window._reRetentlyApiUrl"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_rt_vid",
+      "lifetime": "1 year",
+      "purpose": "Identifies anonymous visitors for survey widgets."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.retently.com/legal/privacy/",
+    "https://www.retently.com/legal/terms/",
+    "https://www.retently.com/legal/dpa/",
+    "https://www.retently.com/legal/gdpr/",
+    "https://www.retently.com/security/",
+    "https://help.retently.com/en/articles/5951853-in-app-survey-script-installation",
+    "https://help.retently.com/en/articles/16147621-feedback-button-script-installation",
+    "https://help.retently.com/en/articles/14461978-how-to-set-up-an-embed-survey-in-retently",
+    "https://cdn.retently.com/public/components/embed/sdk.min.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

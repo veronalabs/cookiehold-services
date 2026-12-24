@@ -1,0 +1,63 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "powerreviews",
+  "version": 1,
+  "name": "PowerReviews",
+  "provider": "PowerReviews, Inc.",
+  "category": "media",
+  "purpose": "Shows customer reviews, ratings and Q&A.",
+  "privacyUrl": "https://syndigo.com/legal/privacy-notice/",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "ui.powerreviews.com",
+      "display.powerreviews.com",
+      "display-api.powerreviews.io",
+      "static.powerreviews.com",
+      "t.powerreviews.com",
+      "media.powerreviews.com",
+      "images.powerreviews.com",
+      "readservices-b2c.powerreviews.com",
+      "writeservices.powerreviews.com",
+      "services.powerreviews.com",
+      "akaui.powerreviews.com"
+    ],
+    "inline": [
+      "POWERREVIEWS.display.render(",
+      "POWERREVIEWS.tracker.createTracker(",
+      "ui.powerreviews.com/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "__pr.*",
+      "lifetime": "30 days",
+      "purpose": "Identifies visitors to measure review interactions."
+    }
+  ],
+  "storage": [
+    "powerreviews"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://syndigo.com/legal/privacy-notice/",
+    "https://syndigo.com/legal/cookie-notice/",
+    "https://syndigo.com/legal/client-dpa-europe/",
+    "https://ui.powerreviews.com/stable/4.1/ui.js",
+    "https://ui.powerreviews.com/stable/4.0/ui.js",
+    "https://ui.powerreviews.com/tag-builds/10592/4.1/js/chunks/engine.js",
+    "https://ui.powerreviews.com/tag-builds/10592/4.1/js/chunks/qa-display.js",
+    "https://static.powerreviews.com/t/v1/tracker.js",
+    "https://www.dataprivacyframework.gov/participant/4822"
+  ],
+  "checked": "2026-12-24"
+}

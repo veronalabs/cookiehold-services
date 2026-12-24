@@ -380,6 +380,11 @@
     "country": "USA (EU-US Data Privacy Framework)",
     "machine": true
   },
+  "amazon-music": {
+    "purpose": "Spielt eingebettete Musik und Podcasts ab.",
+    "country": "USA (EU-US Data Privacy Framework)",
+    "machine": true
+  },
   "amazon-pay": {
     "purpose": "Verarbeitet Zahlungen über Ihr Amazon-Konto.",
     "cookies": {
@@ -452,6 +457,11 @@
   "apple-sign-in": {
     "purpose": "Ermöglicht die Anmeldung mit einem Apple Account.",
     "country": "USA und weitere Länder",
+    "machine": true
+  },
+  "appointlet": {
+    "purpose": "Zeigt einen eingebetteten Buchungskalender an.",
+    "country": "USA",
     "machine": true
   },
   "arcgis": {
@@ -679,6 +689,17 @@
     },
     "machine": true
   },
+  "behance": {
+    "purpose": "Zeigt eingebettete Kreativ-Portfolios und Projekte an.",
+    "country": "Weltweit, einschließlich USA (EU-US Data Privacy Framework)",
+    "cookies": {
+      "gk_suid": "Identifiziert die Browsersitzung auf Behance.",
+      "gki": "Speichert Funktions- und Sitzungsstatus für Behance.",
+      "bcp": "Schützt Behance-Anfragen vor Cross-Site Request Forgery.",
+      "bcp_generated": "Hält fest, wann das Behance-Sicherheitstoken erstellt wurde."
+    },
+    "machine": true
+  },
   "bestprice": {
     "purpose": "Misst Verkäufe und zeigt BestPrice-Siegel an.",
     "cookies": {
@@ -713,6 +734,11 @@
   "birdeye": {
     "purpose": "Zeigt Kundenbewertungen und bietet einen Chat an.",
     "country": "USA (EU-US Data Privacy Framework)",
+    "machine": true
+  },
+  "bitpay": {
+    "purpose": "Verarbeitet Zahlungen mit Kryptowährungen.",
+    "country": "Niederlande, USA und weitere Länder",
     "machine": true
   },
   "bitrix24": {
@@ -857,6 +883,14 @@
     "cookies": {
       "ab.storage.*": "Unterscheidet Besucher, Geräte und Sitzungen.",
       "ab.optOut": "Merkt sich den Widerspruch des Besuchers."
+    },
+    "machine": true
+  },
+  "breezy-hr": {
+    "purpose": "Zeigt eingebettete Stellenangebote an.",
+    "country": "USA (EU-US Data Privacy Framework) und EU (Deutschland, Irland, Belgien)",
+    "cookies": {
+      "embed_source": "Identifiziert das eingebettete Stellen-Widget als Verweisquelle."
     },
     "machine": true
   },
@@ -1676,6 +1710,15 @@
     },
     "machine": true
   },
+  "demandbase": {
+    "purpose": "Erkennt besuchende Unternehmen für Marketingzwecke.",
+    "country": "USA und weitere Länder",
+    "cookies": {
+      "tuuid": "Identifiziert den Browser für B2B-Werbung und -Analyse.",
+      "tuuid_lu": "Hält fest, wann Kennungen mit Partnern synchronisiert wurden."
+    },
+    "machine": true
+  },
   "digiaccess": {
     "purpose": "Fügt der Seite Werkzeuge für Barrierefreiheit hinzu.",
     "country": "EU (Deutschland)",
@@ -1751,6 +1794,19 @@
     "purpose": "Ermöglicht die Auswahl einer Paketabholstelle.",
     "machine": true
   },
+  "dreamdata": {
+    "purpose": "Misst Besuche zur B2B-Umsatzzuordnung.",
+    "country": "EU und USA (EU-US Data Privacy Framework)",
+    "cookies": {
+      "dd_anonymous_id": "Unterscheidet Besucher über mehrere Besuche hinweg.",
+      "dd_user_id": "Identifiziert einen bekannten Besucher über mehrere Besuche hinweg.",
+      "dd_group_id": "Identifiziert das Unternehmen des Besuchers über mehrere Besuche hinweg.",
+      "ajs_anonymous_id": "Unterscheidet Besucher im Kompatibilitätsmodus.",
+      "ajs_user_id": "Identifiziert einen bekannten Besucher im Kompatibilitätsmodus.",
+      "ajs_group_id": "Identifiziert das Unternehmen des Besuchers im Kompatibilitätsmodus."
+    },
+    "machine": true
+  },
   "drip": {
     "purpose": "Erfasst Besuche für automatisierte E-Mails.",
     "country": "USA und weitere Länder (EU-US Data Privacy Framework)",
@@ -1817,6 +1873,11 @@
   },
   "easypay": {
     "purpose": "Verarbeitet Online-Zahlungen.",
+    "machine": true
+  },
+  "ebanx": {
+    "purpose": "Verarbeitet Online-Zahlungen.",
+    "country": "Brasilien, USA, Lateinamerika und weitere Länder",
     "machine": true
   },
   "ecomail": {
@@ -1978,6 +2039,14 @@
     "country": "USA (EU-US Data Privacy Framework)",
     "machine": true
   },
+  "factors-ai": {
+    "purpose": "Erkennt besuchende Unternehmen für die Zuordnung.",
+    "country": "USA (EU-US Data Privacy Framework) und weitere Länder",
+    "cookies": {
+      "_fuid": "Identifiziert Besucher sitzungsübergreifend für die Zuordnung."
+    },
+    "machine": true
+  },
   "fareharbor": {
     "purpose": "Ermöglicht die Buchung von Touren und Aktivitäten.",
     "country": "USA, Malta und Philippinen",
@@ -2066,6 +2135,11 @@
   "fillout": {
     "purpose": "Zeigt eingebettete Formulare an.",
     "country": "USA; optionales EU-Hosting bei Team- und Enterprise-Tarifen",
+    "machine": true
+  },
+  "fingerprint": {
+    "purpose": "Identifiziert Geräte zur Erkennung von Bots und Betrug.",
+    "country": "USA, EU (Deutschland) oder Indien, je nach Region",
     "machine": true
   },
   "firstpromoter": {
@@ -2792,6 +2866,17 @@
     },
     "machine": true
   },
+  "humanitix": {
+    "purpose": "Ermöglicht Besuchern, Veranstaltungstickets zu kaufen.",
+    "country": "Australien; Übermittlungen nach Neuseeland, in die USA und nach Kanada",
+    "cookies": {
+      "uf-anonymousId": "Identifiziert anonyme Besucher für die Humanitix-Analyse.",
+      "uf-userId": "Verknüpft die Analysesitzung eines Besuchers nach dessen Identifizierung.",
+      "uf-sessionId": "Identifiziert die aktive Sitzung eines Besuchers für die Humanitix-Analyse.",
+      "ufeid": "Identifiziert die Sitzung eines Besuchers für die Humanitix-Analyse."
+    },
+    "machine": true
+  },
   "hyperpay": {
     "purpose": "Verarbeitet Online-Zahlungen.",
     "country": "Saudi-Arabien und weitere Länder",
@@ -2826,6 +2911,15 @@
       "IDX-currentPage": "Speichert Angaben zur aktuellen Immobilienseite.",
       "IDX-searchPageViewCount": "Zählt Aufrufe von Immobiliensuchseiten.",
       "IDX-currentSearchPage": "Merkt sich die aktuelle Immobiliensuchseite."
+    },
+    "machine": true
+  },
+  "iheartradio": {
+    "purpose": "Spielt eingebettetes Live-Radio und Podcasts ab.",
+    "cookies": {
+      "pid": "Speichert die anonyme iHeartRadio-Profil-ID.",
+      "aid": "Speichert die anonyme iHeartRadio-Sitzungs-ID.",
+      "auuid": "Speichert die anonyme iHeartRadio-Benutzer-ID."
     },
     "machine": true
   },
@@ -3040,6 +3134,14 @@
     },
     "machine": true
   },
+  "jazzhr": {
+    "purpose": "Zeigt eingebettete Stellenangebote an.",
+    "country": "USA (EU-US Data Privacy Framework), EU und weitere Länder",
+    "cookies": {
+      "SF_PHPSESSID": "Hält den Sitzungsstatus für eingebettete Stellen-Widgets aufrecht."
+    },
+    "machine": true
+  },
   "jentis": {
     "purpose": "Erfasst Analysen über serverseitiges Tracking.",
     "country": "EU",
@@ -3100,6 +3202,14 @@
   "juicer": {
     "purpose": "Zeigt eingebettete Social-Media-Feeds an.",
     "country": "USA",
+    "machine": true
+  },
+  "junip": {
+    "purpose": "Zeigt Kundenbewertungen und Benotungen für Produkte an.",
+    "country": "Kanada, USA und weitere Länder",
+    "cookies": {
+      "junipBreakCache": "Umgeht das Caching des Bewertungs-Widgets bei der Theme-Vorschau."
+    },
     "machine": true
   },
   "jw-player": {
@@ -3199,6 +3309,11 @@
   },
   "ko-fi": {
     "purpose": "Zeigt ein Trinkgeld-Widget an.",
+    "machine": true
+  },
+  "koalendar": {
+    "purpose": "Zeigt einen eingebetteten Buchungskalender an.",
+    "country": "USA, EU/EWR und weitere Länder",
     "machine": true
   },
   "koko-analytics": {
@@ -3728,6 +3843,17 @@
     "country": "USA (EU-US Data Privacy Framework) und weitere Länder",
     "machine": true
   },
+  "mentimeter": {
+    "purpose": "Zeigt eingebettete Präsentationen und Umfrageergebnisse an.",
+    "country": "EU, Vereinigtes Königreich und USA",
+    "cookies": {
+      "visitorToken": "Identifiziert Besucher über eingebettete Präsentationen hinweg.",
+      "mm-user-locale": "Merkt sich die bevorzugte Sprache des Besuchers.",
+      "menti_confidence_overrides": "Speichert Abweichungen in der Funktionskonfiguration.",
+      "participant-access-token": "Autorisiert eine Teilnehmersitzung auf menti.com."
+    },
+    "machine": true
+  },
   "mercado-pago": {
     "purpose": "Verarbeitet Zahlungen und verhindert Betrug.",
     "cookies": {
@@ -4114,14 +4240,29 @@
     "country": "EU (Deutschland)",
     "machine": true
   },
+  "nowpayments": {
+    "purpose": "Verarbeitet Zahlungen und Spenden mit Kryptowährungen.",
+    "country": "St. Vincent und die Grenadinen und weitere Länder",
+    "machine": true
+  },
   "nuvei": {
     "purpose": "Verarbeitet Online-Zahlungen.",
     "country": "Kanada, USA, Vereinigtes Königreich, EWR und weitere Länder",
     "machine": true
   },
+  "observable": {
+    "purpose": "Zeigt eingebettete interaktive Notebooks und Diagramme an.",
+    "country": "USA",
+    "machine": true
+  },
   "odysee": {
     "purpose": "Zeigt eingebettete Videos an.",
     "country": "USA und weitere Länder",
+    "machine": true
+  },
+  "okendo": {
+    "purpose": "Zeigt Kundenbewertungen, Benotungen und Prämien an.",
+    "country": "Australien, USA und Kanada",
     "machine": true
   },
   "okta": {
@@ -4444,12 +4585,21 @@
     "country": "Europa (Rechenzentren in den Niederlanden)",
     "machine": true
   },
+  "paydock": {
+    "purpose": "Verarbeitet Online-Zahlungen.",
+    "country": "Vereinigtes Königreich, EU/EWR, Australien, USA und weitere Länder",
+    "machine": true
+  },
   "payfast": {
     "purpose": "Verarbeitet Online-Zahlungen.",
     "machine": true
   },
   "payfast-promo": {
     "purpose": "Zeigt Zahlungsoptionen für den Kauf mit späterer Zahlung an.",
+    "machine": true
+  },
+  "payhere": {
+    "purpose": "Verarbeitet Online-Zahlungen.",
     "machine": true
   },
   "paymob": {
@@ -4638,6 +4788,14 @@
     "country": "EU (Deutschland)",
     "machine": true
   },
+  "pitch": {
+    "purpose": "Zeigt eingebettete Präsentationen an.",
+    "country": "EU und USA",
+    "cookies": {
+      "VIEWER_COUNTRY": "Speichert den Ländercode des Besuchers."
+    },
+    "machine": true
+  },
   "piwik-pro": {
     "purpose": "Misst Besuche und Conversions.",
     "country": "EU (Schweden, Deutschland, Niederlande oder Frankreich); USA oder Hongkong, falls gewählt",
@@ -4762,11 +4920,31 @@
     },
     "machine": true
   },
+  "powerreviews": {
+    "purpose": "Zeigt Kundenbewertungen, Benotungen sowie Fragen und Antworten an.",
+    "country": "USA (EU-US Data Privacy Framework) und weitere Länder",
+    "cookies": {
+      "__pr.*": "Identifiziert Besucher, um Interaktionen mit Bewertungen zu messen."
+    },
+    "machine": true
+  },
   "powr": {
     "purpose": "Zeigt eingebettete Inhalte und interaktive Widgets an.",
     "country": "USA und weitere Länder",
     "cookies": {
       "powr_form_*": "Verhindert wiederholte Formularübermittlungen."
+    },
+    "machine": true
+  },
+  "pretix": {
+    "purpose": "Ermöglicht Besuchern, Veranstaltungstickets zu kaufen.",
+    "country": "Deutschland (EU); E-Mail-Routing innerhalb des EWR",
+    "cookies": {
+      "pretix_widget_*": "Merkt sich die Ticket-Warenkorb-ID des Besuchers im eingebetteten Widget.",
+      "__Host-pretix_csrftoken": "Schützt Formularübermittlungen im Ticketshop vor Cross-Site Request Forgery.",
+      "__Host-pretix_session": "Behält die Ticketshop-Sitzung und den Warenkorb des Besuchers beim Seitenwechsel bei.",
+      "pretix_language": "Merkt sich die vom Besucher gewählte Sprache im Ticketshop.",
+      "__proxy_session": "Steuert die Kapazität des Ticketshops bei hoher Auslastung auf pretix Hosted."
     },
     "machine": true
   },
@@ -5050,6 +5228,14 @@
     "country": "USA, EWR, Vereinigtes Königreich, Kanada, Australien und weitere Länder",
     "machine": true
   },
+  "retently": {
+    "purpose": "Sammelt Feedback über Befragungen auf der Website.",
+    "country": "EU (Deutschland) und USA; mögliche Übermittlungen in weitere Länder",
+    "cookies": {
+      "_rt_vid": "Identifiziert anonyme Besucher für Befragungs-Widgets."
+    },
+    "machine": true
+  },
   "reverbnation": {
     "purpose": "Spielt eingebettete Audioinhalte ab.",
     "country": "Singapur und USA",
@@ -5206,6 +5392,14 @@
   "sameday": {
     "purpose": "Ermöglicht die Auswahl einer Paketstation beim Bezahlvorgang.",
     "country": "EU (Rumänien)",
+    "machine": true
+  },
+  "satispay": {
+    "purpose": "Verarbeitet Online-Zahlungen mit Satispay.",
+    "country": "EU; mögliche Übermittlungen außerhalb von EU/EWR",
+    "cookies": {
+      "web-button-session-id": "Hält die Zahlungssitzung aufrecht."
+    },
     "machine": true
   },
   "savvycal": {
@@ -5552,6 +5746,11 @@
     },
     "machine": true
   },
+  "smartrecruiters": {
+    "purpose": "Zeigt eingebettete Stellenangebote an.",
+    "country": "EU (Deutschland), USA (EU-US Data Privacy Framework) und weitere Länder",
+    "machine": true
+  },
   "smartsupp": {
     "purpose": "Live-Chat.",
     "country": "EU, USA und weitere Länder",
@@ -5608,6 +5807,14 @@
   "snapwidget": {
     "purpose": "Zeigt Social-Media-Feeds und Bewertungen an.",
     "country": "USA und weitere Länder",
+    "machine": true
+  },
+  "snitcher": {
+    "purpose": "Erkennt Unternehmen, die die Website besuchen.",
+    "country": "EU (Deutschland)",
+    "cookies": {
+      "snitcher_device_id": "Erkennt wiederkehrende Browser über mehrere Besuche hinweg."
+    },
     "machine": true
   },
   "snowplow": {
@@ -6021,6 +6228,16 @@
     },
     "machine": true
   },
+  "teamtailor": {
+    "purpose": "Zeigt eingebettete Stellenangebote an.",
+    "country": "EU (Irland), USA oder Australien; mögliche Übermittlungen in weitere Länder",
+    "cookies": {
+      "_tt_session": "Hält den Sitzungsstatus auf eingebetteten Karriereseiten aufrecht.",
+      "_ttCookiePermissions": "Speichert Einstellungen zur Cookie-Einwilligung.",
+      "_ttAnalytics": "Misst Besuche auf eingebetteten Karriereseiten."
+    },
+    "machine": true
+  },
   "ted": {
     "purpose": "Zeigt eingebettete TED-Vorträge an.",
     "machine": true
@@ -6030,6 +6247,11 @@
     "cookies": {
       "stel_dt": "Merkt sich Ihre Zeitzone."
     },
+    "machine": true
+  },
+  "telemetrydeck": {
+    "purpose": "Misst Besuche und Nutzung ohne Cookies.",
+    "country": "EU",
     "machine": true
   },
   "telr": {
@@ -6069,6 +6291,11 @@
     "country": "EU (Irland, Frankreich), Vereinigtes Königreich; weltweites CDN und Übermittlungen in die USA",
     "machine": true
   },
+  "tidal": {
+    "purpose": "Spielt eingebettete Musik und Videos ab.",
+    "country": "EWR, USA und weitere Länder",
+    "machine": true
+  },
   "tidio": {
     "purpose": "Live-Chat.",
     "country": "EWR, USA und weitere Länder",
@@ -6100,6 +6327,11 @@
   "timify": {
     "purpose": "Ermöglicht Ihnen, Termine zu buchen.",
     "country": "EU (Deutschland) und USA",
+    "machine": true
+  },
+  "tito": {
+    "purpose": "Ermöglicht Registrierung und Kauf von Veranstaltungstickets.",
+    "country": "EU (Irland); mögliche Übermittlungen außerhalb des EWR",
     "machine": true
   },
   "toast": {
@@ -6173,6 +6405,18 @@
   "transistor": {
     "purpose": "Spielt eingebettete Podcasts ab.",
     "country": "USA und weitere Länder",
+    "machine": true
+  },
+  "travelpayouts": {
+    "purpose": "Zeigt Reise-Widgets an und erfasst Partnerlinks.",
+    "country": "USA (AWS) und Hongkong",
+    "cookies": {
+      "am_user_session": "Verknüpft die Aktionen eines Besuchers innerhalb einer Browsersitzung.",
+      "bb-session": "Merkt sich, dass ein gezieltes Reiseangebot angezeigt wurde.",
+      "bb-session-2": "Merkt sich, dass ein zweites Reiseangebot angezeigt wurde.",
+      "bb-mobile-first-opened": "Begrenzt, wie schnell sich auf Mobilgeräten ein zweites Angebot öffnet.",
+      "bb-second-trigger-delay": "Verzögert die Anzeige eines zweiten gezielten Reiseangebots."
+    },
     "machine": true
   },
   "trengo": {

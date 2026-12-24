@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "ebanx",
+  "version": 1,
+  "name": "EBANX",
+  "provider": "EBANX Ltda.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://trustcenter.ebanx.com/en-US/privacy/ebanx-privacy-notice",
+  "dataCountry": "Brazil, USA, Latin America and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "ebanx-js.ebanx.com",
+      "ui-elements.ebanx.com",
+      "cdn.ebanx.com",
+      "js.ebanx.com",
+      "api-diamond.ebanxpay.com",
+      "api-local-latam.ebanx.com",
+      "sandbox-local-latam.ebanx.com",
+      "sandbox.ebanx.com",
+      "customer-frontier.ebanx.com",
+      "customer.ebanx.com",
+      "api.ebanxpay.com",
+      "sandbox.ebanxpay.com"
+    ],
+    "inline": [
+      "EBANX.init(",
+      "EBANX.cardTokenizer.",
+      "EBANX.dropin.",
+      "EBANX.config.setPublishableKey(",
+      "EBANX.card.createToken("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "ebanx-local-payment-gateway-for-woocommerce/woocommerce-gateway-ebanx.php",
+      "ebanx-payment-gateway-for-woocommerce/woocommerce-gateway-ebanx.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://trustcenter.ebanx.com/en-US/privacy/ebanx-privacy-notice",
+    "https://trustcenter.ebanx.com/en-US/privacy",
+    "https://trustcenter.ebanx.com/en-US/third-parties",
+    "https://trustcenter.ebanx.com/en-US/legal",
+    "https://docs.ebanx.com/docs/pay-in/features/ebanx-js",
+    "https://docs.ebanx.com/docs/pay-in/processing/drop-in",
+    "https://docs.ebanx.com/docs/pay-in/features/cards/tokenization/tokenization-ebanx-js",
+    "https://ebanx-js.ebanx.com/latest/dist/ebanx.min.js",
+    "https://ui-elements.ebanx.com/",
+    "https://wordpress.org/plugins/ebanx-local-payment-gateway-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/ebanx-local-payment-gateway-for-woocommerce/trunk/woocommerce-gateway-ebanx.php",
+    "https://plugins.svn.wordpress.org/ebanx-local-payment-gateway-for-woocommerce/trunk/assets/js/credit-card.js",
+    "https://wordpress.org/plugins/ebanx-payment-gateway-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/ebanx-payment-gateway-for-woocommerce/trunk/woocommerce-gateway-ebanx.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

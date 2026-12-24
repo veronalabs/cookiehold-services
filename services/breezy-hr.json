@@ -1,0 +1,60 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "breezy-hr",
+  "version": 1,
+  "name": "Breezy HR",
+  "provider": "Breezy HR, Inc.",
+  "category": "functional",
+  "purpose": "Shows embedded job listings.",
+  "privacyUrl": "https://breezy.hr/privacy",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and EU (Germany, Ireland, Belgium)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "breezy.hr/embed/js",
+      "breezy.hr/json",
+      "assets-cdn.breezy.hr"
+    ],
+    "frames": [
+      "breezy.hr"
+    ],
+    "inline": [
+      "BrzyHr.Iframe.load",
+      "_BrzyHr.load"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "embed_source",
+      "lifetime": "Session",
+      "purpose": "Identifies the embedded jobs widget as the referral source."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://breezy.hr/privacy",
+    "https://ltgplc.com/privacy-notice/",
+    "https://breezy.hr/policies/terms",
+    "https://ltgplc.com/data-protection-addendum/",
+    "https://ltgplc.com/sub-processor-list/",
+    "https://ltgplc.com/trust-center/",
+    "https://help.breezy.hr/en/articles/5376777-embedding-jobs-on-your-website",
+    "https://help.breezy.hr/en/articles/5558059-gdpr-data-processing-addendum",
+    "https://breezy.breezy.hr/embed/js",
+    "https://breezy.breezy.hr/embed/js?inline=true",
+    "https://breezy.breezy.hr/embed/positions",
+    "https://breezy.breezy.hr/json",
+    "https://assets-cdn.breezy.hr/breezy-portal/javascripts/embed/window.js",
+    "https://www.dataprivacyframework.gov/participant/8719"
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "payhere",
+  "version": 1,
+  "name": "PayHere",
+  "provider": "PayHere (Private) Limited",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.payhere.lk/privacy",
+  "dataCountry": "",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "www.payhere.lk/lib/payhere.js",
+      "www.payhere.lk/lib/payhere-2.0.js",
+      "www.payhere.lk/pay/",
+      "sandbox.payhere.lk/pay/",
+      "www.payhere.lk/stagingpay/"
+    ],
+    "inline": [
+      "payhere.startPayment(",
+      "payhere.onCompleted",
+      "payhere.onDismissed",
+      "payhere.onError"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "payhere-payment-gateway/payhere-payment-gateway.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.payhere.lk/privacy",
+    "https://www.payhere.lk/legal",
+    "https://www.payhere.lk/lib/payhere.js",
+    "https://www.payhere.lk/lib/payhere-2.0.js",
+    "https://wordpress.org/plugins/payhere-payment-gateway/",
+    "https://plugins.svn.wordpress.org/payhere-payment-gateway/trunk/payhere-payment-gateway.php",
+    "https://plugins.svn.wordpress.org/payhere-payment-gateway/trunk/public/js/payhere-checkout-sale.js",
+    "https://plugins.svn.wordpress.org/payhere-payment-gateway/trunk/public/js/payhere-checkout-auth.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

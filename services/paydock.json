@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "paydock",
+  "version": 1,
+  "name": "Paydock",
+  "provider": "Paydock Ltd",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://paydock.com/privacy-policy/",
+  "dataCountry": "UK, EU/EEA, Australia, USA and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "widget.paydock.com",
+      "widget-sandbox.paydock.com",
+      "api.paydock.com",
+      "api-sandbox.paydock.com"
+    ],
+    "inline": [
+      "new paydock.Checkout(",
+      "new paydock.HtmlWidget(",
+      "new paydock.Api(",
+      "new Paydock.Checkout(",
+      "new Paydock.HtmlWidget("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "paydock_checkout_token"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "paydock-for-woocommerce/plugin.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://paydock.com/privacy-policy/",
+    "https://docs.paydock.com/",
+    "https://widget.paydock.com/sdk/latest/widget.umd.min.js",
+    "https://widget.paydock.com/sdk/platforms/compatibility-registry.json",
+    "https://registry.npmjs.org/@paydock/client-sdk/latest",
+    "https://wordpress.org/plugins/paydock-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/paydock-for-woocommerce/trunk/plugin.php",
+    "https://plugins.svn.wordpress.org/paydock-for-woocommerce/trunk/includes/Util/MasterWidgetBlock.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

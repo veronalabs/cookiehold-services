@@ -1,0 +1,45 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "telemetrydeck",
+  "version": 1,
+  "name": "TelemetryDeck",
+  "provider": "TelemetryDeck GmbH",
+  "category": "statistics",
+  "purpose": "Measures visits and usage without cookies.",
+  "privacyUrl": "https://telemetrydeck.com/privacy/",
+  "dataCountry": "EU",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.telemetrydeck.com",
+      "nom.telemetrydeck.com"
+    ],
+    "inline": [
+      "new TelemetryDeck(",
+      "nom.telemetrydeck.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://telemetrydeck.com/privacy/",
+    "https://telemetrydeck.com/dpa/",
+    "https://telemetrydeck.com/impressum/",
+    "https://docs.telemetrydeck.com/sdk/official-sdk/web-setup/",
+    "https://docs.telemetrydeck.com/sdk/official-sdk/javascript-setup/",
+    "https://docs.telemetrydeck.com/articles/hosting-solutions/",
+    "https://cdn.telemetrydeck.com/websdk/telemetrydeck.min.js",
+    "https://raw.githubusercontent.com/TelemetryDeck/JavaScriptSDK/main/src/telemetrydeck.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

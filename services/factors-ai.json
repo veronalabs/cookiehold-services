@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "factors-ai",
+  "version": 1,
+  "name": "Factors.ai",
+  "provider": "Slashbit Inc.",
+  "category": "marketing",
+  "purpose": "Identifies visiting companies for attribution.",
+  "privacyUrl": "https://www.factors.ai/legal/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "app.factors.ai",
+      "api.factors.ai"
+    ],
+    "inline": [
+      "window.faitracker",
+      "FAITRACKER_QUEUED_EVENT",
+      "app.factors.ai/assets/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_fuid",
+      "lifetime": "730 days",
+      "purpose": "Identifies visitors across sessions for attribution."
+    }
+  ],
+  "storage": [
+    "_faireq_*",
+    "_fai_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.factors.ai/legal/privacy-policy",
+    "https://www.factors.ai/legal/data-processing-agreement",
+    "https://www.factors.ai/security",
+    "https://help.factors.ai/en/articles/8999789-setting-up-factors-sdk-on-your-site",
+    "https://help.factors.ai/en/articles/9000478-manually-place-factors-sdk",
+    "https://help.factors.ai/en/articles/9064879-adding-sdk-to-your-wordpress-website",
+    "https://app.factors.ai/assets/factors.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.dataprivacyframework.gov/participant/8825"
+  ],
+  "checked": "2026-12-24"
+}

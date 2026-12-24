@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "jazzhr",
+  "version": 1,
+  "name": "JazzHR",
+  "provider": "Employ, Inc.",
+  "category": "functional",
+  "purpose": "Shows embedded job listings.",
+  "privacyUrl": "https://www.employinc.com/privacy",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "app.jazz.co/widgets/",
+      "app.theresumator.com/widgets/",
+      "app.jazz.co/img/",
+      "api.resumatorapi.com/v1/"
+    ],
+    "frames": [
+      "applytojob.com",
+      "app.jazz.co"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "SF_PHPSESSID",
+      "lifetime": "Session",
+      "purpose": "Maintains session state for embedded job widgets."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.employinc.com/privacy",
+    "https://www.employinc.com/privacy-notice-general",
+    "https://www.employinc.com/privacy-notice-services",
+    "https://www.employinc.com/cookie-policy",
+    "https://www.employinc.com/sub-processors",
+    "https://www.employinc.com/subsidiaries",
+    "https://www.jazzhr.com/terms-of-service",
+    "https://www.resumatorapi.com/v1/",
+    "https://app.jazz.co/widgets/basic/create/employ",
+    "https://app.jazz.co/widgets/buttons/create/employ",
+    "https://jazzhr.applytojob.com/apply",
+    "https://www.dataprivacyframework.gov/participant/6102"
+  ],
+  "checked": "2026-12-24"
+}

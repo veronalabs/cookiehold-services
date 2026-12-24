@@ -1,0 +1,95 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "dreamdata",
+  "version": 1,
+  "name": "Dreamdata",
+  "provider": "Dreamdata.io ApS",
+  "category": "statistics",
+  "purpose": "Measures visits for B2B revenue attribution.",
+  "privacyUrl": "https://dreamdata.io/privacy-policy",
+  "dataCountry": "EU and USA (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.dreamdata.cloud",
+      "cdn.drda.io",
+      "cdn.dreamdata.io"
+    ],
+    "inline": [
+      "window.__DREAMDATA_LOADER_CONFIG__",
+      "dreamdata.load(",
+      "cdn.dreamdata.cloud"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "dd_anonymous_id",
+      "lifetime": "1 year",
+      "purpose": "Tells visitors apart across visits."
+    },
+    {
+      "name": "dd_user_id",
+      "lifetime": "1 year",
+      "purpose": "Identifies a known visitor across visits."
+    },
+    {
+      "name": "dd_group_id",
+      "lifetime": "1 year",
+      "purpose": "Identifies the visitor's company across visits."
+    },
+    {
+      "name": "ajs_anonymous_id",
+      "lifetime": "1 year",
+      "purpose": "Tells visitors apart in compatibility mode."
+    },
+    {
+      "name": "ajs_user_id",
+      "lifetime": "1 year",
+      "purpose": "Identifies a known visitor in compatibility mode."
+    },
+    {
+      "name": "ajs_group_id",
+      "lifetime": "1 year",
+      "purpose": "Identifies the visitor's company in compatibility mode."
+    }
+  ],
+  "storage": [
+    "dd_anonymous_id",
+    "dd_user_id",
+    "dd_user_traits",
+    "dd_group_id",
+    "dd_group_properties",
+    "dd_debug_mode",
+    "dd_has_identified",
+    "ajs_anonymous_id",
+    "ajs_user_id",
+    "ajs_user_traits",
+    "ajs_group_id",
+    "ajs_group_properties",
+    "persisted-queue:v1:*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://dreamdata.io/privacy-policy",
+    "https://dreamdata.io/legal",
+    "https://dreamdata.io/security",
+    "https://developer.dreamdata.io/client-side/script-installation",
+    "https://developer.dreamdata.io/client-side/csp",
+    "https://developer.dreamdata.io/client-side/client-side-storage",
+    "https://developer.dreamdata.io/client-side/cookieless",
+    "https://developer.dreamdata.io/faq/cookies",
+    "https://cdn.dreamdata.cloud/scripts/analytics/v3/dreamdata.min.js",
+    "https://cdn.dreamdata.cloud/scripts/analytics/v3/consent-loader.min.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.dataprivacyframework.gov/participant/9024"
+  ],
+  "checked": "2026-12-24"
+}
