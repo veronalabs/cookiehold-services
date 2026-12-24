@@ -1,0 +1,83 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "airwallex",
+  "version": 1,
+  "name": "Airwallex",
+  "provider": "Airwallex (Netherlands) B.V.",
+  "category": "essential",
+  "purpose": "Processes payments and prevents fraud.",
+  "privacyUrl": "https://www.airwallex.com/global/terms/privacy-policy",
+  "dataCountry": "Netherlands, USA, Singapore, Japan, Australia and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "checkout.airwallex.com",
+      "checkout-demo.airwallex.com",
+      "checkout.sandbox.airwallex.com",
+      "static.airwallex.com",
+      "static-demo.airwallex.com",
+      "static.sandbox.airwallex.com",
+      "o11y.airwallex.com",
+      "o11y-demo.airwallex.com",
+      "o11y.sandbox.airwallex.com"
+    ],
+    "inline": [
+      "Airwallex.init(",
+      "Airwallex.createElement(",
+      "AirwallexComponentsSDK.init(",
+      "AirwallexComponentsSDK.createElement("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "AWX_RISK_ID",
+      "lifetime": "3 years",
+      "purpose": "Identifies the device to prevent payment fraud."
+    },
+    {
+      "name": "AWX_RISK_SID",
+      "lifetime": "4 hours",
+      "purpose": "Identifies the browser session for fraud checks."
+    },
+    {
+      "name": "__AWX_TEMP_F_D__",
+      "lifetime": "3 years",
+      "purpose": "Stores a temporary device identifier for fraud checks."
+    }
+  ],
+  "storage": [
+    "AWX_RISK_ID",
+    "AWX_RISK_SID",
+    "__AWX_TEMP_F_D__",
+    "awx_visitor_id_token",
+    "AIR_ANALYTICS_DEVICE_ID",
+    "AIR_ANALYTICS_SESSION_ID"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "airwallex-online-payments-gateway/airwallex-online-payments-gateway.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.airwallex.com/global/terms/privacy-policy",
+    "https://www.airwallex.com/global/terms/cookie-policy",
+    "https://checkout.airwallex.com/assets/elements.bundle.min.js",
+    "https://checkout-demo.airwallex.com/assets/elements.bundle.min.js",
+    "https://checkout.sandbox.airwallex.com/assets/elements.bundle.min.js",
+    "https://static.airwallex.com/components/sdk/v1/index.js",
+    "https://static.airwallex.com/webapp/fraud/device-fingerprint/index.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/airwallex-online-payments-gateway/",
+    "https://plugins.svn.wordpress.org/airwallex-online-payments-gateway/trunk/airwallex-online-payments-gateway.php",
+    "https://plugins.svn.wordpress.org/airwallex-online-payments-gateway/trunk/includes/Main.php",
+    "https://plugins.svn.wordpress.org/airwallex-online-payments-gateway/trunk/includes/Services/Util.php",
+    "https://plugins.svn.wordpress.org/airwallex-online-payments-gateway/trunk/assets/js/airwallex-card.ts"
+  ],
+  "checked": "2026-12-24"
+}

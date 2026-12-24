@@ -1,0 +1,58 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "moneris",
+  "version": 1,
+  "name": "Moneris",
+  "provider": "Moneris Solutions Corporation",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.moneris.com/en/legal/privacy-statement",
+  "dataCountry": "Canada; possible transfers to USA and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "gateway.moneris.com",
+      "gatewayt.moneris.com",
+      "gatewayqa.moneris.com",
+      "www3.moneris.com/HPPtoken/",
+      "esqa.moneris.com/HPPtoken/",
+      "mpg1.moneris.io/HPPtoken/",
+      "mpg1t.moneris.io/HPPtoken/"
+    ],
+    "inline": [
+      "new monerisCheckout("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "GWID",
+      "lifetime": "Session",
+      "purpose": "Maintains the payment checkout session.",
+      "httpOnly": true
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.moneris.com/en/legal/privacy-statement",
+    "https://developer.moneris.com/hosted-solutions/docs/hosted-checkout-introduction",
+    "https://developer.moneris.com/hosted-solutions/docs/hosted-tokenization-introduction",
+    "https://gateway.moneris.com/chktv2/js/chkt_v2.00.js",
+    "https://gatewayt.moneris.com/chktv2/js/chkt_v2.00.js",
+    "https://gateway.moneris.com/chkt/js/chkt_v1.00.js",
+    "https://gateway.moneris.com/chktv2/display/index.php",
+    "https://www3.moneris.com/HPPtoken/index.php",
+    "https://www3.moneris.com/HPPtoken/hpp_common.js",
+    "https://esqa.moneris.com/HPPtoken/index.php",
+    "https://mpg1.moneris.io/HPPtoken/index.php"
+  ],
+  "checked": "2026-12-24"
+}

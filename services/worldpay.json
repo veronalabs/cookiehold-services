@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "worldpay",
+  "version": 1,
+  "name": "Worldpay",
+  "provider": "",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://privacy.worldpay.com/policies/en",
+  "dataCountry": "USA, EEA, UK and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "access.worldpay.com",
+      "try.access.worldpay.com",
+      "hpp.worldpay.com",
+      "payments.worldpay.com",
+      "payments-test.worldpay.com",
+      "secure.worldpay.com",
+      "secure-test.worldpay.com"
+    ],
+    "inline": [
+      "Worldpay.checkout.init(",
+      "new WPCL.Library("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://privacy.worldpay.com/policies/en",
+    "https://privacy.worldpay.com/static/privacy.worldpay.com/privacyCenterMessages-en.json",
+    "https://www.worldpay.com/cookies",
+    "https://docs.worldpay.com/access/products/checkout/web",
+    "https://access.worldpay.com/access-checkout/v2/checkout.js",
+    "https://try.access.worldpay.com/access-checkout/v2/checkout.js",
+    "https://access.worldpay.com/access-checkout/v1/checkout.js",
+    "https://access.worldpay.com/access-checkout/v2.5.0/field.js",
+    "https://payments.worldpay.com/resources/hpp/integrations/embedded/js/hpp-embedded-integration-library.js",
+    "https://payments-test.worldpay.com/resources/hpp/integrations/embedded/js/hpp-embedded-integration-library.js",
+    "https://secure.worldpay.com/wcc/purchase",
+    "https://secure-test.worldpay.com/wcc/purchase",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

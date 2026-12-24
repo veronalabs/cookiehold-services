@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "aftership",
+  "version": 1,
+  "name": "AfterShip",
+  "provider": "Automizely Pte. Ltd.",
+  "category": "functional",
+  "purpose": "Embeds order tracking and shipping protection.",
+  "privacyUrl": "https://www.aftership.com/privacy",
+  "dataCountry": "Singapore, USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "button.aftership.com",
+      "widgets.aftership.com",
+      "assets.aftership.com",
+      "widgets.automizely.com/aftership/",
+      "widgets.automizely.com/aftership-aedd-v2/",
+      "widgets.automizely.com/protection/",
+      "api.automizely.com/aftership/",
+      "assets.am-static.com/aftership-protection/"
+    ],
+    "frames": [
+      "track.aftership.com"
+    ],
+    "inline": [
+      "aftership-jssdk",
+      "aftershipTrack.show("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "aftership_protection_toggle_status"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "aftership-woocommerce-tracking/aftership-woocommerce-tracking.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.aftership.com/privacy",
+    "https://www.aftership.com/cookie-policy",
+    "https://www.aftership.com/legal",
+    "https://www.dataprivacyframework.gov/list",
+    "https://button.aftership.com/all.js",
+    "https://button.aftership.com/track-button.html",
+    "https://widgets.automizely.com/aftership/button/track-button.fae32947.js",
+    "https://widgets.automizely.com/protection/woocommerce/checkout.min.js",
+    "https://widgets.automizely.com/aftership-aedd-v2/index.iife.js",
+    "https://support.aftership.com/en/tracking/articles/15441510-how-to-use-iframe-to-embed-branded-tracking-page",
+    "https://support.aftership.com/en/tracking/articles/15441526-learn-about-the-order-lookup-widget-track-button",
+    "https://support.aftership.com/en/tracking/articles/15441575-add-track-button-to-woocommerce-store",
+    "https://support.aftership.com/en/tracking/articles/15441344-how-to-integrate-the-edd-product-widget-in-a-headless-storefront",
+    "https://wordpress.org/plugins/aftership-woocommerce-tracking/",
+    "https://plugins.svn.wordpress.org/aftership-woocommerce-tracking/trunk/aftership-woocommerce-tracking.php",
+    "https://plugins.svn.wordpress.org/aftership-woocommerce-tracking/trunk/templates/myaccount/view-order.php",
+    "https://plugins.svn.wordpress.org/aftership-woocommerce-tracking/trunk/includes/class-aftership-protection.php",
+    "https://plugins.svn.wordpress.org/aftership-woocommerce-tracking/trunk/includes/api/class-aftership-api-script-tags.php"
+  ],
+  "checked": "2026-12-24"
+}

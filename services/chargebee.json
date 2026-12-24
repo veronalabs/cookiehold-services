@@ -1,0 +1,52 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "chargebee",
+  "version": 1,
+  "name": "Chargebee",
+  "provider": "Chargebee Inc.",
+  "category": "essential",
+  "purpose": "Runs the checkout and manages subscriptions.",
+  "privacyUrl": "https://www.chargebee.com/privacy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU, India and Australia",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "js.chargebee.com",
+      "js1.chargebee.com",
+      "chargebeestaticv2.com"
+    ],
+    "frames": [
+      "chargebee.com/pages/",
+      "chargebee.com/hosted_pages/",
+      "chargebee.com/portal/"
+    ],
+    "inline": [
+      "Chargebee.init(",
+      "Chargebee.getInstance(",
+      "Chargebee.registerAgain("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "cb_js_error_log"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.chargebee.com/privacy/",
+    "https://www.chargebee.com/privacy/sub-processors/",
+    "https://www.chargebee.com/docs/billing/2.0/hosted-capabilities/checkout-integration",
+    "https://www.chargebee.com/docs/js/settingup-api-ref",
+    "https://www.chargebee.com/tutorials/drop-in-checkout/",
+    "https://js.chargebee.com/v2/chargebee.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

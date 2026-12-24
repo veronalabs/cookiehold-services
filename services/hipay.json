@@ -1,0 +1,61 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "hipay",
+  "version": 1,
+  "name": "HiPay",
+  "provider": "HiPay SAS",
+  "category": "essential",
+  "purpose": "Processes payments and prevents fraud.",
+  "privacyUrl": "https://hipay.com/en/privacy-and-terms/",
+  "dataCountry": "EU; possible transfers outside EU/EEA",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "libs.hipay.com",
+      "stage-libs.hipay.com",
+      "secure-gateway.hipay-tpp.com",
+      "stage-secure-gateway.hipay-tpp.com",
+      "secure2-vault.hipay-tpp.com",
+      "stage-secure2-vault.hipay-tpp.com",
+      "secure-vault.hipay-tpp.com",
+      "stage-secure-vault.hipay-tpp.com",
+      "api.hipay.com",
+      "stage-api.hipay.com",
+      "data.hipay.com",
+      "stage-data.hipay.com",
+      "provider.hipay.com",
+      "stage-provider.hipay.com"
+    ],
+    "inline": [
+      "HiPay({",
+      "hipay.create("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "woocommerce_hipayenterprise/wc-hipayenterprise.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://hipay.com/en/privacy-and-terms/",
+    "https://hipay.com/en/legal-disclaimer/",
+    "https://hipay.com/en/cookie-settings/",
+    "https://docs.hipay.com/references/sdk/javascript/getting-started",
+    "https://docs.hipay.com/guides/online-payments/accept-payments/hosted-fields",
+    "https://libs.hipay.com/js/sdkjs.js",
+    "https://stage-libs.hipay.com/js/sdkjs.js",
+    "https://libs.hipay.com/hostedfields/loader.js",
+    "https://github.com/hipay/hipay-enterprise-sdk-woocommerce",
+    "https://raw.githubusercontent.com/hipay/hipay-enterprise-sdk-woocommerce/develop/src/woocommerce_hipayenterprise/wc-hipayenterprise.php",
+    "https://raw.githubusercontent.com/hipay/hipay-enterprise-sdk-woocommerce/develop/src/woocommerce_hipayenterprise/assets/js/frontend/hosted-fields.js"
+  ],
+  "checked": "2026-12-24"
+}

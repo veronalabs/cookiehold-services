@@ -1,0 +1,48 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "boxtal",
+  "version": 1,
+  "name": "Boxtal",
+  "provider": "Boxtal SAS",
+  "category": "essential",
+  "purpose": "Shows pickup-point selection at checkout.",
+  "privacyUrl": "https://legal.boxtal.com/fr/fr/politique-confidentialite",
+  "dataCountry": "EU (Ireland); possible transfers outside EU/EEA",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "maps.boxtal.com",
+      "resource.boxtal.com"
+    ],
+    "inline": [
+      "BoxtalParcelPointMap("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "boxtal-connect/boxtal-connect.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://legal.boxtal.com/fr/fr/politique-confidentialite",
+    "https://legal.boxtal.com/fr/fr/mentions-legales",
+    "https://legal.boxtal.com/fr/fr/charte-donnees-navigation",
+    "https://developer.boxtal.com/fr/en/map/guide/getting-started-map-component",
+    "https://www.npmjs.com/package/@boxtal/parcel-point-map",
+    "https://maps.boxtal.com/app/v3/index.html",
+    "https://resource.boxtal.com/apps/shared/branding/boxtal/img/logo-long.svg",
+    "https://wordpress.org/plugins/boxtal-connect/",
+    "https://plugins.svn.wordpress.org/boxtal-connect/trunk/boxtal-connect.php",
+    "https://plugins.svn.wordpress.org/boxtal-connect/trunk/Boxtal/BoxtalConnectWoocommerce/shipping-method/parcel-point/class-controller.php",
+    "https://plugins.svn.wordpress.org/boxtal-connect/trunk/Boxtal/BoxtalConnectWoocommerce/assets/js/parcel-point.js"
+  ],
+  "checked": "2026-12-24"
+}

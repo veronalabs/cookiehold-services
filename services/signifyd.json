@@ -1,0 +1,47 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "signifyd",
+  "version": 1,
+  "name": "Signifyd",
+  "provider": "Signifyd, Inc.",
+  "category": "essential",
+  "purpose": "Detects and prevents e-commerce fraud.",
+  "privacyUrl": "https://www.signifyd.com/privacy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "cdn-scripts.signifyd.com",
+      "imgs.signifyd.com",
+      "dp.signifyd.com"
+    ],
+    "inline": [
+      "SIGNIFYD_GLOBAL",
+      "sigScriptLoader",
+      "window.signifyd."
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.signifyd.com/privacy/",
+    "https://developer.signifyd.com/main/docs/device-profile",
+    "https://developer.signifyd.com/main/docs/device-profiling",
+    "https://developer.signifyd.com/main/docs/spa-device-profiling",
+    "https://developer.signifyd.com/main/docs/first-party-proxying",
+    "https://cdn-scripts.signifyd.com/api/script-tag.js",
+    "https://cdn-scripts.signifyd.com/o/lite.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.dataprivacyframework.gov/participant/5903"
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "viva-com",
+  "version": 1,
+  "name": "Viva.com",
+  "provider": "Vivabank Banking S.A.",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.viva.com/en-eu/privacy-notice",
+  "dataCountry": "EU/EEA, UK and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "www.vivapayments.com",
+      "demo.vivapayments.com",
+      "api.vivapayments.com",
+      "demo-api.vivapayments.com"
+    ],
+    "inline": [
+      "VivaPayments.cards.setup(",
+      "VivaPayments.cards.requestToken("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "viva-com-smart-for-woocommerce/wc-vivacom-smart.php",
+      "woo-payment-gateway-for-vivapayments/viva-woocommerce-payment-gateway.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.viva.com/en-eu/privacy-notice",
+    "https://www.viva.com/en-eu/cookies-policy",
+    "https://www.viva.com/en-eu/corporate-governance",
+    "https://www.viva.com/en-eu/terms-portal",
+    "https://vivadotcom.cdn.prismic.io/vivadotcom/BXj95553cX4SOzuf_GR_EU_terms_enversion_2.12.2026_timestamped.pdf",
+    "https://vivadotcom.cdn.prismic.io/vivadotcom/667ZF1F8arD-SATc_18-9-2026-2026AFCPolicyStatement_Final.pdf",
+    "https://developer.viva.com/smart-checkout/smart-checkout-integration/",
+    "https://developer.viva.com/apis-for-payments/fast-checkout-button/",
+    "https://www.vivapayments.com/web/checkout/v2/js",
+    "https://www.vivapayments.com/web/checkout/js",
+    "https://wordpress.org/plugins/viva-com-smart-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/viva-com-smart-for-woocommerce/trunk/wc-vivacom-smart.php",
+    "https://wordpress.org/plugins/woo-payment-gateway-for-vivapayments/",
+    "https://plugins.svn.wordpress.org/woo-payment-gateway-for-vivapayments/trunk/viva-woocommerce-payment-gateway.php"
+  ],
+  "checked": "2026-12-24"
+}

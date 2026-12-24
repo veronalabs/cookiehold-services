@@ -1,0 +1,59 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "imperva",
+  "version": 1,
+  "name": "Imperva",
+  "provider": "Imperva, Inc.",
+  "category": "essential",
+  "purpose": "Protects the site from attacks and bad bots.",
+  "privacyUrl": "https://www.imperva.com/trust-center/privacy-statement/",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "legitimate-interest",
+  "match": {},
+  "cookies": [
+    {
+      "name": "visid_incap_*",
+      "lifetime": "1 year",
+      "purpose": "Relates sessions to a specific visitor for security.",
+      "httpOnly": true
+    },
+    {
+      "name": "incap_ses_*",
+      "lifetime": "Session",
+      "purpose": "Links requests to a single visit for firewall checks."
+    },
+    {
+      "name": "nlbi_*",
+      "lifetime": "Session",
+      "purpose": "Routes requests to the same origin server."
+    },
+    {
+      "name": "reese84",
+      "lifetime": "Set by the service",
+      "purpose": "Stores a bot verification token for protected pages."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "incapsula/incapsula.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.imperva.com/trust-center/privacy-statement/",
+    "https://www.imperva.com/trust-center/cookie-notice/",
+    "https://docs-cybersec.thalesgroup.com/bundle/cloud-application-security/page/more/cookies.htm",
+    "https://docs-cybersec.thalesgroup.com/bundle/cloud-application-security/page/release-notes/2021-04-25.htm",
+    "https://www.imperva.com/",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/incapsula/",
+    "https://plugins.svn.wordpress.org/incapsula/trunk/incapsula.php"
+  ],
+  "checked": "2026-12-24"
+}

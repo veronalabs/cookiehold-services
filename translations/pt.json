@@ -8,6 +8,17 @@
     },
     "machine": true
   },
+  "17track": {
+    "purpose": "Incorpora um widget de acompanhamento de encomendas.",
+    "country": "China e EUA",
+    "cookies": {
+      "_yq_bid": "Identifica o navegador e protege a segurança do serviço.",
+      "Country": "Guarda o país ou a região do visitante.",
+      "v5_Culture": "Guarda o idioma de apresentação escolhido.",
+      "v5_AppIconsVersion": "Guarda notificações da aplicação dispensadas."
+    },
+    "machine": true
+  },
   "3bmeteo": {
     "purpose": "Mostra previsões meteorológicas incorporadas.",
     "country": "EUA",
@@ -216,6 +227,11 @@
     },
     "machine": true
   },
+  "aftership": {
+    "purpose": "Incorpora seguimento de pedidos e proteção de envio.",
+    "country": "Singapura, EUA e outros países",
+    "machine": true
+  },
   "ahrefs-analytics": {
     "purpose": "Mede visitas e interações com o site.",
     "country": "EUA",
@@ -229,6 +245,29 @@
       "__Host-airtable-session.sig": "Verifica o cookie de sessão do Airtable.",
       "brw": "Identifica o navegador para depuração.",
       "brwConsent": "Guarda preferências de consentimento de cookies."
+    },
+    "machine": true
+  },
+  "airwallex": {
+    "purpose": "Processa pagamentos e previne fraudes.",
+    "country": "Países Baixos, EUA, Singapura, Japão, Austrália e outros países",
+    "cookies": {
+      "AWX_RISK_ID": "Identifica o dispositivo para prevenir fraudes em pagamentos.",
+      "AWX_RISK_SID": "Identifica a sessão do navegador para verificações de fraude.",
+      "__AWX_TEMP_F_D__": "Guarda um identificador temporário do dispositivo contra fraude."
+    },
+    "machine": true
+  },
+  "akamai-bot-manager": {
+    "purpose": "Protege o site contra bots automatizados.",
+    "country": "UE, EUA (Quadro de Privacidade de Dados UE-EUA) e outros países",
+    "cookies": {
+      "_abck": "Acompanha verificações do navegador para distinguir humanos de bots.",
+      "bm_sz": "Guarda o estado da sessão para deteção de bots.",
+      "bm_sv": "Ajuda a distinguir solicitações humanas de bots.",
+      "bm_mi": "Analisa solicitações do navegador para detetar atividade de bots.",
+      "ak_bmsc": "Apoia a deteção de bots e o desempenho do site.",
+      "bm_so": "Guarda o estado da sessão de deteção de bots."
     },
     "machine": true
   },
@@ -609,6 +648,14 @@
     "purpose": "Processa pagamentos online.",
     "machine": true
   },
+  "bolt-checkout": {
+    "purpose": "Processa compras num clique e pagamentos.",
+    "country": "EUA",
+    "cookies": {
+      "client_device_id_*": "Identifica o navegador para o checkout e verificações de fraude."
+    },
+    "machine": true
+  },
   "bookeo": {
     "purpose": "Mostra um calendário de agendamento incorporado.",
     "country": "UE (para empresas do EEE, Reino Unido e Suíça); caso contrário, América do Norte ou Europa",
@@ -638,6 +685,11 @@
   },
   "box-now": {
     "purpose": "Permite escolher um cacifo para entrega de encomendas.",
+    "machine": true
+  },
+  "boxtal": {
+    "purpose": "Mostra a seleção de pontos de recolha no pagamento.",
+    "country": "UE (Irlanda); possíveis transferências fora da UE/EEE",
     "machine": true
   },
   "bpost": {
@@ -836,6 +888,11 @@
     "lifetimes": {
       "chaport-*": "360 dias por padrão"
     },
+    "machine": true
+  },
+  "chargebee": {
+    "purpose": "Gere o checkout e as subscrições.",
+    "country": "EUA (Quadro de Privacidade de Dados UE-EUA), UE, Índia e Austrália",
     "machine": true
   },
   "chartbeat": {
@@ -1062,6 +1119,11 @@
     "country": "EUA, EEE e outros países",
     "machine": true
   },
+  "cloudimage": {
+    "purpose": "Fornece mais depressa as imagens e vídeos do site.",
+    "country": "UE (França e Irlanda), Reino Unido, Canadá, Singapura e EUA; CDN global",
+    "machine": true
+  },
   "cloudinary": {
     "purpose": "Fornece imagens e mostra galerias de produtos.",
     "country": "UE, EUA, Reino Unido, Singapura e Israel",
@@ -1266,6 +1328,11 @@
     },
     "machine": true
   },
+  "cybersource": {
+    "purpose": "Processa pagamentos online.",
+    "country": "EUA, Singapura, Austrália, Reino Unido e outros países",
+    "machine": true
+  },
   "dacast": {
     "purpose": "Mostra vídeos e transmissões em direto incorporados.",
     "country": "EUA e outros países",
@@ -1309,6 +1376,18 @@
     "lifetimes": {
       "dd_site_test_*": "Removido após verificação",
       "dd_cookie_test_*": "Removido após verificação"
+    },
+    "machine": true
+  },
+  "datadome": {
+    "purpose": "Protege o site contra bots e fraude online.",
+    "country": "UE, EUA e outros países",
+    "cookies": {
+      "datadome": "Guarda um token cifrado para detetar bots.",
+      "dd_testcookie": "Verifica se o navegador pode guardar cookies."
+    },
+    "lifetimes": {
+      "dd_testcookie": "Removido após verificação"
     },
     "machine": true
   },
@@ -1359,6 +1438,11 @@
   "disqus": {
     "purpose": "Mostra a área de comentários.",
     "country": "EUA, Índia e Filipinas",
+    "machine": true
+  },
+  "dlocal": {
+    "purpose": "Processa pagamentos online.",
+    "country": "UE/EEE, Reino Unido e outros países",
     "machine": true
   },
   "donorbox": {
@@ -1607,6 +1691,11 @@
     },
     "machine": true
   },
+  "fastspring": {
+    "purpose": "Gere o checkout e processa os pagamentos.",
+    "country": "EUA (Quadro de Privacidade de Dados UE-EUA) e outros países",
+    "machine": true
+  },
   "fathom": {
     "purpose": "Mede visitas sem cookies.",
     "country": "UE e EUA",
@@ -1662,6 +1751,11 @@
       "__Host-figma.did": "Identifica o navegador para ficheiros Figma incorporados.",
       "figma.session": "Mantém a sessão do Figma ativa."
     },
+    "machine": true
+  },
+  "filestack": {
+    "purpose": "Gere envios de ficheiros e acelera os conteúdos.",
+    "country": "EUA (Quadro de Privacidade de Dados UE-EUA); CDN global",
     "machine": true
   },
   "fillout": {
@@ -1761,6 +1855,14 @@
   "formstack": {
     "purpose": "Mostra formulários incorporados.",
     "country": "EUA (Quadro de Privacidade de Dados UE-EUA); outros países",
+    "machine": true
+  },
+  "forter": {
+    "purpose": "Deteta e previne fraudes em pagamentos e contas.",
+    "country": "EUA (Quadro de Privacidade de Dados UE-EUA), Israel e outros países",
+    "cookies": {
+      "forterToken": "Identifica a sessão do navegador para prevenir fraudes."
+    },
     "machine": true
   },
   "found-ee": {
@@ -2249,6 +2351,11 @@
     "country": "UE (Espanha, Luxemburgo, Irlanda), Reino Unido e EUA",
     "machine": true
   },
+  "hipay": {
+    "purpose": "Processa pagamentos e previne fraudes.",
+    "country": "UE; possíveis transferências fora da UE/EEE",
+    "machine": true
+  },
   "hitpay": {
     "purpose": "Processa pagamentos online.",
     "machine": true
@@ -2297,6 +2404,25 @@
     "country": "EUA (Quadro de Privacidade de Dados UE-EUA), UE (Alemanha), Canadá, Austrália; outros",
     "machine": true
   },
+  "human-security": {
+    "purpose": "Protege o site contra bots e fraude automatizada.",
+    "country": "EUA e outros países",
+    "cookies": {
+      "_px*": "Mantém um token de sessão para deteção de bots.",
+      "_pxvid": "Atribui um identificador aleatório ao visitante para detetar bots.",
+      "_pxhd": "Atribui um identificador no servidor para detetar bots.",
+      "pxcts": "Mantém a sessão de deteção de bots entre abas.",
+      "_pxff_*": "Guarda sinalizadores para deteção de bots no navegador.",
+      "_pxde": "Guarda indicadores de segurança com hash.",
+      "_pxttld": "Testa definições de cookies do domínio para proteção do site.",
+      "__pxvid": "Distingue visitantes para proteger scripts no navegador."
+    },
+    "lifetimes": {
+      "_px*": "5,5 minutos",
+      "_pxttld": "Removido após verificação"
+    },
+    "machine": true
+  },
   "hyperpay": {
     "purpose": "Processa pagamentos online.",
     "country": "Arábia Saudita e outros países",
@@ -2341,6 +2467,20 @@
       "IRLD": "Lembra o último clique de afiliado para evitar duplicados.",
       "IR_GBD": "Identifica o domínio base do site para rastreio.",
       "irclickid": "Lembra o clique de afiliado para atribuir uma venda."
+    },
+    "machine": true
+  },
+  "imperva": {
+    "purpose": "Protege o site contra ataques e bots maliciosos.",
+    "country": "EUA e outros países",
+    "cookies": {
+      "visid_incap_*": "Associa sessões a um visitante específico por segurança.",
+      "incap_ses_*": "Liga solicitações de uma visita para verificações de firewall.",
+      "nlbi_*": "Encaminha solicitações para o mesmo servidor de origem.",
+      "reese84": "Guarda um token de verificação de bots em páginas protegidas."
+    },
+    "lifetimes": {
+      "reese84": "Definido pelo serviço"
     },
     "machine": true
   },
@@ -3165,6 +3305,24 @@
     },
     "machine": true
   },
+  "microsoft-entra-id": {
+    "purpose": "Gere o início de sessão com contas Microsoft.",
+    "country": "UE, EUA (Quadro de Privacidade de Dados UE-EUA) e outras regiões",
+    "cookies": {
+      "ESTSAUTH": "Mantém a sessão temporária de início de sessão único.",
+      "ESTSAUTHPERSISTENT": "Mantém a sessão persistente de início de sessão único.",
+      "ESTSAUTHLIGHT": "Guarda estado leve de sessão para terminar sessão via OpenID Connect.",
+      "SignInStateCookie": "Acompanha serviços com sessão iniciada para coordenar a saída.",
+      "esctx": "Associa solicitações de acesso ao navegador contra ataques CSRF.",
+      "esctx-*": "Associa cada fluxo de acesso ao navegador contra CSRF.",
+      "buid": "Guarda metadados do navegador para segurança e proteção de acesso.",
+      "fpc": "Acompanha solicitações de acesso e limita a frequência.",
+      "x-ms-gateway-slice": "Encaminha solicitações de acesso pela gateway Entra.",
+      "stsservicecookie": "Acompanha o encaminhamento da gateway em solicitações de acesso.",
+      "msal.cache.encryption": "Guarda a chave de sessão para cifrar tokens em cache."
+    },
+    "machine": true
+  },
   "microsoft-forms": {
     "purpose": "Mostra formulários incorporados.",
     "country": "Europa, Austrália ou EUA (Quadro de Privacidade de Dados UE-EUA); outros países",
@@ -3238,6 +3396,14 @@
   "mondial-relay": {
     "purpose": "Mostra a seleção de pontos de recolha no pagamento.",
     "country": "UE/EEE; possíveis transferências fora da UE/EEE",
+    "machine": true
+  },
+  "moneris": {
+    "purpose": "Processa pagamentos online.",
+    "country": "Canadá; possíveis transferências para os EUA e outros países",
+    "cookies": {
+      "GWID": "Mantém a sessão durante o pagamento."
+    },
     "machine": true
   },
   "monsido": {
@@ -3414,6 +3580,23 @@
   "novalnet": {
     "purpose": "Processa pagamentos online.",
     "country": "UE (Alemanha)",
+    "machine": true
+  },
+  "nuvei": {
+    "purpose": "Processa pagamentos online.",
+    "country": "Canadá, EUA, Reino Unido, EEE e outros países",
+    "machine": true
+  },
+  "okta": {
+    "purpose": "Gere o início de sessão e as contas de visitantes.",
+    "country": "EUA (Quadro de Privacidade de Dados UE-EUA), UE e outros países",
+    "cookies": {
+      "idx": "Mantém a sessão de início de sessão do Okta Identity Engine.",
+      "okta-oauth-state": "Protege solicitações de acesso OAuth contra ataques CSRF.",
+      "okta-oauth-nonce": "Verifica tokens de identidade contra ataques de repetição.",
+      "okta-oauth-redirect-params": "Guarda o estado temporário de redirecionamento OAuth no acesso.",
+      "oktaStateToken": "Acompanha o estado da autenticação em várias etapas."
+    },
     "machine": true
   },
   "olark": {
@@ -3647,6 +3830,11 @@
     "country": "EUA, Austrália, Singapura e outros países; UE opcional em planos Enterprise",
     "machine": true
   },
+  "parcelpanel": {
+    "purpose": "Mostra seguimento de pedidos e recomendações de produtos.",
+    "country": "EUA e outros países",
+    "machine": true
+  },
   "parsely": {
     "purpose": "Mede visitas e interação com os conteúdos.",
     "country": "EUA (Quadro de Privacidade de Dados UE-EUA)",
@@ -3713,6 +3901,16 @@
   },
   "payplug": {
     "purpose": "Processa pagamentos online.",
+    "machine": true
+  },
+  "payrexx": {
+    "purpose": "Processa pagamentos online.",
+    "country": "Suíça, UE, EUA e outros países",
+    "machine": true
+  },
+  "paysafe": {
+    "purpose": "Processa pagamentos online.",
+    "country": "UE/EEE, Reino Unido, Canadá, EUA e outros países",
     "machine": true
   },
   "paysera": {
@@ -4176,6 +4374,11 @@
     "country": "UE; possíveis transferências para os EUA, Reino Unido e outros países",
     "machine": true
   },
+  "recurly": {
+    "purpose": "Processa pagamentos com cartão e subscrições.",
+    "country": "EUA (Quadro de Privacidade de Dados UE-EUA), UE, Reino Unido e outros países",
+    "machine": true
+  },
   "reddit-embed": {
     "purpose": "Mostra publicações e comentários do Reddit incorporados.",
     "country": "EUA e outros países",
@@ -4260,6 +4463,16 @@
     "country": "UE (Alemanha e Luxemburgo)",
     "machine": true
   },
+  "riskified": {
+    "purpose": "Deteta e previne fraudes durante o checkout.",
+    "country": "EUA (Quadro de Privacidade de Dados UE-EUA), UE, Israel e outros países",
+    "cookies": {
+      "rCookie": "Identifica o navegador para prevenir fraudes no checkout.",
+      "rskxRunCookie": "Indica se a verificação antifraude foi executada nesta sessão.",
+      "lastRskxRun": "Guarda quando a verificação antifraude foi executada pela última vez."
+    },
+    "machine": true
+  },
   "robokassa": {
     "purpose": "Processa pagamentos online.",
     "machine": true
@@ -4278,6 +4491,17 @@
   "rollbar": {
     "purpose": "Monitoriza erros do site e gravações de sessão.",
     "country": "EUA (Quadro de Privacidade de Dados UE-EUA) e outros países",
+    "machine": true
+  },
+  "route": {
+    "purpose": "Oferece proteção de envio e seguimento de encomendas.",
+    "country": "EUA, Austrália e outros países",
+    "cookies": {
+      "_route_pa_sid": "Identifica a sessão de proteção de envio.",
+      "_route_pa_session_start": "Guarda quando a sessão de proteção começou.",
+      "_route_pa_cart_created": "Associa o carrinho a uma cotação de proteção de envio.",
+      "_route_pa_application_started_on": "Guarda quando o widget de proteção foi carregado."
+    },
     "machine": true
   },
   "rubeus": {
@@ -4502,6 +4726,11 @@
     "cookies": {
       "__ssid": "Reconhece visitantes para ajudar a prevenir fraudes."
     },
+    "machine": true
+  },
+  "signifyd": {
+    "purpose": "Deteta e previne fraudes no comércio eletrónico.",
+    "country": "EUA (Quadro de Privacidade de Dados UE-EUA) e outros países",
     "machine": true
   },
   "simple-analytics": {
@@ -4830,6 +5059,17 @@
     "cookies": {
       "__stripe_mid": "Prevenção de fraudes.",
       "__stripe_sid": "Prevenção de fraudes."
+    },
+    "machine": true
+  },
+  "stytch": {
+    "purpose": "Gere o início de sessão e a proteção contra fraudes.",
+    "country": "EUA (Quadro de Privacidade de Dados UE-EUA)",
+    "cookies": {
+      "stytch_session": "Guarda o token de sessão para quem tem sessão iniciada.",
+      "stytch_session_jwt": "Guarda o token de sessão assinado para validação local.",
+      "stytch_intermediate_session_token": "Acompanha o início de sessão em várias etapas e a organização.",
+      "stytch_csrf_private_token": "Protege solicitações de acesso contra ataques CSRF."
     },
     "machine": true
   },
@@ -5318,6 +5558,11 @@
     "country": "EUA (Quadro de Privacidade de Dados UE-EUA)",
     "machine": true
   },
+  "verifone": {
+    "purpose": "Processa pagamentos online.",
+    "country": "UE/EEE, Reino Unido, EUA e outros países",
+    "machine": true
+  },
   "vg-wort": {
     "purpose": "Conta as leituras dos textos para que os autores sejam pagos.",
     "country": "UE (Alemanha)",
@@ -5363,6 +5608,11 @@
   },
   "visitortracking": {
     "purpose": "Identifica as empresas que visitam o site.",
+    "machine": true
+  },
+  "viva-com": {
+    "purpose": "Processa pagamentos online.",
+    "country": "UE/EEE, Reino Unido e outros países",
     "machine": true
   },
   "vk": {
@@ -5622,6 +5872,11 @@
     "purpose": "Processa pagamentos online.",
     "machine": true
   },
+  "worldpay": {
+    "purpose": "Processa pagamentos online.",
+    "country": "EUA, EEE, Reino Unido e outros países",
+    "machine": true
+  },
   "wovn": {
     "purpose": "Traduz o conteúdo do site.",
     "country": "EUA, Japão e outros países",
@@ -5743,6 +5998,11 @@
       "_ym_metrika_enabled": "Verifica se os cookies funcionam.",
       "_ym_hostIndex": "Limita o número de solicitações."
     },
+    "machine": true
+  },
+  "yoco": {
+    "purpose": "Processa pagamentos online.",
+    "country": "África do Sul e outros países",
     "machine": true
   },
   "yookassa": {

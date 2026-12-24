@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "recurly",
+  "version": 1,
+  "name": "Recurly",
+  "provider": "Recurly, Inc.",
+  "category": "essential",
+  "purpose": "Processes subscription and card payments.",
+  "privacyUrl": "https://recurly.com/legal/privacy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU, UK and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "js.recurly.com",
+      "api.recurly.com",
+      "api.eu.recurly.com"
+    ],
+    "frames": [
+      "recurly.com/subscribe/"
+    ],
+    "inline": [
+      "recurly.configure(",
+      "recurly.Elements(",
+      "recurly.token("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "__recurly__.deviceId",
+    "__recurly__.sessionId",
+    "__recurly__.isCanaryOneThousandthSession"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://recurly.com/legal/privacy/",
+    "https://recurly.com/legal/privacy/cookiepolicy/",
+    "https://recurly.com/legal/privacy/processing-locations/",
+    "https://recurly.com/legal/privacy/subprocessors/",
+    "https://recurly.com/legal/terms/eu/",
+    "https://docs.recurly.com/recurly-subscriptions/docs/getting-started.md",
+    "https://docs.recurly.com/recurly-subscriptions/docs/data-hosting.md",
+    "https://docs.recurly.com/recurly-subscriptions/docs/hosted-payment-pages.md",
+    "https://js.recurly.com/v4/recurly.js",
+    "https://api.recurly.com/js/v1/field.html",
+    "https://api.eu.recurly.com/js/v1/field.html",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

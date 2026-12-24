@@ -1,0 +1,104 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "human-security",
+  "version": 1,
+  "name": "HUMAN Security",
+  "provider": "Human Security, Inc.",
+  "category": "essential",
+  "purpose": "Protects the site from bots and automated fraud.",
+  "privacyUrl": "https://www.humansecurity.com/privacy-policy/",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "client.perimeterx.net",
+      "perimeterx.net",
+      "captcha.px-cdn.net",
+      "px-cdn.net",
+      "px-cloud.net",
+      "pxchk.net",
+      "px-client.net"
+    ],
+    "inline": [
+      "window._pxAppId",
+      "window._pxParam1"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_px*",
+      "lifetime": "5.5 minutes",
+      "purpose": "Maintains a bot detection session token."
+    },
+    {
+      "name": "_pxvid",
+      "lifetime": "1 year",
+      "purpose": "Assigns a random visitor ID for bot detection."
+    },
+    {
+      "name": "_pxhd",
+      "lifetime": "1 year",
+      "purpose": "Assigns a server-side visitor ID for bot detection."
+    },
+    {
+      "name": "pxcts",
+      "lifetime": "Session",
+      "purpose": "Maintains a cross-tab bot detection session."
+    },
+    {
+      "name": "_pxff_*",
+      "lifetime": "1 day",
+      "purpose": "Stores feature flags for browser bot detection."
+    },
+    {
+      "name": "_pxde",
+      "lifetime": "5 days",
+      "purpose": "Stores hashed security data enrichment flags."
+    },
+    {
+      "name": "_pxttld",
+      "lifetime": "Deleted after check",
+      "purpose": "Tests domain cookie settings for site-wide protection."
+    },
+    {
+      "name": "__pxvid",
+      "lifetime": "1 year",
+      "purpose": "Differentiates visitors for client-side script protection."
+    }
+  ],
+  "storage": [
+    "pxcts",
+    "px-ff",
+    "px_hvd",
+    "px_22j9f8hlau2f5",
+    "px_33df3rmnerrf5",
+    "_pr_c",
+    "px_c_p_",
+    "px_fp",
+    "px_nfsp",
+    "pxsid",
+    "pxtiming",
+    "px_11a381f6"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.humansecurity.com/privacy-policy/",
+    "https://www.humansecurity.com/sub-processors/",
+    "https://docs.humansecurity.com/applications/use-of-cookies-web-storage",
+    "https://docs.humansecurity.com/applications/sensor",
+    "https://docs.humansecurity.com/applications/javascript-tag",
+    "https://docs.humansecurity.com/applications/generic-cdn-first-party-config",
+    "https://docs.humansecurity.com/applications/set-custom-parameters",
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.dataprivacyframework.gov/participant/3501"
+  ],
+  "checked": "2026-12-24"
+}

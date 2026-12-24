@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "cybersource",
+  "version": 1,
+  "name": "Cybersource",
+  "provider": "Cybersource Corporation",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.visa.com/en-us/legal/privacy-policy",
+  "dataCountry": "USA, Singapore, Australia, UK and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "flex.cybersource.com",
+      "testflex.cybersource.com",
+      "up.cybersource.com",
+      "testup.cybersource.com",
+      "secureacceptance.cybersource.com",
+      "testsecureacceptance.cybersource.com"
+    ],
+    "inline": [
+      "microform.createField(",
+      "microform.createToken("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "visa-acceptance-solutions/visa-acceptance-solutions.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.cybersource.com/en-us/about/privacy.html",
+    "https://www.cybersource.com/en-us/about/dpa.html",
+    "https://www.visa.com/en-us/legal/privacy-policy",
+    "https://www.visa.com/en-us/legal/global-privacy-notice",
+    "https://www.visa.co.uk/legal/global-privacy-notice/jurisdictional-notice-eea.html",
+    "https://www.visa.com/en-us/legal/global-privacy-notice/cookie-notice",
+    "https://flex.cybersource.com/microform/bundle/v2/flex-microform.min.js",
+    "https://testflex.cybersource.com/microform/bundle/v2/flex-microform.min.js",
+    "https://up.cybersource.com/uc/v1/assets/0.18/SecureAcceptance.js",
+    "https://testup.cybersource.com/uc/v1/assets/0.18/SecureAcceptance.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/visa-acceptance-solutions/",
+    "https://plugins.svn.wordpress.org/visa-acceptance-solutions/trunk/visa-acceptance-solutions.php",
+    "https://plugins.svn.wordpress.org/visa-acceptance-solutions/trunk/public/class-visa-acceptance-payment-gateway-unified-checkout-public.php",
+    "https://plugins.svn.wordpress.org/visa-acceptance-solutions/trunk/public/js/visa-acceptance-payment-gateway-unified-checkout-public.js"
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,65 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "riskified",
+  "version": 1,
+  "name": "Riskified",
+  "provider": "Riskified Ltd.",
+  "category": "essential",
+  "purpose": "Detects and prevents e-commerce checkout fraud.",
+  "privacyUrl": "https://www.riskified.com/terms/#privacy",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU, Israel and other countries",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "beacon.riskified.com",
+      "c.riskified.com",
+      "img.riskified.com"
+    ],
+    "inline": [
+      "RISKX.go",
+      "RISKX.setSid",
+      "RISKX.getSessionId",
+      "riskifiedBeaconLoad"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "rCookie",
+      "lifetime": "2 years",
+      "purpose": "Identifies the browser for checkout fraud prevention."
+    },
+    {
+      "name": "rskxRunCookie",
+      "lifetime": "2 years",
+      "purpose": "Tracks whether the fraud beacon has run in this session."
+    },
+    {
+      "name": "lastRskxRun",
+      "lifetime": "2 years",
+      "purpose": "Records when the fraud prevention beacon last ran."
+    }
+  ],
+  "storage": [
+    "rCookie",
+    "rskxRunCookie",
+    "lastRskxRun"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.riskified.com/terms/#privacy",
+    "https://developers.riskified.com/docs/beacon-faq",
+    "https://developers.riskified.com/docs/beacon-for-web",
+    "https://beacon.riskified.com/?shop=example.com&sid=test123",
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.dataprivacyframework.gov/participant/8727"
+  ],
+  "checked": "2026-12-24"
+}

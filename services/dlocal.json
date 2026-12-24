@@ -1,0 +1,59 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "dlocal",
+  "version": 1,
+  "name": "dLocal",
+  "provider": "Dlocal Ltd",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.dlocal.com/legal/privacy-notice/",
+  "dataCountry": "EU/EEA, UK and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "js.dlocal.com",
+      "js-sandbox.dlocal.com",
+      "static.dlocal.com",
+      "static-sandbox.dlocal.com",
+      "ppmcc.dlocal.com",
+      "ppmcc-sandbox.dlocal.com",
+      "dashboard.dlocalgo.com/favicon.svg"
+    ],
+    "inline": [
+      "window.dlocal(",
+      "dlocal.fields("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "dlocal-go-payments-for-woocommerce/dlocal-go.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.dlocal.com/legal/privacy-notice/",
+    "https://www.dlocal.com/legal/privacy-hub/",
+    "https://www.dlocal.com/legal/cookies-policy/",
+    "https://www.dlocal.com/legal/regulatory-disclosure/",
+    "https://docs.dlocal.com/docs/smart-fields",
+    "https://js.dlocal.com/",
+    "https://js-sandbox.dlocal.com/",
+    "https://static.dlocal.com/modules/fields/6.169.5/parent.js",
+    "https://static.dlocal.com/modules/fields/6.169.5/inner-card.html",
+    "https://static.dlocal.com/modules/fields/6.169.5/iframe.js",
+    "https://static-sandbox.dlocal.com/modules/fields/6.169.5/iframe.js",
+    "https://dashboard.dlocalgo.com/favicon.svg",
+    "https://wordpress.org/plugins/dlocal-go-payments-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/dlocal-go-payments-for-woocommerce/trunk/dlocal-go.php",
+    "https://plugins.svn.wordpress.org/dlocal-go-payments-for-woocommerce/trunk/includes/class-wc-gateway-dlocal-go.php",
+    "https://plugins.svn.wordpress.org/dlocal-go-payments-for-woocommerce/trunk/assets/js/blocks.js"
+  ],
+  "checked": "2026-12-24"
+}
