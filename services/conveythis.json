@@ -1,0 +1,63 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "conveythis",
+  "version": 1,
+  "name": "ConveyThis",
+  "provider": "ConveyThis LLC",
+  "category": "functional",
+  "purpose": "Translates website content.",
+  "privacyUrl": "https://www.conveythis.com/legal/privacy-policy",
+  "dataCountry": "USA, Canada or EU",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.conveythis.com",
+      "api.conveythis.com",
+      "api-proxy.conveythis.com",
+      "api-proxy-next.conveythis.com",
+      "proxy-eu.conveythis.com"
+    ],
+    "inline": [
+      "ConveyThis_Initializer.init("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "conveythis-autoredirected",
+      "lifetime": "Session",
+      "purpose": "Prevents repeated automatic language redirection."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "conveythis-translate/index.php"
+    ],
+    "handles": [
+      "conveythis-conveythis",
+      "conveythis-notranslate"
+    ]
+  },
+  "sources": [
+    "https://www.conveythis.com/legal/privacy-policy",
+    "https://www.conveythis.com/legal/cookie-policy",
+    "https://www.conveythis.com/legal/terms-and-conditions",
+    "https://www.conveythis.com/legal/security-statement",
+    "https://www.conveythis.com/enterprise",
+    "https://developers.conveythis.com/javascript",
+    "https://cdn.conveythis.com/javascript/conveythis.js",
+    "https://cdn.conveythis.com/javascript/conveythis-initializer.js",
+    "https://wordpress.org/plugins/conveythis-translate/",
+    "https://plugins.svn.wordpress.org/conveythis-translate/trunk/index.php",
+    "https://plugins.svn.wordpress.org/conveythis-translate/trunk/config.php",
+    "https://plugins.svn.wordpress.org/conveythis-translate/trunk/app/class/ConveyThis.php",
+    "https://plugins.svn.wordpress.org/conveythis-translate/trunk/app/widget/js/notranslate.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,69 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "tripetto",
+  "version": 1,
+  "name": "Tripetto",
+  "provider": "Tripetto B.V.",
+  "category": "functional",
+  "purpose": "Shows embedded conversational forms and surveys.",
+  "privacyUrl": "https://tripetto.app/terms",
+  "dataCountry": "EU (Western Europe)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.jsdelivr.net/npm/@tripetto/",
+      "unpkg.com/@tripetto/",
+      "cdn.jsdelivr.net/npm/tripetto-services",
+      "unpkg.com/tripetto-services",
+      "cdn.jsdelivr.net/npm/tripetto-runner-",
+      "unpkg.com/tripetto-runner-",
+      "filestore.tripetto.app",
+      "tripetto.app/run/definition",
+      "tripetto.app/run/snapshot",
+      "tripetto.app/run/response/",
+      "tripetto.app/run/styles",
+      "tripetto.app/run/l10n",
+      "tripetto.app/run/license",
+      "tripetto.app/locale",
+      "tripetto.app/translation",
+      "tripetto.app/attachment",
+      "tripetto.app/js/"
+    ],
+    "frames": [
+      "tripetto.app"
+    ],
+    "inline": [
+      "TripettoStudio.form(",
+      "TripettoServices.init("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://tripetto.app/terms",
+    "https://tripetto.com/hosting-freedom/",
+    "https://tripetto.com/help/articles/how-to-embed-a-form-from-the-studio-into-your-website/",
+    "https://tripetto.com/help/articles/troubleshooting-update-your-embeds-after-may-2023-studio-update/",
+    "https://tripetto.com/help/articles/how-to-share-a-link-to-your-form-from-the-studio/",
+    "https://tripetto.com/help/articles/how-to-take-control-over-your-data-from-the-studio/",
+    "https://tripetto.com/examples/customer-satisfaction-with-net-promoter-score-nps/",
+    "https://tripetto.app/run/AINYGRABMR",
+    "https://cdn.jsdelivr.net/npm/@tripetto/studio/dist/umd/index.js",
+    "https://cdn.jsdelivr.net/npm/@tripetto/runner-autoscroll/runner/index.js",
+    "https://cdn.jsdelivr.net/npm/tripetto-services/dist/umd/index.js",
+    "https://plugins.svn.wordpress.org/tripetto/trunk/plugin.php",
+    "https://plugins.svn.wordpress.org/tripetto/trunk/runner/runner.php",
+    "https://plugins.svn.wordpress.org/tripetto/trunk/lib/loader.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

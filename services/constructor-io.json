@@ -1,0 +1,77 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "constructor-io",
+  "version": 1,
+  "name": "Constructor",
+  "provider": "Constructor.io Corporation",
+  "category": "functional",
+  "purpose": "Provides e-commerce search and discovery.",
+  "privacyUrl": "https://constructor.com/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cnstrc.com",
+      "media-cnstrc.com",
+      "cdn.jsdelivr.net/npm/@constructor-io/constructorio-client-javascript"
+    ],
+    "inline": [
+      "new ConstructorIO(",
+      "ConstructorioBeacon",
+      "ConstructorioAutocomplete",
+      "ConstructorioTracker"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "ConstructorioID_client_id",
+      "lifetime": "1 year",
+      "purpose": "Identifies visitors for personalized search and discovery."
+    },
+    {
+      "name": "ConstructorioID_session_id",
+      "lifetime": "1 year",
+      "purpose": "Tracks the visitor's session count."
+    },
+    {
+      "name": "ConstructorioID_session",
+      "lifetime": "1 year",
+      "purpose": "Stores the current session ID and last activity time."
+    }
+  ],
+  "storage": [
+    "ConstructorioID_client_id",
+    "ConstructorioID_session_id",
+    "ConstructorioID_session",
+    "_constructorio_search_client_id",
+    "_constructorio_search_session_id",
+    "_constructorio_search_session",
+    "_constructorio_requests",
+    "_constructorio_is_human",
+    "_constructorio_purchase_order_ids",
+    "_constructorio_recent_searches",
+    "_constructorio_client_environment"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://constructor.com/privacy-policy",
+    "https://constructor.com/security-and-compliance",
+    "https://raw.githubusercontent.com/Constructor-io/constructorio-client-javascript/master/README.md",
+    "https://raw.githubusercontent.com/Constructor-io/constructorio-client-javascript/master/src/constructorio.js",
+    "https://raw.githubusercontent.com/Constructor-io/constructorio-client-javascript/master/src/utils/helpers.js",
+    "https://raw.githubusercontent.com/Constructor-io/constructorio-client-javascript/master/src/utils/humanity-check.js",
+    "https://raw.githubusercontent.com/Constructor-io/constructorio-client-javascript/master/src/utils/request-queue.js",
+    "https://raw.githubusercontent.com/Constructor-io/constructorio-client-javascript/master/src/utils/event-dispatcher.js",
+    "https://cdn.jsdelivr.net/npm/@constructor-io/constructorio-id@2.8.1/src/constructorio-id.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

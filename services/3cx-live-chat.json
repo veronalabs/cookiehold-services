@@ -1,0 +1,61 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "3cx-live-chat",
+  "version": 1,
+  "name": "3CX Live Chat",
+  "provider": "3CX Ltd",
+  "category": "functional",
+  "purpose": "Live chat and browser calls.",
+  "privacyUrl": "https://www.3cx.com/company/privacy/",
+  "dataCountry": "Chosen by the site (self-hosted or regional 3CX cloud)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "downloads-global.3cx.com/downloads/livechatandtalk/",
+      "3cx.cloud"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "CmmSession",
+      "lifetime": "Session",
+      "purpose": "Keeps the chat session across pages."
+    }
+  ],
+  "storage": [
+    "call-us-token-*",
+    "call-us-chat-active-*",
+    "call-us-auth-*",
+    "callus.collapsed",
+    "callus.greeting_activated",
+    "callus.loggerenabled",
+    "chatInfoGuid",
+    "wplc-ga-initiated",
+    "wplc-ga-interacted"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "wp-live-chat-support/wp-live-chat-support.php"
+    ],
+    "handles": [
+      "wp-live-chat-support-callus"
+    ]
+  },
+  "sources": [
+    "https://www.3cx.com/company/privacy/",
+    "https://www.3cx.com/company/website-privacy/",
+    "https://www.3cx.com/company/dpa/",
+    "https://downloads-global.3cx.com/downloads/livechatandtalk/v1/callus.js",
+    "https://wordpress.org/plugins/wp-live-chat-support/",
+    "https://plugins.svn.wordpress.org/wp-live-chat-support/trunk/wp-live-chat-support.php",
+    "https://plugins.svn.wordpress.org/wp-live-chat-support/trunk/includes/class-wplc-plugin.php",
+    "https://plugins.svn.wordpress.org/wp-live-chat-support/trunk/public/class-wplc-plugin-public.php",
+    "https://plugins.svn.wordpress.org/wp-live-chat-support/trunk/public/js/callus.js"
+  ],
+  "checked": "2026-12-24"
+}

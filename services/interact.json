@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "interact",
+  "version": 1,
+  "name": "Interact",
+  "provider": "The Quiz Collective, Inc.",
+  "category": "functional",
+  "purpose": "Shows embedded quizzes and forms.",
+  "privacyUrl": "https://www.tryinteract.com/privacy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "i.tryinteract.com",
+      "quiz.api.tryinteract.io",
+      "quiz-form.api.tryinteract.io",
+      "tryinteract.com/css/interact.css"
+    ],
+    "frames": [
+      "quiz.tryinteract.com",
+      "form.tryinteract.com",
+      "poll.tryinteract.com",
+      "giveaway.tryinteract.com"
+    ],
+    "inline": [
+      "new InteractApp()",
+      "InteractPromotionObject"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_interact_promotion_*",
+      "lifetime": "Set by pop-up settings",
+      "purpose": "Prevents quiz pop-ups and bars from reappearing during a hiatus."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "interact-quiz-embed/interact-quiz-embed.php"
+    ],
+    "handles": [
+      "interact-embed-script"
+    ]
+  },
+  "sources": [
+    "https://www.tryinteract.com/privacy/",
+    "https://www.tryinteract.com/cookies/",
+    "https://www.tryinteract.com/terms/",
+    "https://help.tryinteract.com/en/articles/1282029-how-to-promote-your-quiz-using-a-popup",
+    "https://help.tryinteract.com/en/articles/1285487-how-to-promote-your-quiz-using-an-announcement-bar",
+    "https://help.tryinteract.com/en/articles/1643976-interact-gdpr-compliance",
+    "https://help.tryinteract.com/en/articles/18249232-how-to-embed-an-interact-form-on-your-website",
+    "https://i.tryinteract.com/embed/app.js",
+    "https://i.tryinteract.com/promotions/init.js",
+    "https://wordpress.org/plugins/interact-quiz-embed/",
+    "https://plugins.svn.wordpress.org/interact-quiz-embed/trunk/interact-quiz-embed.php",
+    "https://plugins.svn.wordpress.org/interact-quiz-embed/trunk/interact-embed.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "jane-app",
+  "version": 1,
+  "name": "Jane App",
+  "provider": "Jane Software Inc.",
+  "category": "functional",
+  "purpose": "Lets visitors book clinic appointments online.",
+  "privacyUrl": "https://jane.app/legal/privacy-notice",
+  "dataCountry": "Canada, USA, UK, Australia and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "janeapp.com",
+      "janeapp.co.uk",
+      "janeapp.com.au"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "jane_device",
+      "lifetime": "10 years",
+      "purpose": "Identifies the visitor's browser for security and login checks.",
+      "httpOnly": true
+    },
+    {
+      "name": "_front_desk_session",
+      "lifetime": "1 year",
+      "purpose": "Maintains the visitor's online booking session.",
+      "httpOnly": true
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://jane.app/legal/privacy-notice",
+    "https://jane.app/legal/cookie-policy",
+    "https://jane.app/legal/data-processing-addendum",
+    "https://jane.app/security-and-trust",
+    "https://jane.app/guide/is-jane-gdpr-compliant",
+    "https://jane.app/guide/adding-book-online-buttons-to-your-website",
+    "https://demo.janeapp.com/embed/book_online",
+    "https://demo.janeapp.co.uk/embed/book_online",
+    "https://demo.janeapp.com.au/embed/book_online",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "coveo",
+  "version": 1,
+  "name": "Coveo",
+  "provider": "Coveo Solutions Inc. or Coveo Software Corp.",
+  "category": "functional",
+  "purpose": "Provides AI site search and recommendations.",
+  "privacyUrl": "https://www.coveo.com/en/pages/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework), Canada, EU (Ireland) or Australia",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "static.cloud.coveo.com",
+      "platform.cloud.coveo.com",
+      "platform-eu.cloud.coveo.com",
+      "platform-au.cloud.coveo.com",
+      "platform-ca.cloud.coveo.com",
+      "platformhipaa.cloud.coveo.com",
+      "analytics.cloud.coveo.com",
+      "analyticshipaa.cloud.coveo.com",
+      "api.cloud.coveo.com",
+      "api-eu.cloud.coveo.com",
+      "api-au.cloud.coveo.com",
+      "api-ca.cloud.coveo.com",
+      "org.coveo.com",
+      "orghipaa.coveo.com",
+      "cdn.jsdelivr.net/npm/@coveo/atomic",
+      "cdn.jsdelivr.net/npm/@coveo/headless",
+      "cdn.jsdelivr.net/npm/@coveo/relay",
+      "cdn.jsdelivr.net/npm/coveo.analytics"
+    ],
+    "inline": [
+      "coveoua(",
+      "Coveo.init("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "coveo_visitorId",
+      "lifetime": "1 year",
+      "purpose": "Identifies visitors for search analytics and personalization."
+    }
+  ],
+  "storage": [
+    "__coveo.analytics.history",
+    "coveo-*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.coveo.com/en/pages/privacy-policy",
+    "https://docs.coveo.com/resources/compliance/data-tracking",
+    "https://docs.coveo.com/coveo-platform/monitor-and-measure-your-data/third-party-cookie-deprecation",
+    "https://docs.coveo.com/coveo-platform/manage-your-organization/deployment-regions-and-strategies/",
+    "https://docs.coveo.com/coveo-platform/manage-your-organization/deployment-regions-and-strategies/organization-endpoints/",
+    "https://docs.coveo.com/coveo-platform/build-a-search-ui/track-coveo-analytics/leverage-the-coveo-ua-library",
+    "https://docs.coveo.com/coveo-platform/build-a-search-ui/track-coveo-analytics/event-protocol/managing-client-ids-with-server-side-rendering",
+    "https://docs.coveo.com/coveo-platform/build-a-search-ui/atomic/latest/usage/",
+    "https://static.cloud.coveo.com/coveo.analytics.js/2/coveoua.js",
+    "https://static.cloud.coveo.com/searchui/v2.10119/js/CoveoJsSearch.Lazy.min.js",
+    "https://raw.githubusercontent.com/coveo/coveo.analytics.js/master/src/storage.ts",
+    "https://raw.githubusercontent.com/coveo/coveo.analytics.js/master/src/history.ts",
+    "https://cdn.jsdelivr.net/npm/@coveo/relay@2.1.3/lib/npm/relay.mjs",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

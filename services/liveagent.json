@@ -1,0 +1,94 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "liveagent",
+  "version": 1,
+  "name": "LiveAgent",
+  "provider": "Quality Unit, s.r.o.",
+  "category": "functional",
+  "purpose": "Live chat and customer support.",
+  "privacyUrl": "https://www.liveagent.com/privacy-policy/",
+  "dataCountry": "EU (Germany, Ireland), USA or Singapore by account; support in USA and Ukraine",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "ladesk.com"
+    ],
+    "inline": [
+      "LiveAgent.createButton(",
+      "LiveAgent.createForm(",
+      "LiveAgent.addUserDetail(",
+      "la_x2s6df8d"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "LaSID",
+      "lifetime": "Session",
+      "purpose": "Identifies the current visitor session."
+    },
+    {
+      "name": "LaVisitorId_*",
+      "lifetime": "Up to 30 days",
+      "purpose": "Recognises a returning chat visitor."
+    },
+    {
+      "name": "LaVisitorNew",
+      "lifetime": "1 day",
+      "purpose": "Marks a new visitor for chat invitations."
+    },
+    {
+      "name": "LaRunningChat_*",
+      "lifetime": "Session",
+      "purpose": "Keeps an active chat open across pages."
+    },
+    {
+      "name": "V_la_sid",
+      "lifetime": "Session",
+      "purpose": "Keeps the active chat session."
+    },
+    {
+      "name": "LaUserDetails",
+      "lifetime": "Session",
+      "purpose": "Stores visitor details for the chat form."
+    },
+    {
+      "name": "LaReset",
+      "lifetime": "Session",
+      "purpose": "Clears visitor data after a chat when requested."
+    },
+    {
+      "name": "closedInvitations",
+      "lifetime": "Session",
+      "purpose": "Remembers dismissed chat invitations."
+    },
+    {
+      "name": "closedBubbleButtons",
+      "lifetime": "60 days",
+      "purpose": "Remembers dismissed chat bubbles."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "liveagent/liveagent.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.liveagent.com/privacy-policy/",
+    "https://www.liveagent.com/gdpr/",
+    "https://www.liveagent.com/gdpr/subprocessors/",
+    "https://support.liveagent.com/709382-Cookies-used-by-LiveAgent",
+    "https://support.liveagent.com/373207-Creating-Managing--Integrating-Chat-Buttons",
+    "https://support.liveagent.com/scripts/track.js",
+    "https://wordpress.org/plugins/liveagent/",
+    "https://plugins.svn.wordpress.org/liveagent/trunk/liveagent.php",
+    "https://plugins.svn.wordpress.org/liveagent/trunk/Settings.class.php"
+  ],
+  "checked": "2026-12-24"
+}

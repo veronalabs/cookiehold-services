@@ -1,0 +1,53 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "calconic",
+  "version": 1,
+  "name": "Calconic",
+  "provider": "MB Lumius",
+  "category": "functional",
+  "purpose": "Shows embedded interactive calculators.",
+  "privacyUrl": "https://www.calconic.com/privacy",
+  "dataCountry": "USA, EU (Lithuania) and edge regions worldwide",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.calconic.com",
+      "app.calconic.com",
+      "storage.googleapis.com/calconic-cdn"
+    ],
+    "inline": [
+      "calconic.min.js"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "__CALCONIC_CALCULATOR_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "calconic/calconic.php"
+    ],
+    "handles": [
+      "calconic-script"
+    ]
+  },
+  "sources": [
+    "https://www.calconic.com/privacy",
+    "https://www.calconic.com/terms",
+    "https://www.calconic.com/knowledge/add-a-custom-calculator-to-your-wordpress-website",
+    "https://www.calconic.com/knowledge/create-interactive-calculator-for-website",
+    "https://www.calconic.com/knowledge/whitelisting-your-website-address",
+    "https://storage.googleapis.com/calconic-cdn/static/js/calconic.min.js",
+    "https://app.calconic.com/public/calculator/61768fc7539fe3002c3c95c1",
+    "https://wordpress.org/plugins/calconic/",
+    "https://plugins.svn.wordpress.org/calconic/trunk/calconic.php",
+    "https://plugins.svn.wordpress.org/calconic/tags/1.2.1/calconic.install.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

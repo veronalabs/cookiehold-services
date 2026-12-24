@@ -1,0 +1,82 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "userguiding",
+  "version": 1,
+  "name": "UserGuiding",
+  "provider": "YNOT Partners, Inc.",
+  "category": "functional",
+  "purpose": "Shows product tours and onboarding tips.",
+  "privacyUrl": "https://userguiding.com/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework) or EU (Germany)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "static.userguiding.com",
+      "eu-static.userguiding.com",
+      "api.userguiding.com",
+      "user.userguiding.com",
+      "eu-user.userguiding.com",
+      "sdk.userguiding.com",
+      "eu-sdk.userguiding.com",
+      "media.userguiding.com",
+      "eu-media.userguiding.com",
+      "cdn.userguiding.com"
+    ],
+    "inline": [
+      "window.userGuiding",
+      "userGuidingLayer",
+      "onUserGuidingLoad",
+      "userGuiding.identify(",
+      "userGuiding.track(",
+      "static.userguiding.com/media/",
+      "eu-static.userguiding.com/media/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_ugeuid",
+      "lifetime": "90 days",
+      "purpose": "Identifies the visitor across pages and subdomains."
+    },
+    {
+      "name": "_ugeuh",
+      "lifetime": "90 days",
+      "purpose": "Verifies the signed-in visitor's identity."
+    }
+  ],
+  "storage": [
+    "___ug___",
+    "__UGS__uid",
+    "persist:userguiding",
+    "ug-guide-events"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "userguiding/userguiding.php"
+    ],
+    "handles": [
+      "userguiding"
+    ]
+  },
+  "sources": [
+    "https://userguiding.com/privacy-policy",
+    "https://userguiding.com/cookie-policy",
+    "https://developers.userguiding.com/sdk/installation/",
+    "https://developers.userguiding.com/sdk/content-security-policy/",
+    "https://developers.userguiding.com/sdk/callbacks/",
+    "https://developers.userguiding.com/api-reference/introduction/",
+    "https://help.userguiding.com/en/articles/8070458-how-does-userguiding-make-use-of-browser-cookies",
+    "https://help.userguiding.com/en/articles/23160-customer-data-location",
+    "https://help.userguiding.com/en/articles/6118277-switching-to-eu-server",
+    "https://help.userguiding.com/en/articles/3095366-gdpr-compliance",
+    "https://wordpress.org/plugins/userguiding/",
+    "https://plugins.svn.wordpress.org/userguiding/trunk/userguiding.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

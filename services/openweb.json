@@ -1,0 +1,76 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "openweb",
+  "version": 1,
+  "name": "OpenWeb",
+  "provider": "Open Web Technologies Ltd.",
+  "category": "functional",
+  "purpose": "Embeds publisher comments and community widgets.",
+  "privacyUrl": "https://www.openweb.com/legal-and-privacy/privacy/",
+  "dataCountry": "Israel, USA, UK, EU (France) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "spot.im",
+      "api.openweb.com",
+      "ads-configs-cdn.openweb.com",
+      "dynamic-cdn.openweb.com",
+      "data.client.openweb.bid",
+      "cdn.jsdelivr.net/npm/@open-web/react-sdk",
+      "unpkg.com/@open-web/react-sdk"
+    ],
+    "inline": [
+      "launcher.spot.im/spot/",
+      "recirculation.spot.im/spot/",
+      "spot-im-api-ready",
+      "window.SPOTIM",
+      "data-spotim-module"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "ow/social-browser-storage",
+    "ow/social-local-storage",
+    "ow/social-session-storage",
+    "ow/global-data-channel",
+    "OW_SESSION_ID",
+    "OW_PC_RECORD",
+    "OW_PC_REPORT_INITIAL",
+    "OW_PC_REPORT_LAST"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "spotim-comments/spotim-comments.php",
+      "spotim/spotim.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.openweb.com/legal-and-privacy/",
+    "https://www.openweb.com/legal-and-privacy/privacy/",
+    "https://www.openweb.com/legal-and-privacy/cookie-policy/",
+    "https://www.openweb.com/legal-and-privacy/terms-of-use/",
+    "https://github.com/SpotIM/spotim-integration-docs",
+    "https://github.com/SpotIM/spotim-integration-docs/blob/master/conversation/README.md",
+    "https://github.com/SpotIM/spotim-integration-docs/blob/master/conversation/comments-count/README.md",
+    "https://github.com/SpotIM/spotim-integration-docs/blob/master/recirculation/README.md",
+    "https://github.com/SpotIM/spotim-integration-docs/blob/master/liveblog/README.md",
+    "https://github.com/SpotIM/react-sdk/blob/main/src/common/utils.ts",
+    "https://github.com/SpotIM/react-sdk/blob/main/src/utils/TwoTokenHandshake/index.ts",
+    "https://github.com/OpenWeb-Archive/spotim-wordpress-plugin/blob/master/spotim-comments.php",
+    "https://github.com/OpenWeb-Archive/spotim-wordpress-plugin/blob/master/templates/comments-template.php",
+    "https://static-cdn.spot.im/production/ads/tags/v22.39.0/ads/ads.js",
+    "https://wordpress.org/plugins/spotim-comments/",
+    "https://wordpress.org/plugins/spotim/",
+    "https://plugins.svn.wordpress.org/spotim/trunk/spotim.php",
+    "https://cdn.jsdelivr.net/npm/@open-web/react-sdk/package.json",
+    "https://unpkg.com/@open-web/react-sdk/package.json",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

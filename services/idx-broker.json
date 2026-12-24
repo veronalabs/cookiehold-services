@@ -1,0 +1,98 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "idx-broker",
+  "version": 1,
+  "name": "IDX Broker",
+  "provider": "IDX, LLC",
+  "category": "functional",
+  "purpose": "Provides property search and listings.",
+  "privacyUrl": "https://www.idxbroker.com/privacy",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "idxbroker.com/idx/",
+      "middleware.idxbroker.com",
+      "stats.idxbroker.com",
+      "d1qfrurkpai25r.cloudfront.net"
+    ],
+    "frames": [
+      "idxbroker.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "IDX-sessionID",
+      "lifetime": "24 minutes",
+      "purpose": "Identifies the property search session."
+    },
+    {
+      "name": "IDX-mapPosition",
+      "lifetime": "Session",
+      "purpose": "Remembers the map search position and zoom."
+    },
+    {
+      "name": "IDX-potentialUserData",
+      "lifetime": "14 days",
+      "purpose": "Tracks visitor lead state across property searches."
+    },
+    {
+      "name": "IDX-pageID_timesViewed",
+      "lifetime": "14 days",
+      "purpose": "Counts views of each property search page."
+    },
+    {
+      "name": "IDX-pagePath_timesViewed",
+      "lifetime": "14 days",
+      "purpose": "Counts views of each property page path."
+    },
+    {
+      "name": "IDX-lastViewedPage",
+      "lifetime": "14 days",
+      "purpose": "Remembers the last viewed property page."
+    },
+    {
+      "name": "IDX-currentPage",
+      "lifetime": "14 days",
+      "purpose": "Stores details of the current property page."
+    },
+    {
+      "name": "IDX-searchPageViewCount",
+      "lifetime": "14 days",
+      "purpose": "Counts property search page views."
+    },
+    {
+      "name": "IDX-currentSearchPage",
+      "lifetime": "14 days",
+      "purpose": "Remembers the current property search page."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "idx-broker-platinum/idx-broker-platinum.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.idxbroker.com/privacy",
+    "https://www.idxbroker.com/terms",
+    "https://demo.idxbroker.com/",
+    "https://demoidxbroker.idxbroker.com/idx/search/basic",
+    "https://demoidxbroker.idxbroker.com/idx/mapwidgetjs.php?widgetid=5367",
+    "https://demoidxbroker.idxbroker.com/idx/quicksearchjs.php?widgetid=1633",
+    "https://middleware.idxbroker.com/graphical/javascript/jqwidx.js",
+    "https://d1qfrurkpai25r.cloudfront.net/graphical/javascript/leaflet.js",
+    "https://wordpress.org/plugins/idx-broker-platinum/",
+    "https://plugins.svn.wordpress.org/idx-broker-platinum/trunk/idx-broker-platinum.php",
+    "https://plugins.svn.wordpress.org/idx-broker-platinum/trunk/idx/widgets/idx-middleware-widget.php",
+    "https://plugins.svn.wordpress.org/idx-broker-platinum/trunk/idx/shortcodes/shortcode-ui.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

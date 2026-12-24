@@ -1,0 +1,47 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "manychat",
+  "version": 1,
+  "name": "Manychat",
+  "provider": "Manychat, Inc.",
+  "category": "functional",
+  "purpose": "Chat widgets and messenger opt-ins.",
+  "privacyUrl": "https://manychat.com/legal/privacy",
+  "dataCountry": "EU (Germany) and USA (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "widget.manychat.com",
+      "mccdn.me",
+      "app.manychat.com/pixel/"
+    ],
+    "inline": [
+      "window.mcwidget",
+      "MC_PIXEL.fireLogConversionEvent(",
+      "MC_PIXEL.fireLogMoneyEvent("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "mc_pixel_session_data"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://manychat.com/legal/privacy",
+    "https://manychat.com/legal/cookies-statement",
+    "https://manychat.com/legal/dpa",
+    "https://manychat.com/legal/service-providers",
+    "https://widget.manychat.com/123456.js",
+    "https://mccdn.me/assets/js/widget.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

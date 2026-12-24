@@ -1,0 +1,110 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "doctolib",
+  "version": 1,
+  "name": "Doctolib",
+  "provider": "Doctolib SAS",
+  "category": "functional",
+  "purpose": "Lets visitors book medical appointments.",
+  "privacyUrl": "https://doctolib.legal/privacy-policy-B2C-FR",
+  "dataCountry": "EU (France and Germany) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "doctolib.fr/external_button/",
+      "doctolib.de/external_button/",
+      "doctolib.it/external_button/",
+      "doctolib.com/external_button/"
+    ],
+    "frames": [
+      "doctolib.fr",
+      "doctolib.de",
+      "doctolib.it"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_doctolib_session",
+      "lifetime": "Session",
+      "purpose": "Identifies whether the visitor is signed in."
+    },
+    {
+      "name": "draft_id",
+      "lifetime": "Session",
+      "purpose": "Tracks an appointment booking across steps."
+    },
+    {
+      "name": "anonymous_appointment_id",
+      "lifetime": "1 hour",
+      "purpose": "Tracks an appointment booking across steps."
+    },
+    {
+      "name": "anonymous_appointment_ids",
+      "lifetime": "1 hour",
+      "purpose": "Tracks appointment bookings across steps."
+    },
+    {
+      "name": "visitor_session_id",
+      "lifetime": "30 minutes",
+      "purpose": "Keeps booking selections across pages."
+    },
+    {
+      "name": "booking_funnel_tracking",
+      "lifetime": "1 hour",
+      "purpose": "Measures clicks during appointment booking."
+    },
+    {
+      "name": "ssid",
+      "lifetime": "13 months",
+      "purpose": "Tracks views and clicks for service statistics."
+    },
+    {
+      "name": "esid",
+      "lifetime": "Session",
+      "purpose": "Tracks session views and clicks for statistics."
+    },
+    {
+      "name": "acid",
+      "lifetime": "Session",
+      "purpose": "Measures anonymous session activity."
+    },
+    {
+      "name": "a7did",
+      "lifetime": "7 days",
+      "purpose": "Measures activity across visits."
+    },
+    {
+      "name": "Dl_frcid",
+      "lifetime": "30 minutes",
+      "purpose": "Remembers a completed login security check."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://doctolib.zendesk.com/hc/fr/articles/360045967732-Optimiser-mon-site-web-en-installant-un-bouton-de-redirection-vers-mon-profil-Doctolib",
+    "https://doctolib.zendesk.com/hc/de/articles/35806670336660-Kostenfreies-Marketing-f%C3%BCr-eine-bestm%C3%B6gliche-Online-Buchungsquote-Sichtbarkeit",
+    "https://doctolib.zendesk.com/hc/it/articles/360045967732-Ottimizzare-il-tuo-sito-web-inserendo-il-pulsante-prenota-appuntamento",
+    "https://www.doctolib.fr/external_button/doctolib-white-transparent.png",
+    "https://www.doctolib.de/external_button/doctolib-white-transparent.png",
+    "https://www.doctolib.it/external_button/doctolib-white-transparent.png",
+    "https://doctolib.legal/privacy-policy-B2C-FR",
+    "https://doctolib.legal/privacy-policy-B2C-DE",
+    "https://doctolib.legal/privacy-policy-B2C-IT",
+    "https://doctolib.legal/Cookie_Policy_FR_B2C",
+    "https://doctolib.legal/Cookie_Policy_B2C_DE",
+    "https://doctolib.legal/Cookie-Policy_B2C_IT",
+    "https://doctolib.zendesk.com/hc/fr/articles/360040107491-Tout-savoir-sur-la-s%C3%A9curit%C3%A9-des-donn%C3%A9es-et-la-protection-des-donn%C3%A9es-personnelles",
+    "https://about.doctolib.com/privacy-and-security/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

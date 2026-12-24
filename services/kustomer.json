@@ -1,0 +1,68 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "kustomer",
+  "version": 1,
+  "name": "Kustomer",
+  "provider": "Kustomer, LLC",
+  "category": "functional",
+  "purpose": "Live chat and customer support.",
+  "privacyUrl": "https://www.kustomer.com/privacy/policy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU (Ireland) or India by account",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.kustomerapp.com",
+      "api.kustomerapp.com",
+      "api.prod2.kustomerapp.com",
+      "api.prod4.kustomerapp.com",
+      "cdn.kustomerhostedcontent.com",
+      "cdn.prod2.kustomerhostedcontent.com",
+      "cdn.prod4.kustomerhostedcontent.com",
+      "kustomer-prod1-attachments.s3.us-east-1.amazonaws.com",
+      "kustomer-prod1-attachments.s3.amazonaws.com",
+      "kustomer-prod2-attachments.s3.eu-west-1.amazonaws.com",
+      "kustomer-prod4-attachments.s3.ap-south-1.amazonaws.com"
+    ],
+    "frames": [
+      "kustomer.help",
+      "kustomer.support"
+    ],
+    "inline": [
+      "Kustomer.start(",
+      "KustomerCore.init("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "kustomerState",
+    "kustomer-chat-tracking-token",
+    "kustomer-chat-pubnub-grant-token",
+    "kustomer-initial-chat-polling-interval-ms",
+    "kustomer_pubnub_last_msg_tt:*",
+    "kustomer_key_exposure_v1:*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.kustomer.com/privacy/policy/",
+    "https://www.kustomer.com/privacy/statement/",
+    "https://www.kustomer.com/privacy/dpa/",
+    "https://developer.kustomer.com/docs/get-started/regions-and-base-urls",
+    "https://developer.kustomer.com/docs/chat/web",
+    "https://developer.kustomer.com/docs/chat/web-core-api",
+    "https://developer.kustomer.com/docs/chat/web-customization",
+    "https://cdn.kustomerapp.com/chat-web/widget.js",
+    "https://cdn.kustomerapp.com/chat-web/core.js",
+    "https://cdn.kustomerapp.com/chat-web/release-v0.1.485/widget-main.8c35aba520a3127caf74.js",
+    "https://cdn.kustomerapp.com/chat-web/release-v0.1.485/core-main.b87ffbe674c51118213c.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

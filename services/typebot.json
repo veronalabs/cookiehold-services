@@ -1,0 +1,61 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "typebot",
+  "version": 1,
+  "name": "Typebot",
+  "provider": "Typebot SASU",
+  "category": "functional",
+  "purpose": "Shows embedded conversational forms and chats.",
+  "privacyUrl": "https://typebot.com/privacy-policy",
+  "dataCountry": "EEA, UK and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.jsdelivr.net/npm/@typebot.io/",
+      "partykit.typebot.io",
+      "typebot.co/api/",
+      "typebot.io/api/"
+    ],
+    "frames": [
+      "typebot.co",
+      "typebot.io"
+    ],
+    "inline": [
+      "Typebot.initBubble(",
+      "Typebot.initStandard(",
+      "Typebot.initPopup("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "resultId-*",
+    "typebot-*",
+    "typebotPaymentInProgress"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [
+      "typebot/typebot.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://cdn.jsdelivr.net/npm/@typebot.io/js@0.3/dist/web.js",
+    "https://docs.typebot.com/deploy/web/overview",
+    "https://docs.typebot.com/deploy/web/html-javascript",
+    "https://docs.typebot.com/deploy/web/iframe",
+    "https://docs.typebot.com/deploy/web/wordpress",
+    "https://docs.typebot.com/settings/remember-user",
+    "https://typebot.com/privacy-policy",
+    "https://compliance.typebot.io/subprocessors",
+    "https://wordpress.org/plugins/typebot/",
+    "https://plugins.svn.wordpress.org/typebot/trunk/typebot.php",
+    "https://plugins.svn.wordpress.org/typebot/trunk/public/class-typebot-public.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,105 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "viafoura",
+  "version": 1,
+  "name": "Viafoura",
+  "provider": "Viafoura Inc.",
+  "category": "functional",
+  "purpose": "Embeds publisher comments, live chat and polls.",
+  "privacyUrl": "https://viafoura.com/privacy-policy/",
+  "dataCountry": "Canada and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "viafoura.net",
+      "viafoura.co",
+      "auth.viafoura.io"
+    ],
+    "inline": [
+      "cdn.viafoura.net/entry/index.js",
+      "cdn.viafoura.net/vftc/index.js",
+      "window.vfQ",
+      "window.vfConsent",
+      "vf.session.login"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_vfa",
+      "lifetime": "1 year",
+      "purpose": "Stores visitor and session IDs for analytics."
+    },
+    {
+      "name": "_vfb",
+      "lifetime": "30 minutes",
+      "purpose": "Stores recirculation session data for analytics."
+    },
+    {
+      "name": "_vfz",
+      "lifetime": "6 minutes",
+      "purpose": "Stores referral attribution data for analytics."
+    },
+    {
+      "name": "_vf_rd_test*",
+      "lifetime": "1 second",
+      "purpose": "Tests the root domain for setting cookies."
+    },
+    {
+      "name": "VfRefresh",
+      "lifetime": "1 year",
+      "purpose": "Refreshes the signed-in visitor session."
+    },
+    {
+      "name": "VfAccess*",
+      "lifetime": "5 minutes",
+      "purpose": "Authenticates the signed-in visitor session."
+    }
+  ],
+  "storage": [
+    "_vf_notification_queue_last_seen_*",
+    "vfAccess",
+    "vfRefresh",
+    "vf-push-notifications-opt-in*",
+    "signupReferralData",
+    "_vf_pending_content_action",
+    "_vf-content-reported",
+    "vf_content_editor_id_*",
+    "_vf_bootstrap",
+    "_vf_skeleton_view_analytics",
+    "vf_root_domain",
+    "vf.analytics.*",
+    "vf.p3.*",
+    "vf.cmp",
+    "vf.consent.*",
+    "vf.consent_acquired",
+    "__vftc__",
+    "_vf_data_sab"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://viafoura.com/privacy-policy/",
+    "https://viafoura.com/terms-of-use/",
+    "https://documentation.viafoura.com/docs/getting-started-setup",
+    "https://documentation.viafoura.com/docs/what-cookies-are-used-by-viafoura",
+    "https://documentation.viafoura.com/docs/consent-management",
+    "https://documentation.viafoura.com/docs/consent-features",
+    "https://documentation.viafoura.com/docs/viafoura-custom-cookie-login",
+    "https://documentation.viafoura.com/docs/firewall-rules",
+    "https://documentation.viafoura.com/docs/new-conversations",
+    "https://cdn.viafoura.net/front/policies/deviceStorage.json",
+    "https://cdn.viafoura.net/entry/index.js",
+    "https://cdn.viafoura.net/vftc/index.js",
+    "https://cdn.viafoura.net/vf-v2.js",
+    "https://demo.viafoura.com/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

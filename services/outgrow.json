@@ -1,0 +1,65 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "outgrow",
+  "version": 1,
+  "name": "Outgrow",
+  "provider": "VenturePact LLC",
+  "category": "functional",
+  "purpose": "Shows embedded calculators, quizzes and forms.",
+  "privacyUrl": "https://outgrow.co/privacy-policy/",
+  "dataCountry": "EU and USA (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "dyv6f9ner1ir9.cloudfront.net",
+      "outgrow.co/js/"
+    ],
+    "frames": [
+      "outgrow.us",
+      "outgrow.co"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_OG_GDPR_COOKIE_",
+      "lifetime": "Session",
+      "purpose": "Remembers whether the visitor accepted Outgrow cookies."
+    },
+    {
+      "name": "_saveAndContinueCookie_*",
+      "lifetime": "Up to 1 year",
+      "purpose": "Saves progress so visitors can continue later."
+    },
+    {
+      "name": "_liveHostingRejoinCookie_*",
+      "lifetime": "1 hour",
+      "purpose": "Lets visitors rejoin an active live session."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://dyv6f9ner1ir9.cloudfront.net/assets/js/nloader.js",
+    "https://dyv6f9ner1ir9.cloudfront.net/assets/js/sloader.js",
+    "https://dyv6f9ner1ir9.cloudfront.net/assets/js/ploader.js",
+    "https://outgrow.co/js/ploader.js",
+    "https://support.outgrow.co/docs/embedding-basics",
+    "https://support.outgrow.co/docs/custom-popup-trigger",
+    "https://support.outgrow.co/docs/webpage-1",
+    "https://support.outgrow.co/docs/information-regarding-the-default-cookies-used-in-outgrow",
+    "https://support.outgrow.co/docs/enabling-gdpr-settings",
+    "https://outgrow.co/privacy-policy/",
+    "https://outgrow.co/global-data-privacy-policy/",
+    "https://outgrow.co/cookies-privacy-policy/",
+    "https://www.dataprivacyframework.gov/participant/7169"
+  ],
+  "checked": "2026-12-24"
+}

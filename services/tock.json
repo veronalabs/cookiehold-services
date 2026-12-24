@@ -1,0 +1,49 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "tock",
+  "version": 1,
+  "name": "Tock",
+  "provider": "Tock, LLC",
+  "category": "functional",
+  "purpose": "Lets visitors book tables and experiences.",
+  "privacyUrl": "https://www.exploretock.com/privacy",
+  "dataCountry": "USA, EEA, UK and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "exploretock.com/tock.js"
+    ],
+    "frames": [
+      "exploretock.com"
+    ],
+    "inline": [
+      "tock('init',",
+      "tock(\"init\",",
+      "t._tock||(t._tock=e)"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "tock-widget/tock-plugin.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://tock.zendesk.com/hc/en-us/articles/360030920752-Using-the-Booking-Widget-for-Your-Website",
+    "https://www.exploretock.com/privacy",
+    "https://www.exploretock.com/terms",
+    "https://wordpress.org/plugins/tock-widget/",
+    "https://plugins.svn.wordpress.org/tock-widget/trunk/tock-plugin.php",
+    "https://plugins.svn.wordpress.org/tock-widget/trunk/includes/tock-widget-functions.php",
+    "https://plugins.svn.wordpress.org/jetpack/trunk/extensions/blocks/tock/render.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}
