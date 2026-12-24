@@ -1,0 +1,150 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "countly",
+  "version": 1,
+  "name": "Countly",
+  "provider": "Countly Ltd",
+  "category": "statistics",
+  "purpose": "Measures visits and user actions in web apps.",
+  "privacyUrl": "https://countly.com/privacy",
+  "dataCountry": "Chosen by site (self-hosted or cloud region); UK, EU and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.jsdelivr.net/npm/countly-sdk-web",
+      "cdn.jsdelivr.net/countly-sdk-web",
+      "unpkg.com/countly-sdk-web",
+      "cdnjs.cloudflare.com/ajax/libs/countly-sdk-web",
+      "count.ly"
+    ],
+    "inline": [
+      "Countly.init(",
+      "Countly.q.push(",
+      "Countly.app_key"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "cly_id",
+      "lifetime": "30 days",
+      "purpose": "Identifies the visitor's browser across visits."
+    },
+    {
+      "name": "cly_id_type",
+      "lifetime": "30 days",
+      "purpose": "Records how the visitor identifier was generated."
+    },
+    {
+      "name": "cly_session",
+      "lifetime": "30 days",
+      "purpose": "Tracks when the current analytics session expires."
+    },
+    {
+      "name": "cly_queue",
+      "lifetime": "30 days",
+      "purpose": "Queues pending analytics requests until sent."
+    },
+    {
+      "name": "cly_event",
+      "lifetime": "30 days",
+      "purpose": "Queues tracked custom events before sending."
+    },
+    {
+      "name": "cly_ignore",
+      "lifetime": "30 days",
+      "purpose": "Remembers that the visitor opted out of tracking."
+    },
+    {
+      "name": "cly_cmp_id",
+      "lifetime": "30 days",
+      "purpose": "Stores the campaign identifier for attribution."
+    },
+    {
+      "name": "cly_cmp_uid",
+      "lifetime": "30 days",
+      "purpose": "Stores the campaign user identifier for attribution."
+    },
+    {
+      "name": "cly_remote_configs",
+      "lifetime": "30 days",
+      "purpose": "Caches remote configuration values for the site."
+    },
+    {
+      "name": "cly_fb_widgets",
+      "lifetime": "30 days",
+      "purpose": "Caches available feedback widget configurations."
+    },
+    {
+      "name": "cly_config",
+      "lifetime": "30 days",
+      "purpose": "Caches SDK configuration fetched from the server."
+    },
+    {
+      "name": "cly_token",
+      "lifetime": "30 days",
+      "purpose": "Stores a temporary authentication token for requests."
+    },
+    {
+      "name": "cly_old_token",
+      "lifetime": "30 days",
+      "purpose": "Tracks the previous token to detect token changes."
+    },
+    {
+      "name": "cly_hc_*",
+      "lifetime": "30 days",
+      "purpose": "Stores SDK health check error and status counters."
+    },
+    {
+      "name": "cly_push_*",
+      "lifetime": "30 days",
+      "purpose": "Stores web push notification subscription state."
+    }
+  ],
+  "storage": [
+    "cly_id",
+    "cly_id_type",
+    "cly_session",
+    "cly_queue",
+    "cly_event",
+    "cly_ignore",
+    "cly_cmp_id",
+    "cly_cmp_uid",
+    "cly_remote_configs",
+    "cly_fb_widgets",
+    "cly_config",
+    "cly_token",
+    "cly_old_token",
+    "cly_handover",
+    "cly_hc_*",
+    "cly_push_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "countly-analytics/countly-analytics.php"
+    ],
+    "handles": [
+      "countly-min",
+      "countlytracker-general"
+    ]
+  },
+  "sources": [
+    "https://countly.com/privacy",
+    "https://countly.com/legal/flex-privacy",
+    "https://countly.com/legal/enterprise-privacy",
+    "https://countly.com/legal/flex-subprocessors",
+    "https://countly.com/legal/enterprise-hosted-subprocessors",
+    "https://countly.com/platform/data-privacy",
+    "https://countly.com/flex",
+    "https://github.com/Countly/countly-sdk-web",
+    "https://cdn.jsdelivr.net/npm/countly-sdk-web/lib/countly.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/countly-analytics/trunk/countly-analytics.php",
+    "https://plugins.svn.wordpress.org/countly-analytics/trunk/js/general.js"
+  ],
+  "checked": "2026-12-24"
+}

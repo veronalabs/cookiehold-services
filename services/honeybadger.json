@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "honeybadger",
+  "version": 1,
+  "name": "Honeybadger",
+  "provider": "Honeybadger Industries LLC",
+  "category": "statistics",
+  "purpose": "Tracks site errors and performance.",
+  "privacyUrl": "https://www.honeybadger.io/privacy/",
+  "dataCountry": "USA or EU (Germany; account region)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "js.honeybadger.io",
+      "api.honeybadger.io",
+      "eu-api.honeybadger.io"
+    ],
+    "inline": [
+      "Honeybadger.configure(",
+      "Honeybadger.notify(",
+      "@honeybadger-io/js"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "honeybadger-application-monitoring/hbapp-honeybadger-plugin.php"
+    ],
+    "handles": [
+      "hbapp_honeybadger_js"
+    ]
+  },
+  "sources": [
+    "https://www.honeybadger.io/privacy/",
+    "https://www.honeybadger.io/security/",
+    "https://www.honeybadger.io/terms/",
+    "https://docs.honeybadger.io/resources/data-residency/",
+    "https://docs.honeybadger.io/resources/security/",
+    "https://docs.honeybadger.io/lib/javascript/integration/browser/",
+    "https://docs.honeybadger.io/lib/javascript/reference/configuration/",
+    "https://docs.honeybadger.io/lib/php/integration/wordpress/",
+    "https://js.honeybadger.io/v6.17/honeybadger.min.js",
+    "https://js.honeybadger.io/v6.17/honeybadger-feedback-form.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/honeybadger-application-monitoring/",
+    "https://plugins.svn.wordpress.org/honeybadger-application-monitoring/trunk/hbapp-honeybadger-plugin.php",
+    "https://plugins.svn.wordpress.org/honeybadger-application-monitoring/trunk/src/hbapp-honeybadger.php"
+  ],
+  "checked": "2026-12-24"
+}

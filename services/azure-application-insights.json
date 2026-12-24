@@ -1,0 +1,96 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "azure-application-insights",
+  "version": 1,
+  "name": "Azure Application Insights",
+  "provider": "Microsoft Ireland Operations Limited",
+  "category": "statistics",
+  "purpose": "Tracks site errors, usage, and performance.",
+  "privacyUrl": "https://www.microsoft.com/en-us/privacy/privacystatement",
+  "dataCountry": "EU, USA (EU-US Data Privacy Framework) and other regions",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "js.monitor.azure.com",
+      "js.cdn.monitor.azure.com",
+      "js0.cdn.monitor.azure.com",
+      "js2.cdn.monitor.azure.com",
+      "js.cdn.applicationinsights.io",
+      "js0.cdn.applicationinsights.io",
+      "js2.cdn.applicationinsights.io",
+      "az416426.vo.msecnd.net",
+      "dc.services.visualstudio.com",
+      "dc.applicationinsights.azure.com",
+      "dc.applicationinsights.microsoft.com",
+      "in.applicationinsights.azure.com",
+      "applicationinsights.azure.com",
+      "breeze.aimon.applicationinsights.io",
+      "data.stats.monitor.azure.com",
+      "cdn.jsdelivr.net/npm/@microsoft/applicationinsights-web",
+      "unpkg.com/@microsoft/applicationinsights-web"
+    ],
+    "inline": [
+      "appInsightsSDK",
+      "window.appInsights",
+      "Microsoft.ApplicationInsights",
+      "new ApplicationInsights(",
+      "@microsoft/applicationinsights-web"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "ai_user",
+      "lifetime": "1 year",
+      "purpose": "Identifies returning visitors for usage statistics."
+    },
+    {
+      "name": "ai_session",
+      "lifetime": "30 minutes",
+      "purpose": "Groups page views and events into one session."
+    },
+    {
+      "name": "ai_authUser",
+      "lifetime": "Session",
+      "purpose": "Links telemetry to a signed-in user when enabled."
+    }
+  ],
+  "storage": [
+    "ai_session*",
+    "AI_buffer*",
+    "AI_sentBuffer*",
+    "ai_osplugin",
+    "appInsightsThrottle*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "application-insights/ApplicationInsightsPlugin.php",
+      "application-insights-dashboard-remake/appinsights.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.microsoft.com/en-us/privacy/privacystatement",
+    "https://www.dataprivacyframework.gov/list",
+    "https://learn.microsoft.com/en-us/azure/azure-monitor/app/javascript-sdk",
+    "https://learn.microsoft.com/en-us/azure/azure-monitor/app/javascript-sdk-configuration",
+    "https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/azure-monitor-network-access",
+    "https://learn.microsoft.com/en-us/azure/azure-monitor/app/application-insights-faq",
+    "https://js.monitor.azure.com/scripts/b/ai.3.gbl.min.js",
+    "https://js.monitor.azure.com/scripts/b/ai.config.1.cfg.json",
+    "https://az416426.vo.msecnd.net/scripts/b/ai.2.min.js",
+    "https://raw.githubusercontent.com/microsoft/ApplicationInsights-JS/main/extensions/applicationinsights-properties-js/src/Context/User.ts",
+    "https://raw.githubusercontent.com/microsoft/ApplicationInsights-JS/main/extensions/applicationinsights-properties-js/src/Context/Session.ts",
+    "https://raw.githubusercontent.com/microsoft/ApplicationInsights-JS/main/channels/applicationinsights-channel-js/src/SendBuffer.ts",
+    "https://wordpress.org/plugins/application-insights/",
+    "https://plugins.svn.wordpress.org/application-insights/trunk/ApplicationInsightsPlugin.php",
+    "https://plugins.svn.wordpress.org/application-insights/trunk/src/Client_Instrumentation.php",
+    "https://wordpress.org/plugins/application-insights-dashboard-remake/",
+    "https://plugins.svn.wordpress.org/application-insights-dashboard-remake/trunk/appinsights.php"
+  ],
+  "checked": "2026-12-24"
+}

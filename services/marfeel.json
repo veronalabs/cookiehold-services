@@ -1,0 +1,115 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "marfeel",
+  "version": 1,
+  "name": "Marfeel",
+  "provider": "Marfeel Solutions, S.L.",
+  "category": "statistics",
+  "purpose": "Measures visits and reader engagement.",
+  "privacyUrl": "https://www.marfeel.com/privacy/marfeel-saas-privacy-policy",
+  "dataCountry": "EU (Spain, Germany, Finland and France)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "sdk.mrf.io",
+      "events.newsroom.bi",
+      "compassdata.mrf.io",
+      "flowcards.mrf.io",
+      "experiences.mrf.io",
+      "compassdynamicpaywall.mrf.io",
+      "icu.newsroom.bi",
+      "experiences.newsroom.bi"
+    ],
+    "inline": [
+      "window.marfeel",
+      "/marfeel-sdk.js?id="
+    ]
+  },
+  "cookies": [
+    {
+      "name": "___nrbi",
+      "lifetime": "180 days by default",
+      "purpose": "Stores persistent visitor data and visit history."
+    },
+    {
+      "name": "___nrbi_*",
+      "lifetime": "180 days by default",
+      "purpose": "Stores account-scoped visitor data and visit history."
+    },
+    {
+      "name": "___nrbic",
+      "lifetime": "180 days by default",
+      "purpose": "Stores current session browsing and referrer data."
+    },
+    {
+      "name": "___nrbic_*",
+      "lifetime": "180 days by default",
+      "purpose": "Stores account-scoped session browsing and referrer data."
+    },
+    {
+      "name": "_nrbi",
+      "lifetime": "180 days by default",
+      "purpose": "Stores persistent visitor data and visit history."
+    },
+    {
+      "name": "_nrbic",
+      "lifetime": "180 days by default",
+      "purpose": "Stores current session browsing and referrer data."
+    },
+    {
+      "name": "compass_uid",
+      "lifetime": "180 days by default",
+      "purpose": "Identifies returning visitors for Compass analytics."
+    },
+    {
+      "name": "compass_sid",
+      "lifetime": "Session",
+      "purpose": "Identifies the current visit for Compass analytics."
+    },
+    {
+      "name": "mrf_cookie",
+      "lifetime": "Deleted after check",
+      "purpose": "Checks whether cookies can be set on the domain."
+    }
+  ],
+  "storage": [
+    "___nrbi",
+    "___nrbi_*",
+    "___nrbic",
+    "___nrbic_*",
+    "_nrbi",
+    "_nrbic",
+    "compass_rfv_*",
+    "___m_rec",
+    "marfeel-sdk-store",
+    "mrf_sandbox",
+    "mrfHudStorage-*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "marfeel/marfeel.php",
+      "marfeelpress/marfeel-press.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.marfeel.com/privacy/marfeel-saas-privacy-policy",
+    "https://www.marfeel.com/privacy/marfeel-data-processing-faq",
+    "https://www.marfeel.com/privacy/how-does-compass-comply-with-gdpr-and-other-regulations",
+    "https://www.marfeel.com/docs/analytics/sdk-integrations/adding-the-marfeel-javascript-sdk-to-your-site",
+    "https://www.marfeel.com/docs/analytics/sdk-integrations/cookies-used-by-marfeel",
+    "https://www.marfeel.com/docs/analytics/sdk-integrations/enable-marfeel-sdk-on-your-content-security-policy",
+    "https://www.marfeel.com/docs/analytics/sdk-integrations/marfeel-cookies-for-sharing-data-across-subdomains",
+    "https://sdk.mrf.io/statics/marfeel-sdk.js?id=1",
+    "https://sdk.mrf.io/statics/compass-sdk.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/marfeel/trunk/marfeel.php",
+    "https://plugins.svn.wordpress.org/marfeelpress/trunk/marfeel-press.php"
+  ],
+  "checked": "2026-12-24"
+}

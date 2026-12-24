@@ -1,0 +1,90 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "blue-triangle",
+  "version": 1,
+  "name": "Blue Triangle",
+  "provider": "Blue Triangle Technologies Inc.",
+  "category": "statistics",
+  "purpose": "Measures site speed, errors and user journeys.",
+  "privacyUrl": "https://bluetriangle.com/privacy-policy",
+  "dataCountry": "USA or EU (Germany; account region)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "btttag.com"
+    ],
+    "inline": [
+      "bttUT.start(",
+      "bttUT.end(",
+      "_bttUtil",
+      "btttag.com/btt.js"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "BTT_X0siD",
+      "lifetime": "30 minutes",
+      "purpose": "Groups page views within a session."
+    },
+    {
+      "name": "BTT_Collect",
+      "lifetime": "30 minutes",
+      "purpose": "Controls whether performance data is collected for the session."
+    },
+    {
+      "name": "BTT_ERR_COLLECT",
+      "lifetime": "30 minutes",
+      "purpose": "Controls whether JavaScript errors are collected for the session."
+    },
+    {
+      "name": "BTT_WCD_Collect",
+      "lifetime": "30 minutes",
+      "purpose": "Controls whether waterfall timing data is collected for the session."
+    },
+    {
+      "name": "BTT_GUID_PV",
+      "lifetime": "1 year",
+      "purpose": "Distinguishes new and returning visitors and tracks page views."
+    },
+    {
+      "name": "BTT_ULTM",
+      "lifetime": "Session",
+      "purpose": "Stores page unload timing for performance measurement."
+    }
+  ],
+  "storage": [
+    "BTT_X0siD",
+    "BTT_Collect",
+    "BTT_ERR_COLLECT",
+    "BTT_WCD_Collect",
+    "BTT_GUID_PV",
+    "BTT_ULTM"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://bluetriangle.com/privacy-policy",
+    "https://bluetriangle.com/terms-of-use",
+    "https://bluetriangle.com/legal-trust",
+    "https://bluetriangle.com/hubfs/2022%20Content/Blue%20Triangle%20Privacy%20and%20Security%20Documentation.pdf",
+    "https://bluetriangle.com/hubfs/Blue_Triangle_June_2023/pdf/Blue%20Triangle%20Subprocessor%20List%202023.pdf",
+    "https://help.bluetriangle.com/help-center/does-blue-triangle-s-tag-use-cookies",
+    "https://help.bluetriangle.com/help-center/does-blue-triangle-add-cookies-to-my-site-s-domain",
+    "https://help.bluetriangle.com/help-center/when-creating-a-csp-what-domains-do-i-need-to-whitelist-for-the-blue-triangle-service",
+    "https://help.bluetriangle.com/help-center/blue-triangle-tag-data-collection",
+    "https://help.bluetriangle.com/help-center/maintaining-session-id-across-domains",
+    "https://help.bluetriangle.com/help-center/custom-beacon-implementation",
+    "https://help.bluetriangle.com/help-center/how-do-i-add-btt-js-to-a-page-view-locally",
+    "https://btt.btttag.com/btt.js",
+    "https://bluetriangletech.btttag.com/btt.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

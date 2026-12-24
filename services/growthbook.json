@@ -1,0 +1,68 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "growthbook",
+  "version": 1,
+  "name": "GrowthBook",
+  "provider": "GrowthBook, Inc.",
+  "category": "statistics",
+  "purpose": "Runs A/B tests and measures their results.",
+  "privacyUrl": "https://www.growthbook.io/legal/privacy-notice",
+  "dataCountry": "USA; optional EU (Ireland) event storage",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.growthbook.io",
+      "gb-ingest.com",
+      "cdn.jsdelivr.net/npm/@growthbook/growthbook",
+      "unpkg.com/@growthbook/growthbook"
+    ],
+    "inline": [
+      "window.growthbook_config",
+      "window.growthbook_queue",
+      "new GrowthBook(",
+      "@growthbook/growthbook"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "gbuuid",
+      "lifetime": "400 days",
+      "purpose": "Tells visitors apart."
+    },
+    {
+      "name": "gbStickyBuckets__*",
+      "lifetime": "180 days",
+      "purpose": "Remembers the test version shown."
+    }
+  ],
+  "storage": [
+    "gbFeaturesCache",
+    "gbStickyBuckets__*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.growthbook.io/legal/privacy-notice",
+    "https://www.growthbook.io/legal/dpa",
+    "https://docs.growthbook.io/lib/script-tag",
+    "https://docs.growthbook.io/lib/js",
+    "https://docs.growthbook.io/app/sticky-bucketing",
+    "https://docs.growthbook.io/kb/sdks/sticky-bucket-cookie-encoding",
+    "https://docs.growthbook.io/using/security",
+    "https://docs.growthbook.io/app/managed-warehouse",
+    "https://docs.growthbook.io/app/managed-warehouse-privacy",
+    "https://cdn.jsdelivr.net/npm/@growthbook/growthbook@2.2.0/dist/bundles/auto.min.js",
+    "https://cdn.jsdelivr.net/npm/@growthbook/growthbook@2.2.0/dist/cjs/plugins/auto-attributes.js",
+    "https://cdn.jsdelivr.net/npm/@growthbook/growthbook@2.2.0/dist/cjs/sticky-bucket-service.js",
+    "https://cdn.jsdelivr.net/npm/@growthbook/growthbook@2.2.0/dist/cjs/plugins/growthbook-tracking.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

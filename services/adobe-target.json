@@ -1,0 +1,59 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "adobe-target",
+  "version": 1,
+  "name": "Adobe Target",
+  "provider": "Adobe Systems Software Ireland Limited",
+  "category": "statistics",
+  "purpose": "Tests page versions and personalises content.",
+  "privacyUrl": "https://www.adobe.com/privacy/policy.html",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU (Ireland), Singapore and edge regions",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "tt.omtrdc.net"
+    ],
+    "inline": [
+      "adobe.target.",
+      "targetGlobalSettings"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "mbox",
+      "lifetime": "2 years",
+      "purpose": "Stores visitor and session IDs for A/B tests."
+    },
+    {
+      "name": "at_check",
+      "lifetime": "Session",
+      "purpose": "Checks whether the browser allows cookies."
+    },
+    {
+      "name": "mboxEdgeCluster",
+      "lifetime": "31 minutes",
+      "purpose": "Routes requests to the nearest Adobe server."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.adobe.com/privacy/policy.html",
+    "https://www.adobe.com/privacy/eudatatransfers.html",
+    "https://experienceleague.adobe.com/en/docs/core-services/interface/data-collection/cookies/target",
+    "https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetglobalsettings",
+    "https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer",
+    "https://experienceleague.adobe.com/en/docs/target/using/introduction/understand/how-target-works",
+    "https://github.com/jkwakman/Open-Cookie-Database",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

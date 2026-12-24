@@ -1,0 +1,61 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "sprig",
+  "version": 1,
+  "name": "Sprig",
+  "provider": "Sprig Technologies, Inc.",
+  "category": "statistics",
+  "purpose": "Collects in-product feedback and session replays.",
+  "privacyUrl": "https://www.sprig.com/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.sprig.com",
+      "api.sprig.com",
+      "cdn.userleap.com",
+      "api.userleap.com"
+    ],
+    "inline": [
+      "cdn.sprig.com/shim.js",
+      "cdn.userleap.com/shim.js",
+      "window.Sprig",
+      "window.UserLeap",
+      "Sprig('setUserId'"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "sprig.anon.env.vid.map",
+    "userleap.ids",
+    "sprig.sessionId",
+    "sprig.visitorStartedAt",
+    "sprig.alwayson.info",
+    "sprig.pendingCount",
+    "sprig.previewKey",
+    "sprig.isCapturingHeatmap",
+    "sprig.disableReplayRecording",
+    "sprig.isReplayPaused",
+    "sprig.teardownAfterCapture"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.sprig.com/privacy-policy",
+    "https://docs.sprig.com/docs/installation/introduction-web/web-javascript",
+    "https://docs.sprig.com/docs/support-privacy-and-technical/technical-considerations",
+    "https://cdn.sprig.com/shim.js",
+    "https://cdn.sprig.com/dependencies/record.min.js",
+    "https://cdn.userleap.com/shim.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.dataprivacyframework.gov/participant/8512"
+  ],
+  "checked": "2026-12-24"
+}

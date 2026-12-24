@@ -1,0 +1,99 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "ablyft",
+  "version": 1,
+  "name": "ABlyft",
+  "provider": "Conversion Expert GmbH",
+  "category": "statistics",
+  "purpose": "Runs A/B tests and measures their results.",
+  "privacyUrl": "https://ablyft.com/en/privacy-notice",
+  "dataCountry": "EU (Germany)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.ablyft.com",
+      "log.ablyft.com",
+      "assets.ablyft.com",
+      "editor.ablyft.com"
+    ],
+    "inline": [
+      "window.ablyft",
+      "ablyft.push("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "ablyft_exps",
+      "lifetime": "Set by the site's account",
+      "purpose": "Remembers the test version shown."
+    },
+    {
+      "name": "ablyft_uvs",
+      "lifetime": "Set by the site's account",
+      "purpose": "Counts visits and page views for tests."
+    },
+    {
+      "name": "ablyft_queue",
+      "lifetime": "Up to 1 hour",
+      "purpose": "Holds test events until they are sent."
+    },
+    {
+      "name": "ablyft_tgoals",
+      "lifetime": "Set by the site's account",
+      "purpose": "Remembers goals the visitor already triggered."
+    },
+    {
+      "name": "ablyft_tracking_consent",
+      "lifetime": "Set by the site's account",
+      "purpose": "Remembers the visitor's tracking consent."
+    },
+    {
+      "name": "ablyft_opt_out",
+      "lifetime": "Set by the site's account",
+      "purpose": "Remembers that the visitor opted out of tests."
+    },
+    {
+      "name": "ablyft_redirect",
+      "lifetime": "Set by the site's account",
+      "purpose": "Prevents redirect loops during tests."
+    }
+  ],
+  "storage": [
+    "ablyft_exps",
+    "ablyft_uvs",
+    "ablyft_queue",
+    "ablyft_tgoals",
+    "ablyft_tracking_consent",
+    "ablyft_opt_out",
+    "ablyft_redirect",
+    "ablyft_session_check",
+    "ablyft_temp_events",
+    "ablyft_pinged_goals",
+    "ablyft_preview_combs",
+    "ablyft_exclude_running",
+    "ablyft_qa_token",
+    "ablyft_show_debug"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://ablyft.com/en/privacy-notice",
+    "https://ablyft.com/en/legal-notice",
+    "https://ablyft.com/en/features/data-protection-privacy",
+    "https://docs.ablyft.com/developers/consent-and-security/storage-and-privacy/",
+    "https://docs.ablyft.com/developers/consent-and-security/privacy-statement/",
+    "https://docs.ablyft.com/developers/consent-and-security/security/",
+    "https://docs.ablyft.com/developers/consent-and-security/consent-manager/",
+    "https://docs.ablyft.com/developers/installation/snippet/",
+    "https://docs.ablyft.com/developers/installation/requirements/",
+    "https://docs.ablyft.com/developers/reference/javascript-api/push/"
+  ],
+  "checked": "2026-12-24"
+}

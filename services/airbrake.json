@@ -1,0 +1,48 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "airbrake",
+  "version": 1,
+  "name": "Airbrake",
+  "provider": "Airbrake Technologies Holdings, Inc.",
+  "category": "statistics",
+  "purpose": "Tracks site errors and performance.",
+  "privacyUrl": "https://www.airbrake.io/privacy",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "api.airbrake.io",
+      "notifier-configs.airbrake.io",
+      "cdn.jsdelivr.net/npm/@airbrake/browser",
+      "unpkg.com/@airbrake/browser"
+    ],
+    "inline": [
+      "new Airbrake.Notifier(",
+      "@airbrake/browser"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.airbrake.io/privacy",
+    "https://www.airbrake.io/terms",
+    "https://cdn.prod.website-files.com/627981c6e9ed95388efb41ab/64932c3208719fa88cd1c46f_Airbrake%20Global%20DPA_June%202023.pdf",
+    "https://docs.airbrake.io/docs/platforms/javascript/",
+    "https://docs.airbrake.io/docs/faq/security/",
+    "https://raw.githubusercontent.com/airbrake/airbrake-js/master/packages/browser/README.md",
+    "https://raw.githubusercontent.com/airbrake/airbrake-js/master/packages/browser/src/base_notifier.ts",
+    "https://cdn.jsdelivr.net/npm/@airbrake/browser",
+    "https://unpkg.com/@airbrake/browser",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "triple-whale",
+  "version": 1,
+  "name": "Triple Whale",
+  "provider": "Triple Whale Inc.",
+  "category": "statistics",
+  "purpose": "Measures visits and ad-driven shop sales.",
+  "privacyUrl": "https://www.triplewhale.com/pages/privacy-notice",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU and Israel",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "api.config-security.com",
+      "conf.config-security.com",
+      "triplewhale-pixel.web.app",
+      "whale.camera",
+      "api.whaledb.io"
+    ],
+    "inline": [
+      "TriplePixel(",
+      "window.TriplePixelData"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "TriplePixel",
+    "TriplePixelU",
+    "di_pmt_wt",
+    "dielahws",
+    "auth-security_rand_salt_",
+    "true_rand_gen_sequence.dat_*",
+    "true_rand_gen_sequence.math_",
+    "tp_cart",
+    "no_track_triple",
+    "yekdiagemwt",
+    "TW_EXT_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.triplewhale.com/pages/privacy-notice",
+    "https://triplewhale-pixel.web.app/triplepx.txt",
+    "https://whale.camera/live/full.txt",
+    "https://conf.config-security.com/model",
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.dataprivacyframework.gov/participant/8682"
+  ],
+  "checked": "2026-12-24"
+}

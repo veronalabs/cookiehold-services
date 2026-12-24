@@ -1,0 +1,84 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "splunk-rum",
+  "version": 1,
+  "name": "Splunk RUM",
+  "provider": "Cisco Systems, Inc.",
+  "category": "statistics",
+  "purpose": "Measures website performance and user sessions.",
+  "privacyUrl": "https://www.cisco.com/c/en/us/about/legal/privacy-full.html",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU, UK, Japan, Australia or Singapore",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.observability.splunkcloud.com/o11y-gdi-rum/",
+      "cdn.signalfx.com/o11y-gdi-rum/",
+      "observability.splunkcloud.com/v1/rum",
+      "signalfx.com/v1/rum",
+      "rum-ingest.us0.observability.splunkcloud.com",
+      "rum-ingest.us1.observability.splunkcloud.com",
+      "rum-ingest.us2.observability.splunkcloud.com",
+      "rum-ingest.eu0.observability.splunkcloud.com",
+      "rum-ingest.eu1.observability.splunkcloud.com",
+      "rum-ingest.eu2.observability.splunkcloud.com",
+      "rum-ingest.jp0.observability.splunkcloud.com",
+      "rum-ingest.au0.observability.splunkcloud.com",
+      "rum-ingest.sg0.observability.splunkcloud.com",
+      "rum-ingest.us0.signalfx.com",
+      "rum-ingest.us1.signalfx.com",
+      "rum-ingest.us2.signalfx.com",
+      "rum-ingest.eu0.signalfx.com",
+      "rum-ingest.eu1.signalfx.com",
+      "rum-ingest.eu2.signalfx.com",
+      "rum-ingest.jp0.signalfx.com",
+      "rum-ingest.au0.signalfx.com",
+      "rum-ingest.sg0.signalfx.com"
+    ],
+    "inline": [
+      "SplunkRum.init(",
+      "SplunkSessionRecorder.init("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_splunk_rum_sid",
+      "lifetime": "15 minutes",
+      "purpose": "Groups performance data within one session."
+    },
+    {
+      "name": "_splunk_rum_user_anonymousId",
+      "lifetime": "400 days",
+      "purpose": "Identifies anonymous visitors across sessions."
+    }
+  ],
+  "storage": [
+    "_splunk_rum_sid",
+    "_splunk_rum_user_anonymousId",
+    "_splunk_session_recorder_queue_data",
+    "splunk-web-element-picker"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.cisco.com/c/en/us/about/legal/privacy-full.html",
+    "https://www.splunk.com/en_us/legal/privacy/privacy-policy.html",
+    "https://help.splunk.com/en/splunk-observability-cloud/digital-experience-monitoring/real-user-monitoring/introduction-to-splunk-rum",
+    "https://github.com/signalfx/splunk-otel-js-web",
+    "https://raw.githubusercontent.com/signalfx/splunk-otel-js-web/main/packages/web/README.md",
+    "https://raw.githubusercontent.com/signalfx/splunk-otel-js-web/main/packages/session-recorder/README.md",
+    "https://raw.githubusercontent.com/signalfx/splunk-otel-js-web/main/packages/web/src/managers/storage/constants.ts",
+    "https://raw.githubusercontent.com/signalfx/splunk-otel-js-web/main/packages/web/src/managers/session-manager/constants.ts",
+    "https://cdn.observability.splunkcloud.com/o11y-gdi-rum/v3/splunk-otel-web.js",
+    "https://cdn.observability.splunkcloud.com/o11y-gdi-rum/v3/splunk-otel-web-session-recorder.js",
+    "https://cdn.signalfx.com/o11y-gdi-rum/latest/splunk-otel-web.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

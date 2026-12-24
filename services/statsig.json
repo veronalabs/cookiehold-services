@@ -1,0 +1,77 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "statsig",
+  "version": 1,
+  "name": "Statsig",
+  "provider": "Amplitude, Inc.",
+  "category": "statistics",
+  "purpose": "Runs A/B tests and measures their results.",
+  "privacyUrl": "https://amplitude.com/privacy",
+  "dataCountry": "USA (EU-US Data Privacy Framework); optional EU hosting",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "statsigapi.net",
+      "events.statsigapi.net",
+      "api.statsig.com",
+      "api.statsigcdn.com",
+      "featureassets.org",
+      "assetsconfigcdn.org",
+      "prodregistryv2.org",
+      "featuregates.org",
+      "beyondwickedmapping.org",
+      "cdn.jsdelivr.net/npm/@statsig/",
+      "cdn.jsdelivr.net/npm/statsig-js",
+      "unpkg.com/@statsig/"
+    ],
+    "inline": [
+      "new StatsigClient(",
+      "Statsig.StatsigClient(",
+      "window.Statsig",
+      "@statsig/js-client"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "statsig.stable_id.*",
+      "lifetime": "1 year",
+      "purpose": "Tells visitors apart across subdomains."
+    }
+  ],
+  "storage": [
+    "statsig.stable_id.*",
+    "statsig.session_id.*",
+    "statsig.cached.*",
+    "statsig.pending_events.*",
+    "statsig.last_modified_time.*",
+    "statsig.network_fallback.*",
+    "statsig.failed_shutdown_events.*",
+    "STATSIG_LOCAL_STORAGE*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://amplitude.com/privacy",
+    "https://www.statsig.com/terms",
+    "https://statsig.com/legal/online-dpa",
+    "https://www.statsig.com/trust/security",
+    "https://www.statsig.com/trust/subprocessors",
+    "https://www.amplitude.com/subprocessor-list",
+    "https://www.statsig.com/pricing",
+    "https://docs.statsig.com/client/javascript-sdk",
+    "https://docs.statsig.com/client/javascript-sdk-stable-id",
+    "https://docs.statsig.com/infrastructure/statsig_domains",
+    "https://docs.statsig.com/webanalytics/overview",
+    "https://cdn.jsdelivr.net/npm/@statsig/js-client@3.33.9/build/statsig-js-client.min.js",
+    "https://cdn.jsdelivr.net/npm/statsig-js@5.1.0/build/statsig-prod-web-sdk.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

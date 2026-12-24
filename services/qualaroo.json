@@ -1,0 +1,97 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "qualaroo",
+  "version": 1,
+  "name": "Qualaroo",
+  "provider": "Batia Infotech",
+  "category": "statistics",
+  "purpose": "Collects feedback with on-site website surveys.",
+  "privacyUrl": "https://www.proprofs.com/policies/privacy/",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cl.qualaroo.com",
+      "s3.amazonaws.com/ki.js/",
+      "dntcl.qualaroo.com",
+      "app.qualaroo.com",
+      "geo.qualaroo.com",
+      "s.qualaroo.com",
+      "turbo.qualaroo.com"
+    ],
+    "inline": [
+      "_kiq.push(",
+      "var _kiq = _kiq",
+      "cl.qualaroo.com/ki.js/",
+      "s3.amazonaws.com/ki.js/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "ki_r",
+      "lifetime": "5 years",
+      "purpose": "Stores the initial referrer URL for survey targeting."
+    },
+    {
+      "name": "ki_s",
+      "lifetime": "5 years",
+      "purpose": "Tracks viewed, completed, and minimized surveys."
+    },
+    {
+      "name": "ki_t",
+      "lifetime": "5 years",
+      "purpose": "Records visit timestamps and page view counts."
+    },
+    {
+      "name": "ki_u",
+      "lifetime": "5 years",
+      "purpose": "Assigns an anonymous visitor ID for survey responses."
+    },
+    {
+      "name": "ki_rec_saw",
+      "lifetime": "5 years",
+      "purpose": "Records when a survey prompt was displayed."
+    },
+    {
+      "name": "ki_rec_res",
+      "lifetime": "5 years",
+      "purpose": "Records when a survey was answered or declined."
+    },
+    {
+      "name": "ki_return_user",
+      "lifetime": "30 days",
+      "purpose": "Identifies returning visitors for survey analytics."
+    },
+    {
+      "name": "ki_v_*",
+      "lifetime": "5 years",
+      "purpose": "Tracks survey variant assignment for visitors."
+    }
+  ],
+  "storage": [
+    "ki_geo_data",
+    "ki_session_id_*",
+    "ki_session_last_active_*",
+    "ki_sequence_*",
+    "ki_page_visit_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.proprofs.com/policies/privacy/",
+    "https://qualaroo.com/privacy-policy/",
+    "https://help.qualaroo.com/what-sort-of-cookies-does-qualaroo-use",
+    "https://help.qualaroo.com/installing-qualaroo-javascript-on-site",
+    "https://cl.qualaroo.com/ki.js/73877/hpn.js",
+    "https://s3.amazonaws.com/ki.js/73877/hpn.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}
