@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "circle-so",
+  "version": 1,
+  "name": "Circle",
+  "provider": "CircleCo, Inc.",
+  "category": "functional",
+  "purpose": "Embeds community spaces, posts and discussions.",
+  "privacyUrl": "https://circle.so/privacy",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "circle.so"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_circle_session",
+      "lifetime": "Session",
+      "purpose": "Maintains the visitor's community session.",
+      "httpOnly": true
+    },
+    {
+      "name": "circle_gdpr_cookies_enabled",
+      "lifetime": "1 year",
+      "purpose": "Remembers the visitor's cookie consent choice inside Circle."
+    },
+    {
+      "name": "circle_modal_form_closed_*",
+      "lifetime": "1 year",
+      "purpose": "Remembers dismissed modal prompts inside the community."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://circle.so/privacy",
+    "https://circle.so/eu-privacy",
+    "https://circle.so/cookie-policy",
+    "https://circle.so/dpa",
+    "https://help.circle.so/p/sso-and-integrations/iframes",
+    "https://help.circle.so/p/sso-and-integrations/iframes/embed-circle-on-my-website",
+    "https://help.circle.so/p/audience/member-management/fixing-3rd-party-cookie-login-issues",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

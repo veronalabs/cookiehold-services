@@ -1,0 +1,63 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "bablic",
+  "version": 1,
+  "name": "Bablic",
+  "provider": "TransPerfect Translations International Inc.",
+  "category": "functional",
+  "purpose": "Translates website content.",
+  "privacyUrl": "https://bablic.com/privacy",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU (Ireland), Japan and Australia",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "edge.bablic.com",
+      "d.bablic.com",
+      "c2.bablic.com",
+      "cdn2.bablic.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "langPref",
+      "lifetime": "Session",
+      "purpose": "Remembers the selected language."
+    }
+  ],
+  "storage": [
+    "langPref",
+    "moxie_relaxation_time",
+    "OneLinkJSTranslationKey"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "bablic/bablic.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://bablic.com/privacy",
+    "https://bablic.com/terms",
+    "https://support.bablic.com/article/6-wordpress-implementation-guide",
+    "https://support.bablic.com/article/240-can-i-build-my-own-language-selector",
+    "https://support.bablic.com/article/264-migrating-from-legacy-bablic-to-bablic-2-0",
+    "https://support.bablic.com/article/266-deployment-strategies-for-bablic",
+    "https://support.bablic.com/article/269-browser-translation-model",
+    "https://support.bablic.com/article/271-what-data-is-stored",
+    "https://support.bablic.com/article/274-hosting",
+    "https://support.bablic.com/article/275-hosting-javascript-sri",
+    "https://edge.bablic.com/moxie.min.js",
+    "https://cdn2.bablic.com/addons/wp24.js",
+    "https://wordpress.org/plugins/bablic/",
+    "https://plugins.svn.wordpress.org/bablic/trunk/bablic.php",
+    "https://plugins.svn.wordpress.org/bablic/trunk/includes/class-bablic-frontend.php",
+    "https://plugins.svn.wordpress.org/bablic/tags/2.6/Bablic.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "fastcomments",
+  "version": 1,
+  "name": "FastComments",
+  "provider": "WinrickLabs LLC",
+  "category": "functional",
+  "purpose": "Embeds live comments and discussion threads.",
+  "privacyUrl": "https://fastcomments.com/privacy-policy",
+  "dataCountry": "EU (Germany, Finland, France, Belgium), USA, Singapore and Brazil",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "fastcomments.com"
+    ],
+    "inline": [
+      "FastCommentsUI(",
+      "FastCommentsLiveChat(",
+      "window.fcConfigs",
+      "FastCommentsBulkCountConfig",
+      "fcRecentCommentsConfigs",
+      "fcRecentDiscussionsConfigs",
+      "fcTopPagesConfigs"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "fastcomments.sid",
+      "lifetime": "30 days",
+      "purpose": "Keeps the commenter session and login active.",
+      "httpOnly": true
+    }
+  ],
+  "storage": [
+    "fastcomments-anon-session-id"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "fastcomments/fastcomments-wordpress-plugin.php"
+    ],
+    "handles": [
+      "fastcomments_widget_embed",
+      "fastcomments_widget_count",
+      "fastcomments_recent_comments",
+      "fastcomments_recent_discussions",
+      "fastcomments_top_pages"
+    ]
+  },
+  "sources": [
+    "https://fastcomments.com/privacy-policy",
+    "https://fastcomments.com/terms-of-service",
+    "https://fastcomments.com/dpa",
+    "https://fastcomments.com/dpa/sub-processors",
+    "https://docs.fastcomments.com/guide-installation.html",
+    "https://docs.fastcomments.com/guide-third-party-cookies.html",
+    "https://cdn.fastcomments.com/js/embed-v2.min.js",
+    "https://cdn.fastcomments.com/js/embed-v2-async.min.js",
+    "https://cdn.fastcomments.com/js/comment-ui-v2.min.js",
+    "https://cdn-eu.fastcomments.com/js/embed-v2.min.js",
+    "https://cdn-eu.fastcomments.com/js/comment-ui-v2.min.js",
+    "https://cdn.fastcomments.com/js/embed-live-chat.min.js",
+    "https://cdn.fastcomments.com/js/embed-widget-comment-count-bulk.min.js",
+    "https://wordpress.org/plugins/fastcomments/",
+    "https://plugins.svn.wordpress.org/fastcomments/trunk/fastcomments-wordpress-plugin.php",
+    "https://plugins.svn.wordpress.org/fastcomments/trunk/public/fastcomments-public.php",
+    "https://plugins.svn.wordpress.org/fastcomments/trunk/public/fastcomments-widget-view.php",
+    "https://plugins.svn.wordpress.org/fastcomments/trunk/public/fastcomments-sidebar-widgets.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,80 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "alchemer",
+  "version": 1,
+  "name": "Alchemer",
+  "provider": "Alchemer, LLC",
+  "category": "functional",
+  "purpose": "Shows embedded surveys.",
+  "privacyUrl": "https://www.alchemer.com/privacy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework); optional EU (Germany) or Canada hosting",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "survey.alchemer.com",
+      "survey.alchemer.eu",
+      "survey.alchemer-ca.com",
+      "alchemer.com/s3/",
+      "alchemer.eu/s3/",
+      "alchemer-ca.com/s3/",
+      "alchemer.com/*/runtimejs/",
+      "surveygizmo.com",
+      "surveygizmo.eu",
+      "sgizmo.com",
+      "d2bnxibecyz4h5.cloudfront.net",
+      "surveygizmobeacon.s3.amazonaws.com"
+    ],
+    "inline": [
+      "AlchemerBeacon",
+      "SurveyGizmoBeacon",
+      "sg_beacon(",
+      "__output=embedjs"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_sg_b_v",
+      "lifetime": "90 days",
+      "purpose": "Tracks website visits and time on site for survey intercepts."
+    },
+    {
+      "name": "_sg_b_p",
+      "lifetime": "20 minutes",
+      "purpose": "Tracks pages viewed during a session for survey intercepts."
+    },
+    {
+      "name": "_sg_b_n",
+      "lifetime": "5 years",
+      "purpose": "Remembers when a visitor was offered a survey intercept."
+    }
+  ],
+  "storage": [
+    "sg-dismiss-timer"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "form",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.alchemer.com/privacy/",
+    "https://www.alchemer.com/cookie-policy/",
+    "https://help.alchemer.com/help/embed-a-survey-on-your-website",
+    "https://help.alchemer.com/help/iframe-embed",
+    "https://help.alchemer.com/help/javascript-embed",
+    "https://help.alchemer.com/help/html-embed",
+    "https://help.alchemer.com/help/website-popup",
+    "https://help.alchemer.com/help/website-intercept",
+    "https://help.alchemer.com/help/cookie-duplicate-protection-not-working",
+    "https://help.alchemer.com/help/gdpr-readiness-kit",
+    "https://help.alchemer.com/help/allowlisting-ip-addresses-domains",
+    "https://d2bnxibecyz4h5.cloudfront.net/runtimejs/intercept/intercept.js",
+    "https://survey.alchemer.com/s3/668305/JS-embed-example?__output=embedjs",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

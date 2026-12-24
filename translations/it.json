@@ -24,6 +24,14 @@
     "country": "Stati Uniti",
     "machine": true
   },
+  "3cx-live-chat": {
+    "purpose": "Chat dal vivo e chiamate dal browser.",
+    "country": "Scelto dal sito (self-hosted o cloud regionale 3CX)",
+    "cookies": {
+      "CmmSession": "Mantiene la sessione di chat tra le pagine."
+    },
+    "machine": true
+  },
   "a8-net": {
     "purpose": "Traccia le vendite dai link di affiliazione.",
     "cookies": {
@@ -326,6 +334,16 @@
     },
     "machine": true
   },
+  "alchemer": {
+    "purpose": "Mostra sondaggi incorporati.",
+    "country": "Stati Uniti (EU-US Data Privacy Framework); hosting opzionale nell'UE (Germania) o in Canada",
+    "cookies": {
+      "_sg_b_v": "Traccia le visite e il tempo sul sito per mostrare i sondaggi.",
+      "_sg_b_p": "Traccia le pagine viste nella sessione per mostrare i sondaggi.",
+      "_sg_b_n": "Ricorda quando al visitatore è stato proposto un sondaggio."
+    },
+    "machine": true
+  },
   "algolia": {
     "purpose": "Offre la ricerca nel sito.",
     "country": "Stati Uniti e altri paesi",
@@ -462,6 +480,11 @@
     },
     "machine": true
   },
+  "atlassian-statuspage": {
+    "purpose": "Mostra lo stato del servizio e gli avvisi di interruzione.",
+    "country": "Stati Uniti (EU-US Data Privacy Framework), UE e altri paesi",
+    "machine": true
+  },
   "atome": {
     "purpose": "Mostra offerte di pagamento posticipato.",
     "machine": true
@@ -565,6 +588,14 @@
     },
     "machine": true
   },
+  "bablic": {
+    "purpose": "Traduce i contenuti del sito.",
+    "country": "Stati Uniti (EU-US Data Privacy Framework), UE (Irlanda), Giappone e Australia",
+    "cookies": {
+      "langPref": "Ricorda la lingua selezionata."
+    },
+    "machine": true
+  },
   "baidu-tongji": {
     "purpose": "Misura le visite e il comportamento dei visitatori.",
     "country": "Cina",
@@ -654,6 +685,14 @@
       "__bp-gid": "Riconosce il visitatore per gli ordini BestPrice.",
       "__bp-orders": "Evita di inviare due volte lo stesso ordine.",
       "__bp_click_token": "Collega un acquisto a un clic da BestPrice."
+    },
+    "machine": true
+  },
+  "better-stack": {
+    "purpose": "Mostra badge e avvisi sullo stato del servizio.",
+    "country": "UE, Stati Uniti e altri paesi",
+    "cookies": {
+      "betteruptime_announcement_bar_dismissed": "Ricorda la chiusura di un avviso di stato."
     },
     "machine": true
   },
@@ -753,6 +792,14 @@
     "country": "UE e altri paesi, inclusi gli Stati Uniti",
     "cookies": {
       "BkOpSession": "Mantiene la sessione di prenotazione e il carrello."
+    },
+    "machine": true
+  },
+  "booksy": {
+    "purpose": "Consente di prenotare appuntamenti in saloni e centri benessere.",
+    "country": "UE, Regno Unito, Stati Uniti e altri paesi",
+    "cookies": {
+      "_bf": "Identifica la sessione del browser del visitatore."
     },
     "machine": true
   },
@@ -873,6 +920,11 @@
     "purpose": "Mostra pubblicazioni digitali incorporate.",
     "machine": true
   },
+  "calconic": {
+    "purpose": "Mostra calcolatori interattivi incorporati.",
+    "country": "Stati Uniti, UE (Lituania) e regioni edge in tutto il mondo",
+    "machine": true
+  },
   "calendly": {
     "purpose": "Mostra un calendario di prenotazione incorporato.",
     "country": "Stati Uniti e altri paesi",
@@ -947,6 +999,11 @@
   "ceros": {
     "purpose": "Mostra contenuti interattivi incorporati.",
     "country": "Stati Uniti (EU-US Data Privacy Framework)",
+    "machine": true
+  },
+  "chameleon": {
+    "purpose": "Mostra tour del prodotto e suggerimenti introduttivi.",
+    "country": "Stati Uniti; residenza opzionale dei dati nell'UE",
     "machine": true
   },
   "channel-talk": {
@@ -1038,6 +1095,21 @@
   },
   "checkout-com": {
     "purpose": "Elabora i pagamenti con carta e previene le frodi.",
+    "machine": true
+  },
+  "chili-piper": {
+    "purpose": "Smista i contatti dai moduli e mostra un calendario di prenotazione.",
+    "country": "Stati Uniti e altri paesi",
+    "machine": true
+  },
+  "circle-so": {
+    "purpose": "Incorpora spazi della community, post e discussioni.",
+    "country": "Stati Uniti e altri paesi",
+    "cookies": {
+      "_circle_session": "Mantiene la sessione del visitatore nella community.",
+      "circle_gdpr_cookies_enabled": "Ricorda la scelta sul consenso ai cookie del visitatore in Circle.",
+      "circle_modal_form_closed_*": "Ricorda le finestre modali chiuse nella community."
+    },
     "machine": true
   },
   "cj": {
@@ -1307,6 +1379,16 @@
     "country": "Stati Uniti (EU-US Data Privacy Framework) e altri paesi",
     "machine": true
   },
+  "constructor-io": {
+    "purpose": "Fornisce ricerca e scoperta di prodotti per l'e-commerce.",
+    "country": "Stati Uniti (EU-US Data Privacy Framework) e altri paesi",
+    "cookies": {
+      "ConstructorioID_client_id": "Identifica i visitatori per ricerca e scoperta personalizzate.",
+      "ConstructorioID_session_id": "Conta le sessioni del visitatore.",
+      "ConstructorioID_session": "Memorizza l'ID della sessione corrente e l'ora dell'ultima attività."
+    },
+    "machine": true
+  },
   "contentsquare": {
     "purpose": "Mappe di calore e registrazioni delle sessioni.",
     "country": "UE, Regno Unito e Stati Uniti (varia in base alla funzionalità); altri paesi per l'assistenza",
@@ -1347,6 +1429,14 @@
     "country": "Stati Uniti",
     "machine": true
   },
+  "conveythis": {
+    "purpose": "Traduce i contenuti del sito.",
+    "country": "Stati Uniti, Canada o UE",
+    "cookies": {
+      "conveythis-autoredirected": "Evita reindirizzamenti automatici ripetuti in base alla lingua."
+    },
+    "machine": true
+  },
   "countly": {
     "purpose": "Misura le visite e le azioni degli utenti nelle app web.",
     "country": "Scelto dal sito (self-hosted o regione cloud); Regno Unito, UE e Stati Uniti",
@@ -1366,6 +1456,14 @@
       "cly_old_token": "Traccia il token precedente per rilevare eventuali modifiche.",
       "cly_hc_*": "Memorizza i contatori di errori e stato dei controlli dell'SDK.",
       "cly_push_*": "Memorizza lo stato di iscrizione alle notifiche push web."
+    },
+    "machine": true
+  },
+  "coveo": {
+    "purpose": "Fornisce ricerca nel sito e raccomandazioni con IA.",
+    "country": "Stati Uniti (EU-US Data Privacy Framework), Canada, UE (Irlanda) o Australia",
+    "cookies": {
+      "coveo_visitorId": "Identifica i visitatori per analisi e personalizzazione della ricerca."
     },
     "machine": true
   },
@@ -1577,6 +1675,24 @@
   "dlocal": {
     "purpose": "Elabora i pagamenti online.",
     "country": "UE/SEE, Regno Unito e altri paesi",
+    "machine": true
+  },
+  "doctolib": {
+    "purpose": "Consente ai visitatori di prenotare visite mediche.",
+    "country": "UE (Francia e Germania) e altri paesi",
+    "cookies": {
+      "_doctolib_session": "Indica se il visitatore ha effettuato l'accesso.",
+      "draft_id": "Mantiene i dati della prenotazione tra i vari passaggi.",
+      "anonymous_appointment_id": "Mantiene i dati della prenotazione tra i vari passaggi.",
+      "anonymous_appointment_ids": "Mantiene i dati delle prenotazioni tra i vari passaggi.",
+      "visitor_session_id": "Mantiene le scelte di prenotazione tra le pagine.",
+      "booking_funnel_tracking": "Misura i clic durante la prenotazione di una visita.",
+      "ssid": "Registra visualizzazioni e clic per le statistiche del servizio.",
+      "esid": "Registra visualizzazioni e clic della sessione per le statistiche.",
+      "acid": "Misura l'attività anonima della sessione.",
+      "a7did": "Misura l'attività tra le diverse visite.",
+      "Dl_frcid": "Ricorda un controllo di sicurezza dell'accesso già completato."
+    },
     "machine": true
   },
   "donorbox": {
@@ -1822,6 +1938,14 @@
       "fh-target-language": "Ricorda la lingua del visitatore.",
       "fh-content-language": "Ricorda la lingua dei contenuti.",
       "fh-units-language": "Ricorda le unità di misura preferite."
+    },
+    "machine": true
+  },
+  "fastcomments": {
+    "purpose": "Incorpora commenti dal vivo e discussioni.",
+    "country": "UE (Germania, Finlandia, Francia, Belgio), Stati Uniti, Singapore e Brasile",
+    "cookies": {
+      "fastcomments.sid": "Mantiene attiva la sessione e l'accesso di chi commenta."
     },
     "machine": true
   },
@@ -2145,6 +2269,10 @@
   "giphy": {
     "purpose": "Mostra GIF incorporate.",
     "country": "Stati Uniti e altri paesi",
+    "machine": true
+  },
+  "giscus": {
+    "purpose": "Incorpora commenti basati su GitHub Discussions.",
     "machine": true
   },
   "github-gist": {
@@ -2601,6 +2729,33 @@
     "country": "Stati Uniti e altri paesi (EU-US Data Privacy Framework)",
     "machine": true
   },
+  "hyvor-talk": {
+    "purpose": "Incorpora commenti, reazioni e abbonamenti.",
+    "country": "UE (Germania, Francia), Regno Unito e Stati Uniti",
+    "cookies": {
+      "talksess": "Memorizza dati temporanei di sessione durante l'autenticazione.",
+      "authsess": "Mantiene il visitatore connesso a un account HYVOR."
+    },
+    "lifetimes": {
+      "authsess": "Definita dal servizio"
+    },
+    "machine": true
+  },
+  "idx-broker": {
+    "purpose": "Fornisce ricerca e annunci immobiliari.",
+    "cookies": {
+      "IDX-sessionID": "Identifica la sessione di ricerca immobiliare.",
+      "IDX-mapPosition": "Ricorda la posizione e lo zoom della ricerca sulla mappa.",
+      "IDX-potentialUserData": "Traccia lo stato del potenziale cliente durante le ricerche immobiliari.",
+      "IDX-pageID_timesViewed": "Conta le visualizzazioni di ogni pagina di ricerca immobiliare.",
+      "IDX-pagePath_timesViewed": "Conta le visualizzazioni di ogni percorso di pagina immobiliare.",
+      "IDX-lastViewedPage": "Ricorda l'ultima pagina immobiliare visualizzata.",
+      "IDX-currentPage": "Memorizza i dettagli della pagina immobiliare corrente.",
+      "IDX-searchPageViewCount": "Conta le visualizzazioni delle pagine di ricerca immobiliare.",
+      "IDX-currentSearchPage": "Ricorda la pagina di ricerca immobiliare corrente."
+    },
+    "machine": true
+  },
   "ihomefinder": {
     "purpose": "Offre la ricerca e gli annunci di immobili.",
     "cookies": {
@@ -2723,6 +2878,17 @@
     "purpose": "Aggiunge strumenti di accessibilità al sito.",
     "machine": true
   },
+  "interact": {
+    "purpose": "Mostra quiz e moduli incorporati.",
+    "country": "Stati Uniti (EU-US Data Privacy Framework)",
+    "cookies": {
+      "_interact_promotion_*": "Evita che pop-up e barre dei quiz riappaiano durante l'intervallo impostato."
+    },
+    "lifetimes": {
+      "_interact_promotion_*": "Definita dalle impostazioni del pop-up"
+    },
+    "machine": true
+  },
   "intercom": {
     "purpose": "Chat dal vivo e messaggi di assistenza.",
     "country": "Stati Uniti, UE (Irlanda) o Australia in base all'area di lavoro; altri paesi",
@@ -2790,6 +2956,15 @@
   "jameda": {
     "purpose": "Mostra recensioni dei medici e permette di prenotare visite.",
     "country": "Stati Uniti, Regno Unito e Australia",
+    "machine": true
+  },
+  "jane-app": {
+    "purpose": "Consente di prenotare appuntamenti in clinica online.",
+    "country": "Canada, Stati Uniti, Regno Unito, Australia e altri paesi",
+    "cookies": {
+      "jane_device": "Identifica il browser del visitatore per i controlli di sicurezza e accesso.",
+      "_front_desk_session": "Mantiene la sessione di prenotazione online del visitatore."
+    },
     "machine": true
   },
   "jentis": {
@@ -2989,6 +3164,11 @@
     },
     "machine": true
   },
+  "kustomer": {
+    "purpose": "Chat dal vivo e assistenza clienti.",
+    "country": "Stati Uniti (EU-US Data Privacy Framework), UE (Irlanda) o India in base all'account",
+    "machine": true
+  },
   "kuula": {
     "purpose": "Mostra tour virtuali a 360° incorporati.",
     "country": "Stati Uniti e altri paesi",
@@ -3117,6 +3297,22 @@
       "lms_analytics": "Riconosce i membri di LinkedIn, per le statistiche.",
       "lms_ads": "Riconosce i membri di LinkedIn, per gli annunci.",
       "li_sugr": "Associa il visitatore a un membro di LinkedIn."
+    },
+    "machine": true
+  },
+  "liveagent": {
+    "purpose": "Chat dal vivo e assistenza clienti.",
+    "country": "UE (Germania, Irlanda), Stati Uniti o Singapore in base all'account; assistenza negli Stati Uniti e in Ucraina",
+    "cookies": {
+      "LaSID": "Identifica la sessione corrente del visitatore.",
+      "LaVisitorId_*": "Riconosce un visitatore che torna nella chat.",
+      "LaVisitorNew": "Contrassegna un nuovo visitatore per gli inviti alla chat.",
+      "LaRunningChat_*": "Mantiene aperta una chat attiva tra le pagine.",
+      "V_la_sid": "Mantiene attiva la sessione di chat.",
+      "LaUserDetails": "Memorizza i dati del visitatore per il modulo di chat.",
+      "LaReset": "Cancella i dati del visitatore dopo una chat su richiesta.",
+      "closedInvitations": "Ricorda gli inviti alla chat chiusi.",
+      "closedBubbleButtons": "Ricorda i fumetti della chat chiusi."
     },
     "machine": true
   },
@@ -3308,6 +3504,11 @@
       "_smwp_token": "Registra il browser per le notifiche.",
       "sm_token_check": "Ricorda il controllo della registrazione per le notifiche."
     },
+    "machine": true
+  },
+  "manychat": {
+    "purpose": "Widget di chat e iscrizioni ai canali di messaggistica.",
+    "country": "UE (Germania) e Stati Uniti (EU-US Data Privacy Framework)",
     "machine": true
   },
   "mapbox": {
@@ -3935,6 +4136,11 @@
     },
     "machine": true
   },
+  "openweb": {
+    "purpose": "Incorpora commenti e widget della community per editori.",
+    "country": "Israele, Stati Uniti, Regno Unito, UE (Francia) e altri paesi",
+    "machine": true
+  },
   "opinionstage": {
     "purpose": "Mostra sondaggi, quiz e moduli incorporati.",
     "country": "Stati Uniti (AWS) e Israele",
@@ -4031,6 +4237,16 @@
   "outdooractive": {
     "purpose": "Mostra mappe e percorsi outdoor incorporati.",
     "country": "UE (Germania); possibili trasferimenti al di fuori del SEE",
+    "machine": true
+  },
+  "outgrow": {
+    "purpose": "Mostra calcolatori, quiz e moduli incorporati.",
+    "country": "UE e Stati Uniti (EU-US Data Privacy Framework)",
+    "cookies": {
+      "_OG_GDPR_COOKIE_": "Ricorda se il visitatore ha accettato i cookie di Outgrow.",
+      "_saveAndContinueCookie_*": "Salva i progressi per consentire ai visitatori di continuare in seguito.",
+      "_liveHostingRejoinCookie_*": "Consente ai visitatori di rientrare in una sessione dal vivo attiva."
+    },
     "machine": true
   },
   "packeta": {
@@ -5020,6 +5236,14 @@
     "country": "Stati Uniti",
     "machine": true
   },
+  "simplepractice": {
+    "purpose": "Consente di richiedere appuntamenti sanitari.",
+    "country": "Stati Uniti e altri paesi",
+    "cookies": {
+      "simplepractice-session": "Mantiene la sessione di richiesta appuntamento del visitatore."
+    },
+    "machine": true
+  },
   "simplybook": {
     "purpose": "Mostra un calendario di prenotazione incorporato.",
     "country": "UE per aziende UE; Canada, Francia, Singapore; Stati Uniti tramite sub-responsabili",
@@ -5666,6 +5890,16 @@
     "country": "UE (Germania) e Stati Uniti",
     "machine": true
   },
+  "toast": {
+    "purpose": "Consente di ordinare cibo e buoni regalo o prenotare tavoli.",
+    "country": "Stati Uniti, Irlanda, Regno Unito, Canada e altri paesi",
+    "machine": true
+  },
+  "tock": {
+    "purpose": "Consente ai visitatori di prenotare tavoli ed esperienze.",
+    "country": "Stati Uniti, SEE, Regno Unito e altri paesi",
+    "machine": true
+  },
   "toplist": {
     "purpose": "Misura le visite senza cookie.",
     "machine": true
@@ -5724,6 +5958,11 @@
     "cookies": {
       "TADCID": "Traccia i visitatori e le commissioni di segnalazione."
     },
+    "machine": true
+  },
+  "tripetto": {
+    "purpose": "Mostra moduli e sondaggi conversazionali incorporati.",
+    "country": "UE (Europa occidentale)",
     "machine": true
   },
   "triple-whale": {
@@ -5794,6 +6033,11 @@
     "country": "Stati Uniti e altri paesi",
     "machine": true
   },
+  "typebot": {
+    "purpose": "Mostra moduli conversazionali e chat incorporati.",
+    "country": "SEE, Regno Unito e altri paesi",
+    "machine": true
+  },
   "typeform": {
     "purpose": "Mostra moduli e sondaggi incorporati.",
     "country": "Stati Uniti o UE in base all'account; altri paesi",
@@ -5844,6 +6088,15 @@
     "country": "Stati Uniti, Australia e altri paesi",
     "machine": true
   },
+  "userguiding": {
+    "purpose": "Mostra tour del prodotto e suggerimenti introduttivi.",
+    "country": "Stati Uniti (EU-US Data Privacy Framework) o UE (Germania)",
+    "cookies": {
+      "_ugeuid": "Identifica il visitatore tra pagine e sottodomini.",
+      "_ugeuh": "Verifica l'identità del visitatore connesso."
+    },
+    "machine": true
+  },
   "userheat": {
     "purpose": "Misura i clic, lo scorrimento e i movimenti del mouse.",
     "machine": true
@@ -5880,6 +6133,16 @@
   "userway": {
     "purpose": "Aggiunge un menu di accessibilità al sito.",
     "country": "Stati Uniti e altri paesi",
+    "machine": true
+  },
+  "vagaro": {
+    "purpose": "Consente di prenotare appuntamenti in saloni e centri fitness.",
+    "country": "Stati Uniti e altri paesi",
+    "cookies": {
+      "vPowerV2": "Mantiene la sessione del visitatore nel widget di prenotazione.",
+      "connectroute": "Instrada le richieste per il widget Vagaro Connect.",
+      "connectairoute": "Instrada le richieste della chat IA per il widget Vagaro Connect."
+    },
     "machine": true
   },
   "valuecommerce": {
@@ -5929,6 +6192,19 @@
   "vg-wort": {
     "purpose": "Conta le letture dei testi per retribuire gli autori.",
     "country": "UE (Germania)",
+    "machine": true
+  },
+  "viafoura": {
+    "purpose": "Incorpora commenti, chat dal vivo e sondaggi per editori.",
+    "country": "Canada e Stati Uniti",
+    "cookies": {
+      "_vfa": "Memorizza gli ID del visitatore e della sessione per le analisi.",
+      "_vfb": "Memorizza i dati di sessione sulla navigazione tra contenuti per le analisi.",
+      "_vfz": "Memorizza i dati di attribuzione della provenienza per le analisi.",
+      "_vf_rd_test*": "Verifica il dominio principale per l'impostazione dei cookie.",
+      "VfRefresh": "Aggiorna la sessione del visitatore connesso.",
+      "VfAccess*": "Autentica la sessione del visitatore connesso."
+    },
     "machine": true
   },
   "vidalytics": {

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "giscus",
+  "version": 1,
+  "name": "giscus",
+  "provider": "",
+  "category": "functional",
+  "purpose": "Embeds comments powered by GitHub Discussions.",
+  "privacyUrl": "https://github.com/giscus/giscus/blob/main/PRIVACY-POLICY.md",
+  "dataCountry": "",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "giscus.app",
+      "esm.sh/giscus",
+      "cdn.jsdelivr.net/npm/giscus",
+      "unpkg.com/giscus"
+    ],
+    "inline": [
+      "giscus.app/client.js",
+      "giscus-session",
+      "giscus-frame"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "giscus-session"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://giscus.app/",
+    "https://giscus.app/client.js",
+    "https://github.com/giscus/giscus/blob/main/PRIVACY-POLICY.md",
+    "https://github.com/giscus/giscus/blob/main/README.md",
+    "https://github.com/giscus/giscus/blob/main/ADVANCED-USAGE.md",
+    "https://github.com/giscus/giscus/blob/main/client.ts",
+    "https://github.com/giscus/giscus/blob/main/pages/widget.tsx",
+    "https://github.com/giscus/giscus/blob/main/pages/api/oauth/authorized.ts",
+    "https://github.com/giscus/giscus-component/blob/main/README.md",
+    "https://esm.sh/giscus",
+    "https://cdn.jsdelivr.net/npm/giscus",
+    "https://unpkg.com/giscus",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

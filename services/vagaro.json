@@ -1,0 +1,63 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "vagaro",
+  "version": 1,
+  "name": "Vagaro",
+  "provider": "Vagaro, Inc.",
+  "category": "functional",
+  "purpose": "Lets visitors book salon and fitness visits.",
+  "privacyUrl": "https://www.vagaro.com/pro/privacy",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "vagaro.com/resources/WidgetEmbeddedCode/",
+      "vagaro.com/resources/WidgetPopupLoader/",
+      "connect.vagaro.com"
+    ],
+    "frames": [
+      "vagaro.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "vPowerV2",
+      "lifetime": "Session",
+      "purpose": "Maintains the visitor's booking widget session.",
+      "httpOnly": true
+    },
+    {
+      "name": "connectroute",
+      "lifetime": "Session",
+      "purpose": "Routes requests for the Vagaro Connect widget."
+    },
+    {
+      "name": "connectairoute",
+      "lifetime": "Session",
+      "purpose": "Routes AI chat requests for the Vagaro Connect widget."
+    }
+  ],
+  "storage": [
+    "vcw_nlp_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.vagaro.com/pro/privacy",
+    "https://www.vagaro.com/pro/vagaro-customer-participation-agreement",
+    "https://www.vagaro.com/pro/online-booking",
+    "https://www.vagaro.com/pro/updates/booking-widget",
+    "https://www.vagaro.com/pro/updates/chat-widget",
+    "https://www.vagaro.com/users/businesswidget.aspx",
+    "https://connect.vagaro.com/widget.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

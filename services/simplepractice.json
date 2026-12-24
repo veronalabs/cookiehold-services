@@ -1,0 +1,52 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "simplepractice",
+  "version": 1,
+  "name": "SimplePractice",
+  "provider": "SimplePractice, LLC",
+  "category": "functional",
+  "purpose": "Lets visitors request healthcare appointments.",
+  "privacyUrl": "https://www.simplepractice.com/privacy/",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "widget-cdn.simplepractice.com"
+    ],
+    "frames": [
+      "clientsecure.me",
+      "clientsite.me"
+    ],
+    "inline": [
+      "window.SPWidget",
+      "spWidgetAutoBind"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "simplepractice-session",
+      "lifetime": "Session",
+      "purpose": "Maintains the visitor's appointment request session.",
+      "httpOnly": true
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.simplepractice.com/privacy/",
+    "https://www.simplepractice.com/terms/",
+    "https://www.simplepractice.com/trust-center/security/",
+    "https://widget-cdn.simplepractice.com/assets/integration-1.0.js",
+    "https://widget-cdn.simplepractice.com/assets/integration-1.0.js.map",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "better-stack",
+  "version": 1,
+  "name": "Better Stack",
+  "provider": "Better Stack, Inc.",
+  "category": "functional",
+  "purpose": "Shows service status badges and notices.",
+  "privacyUrl": "https://betterstack.com/privacy",
+  "dataCountry": "EU, USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "uptime.betterstack.com/widgets/",
+      "uptime.betterstack.com/status-badges/",
+      "incidents.betterstack.com/css/announcement.css",
+      "betteruptime.com/widgets/",
+      "betteruptime.com/status-badges/"
+    ],
+    "frames": [
+      "betteruptime.com",
+      "status.betterstack.com/badge"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "betteruptime_announcement_bar_dismissed",
+      "lifetime": "Session",
+      "purpose": "Remembers a dismissed status announcement."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://betterstack.com/privacy",
+    "https://betterstack.com/terms",
+    "https://betterstack.com/dpa",
+    "https://betterstack.com/dpa/schedules",
+    "https://betterstack.com/docs/uptime/getting-started-with-status-pages/",
+    "https://betterstack.com/docs/uptime/working-with-status-pages/embeddable-status-badge/",
+    "https://betterstack.com/docs/uptime/embedding-announcements-into-your-site/",
+    "https://betterstack.com/docs/uptime/github-badge/",
+    "https://uptime.betterstack.com/widgets/announcement.js",
+    "https://betteruptime.com/widgets/announcement.js",
+    "https://incidents.betterstack.com/css/announcement.css",
+    "https://status.betterstack.com/badge?theme=dark",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

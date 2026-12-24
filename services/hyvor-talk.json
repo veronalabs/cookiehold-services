@@ -1,0 +1,78 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "hyvor-talk",
+  "version": 1,
+  "name": "Hyvor Talk",
+  "provider": "HYVOR EURL",
+  "category": "functional",
+  "purpose": "Embeds comments, reactions and memberships.",
+  "privacyUrl": "https://hyvor.com/talk/privacy",
+  "dataCountry": "EU (Germany, France), UK and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "talk.hyvor.com",
+      "cdn.hyvor.com"
+    ],
+    "inline": [
+      "talk.hyvor.com/embed/",
+      "HYVOR_TALK_WEBSITE",
+      "HYVOR_TALK_CONFIG",
+      "hyvorTalkCommentCounts",
+      "hyvor-talk-comments"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "talksess",
+      "lifetime": "15 minutes",
+      "purpose": "Stores temporary session data during authentication."
+    },
+    {
+      "name": "authsess",
+      "lifetime": "Set by the service",
+      "purpose": "Keeps the visitor signed in to a HYVOR account."
+    }
+  ],
+  "storage": [
+    "ht_*",
+    "ht-guest-name",
+    "ht-guest-email"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "hyvor-talk/hyvor-talk.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://hyvor.com/talk/privacy",
+    "https://hyvor.com/privacy",
+    "https://hyvor.com/terms",
+    "https://hyvor.com/talk/terms",
+    "https://hyvor.com/sub",
+    "https://hyvor.com/compliance",
+    "https://hyvor.com/security",
+    "https://hyvor.com/dpa.pdf",
+    "https://hyvor.com/talk/docs/install-html",
+    "https://hyvor.com/talk/docs/install-javascript",
+    "https://hyvor.com/talk/docs/comments",
+    "https://hyvor.com/talk/docs/comment-counts",
+    "https://hyvor.com/talk/docs/memberships",
+    "https://hyvor.com/talk/docs/security",
+    "https://talk.hyvor.com/embed/embed.js",
+    "https://talk.hyvor.com/embed/comment-counts.js",
+    "https://talk.hyvor.com/embed/memberships.js",
+    "https://talk.hyvor.com/web-api/embed.js",
+    "https://wordpress.org/plugins/hyvor-talk/",
+    "https://plugins.svn.wordpress.org/hyvor-talk/trunk/hyvor-talk.php",
+    "https://plugins.svn.wordpress.org/hyvor-talk/trunk/src/Embed/templates/comments.template.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

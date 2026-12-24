@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "booksy",
+  "version": 1,
+  "name": "Booksy",
+  "provider": "Booksy International sp. z o.o.",
+  "category": "functional",
+  "purpose": "Lets visitors book salon and wellness visits.",
+  "privacyUrl": "https://biz.booksy.com/privacy-policy",
+  "dataCountry": "EU, UK, USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "booksy.com/widget/",
+      "booksy.com/widget-2021/",
+      "booksy.com/*/widget/",
+      "booksy.net/widget/",
+      "booksy.net/*/widget/",
+      "w.booksy.com",
+      "w.booksy.net",
+      "eppo-proxy.booksy.com"
+    ],
+    "frames": [
+      "booksy.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_bf",
+      "lifetime": "Session",
+      "purpose": "Identifies the visitor's browser session."
+    }
+  ],
+  "storage": [
+    "booksy.widget.token.*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "bookser-widget-popup-button-for-booksy/bookser-widget-popup.php"
+    ],
+    "handles": [
+      "bookser-popup"
+    ]
+  },
+  "sources": [
+    "https://biz.booksy.com/privacy-policy",
+    "https://biz.booksy.com/entitymap.json",
+    "https://booksy.com/en-ie/p/privacy",
+    "https://booksy.com/en-gb/p/privacy",
+    "https://booksy.com/pl-pl/p/privacy",
+    "https://booksy.com/en-us/p/privacy",
+    "https://booksy.com/pro/privacy/de.html",
+    "https://information-obligation.booksy.com/policies/Booksy%20UK/Information%20Clause%20for%20Customers%20(Users%20of%20the%20Booksy%20Application).pdf",
+    "https://booksy.com/widget/code.js",
+    "https://booksy.com/widget-2021/index.html",
+    "https://booksy.com/widget-2021/js/app.f4720504.js",
+    "https://wordpress.org/plugins/bookser-widget-popup-button-for-booksy/",
+    "https://plugins.svn.wordpress.org/bookser-widget-popup-button-for-booksy/trunk/bookser-widget-popup.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

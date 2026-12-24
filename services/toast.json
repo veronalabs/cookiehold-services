@@ -1,0 +1,38 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "toast",
+  "version": 1,
+  "name": "Toast",
+  "provider": "Toasttab Ireland Limited and Toast, Inc.",
+  "category": "functional",
+  "purpose": "Lets visitors order food, gift cards and tables.",
+  "privacyUrl": "https://pos.toasttab.com/privacy",
+  "dataCountry": "USA, Ireland, UK, Canada and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "order.toasttab.com",
+      "tables.toasttab.com",
+      "www.toasttab.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://pos.toasttab.com/privacy",
+    "https://pos.toasttab.com/cookie-policy",
+    "https://pos.toasttab.com/sub-processor-list",
+    "https://pos.toasttab.com/products/toast-tables",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

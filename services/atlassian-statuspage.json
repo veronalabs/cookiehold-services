@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "atlassian-statuspage",
+  "version": 1,
+  "name": "Atlassian Statuspage",
+  "provider": "Atlassian Pty Ltd and Atlassian, Inc.",
+  "category": "functional",
+  "purpose": "Shows service status and outage notices.",
+  "privacyUrl": "https://www.atlassian.com/legal/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.statuspage.io",
+      "statuspage.io/embed/",
+      "statuspage.io/api/",
+      "unpkg.com/@statuspage/*"
+    ],
+    "frames": [
+      "statuspage.io"
+    ],
+    "inline": [
+      "new StatusPage.page("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.atlassian.com/legal/privacy-policy",
+    "https://www.atlassian.com/legal/cookies",
+    "https://www.atlassian.com/legal/sub-processors",
+    "https://www.atlassian.com/legal/data-transfer-impact-assessment",
+    "https://support.atlassian.com/statuspage/docs/what-is-status-embed/",
+    "https://support.atlassian.com/statuspage/docs/create-and-configure-the-recommended-status-embed/",
+    "https://support.atlassian.com/statuspage/docs/build-your-own-status-embed/",
+    "https://cdn.statuspage.io/se-v2.js",
+    "https://cdn.statuspage.io/se-v1.js",
+    "https://status.atlassian.com/embed/script.js",
+    "https://kctbh9vrtdwd.statuspage.io/embed/script.js",
+    "https://kctbh9vrtdwd.statuspage.io/embed/frame",
+    "https://unpkg.com/@statuspage/status-widget/dist/index.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

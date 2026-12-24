@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "chameleon",
+  "version": 1,
+  "name": "Chameleon",
+  "provider": "Chameleon Intelligent Tech, Inc.",
+  "category": "functional",
+  "purpose": "Shows product tours and onboarding tips.",
+  "privacyUrl": "https://www.chameleon.io/privacy",
+  "dataCountry": "USA; optional EU residency",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "fast.chameleon.io",
+      "app.chameleon.io",
+      "trychameleon.com",
+      "chmln-cdn.com"
+    ],
+    "inline": [
+      "chmln.init(",
+      "chmln.identify(",
+      "chmln.show(",
+      "messo.min.js"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "chmln:*",
+    "chmln_activity_log_recent"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.chameleon.io/privacy",
+    "https://www.chameleon.io/terms",
+    "https://www.chameleon.io/security",
+    "https://trust.chameleon.io/",
+    "https://help.chameleon.io/en/articles/1229024-what-data-does-chameleon-collect-and-why",
+    "https://help.chameleon.io/en/articles/4303539-content-security-policy-csp",
+    "https://help.chameleon.io/en/articles/5762751-how-to-identify-your-users-in-chameleon",
+    "https://help.chameleon.io/en/articles/6222977-how-and-why-to-implement-and-run-chameleon-as-first-party",
+    "https://fast.chameleon.io/messo/test/messo.min.js",
+    "https://fast.chameleon.io/assets/chmln/9273456b8/chmln.js",
+    "https://registry.npmjs.org/@chamaeleonidae/chmln"
+  ],
+  "checked": "2026-12-24"
+}

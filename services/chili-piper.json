@@ -1,0 +1,66 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "chili-piper",
+  "version": 1,
+  "name": "Chili Piper",
+  "provider": "Chili Piper, Inc.",
+  "category": "functional",
+  "purpose": "Routes form leads and shows a booking calendar.",
+  "privacyUrl": "https://www.chilipiper.com/privacy-policy",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "js.chilipiper.com",
+      "api.chilipiper.com",
+      "tracking.chilipiper.com",
+      "chilipiper.com/concierge-js/",
+      "chilipiper.com/chat/",
+      "chilipiper.com/web-data/"
+    ],
+    "frames": [
+      "chilipiper.com"
+    ],
+    "inline": [
+      "ChiliPiper.submit(",
+      "ChiliPiper.scheduling(",
+      "ChiliPiper.deploy(",
+      "ChiliPiper.showCalendar(",
+      "window.ChiliChat"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "CHILI_PIPER_CLUSTER",
+    "dataPardot",
+    "hubspotData"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "chili-piper/concierge.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.chilipiper.com/privacy-policy",
+    "https://www.chilipiper.com/security",
+    "https://help.chilipiper.com/hc/en-us/articles/36338455886227-Content-Security-Policy-CSP-Considerations",
+    "https://help.chilipiper.com/hc/en-us/articles/29434325732755-Form-Scheduling-Flow-Deployment",
+    "https://help.chilipiper.com/hc/en-us/articles/32588330506643-Form-Scheduling-Snippet-and-JS-API",
+    "https://help.chilipiper.com/hc/en-us/articles/12601963874323-Embedding-A-Calendar-or-Booking-Link",
+    "https://help.chilipiper.com/hc/en-us/articles/54628916952467-Web-Engagement-Snippet-and-JS-API",
+    "https://js.chilipiper.com/marketing.js",
+    "https://js.chilipiper.com/marketing.js.map",
+    "https://fire.chilipiper.com/concierge-js/cjs/concierge.js",
+    "https://fire.chilipiper.com/concierge-js/cjs/concierge.js.map",
+    "https://wordpress.org/plugins/chili-piper/",
+    "https://plugins.svn.wordpress.org/chili-piper/trunk/concierge.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}
