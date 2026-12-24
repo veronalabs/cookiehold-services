@@ -1,0 +1,66 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "eloqua",
+  "version": 1,
+  "name": "Oracle Eloqua",
+  "provider": "Oracle America, Inc.",
+  "category": "marketing",
+  "purpose": "Tracks visits for B2B marketing automation.",
+  "privacyUrl": "https://www.oracle.com/legal/privacy/services-privacy-policy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "en25.com",
+      "eloqua.com"
+    ],
+    "inline": [
+      "_elqQ.push(",
+      "elqCfg.min.js"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "ELOQUA",
+      "lifetime": "13 months",
+      "purpose": "Identifies returning visitors with a unique ID."
+    },
+    {
+      "name": "ELQSTATUS",
+      "lifetime": "13 months",
+      "purpose": "Checks whether the browser accepts Eloqua cookies."
+    },
+    {
+      "name": "ELQSITEVISITED",
+      "lifetime": "Session",
+      "purpose": "Checks whether the visitor has seen the opt-in banner."
+    },
+    {
+      "name": "ELQOPTOUT",
+      "lifetime": "13 months",
+      "purpose": "Remembers that the visitor opted out of site tracking."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.oracle.com/legal/privacy/services-privacy-policy/",
+    "https://docs.oracle.com/en/cloud/saas/marketing/eloqua-user/Help/EloquaAsynchronousTrackingScripts/EloquaAsynchronousTrackingScripts.htm",
+    "https://docs.oracle.com/en/cloud/saas/marketing/eloqua-user/Help/EloquaAsynchronousTrackingScripts/Tasks/BasicPageTracking.htm",
+    "https://docs.oracle.com/en/cloud/saas/marketing/eloqua-user/Help/EloquaAsynchronousTrackingScripts/Tasks/BasicPageTrackingFirst.htm",
+    "https://docs.oracle.com/en/cloud/saas/marketing/eloqua-user/Help/EloquaAsynchronousTrackingScripts/Tasks/StrictModeTracking.htm",
+    "https://docs.oracle.com/en/cloud/saas/marketing/eloqua-user/Help/EloquaAsynchronousTrackingScripts/Tasks/OptingInAndOut.htm",
+    "https://docs.oracle.com/en/cloud/saas/marketing/eloqua-user/Help/EloquaAsynchronousTrackingScripts/Tasks/TrackingImageTag.htm",
+    "https://img.en25.com/i/elqCfg.min.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

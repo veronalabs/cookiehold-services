@@ -1,0 +1,65 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "partnerize",
+  "version": 1,
+  "name": "Partnerize",
+  "provider": "Performance Horizon Group Limited",
+  "category": "marketing",
+  "purpose": "Tracks clicks and sales from partner links.",
+  "privacyUrl": "https://partnerize.com/en/privacy",
+  "dataCountry": "UK, EU, USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "prf.hn",
+      "pzapi-kg.com",
+      "pzapi-ij.com",
+      "pzapi-nb.com",
+      "tag.partnerize.com",
+      "tracking.partnerize.com"
+    ],
+    "inline": [
+      "prf.hn/conversion/",
+      "data-partnerize=",
+      "partnerizeClickReference",
+      "_pz_clickref"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "partnerizeClickReference",
+      "lifetime": "1 year",
+      "purpose": "Remembers the partner click to credit a sale."
+    },
+    {
+      "name": "_pz_clickref",
+      "lifetime": "Set by campaign settings",
+      "purpose": "Remembers the partner click to credit a sale."
+    }
+  ],
+  "storage": [
+    "partnerizeClickReference",
+    "_pz_clickref"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://partnerize.com/en/privacy",
+    "https://partnerize.com/en/legal",
+    "https://github.com/PZ-it-admin/partnerize-gtm-clickref-capture",
+    "https://raw.githubusercontent.com/PZ-it-admin/partnerize-gtm-clickref-capture/master/template.tpl",
+    "https://github.com/PZ-it-admin/partnerize-gtm-ga4",
+    "https://raw.githubusercontent.com/PZ-it-admin/partnerize-gtm-ga4/master/template.tpl",
+    "https://github.com/PZ-it-admin/partnerize-gtm-s2s",
+    "https://raw.githubusercontent.com/PZ-it-admin/partnerize-gtm-s2s/master/template.tpl",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

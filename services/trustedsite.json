@@ -1,0 +1,75 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "trustedsite",
+  "version": 1,
+  "name": "TrustedSite",
+  "provider": "TrustedSite, LLC",
+  "category": "media",
+  "purpose": "Shows TrustedSite security badges and seals.",
+  "privacyUrl": "https://www.trustedsite.com/privacy",
+  "dataCountry": "USA (EU-US Data Privacy Framework)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.ywxi.net",
+      "cdn.trustedsite.com",
+      "trustedsite.com/rpc/ajax",
+      "s3-us-west-2.amazonaws.com/mfesecure-public/host/"
+    ],
+    "frames": [
+      "trustedsite.com/verify-modal",
+      "trustedsite.com/widget/"
+    ],
+    "inline": [
+      "cdn.ywxi.net/js/1.js",
+      "cdn.ywxi.net/js/conversion.js"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "trustedsite_visit",
+      "lifetime": "1 day",
+      "purpose": "Records a daily site visit for the TrustedSite trustmark."
+    },
+    {
+      "name": "trustedsite_tm_float_seen",
+      "lifetime": "5 minutes",
+      "purpose": "Remembers whether the floating trustmark animation played."
+    }
+  ],
+  "storage": [
+    "trustedsite_visit"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "trustedsite/trustedsite.php",
+      "mcafee-secure/mcafee-secure.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.trustedsite.com/privacy",
+    "https://www.trustedsite.com/data-privacy-framework",
+    "https://support.trustedsite.com/en/articles/6245380-install-the-main-code",
+    "https://support.trustedsite.com/en/articles/6245405-install-the-conversion-tracking-code",
+    "https://support.trustedsite.com/en/articles/6245410-allow-trustedsite-certification-with-a-content-security-policy",
+    "https://cdn.ywxi.net/js/1.js",
+    "https://cdn.ywxi.net/js/conversion.js",
+    "https://www.trustedsite.com/verify-modal?host=trustedsite.com",
+    "https://cdn.ywxi.net/meter/trustedsite.com/202.svg",
+    "https://wordpress.org/plugins/trustedsite/",
+    "https://plugins.svn.wordpress.org/trustedsite/trunk/",
+    "https://plugins.svn.wordpress.org/trustedsite/trunk/trustedsite.php",
+    "https://plugins.svn.wordpress.org/trustedsite/trunk/lib/Trustedsite.php",
+    "https://plugins.svn.wordpress.org/mcafee-secure/trunk/",
+    "https://plugins.svn.wordpress.org/mcafee-secure/trunk/mcafee-secure.php",
+    "https://plugins.svn.wordpress.org/mcafee-secure/trunk/lib/Mcafeesecure.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

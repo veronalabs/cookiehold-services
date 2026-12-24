@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "stackblitz",
+  "version": 1,
+  "name": "StackBlitz",
+  "provider": "StackBlitz, Inc.",
+  "category": "media",
+  "purpose": "Shows embedded code sandboxes.",
+  "privacyUrl": "https://stackblitz.com/privacy-policy",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "unpkg.com/@stackblitz/sdk",
+      "cdn.jsdelivr.net/npm/@stackblitz/sdk"
+    ],
+    "frames": [
+      "stackblitz.com"
+    ],
+    "inline": [
+      "StackBlitzSDK.embed"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_stackblitz_session",
+      "lifetime": "7 days",
+      "purpose": "Maintains the StackBlitz session.",
+      "httpOnly": true
+    }
+  ],
+  "storage": [
+    "_stackblitz_app_id_/*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://stackblitz.com/privacy-policy",
+    "https://stackblitz.com/terms-of-service",
+    "https://developer.stackblitz.com/guides/integration/embedding",
+    "https://developer.stackblitz.com/platform/api/javascript-sdk",
+    "https://stackblitz.com/edit/js?embed=1",
+    "https://unpkg.com/@stackblitz/sdk",
+    "https://cdn.jsdelivr.net/npm/@stackblitz/sdk",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

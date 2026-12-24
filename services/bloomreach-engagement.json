@@ -1,0 +1,76 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "bloomreach-engagement",
+  "version": 1,
+  "name": "Bloomreach Engagement",
+  "provider": "Bloomreach, Inc.",
+  "category": "marketing",
+  "purpose": "Tracks visits for personalized marketing.",
+  "privacyUrl": "https://www.bloomreach.com/en/legal/services-privacy-notice",
+  "dataCountry": "EU, UK, USA (EU-US Data Privacy Framework), Canada and Australia",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "exponea.com",
+      "api-engagement.bloomreach.com"
+    ],
+    "inline": [
+      "exponea.start(",
+      "exponea.initialize("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "__exponea_etc__",
+      "lifetime": "Up to 3 years",
+      "purpose": "Identifies visitors across browsing sessions."
+    },
+    {
+      "name": "xnpe_*",
+      "lifetime": "3 years",
+      "purpose": "Server-side copy of the visitor identifier."
+    },
+    {
+      "name": "__exponea_time2__",
+      "lifetime": "60 minutes",
+      "purpose": "Stores the time offset between browser and server."
+    },
+    {
+      "name": "__exponea_ab_*",
+      "lifetime": "Up to 3 years",
+      "purpose": "Stores the visitor's assigned A/B test variant."
+    }
+  ],
+  "storage": [
+    "__exponea_last_session_ping_timestamp__",
+    "__exponea_last_session_start_timestamp__",
+    "__exponea_safari_push_subscribed__",
+    "__exponea_tracking_definition__",
+    "__exponea__sync_modifications__",
+    "__exponea_experiment_event*",
+    "__exponea_banner_event__*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.bloomreach.com/en/legal/services-privacy-notice",
+    "https://www.bloomreach.com/en/legal/data-privacy-framework-notice",
+    "https://documentation.bloomreach.com/engagement/docs/cookies",
+    "https://documentation.bloomreach.com/engagement/docs/cookies-storage",
+    "https://documentation.bloomreach.com/engagement/docs/cookie-tracking-modes",
+    "https://documentation.bloomreach.com/engagement/docs/javascript-sdk-integration",
+    "https://documentation.bloomreach.com/engagement/docs/data-location-and-backup-management",
+    "https://documentation.bloomreach.com/engagement/docs/security-gdpr",
+    "https://api.exponea.com/js/exponea.min.js",
+    "https://api-engagement.bloomreach.com/js/exponea.min.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "tomtom-maps",
+  "version": 1,
+  "name": "TomTom Maps",
+  "provider": "TomTom International B.V.",
+  "category": "media",
+  "purpose": "Shows embedded maps.",
+  "privacyUrl": "https://www.tomtom.com/en-gb/privacy/",
+  "dataCountry": "EEA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "api.tomtom.com",
+      "cdn.jsdelivr.net/npm/@tomtom-international/",
+      "cdn.jsdelivr.net/npm/@tomtom-org/"
+    ],
+    "inline": [
+      "new TomTomMap(",
+      "TomTomConfig.instance.put("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "map",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.tomtom.com/en-gb/privacy/",
+    "https://www.tomtom.com/en-gb/privacy/more-information/",
+    "https://www.tomtom.com/en_gb/cookies/",
+    "https://docs.tomtom.com/maps-sdk-js/introduction/overview",
+    "https://docs.tomtom.com/maps-sdk-js/guides/map/quickstart",
+    "https://docs.tomtom.com/maps-sdk-js/guides/security/what-the-sdk-sends",
+    "https://docs.tomtom.com/maps-sdk-js/guides/migration/v6-to-new-sdk",
+    "https://api.tomtom.com/maps-sdk-for-web/cdn/6.x/6.25.0/maps/maps-web.min.js",
+    "https://api.tomtom.com/maps-sdk-for-web/cdn/6.x/6.25.0/services/services-web.min.js",
+    "https://cdn.jsdelivr.net/npm/@tomtom-international/web-sdk-maps/dist/maps-web.min.js",
+    "https://cdn.jsdelivr.net/npm/@tomtom-org/maps-sdk@1.1.1/core/dist/core.es.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

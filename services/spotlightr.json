@@ -1,0 +1,75 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "spotlightr",
+  "version": 1,
+  "name": "Spotlightr",
+  "provider": "Zimmplify LLC",
+  "category": "media",
+  "purpose": "Shows embedded videos.",
+  "privacyUrl": "https://spotlightr.com/privacy/",
+  "dataCountry": "USA; global CDN",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.spotlightr.com",
+      "app.spotlightr.com/assets/spotlightr.js",
+      "api.spotlightr.com",
+      "images.spotlightr.com",
+      "s3-vooplayer.spotlightr.com"
+    ],
+    "frames": [
+      "app.spotlightr.com/watch/",
+      "app.spotlightr.com/publish/"
+    ],
+    "inline": [
+      "spotlightrAPI(",
+      "vooAPI("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "viewerId",
+      "lifetime": "10 days",
+      "purpose": "Associates video views with the same viewer."
+    },
+    {
+      "name": "vooPlayerContact",
+      "lifetime": "Up to 10 days",
+      "purpose": "Identifies a viewer by email for analytics and lead capture."
+    }
+  ],
+  "storage": [
+    "vooPlayerPublishStorage*",
+    "previousCustomViewerID",
+    "drm-session-*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "video",
+  "wordpress": {
+    "plugins": [
+      "spotlightr/spotlightr.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://spotlightr.com/privacy/",
+    "https://spotlightr.com/terms/",
+    "https://docs.spotlightr.com/en/articles/1897079-gdpr-compliance",
+    "https://docs.spotlightr.com/en/articles/1596639-embedding-a-video-on-your-site",
+    "https://docs.spotlightr.com/en/articles/6169156-advanced-embed-code",
+    "https://docs.spotlightr.com/en/articles/1479377-using-cdn-bandwidth",
+    "https://docs.spotlightr.com/en/articles/1479421-spotlightr-rest-and-js-api",
+    "https://app.spotlightr.com/docs/api",
+    "https://videos.cdn.spotlightr.com/assets/spotlightr.js",
+    "https://videos.cdn.spotlightr.com/watch/MTMxNjk4NA==",
+    "https://videos.cdn.spotlightr.com/watch/bundle.js",
+    "https://app.spotlightr.com/assets/spotlightr.js",
+    "https://wordpress.org/plugins/spotlightr/",
+    "https://plugins.svn.wordpress.org/spotlightr/trunk/spotlightr.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

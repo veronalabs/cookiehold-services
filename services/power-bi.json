@@ -1,0 +1,70 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "power-bi",
+  "version": 1,
+  "name": "Microsoft Power BI",
+  "provider": "Microsoft Ireland Operations Limited",
+  "category": "media",
+  "purpose": "Shows embedded reports and dashboards.",
+  "privacyUrl": "https://www.microsoft.com/en-us/privacy/privacystatement",
+  "dataCountry": "EU, USA (EU-US Data Privacy Framework) and other regions",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.jsdelivr.net/npm/powerbi-client",
+      "unpkg.com/powerbi-client"
+    ],
+    "frames": [
+      "app.powerbi.com",
+      "app.powerbigov.us",
+      "app.high.powerbigov.us",
+      "app.mil.powerbigov.us",
+      "app.powerbi.cn"
+    ],
+    "inline": [
+      "powerbi.embed("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "WFESessionId",
+      "lifetime": "Session",
+      "purpose": "Maintains the Power BI web session."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "embed-power-bi-reports/embed-microsoft-power-bi-reports.php"
+    ],
+    "handles": [
+      "mo_epbr_powerbireport_js"
+    ]
+  },
+  "sources": [
+    "https://www.microsoft.com/en-us/privacy/privacystatement",
+    "https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-publish-to-web",
+    "https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-embed-secure",
+    "https://learn.microsoft.com/en-us/power-bi/developer/embedded/embedded-analytics-power-bi",
+    "https://learn.microsoft.com/en-us/power-bi/developer/embedded/embed-sample-for-customers",
+    "https://learn.microsoft.com/en-us/javascript/api/overview/powerbi/",
+    "https://learn.microsoft.com/en-us/fabric/enterprise/powerbi/service-government-us-overview",
+    "https://learn.microsoft.com/en-us/fabric/admin/find-fabric-home-region",
+    "https://learn.microsoft.com/en-us/privacy/eudb/eu-data-boundary-learn",
+    "https://app.powerbi.com/view",
+    "https://app.powerbi.com/reportEmbed",
+    "https://app.powerbigov.us/reportEmbed",
+    "https://cdn.jsdelivr.net/npm/powerbi-client",
+    "https://unpkg.com/powerbi-client",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/embed-power-bi-reports/",
+    "https://plugins.svn.wordpress.org/embed-power-bi-reports/trunk/embed-microsoft-power-bi-reports.php",
+    "https://plugins.svn.wordpress.org/embed-power-bi-reports/trunk/Controller/powerBIConfig.php"
+  ],
+  "checked": "2026-12-24"
+}

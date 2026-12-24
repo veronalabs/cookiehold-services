@@ -1,0 +1,50 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "here-maps",
+  "version": 1,
+  "name": "HERE Maps",
+  "provider": "HERE Global B.V.",
+  "category": "media",
+  "purpose": "Shows embedded maps.",
+  "privacyUrl": "https://www.here.com/en-gb/privacy",
+  "dataCountry": "Worldwide, including USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "js.api.here.com",
+      "hereapi.com"
+    ],
+    "inline": [
+      "new H.service.Platform("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "map",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.here.com/en-gb/privacy",
+    "https://www.here.com/en-gb/privacy/cookie-policy",
+    "https://www.here.com/en-gb/privacy/here-sdk-privacy-supplement",
+    "https://docs.here.com/maps-api-for-js/docs/introduction-maps-api-for-javascript",
+    "https://docs.here.com/maps-api-for-js/docs/quick-start",
+    "https://docs.here.com/maps-api-for-js/docs/modules",
+    "https://docs.here.com/maps-api-for-js/docs/api-versions",
+    "https://js.api.here.com/v3/3.1/mapsjs-core.js",
+    "https://js.api.here.com/v3/3.1/mapsjs-service.js",
+    "https://js.api.here.com/v3/3.1/mapsjs-ui.js",
+    "https://js.api.here.com/v3/3.1/mapsjs-mapevents.js",
+    "https://js.api.here.com/v3/3.1/mapsjs-harp.js",
+    "https://js.api.here.com/v3/3.2/mapsjs-core.js",
+    "https://js.api.here.com/v3/3.2/mapsjs-service.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

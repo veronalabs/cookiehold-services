@@ -1,0 +1,40 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "capterra",
+  "version": 1,
+  "name": "Capterra",
+  "provider": "G2.com, Inc.",
+  "category": "media",
+  "purpose": "Shows Capterra software rating badges.",
+  "privacyUrl": "https://legal.g2.com/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "assets.capterra.com/badge/",
+      "brand-assets.capterra.com/badge/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://legal.g2.com/privacy-policy",
+    "https://legal.g2.com/cookie-policy",
+    "https://legal.g2.com/eea-supplemental-data-protection-law-disclosures",
+    "https://legal.g2.com/eu-us-data-privacy-framework-notice",
+    "https://documentation.g2.com/docs/g2-badges",
+    "https://assets.capterra.com/badge/d5abce69a026e0bd85fa5f74c3f556ac.svg?v=2116563&p=169340",
+    "https://brand-assets.capterra.com/badge/1162bd53-c655-4de1-a388-45f930d67308.svg",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

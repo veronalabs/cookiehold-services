@@ -1,0 +1,46 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "elevenlabs-audio-native",
+  "version": 1,
+  "name": "ElevenLabs Audio Native",
+  "provider": "ElevenLabs Poland sp. z o.o.",
+  "category": "media",
+  "purpose": "Plays AI-narrated article audio.",
+  "privacyUrl": "https://elevenlabs.io/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "elevenlabs.io/player/",
+      "api.us.elevenlabs.io/v1/audio-native/",
+      "eleven-public-cdn.elevenlabs.io/audio-native/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "elevenLabsAudioNativePlayerClientId",
+    "elevenLabsAudioNativePlayerSessionId",
+    "elevenLabsAudioNativePlayerPlayedDuration"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "audio",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://elevenlabs.io/privacy-policy",
+    "https://elevenlabs.io/privacy-policy/eea-uk-switzerland",
+    "https://elevenlabs.io/eu-us-data-privacy-framework-policy",
+    "https://elevenlabs.io/terms-of-use-eu",
+    "https://elevenlabs.io/dpa",
+    "https://elevenlabs.io/player/audioNativeHelper.js",
+    "https://elevenlabs.io/player/index.html",
+    "https://elevenlabs.io/player/assets/index-Darg3JH-.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

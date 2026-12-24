@@ -1,0 +1,76 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "refersion",
+  "version": 1,
+  "name": "Refersion",
+  "provider": "Refersion, Inc.",
+  "category": "marketing",
+  "purpose": "Tracks clicks and sales from affiliate links.",
+  "privacyUrl": "https://www.refersion.com/privacy",
+  "dataCountry": "USA; some sub-processors in EU (Malta)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.refersion.com",
+      "tracking.refersion.com",
+      "inbound-webhooks.refersion.com",
+      "www.refersion.com/tracker/",
+      "www.refersion.com/channels/post_purchase/"
+    ],
+    "inline": [
+      "cdn.refersion.com/refersion.js",
+      "www.refersion.com/tracker/",
+      "TrackingSystemObject=\"r\"",
+      "TrackingSystemObject = \"r\"",
+      "r.initializeXDLS()",
+      "_refersion(",
+      "_rfsn._add",
+      "REFERSION.box.show"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "rfsn_v4_id",
+    "rfsn_v4_aid",
+    "rfsn_v4_cs",
+    "rfsn_v4_cart_type",
+    "rfsn_v4_dbg_mode_on",
+    "rfsn_v4_sentTokensArr",
+    "rfsn_ci",
+    "rfsn_aid",
+    "rfsn_cs",
+    "rfsn_src",
+    "rfsn_cti_check"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "refersion-for-woocommerce/refersion.php"
+    ],
+    "handles": [
+      "refersion-wc-tracking",
+      "scripts_rfsn_pp"
+    ]
+  },
+  "sources": [
+    "https://www.refersion.com/privacy",
+    "https://www.refersion.com/sub-processors",
+    "https://refersion.dev/docs/order-tracking/javascript-v4-tracking/",
+    "https://refersion.dev/docs/order-tracking/javascript-v3-tracking/",
+    "https://refersion.dev/docs/order-tracking/cross-domain-tracking/",
+    "https://cdn.refersion.com/refersion.js",
+    "https://www.refersion.com/channels/post_purchase/v2/js",
+    "https://wordpress.org/plugins/refersion-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/refersion-for-woocommerce/trunk/refersion.php",
+    "https://plugins.svn.wordpress.org/refersion-for-woocommerce/trunk/class.refersion.php",
+    "https://plugins.svn.wordpress.org/refersion-for-woocommerce/trunk/rfsn_v4_main.js",
+    "https://plugins.svn.wordpress.org/refersion-for-woocommerce/trunk/rfsn_v4_cart.js",
+    "https://plugins.svn.wordpress.org/refersion-for-woocommerce/trunk/rfsn_post_purchase.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

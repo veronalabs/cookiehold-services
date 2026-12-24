@@ -1,0 +1,48 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "microsoft-office-embed",
+  "version": 1,
+  "name": "Microsoft 365 embeds",
+  "provider": "Microsoft Ireland Operations Limited",
+  "category": "media",
+  "purpose": "Shows embedded Office documents.",
+  "privacyUrl": "https://www.microsoft.com/en-us/privacy/privacystatement",
+  "dataCountry": "EU, USA (EU-US Data Privacy Framework) and other regions",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "officeapps.live.com",
+      "onedrive.live.com/embed",
+      "1drv.ms",
+      "sharepoint.com/_layouts/15/Doc.aspx",
+      "sharepoint.com/_layouts/15/embed.aspx",
+      "sharepoint.com/*/*/_layouts/15/Doc.aspx",
+      "sharepoint.com/*/*/_layouts/15/embed.aspx"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.microsoft.com/en-us/privacy/privacystatement",
+    "https://support.microsoft.com/en-us/onedrive/how-to-add-an-embedded-document-or-picture-into-a-webpage",
+    "https://support.microsoft.com/en-us/powerpoint/embed-a-presentation-in-a-web-page-or-blog",
+    "https://learn.microsoft.com/en-us/microsoft-365-apps/privacy/web-cookies",
+    "https://learn.microsoft.com/en-us/microsoft-365/data-residency/m365-dr-what-is-data-residency?view=o365-worldwide",
+    "https://learn.microsoft.com/en-us/microsoft-365/data-residency/m365-dr-service-spo?view=o365-worldwide",
+    "https://learn.microsoft.com/en-us/privacy/eudb/eu-data-boundary-learn",
+    "https://view.officeapps.live.com/op/embed.aspx?src=https%3A%2F%2Fcalibre-ebook.com%2Fdownloads%2Fdemos%2Fdemo.docx",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/embed-any-document/",
+    "https://plugins.svn.wordpress.org/embed-any-document/trunk/awsm-embed.php"
+  ],
+  "checked": "2026-12-24"
+}

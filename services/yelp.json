@@ -1,0 +1,37 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "yelp",
+  "version": 1,
+  "name": "Yelp",
+  "provider": "Yelp Ireland Ltd.",
+  "category": "media",
+  "purpose": "Shows embedded Yelp reviews and lists.",
+  "privacyUrl": "https://terms.yelp.com/privacy/en_ie/",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "yelp.com/embed/"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://terms.yelp.com/privacy/en_ie/",
+    "https://terms.yelp.com/privacy/en_us/",
+    "https://terms.yelp.com/tos/en_us/",
+    "https://www.yelp-support.com/article/How-do-I-embed-a-review?l=en_US",
+    "https://www.yelp-support.com/article/How-do-I-embed-a-list?l=en_US",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

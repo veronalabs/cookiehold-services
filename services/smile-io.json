@@ -1,0 +1,61 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "smile-io",
+  "version": 1,
+  "name": "Smile.io",
+  "provider": "Smile Inc.",
+  "category": "marketing",
+  "purpose": "Provides loyalty rewards and referral programs.",
+  "privacyUrl": "https://smile.io/privacy-policy",
+  "dataCountry": "Canada and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "js.smile.io",
+      "sdk.smile.io",
+      "platform.smile.io",
+      "api.smile.io",
+      "cdn.sweettooth.io",
+      "api-uploads-cdn.sweettooth.io"
+    ],
+    "inline": [
+      "js.smile.io/v1/",
+      "sdk.smile.io/smile-js/",
+      "SmileUI.initialize(",
+      "Smile.initialize(",
+      "smile-ui-loaded",
+      "smile-js-loaded",
+      "smile-shopify-init"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "__smile_rum_session__",
+    "smile_ncet",
+    "smile_activity_rule_bonuses",
+    "smile_shopify_data"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://smile.io/privacy-policy",
+    "https://trust.smile.io/",
+    "https://dev.smile.io/guides/use-cases/custom-frontend",
+    "https://dev.smile.io/ui/introduction",
+    "https://dev.smile.io/ui/initializing",
+    "https://dev.smile.io/js/introduction",
+    "https://dev.smile.io/js/including",
+    "https://js.smile.io/v1/smile-shopify.js",
+    "https://js.smile.io/v1/smile-ui.js",
+    "https://sdk.smile.io/smile-js/v1/smile.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}
