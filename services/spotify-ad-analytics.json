@@ -1,0 +1,77 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "spotify-ad-analytics",
+  "version": 1,
+  "name": "Spotify Ad Analytics",
+  "provider": "Spotify AB",
+  "category": "marketing",
+  "purpose": "Measures visits and sales from audio ads.",
+  "privacyUrl": "https://www.spotify.com/legal/ad-analytics-privacy-policy/",
+  "dataCountry": "Worldwide",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "pixel.byspotify.com",
+      "pixels.spotify.com",
+      "cdn.pdst.fm"
+    ],
+    "inline": [
+      "pixel.byspotify.com/ping.min.js",
+      "cdn.pdst.fm/ping.min.js",
+      "spdt('conf'",
+      "spdt(\"conf\"",
+      "spdt('init'",
+      "spdt(\"init\"",
+      "pdst('conf'",
+      "pdst(\"conf\"",
+      "pdst('init'",
+      "pdst(\"init\"",
+      "spdt-capture",
+      "pdst-capture"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "__spdt",
+      "lifetime": "1 year",
+      "purpose": "Identifies the visitor to attribute audio ad conversions."
+    },
+    {
+      "name": "__pdst",
+      "lifetime": "1 year",
+      "purpose": "Identifies the visitor to attribute audio ad conversions."
+    },
+    {
+      "name": "__spdt_opt_out",
+      "lifetime": "10 years",
+      "purpose": "Remembers that the visitor opted out of pixel tracking."
+    }
+  ],
+  "storage": [
+    "__spdt",
+    "__pdst",
+    "spdt-*",
+    "_spdt_autocapture",
+    "aam_user_hashed_*",
+    "aam_geo_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.spotify.com/legal/ad-analytics-privacy-policy/",
+    "https://www.spotify.com/legal/ad-analytics-terms/",
+    "https://help.adanalytics.spotify.com/about-the-spotify-pixel",
+    "https://help.adanalytics.spotify.com/claim-and-generate-the-spotify-pixel",
+    "https://pixel.byspotify.com/ping.min.js",
+    "https://cdn.pdst.fm/ping.min.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

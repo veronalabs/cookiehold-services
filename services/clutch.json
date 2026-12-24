@@ -1,0 +1,44 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "clutch",
+  "version": 1,
+  "name": "Clutch",
+  "provider": "Clutch Co LLC",
+  "category": "media",
+  "purpose": "Shows Clutch company ratings and reviews.",
+  "privacyUrl": "https://clutch.co/privacy",
+  "dataCountry": "USA and Canada",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "widget.clutch.co"
+    ],
+    "frames": [
+      "clutch.co/widgets/get/"
+    ],
+    "inline": [
+      "CLUTCHCO.Init"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://clutch.co/privacy",
+    "https://clutch.co/terms",
+    "https://help.clutch.co/en/knowledge/add-clutch-widget-to-site",
+    "https://help.clutch.co/en/knowledge/gdpr-compliant",
+    "https://widget.clutch.co/static/js/widget.js",
+    "https://widget.clutch.co/widgets/get/2?ref_domain=example.com&uid=11419",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

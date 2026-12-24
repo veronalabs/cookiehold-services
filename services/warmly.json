@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "warmly",
+  "version": 1,
+  "name": "Warmly",
+  "provider": "Warmly, Inc.",
+  "category": "marketing",
+  "purpose": "Identifies visiting companies and buying intent.",
+  "privacyUrl": "https://www.warmly.ai/p/privacy-policy",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "getwarmly.com",
+      "app.warmly.ai",
+      "warm-opps-production.hasura.app"
+    ],
+    "inline": [
+      "warmly-script-loader",
+      "warmly('init',"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "warmly_id",
+      "lifetime": "Session",
+      "purpose": "Identifies the visitor during the browsing session."
+    }
+  ],
+  "storage": [
+    "warmly_fingerprint",
+    "warmly_session_bind_token",
+    "warmly-sidebar-state",
+    "warmly_cvi_reconnect",
+    "warmly_cvi_daily_blocked",
+    "warmly_leandata_booked_steps",
+    "warmly_panel_dismissed",
+    "warmly_widget_dismissals_migrated"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.warmly.ai/p/privacy-policy",
+    "https://www.warmly.ai/p/terms-of-service",
+    "https://opps-widget.getwarmly.com/warmly.js",
+    "https://opps-widget.getwarmly.com/widget-XACRq3QE.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

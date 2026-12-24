@@ -1,0 +1,49 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "kick",
+  "version": 1,
+  "name": "Kick",
+  "provider": "Kick Streaming Pty Ltd",
+  "category": "media",
+  "purpose": "Shows embedded live streams.",
+  "privacyUrl": "https://kick.com/privacy-policy",
+  "dataCountry": "Australia, USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "player.kick.com"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "_frid",
+    "_amazon_ivs_dc_*",
+    "livestream_entry_context"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "video",
+  "wordpress": {
+    "plugins": [
+      "streamweasels-kick-integration/streamweasels-kick-integration.php"
+    ],
+    "handles": [
+      "streamweasels-kick-integration"
+    ]
+  },
+  "sources": [
+    "https://kick.com/privacy-policy",
+    "https://kick.com/cookie-policy",
+    "https://kick.com/terms-of-service",
+    "https://player.kick.com/",
+    "https://player.kick.com/assets/index-BpXlohP9.js",
+    "https://wordpress.org/plugins/streamweasels-kick-integration/",
+    "https://plugins.svn.wordpress.org/streamweasels-kick-integration/trunk/streamweasels-kick-integration.php",
+    "https://plugins.svn.wordpress.org/streamweasels-kick-integration/trunk/includes/class-streamweasels-kick-integration.php",
+    "https://plugins.svn.wordpress.org/streamweasels-kick-integration/trunk/public/class-streamweasels-kick-integration-public.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

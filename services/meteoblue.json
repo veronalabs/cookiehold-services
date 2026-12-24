@@ -1,0 +1,76 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "meteoblue",
+  "version": 1,
+  "name": "meteoblue",
+  "provider": "meteoblue AG",
+  "category": "media",
+  "purpose": "Shows embedded weather forecasts.",
+  "privacyUrl": "https://content.meteoblue.com/en/about-us/legal/privacy",
+  "dataCountry": "Switzerland and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "static.meteoblue.com",
+      "maps-api.meteoblue.com",
+      "maptiles.meteoblue.com"
+    ],
+    "frames": [
+      "meteoblue.com/weather/widget/",
+      "meteoblue.com/*/*/widget/",
+      "meteoblue.com/*/*/*/widget/"
+    ],
+    "inline": [
+      "new meteoblueMapsPlugin("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "mb",
+      "lifetime": "Session",
+      "purpose": "Maintains the session.",
+      "httpOnly": true
+    },
+    {
+      "name": "widget_last_location",
+      "lifetime": "1 year",
+      "purpose": "Remembers the last viewed widget location.",
+      "httpOnly": true
+    },
+    {
+      "name": "ab",
+      "lifetime": "1 year",
+      "purpose": "Identifies the browser across visits.",
+      "httpOnly": true
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://content.meteoblue.com/en/about-us/legal/privacy",
+    "https://content.meteoblue.com/en/about-us/legal/imprint",
+    "https://business.meteoblue.com/products/plug-and-play-visuals/free-forecast-widget",
+    "https://business.meteoblue.com/products/plug-and-play-visuals/free-weather-maps-widget",
+    "https://www.meteoblue.com/en/weather/widget/setupday/basel_switzerland_2661604",
+    "https://www.meteoblue.com/en/weather/widget/setupthree/basel_switzerland_2661604",
+    "https://www.meteoblue.com/en/weather/widget/three/basel_switzerland_2661604?geoloc=fixed",
+    "https://www.meteoblue.com/en/weather/widget/daily/basel_switzerland_2661604?geoloc=fixed",
+    "https://www.meteoblue.com/en/weather/widget/seeing/basel_switzerland_2661604",
+    "https://www.meteoblue.com/en/weather/widget/meteogram/basel_switzerland_2661604",
+    "https://www.meteoblue.com/de/wetter/widget/three/basel_schweiz_2661604?geoloc=fixed",
+    "https://www.meteoblue.com/en/weather/maps/widget/basel_switzerland_2661604",
+    "https://docs.meteoblue.com/en/weather-apis/maps-api/maps-plugin",
+    "https://static.meteoblue.com/build/website.818/three.js",
+    "https://static.meteoblue.com/lib/maps-plugin/v0.x/maps-plugin.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

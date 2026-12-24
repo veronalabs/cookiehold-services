@@ -1,0 +1,47 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "waze",
+  "version": 1,
+  "name": "Waze",
+  "provider": "Waze Mobile Ltd.",
+  "category": "media",
+  "purpose": "Shows embedded live traffic maps.",
+  "privacyUrl": "https://support.google.com/waze/answer/12075406",
+  "dataCountry": "Israel, EU, USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "embed.waze.com"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_web_visitorid",
+      "lifetime": "Session",
+      "purpose": "Identifies the visitor during a map session."
+    }
+  ],
+  "storage": [
+    "livemapLocale",
+    "livemapTour"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "map",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://support.google.com/waze/answer/12075406",
+    "https://support.google.com/waze/answer/12075407",
+    "https://developers.google.com/waze/iframe",
+    "https://www.waze.com/live-map",
+    "https://web-assets.waze.com/livemap/prod/waze-vendor-e78017063fdb0e0dec5b.js",
+    "https://web-assets.waze.com/livemap/prod/livemap-6e16910ca64b9d57a82f.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

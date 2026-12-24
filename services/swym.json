@@ -1,0 +1,93 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "swym",
+  "version": 1,
+  "name": "Swym",
+  "provider": "Swym Corporation",
+  "category": "marketing",
+  "purpose": "Saves wishlists and sends product alerts.",
+  "privacyUrl": "https://www.getswym.com/terms-policies/swym-privacy-policy",
+  "dataCountry": "USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "swymrelay.com",
+      "swymv3pro-01.azureedge.net",
+      "swymv3free-01.azureedge.net"
+    ],
+    "inline": [
+      "window.SwymCallbacks",
+      "window._swat"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "swym-swymRegid",
+      "lifetime": "1 year",
+      "purpose": "Identifies the visitor's browser for saved wishlists."
+    },
+    {
+      "name": "swym-session-id",
+      "lifetime": "30 minutes",
+      "purpose": "Identifies the current browsing session."
+    },
+    {
+      "name": "swym-email",
+      "lifetime": "1 year",
+      "purpose": "Stores the shopper's email for wishlist sync and alerts."
+    },
+    {
+      "name": "swym-pid",
+      "lifetime": "1 year",
+      "purpose": "Identifies the store for Swym requests."
+    },
+    {
+      "name": "swym-shutm",
+      "lifetime": "1 year",
+      "purpose": "Stores campaign source parameters for attribution."
+    },
+    {
+      "name": "swym-weml",
+      "lifetime": "1 year",
+      "purpose": "Prefills the shopper's email on back-in-stock forms."
+    },
+    {
+      "name": "swym-remoteAuth",
+      "lifetime": "1 year",
+      "purpose": "Tracks cross-device wishlist authentication state."
+    },
+    {
+      "name": "swym-o_s",
+      "lifetime": "30 minutes",
+      "purpose": "Stores session configuration and marketing status."
+    },
+    {
+      "name": "swym-nf_svd",
+      "lifetime": "30 minutes",
+      "purpose": "Tracks whether wishlist items were saved in the session."
+    }
+  ],
+  "storage": [
+    "swym-*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.getswym.com/terms-policies/swym-privacy-policy",
+    "https://www.getswym.com/terms-policies/terms-of-service",
+    "https://developers.getswym.com/docs/javascript-getting-started",
+    "https://developers.getswym.com/docs/swymcallbacks",
+    "https://help.getswym.com/en/articles/11960013-install-and-configure-wishlist-plus-app-on-your-shopify-store",
+    "https://swymv3pro-01.azureedge.net/code/swym-shopify.js",
+    "https://swymv3free-01.azureedge.net/code/swym-shopify.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

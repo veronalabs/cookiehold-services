@@ -1,0 +1,65 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "coingecko",
+  "version": 1,
+  "name": "CoinGecko",
+  "provider": "Gecko Labs Pte. Ltd.",
+  "category": "media",
+  "purpose": "Shows embedded cryptocurrency price widgets.",
+  "privacyUrl": "https://www.coingecko.com/en/privacy",
+  "dataCountry": "Singapore and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "widgets.coingecko.com",
+      "assets.coingecko.com",
+      "coin-images.coingecko.com"
+    ],
+    "inline": [
+      "coingecko-coin-price-chart-widget",
+      "gecko-coin-price-chart-widget",
+      "gecko-coin-ticker-widget",
+      "gecko-coin-price-marquee-widget",
+      "gecko-coin-list-widget",
+      "gecko-coin-converter-widget",
+      "gecko-coin-compare-chart-widget",
+      "gecko-coin-market-ticker-list-widget",
+      "gecko-coin-heatmap-widget",
+      "gecko-random-coin-widget",
+      "gecko-coin-price-static-headline-widget"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "gecko-cache:*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.coingecko.com/en/privacy",
+    "https://www.coingecko.com/en/terms",
+    "https://www.coingecko.com/en/widgets",
+    "https://widgets.coingecko.com/coingecko-coin-price-chart-widget.js",
+    "https://widgets.coingecko.com/gecko-coin-price-chart-widget.js",
+    "https://widgets.coingecko.com/gecko-coin-ticker-widget.js",
+    "https://widgets.coingecko.com/gecko-coin-price-marquee-widget.js",
+    "https://widgets.coingecko.com/gecko-coin-list-widget.js",
+    "https://widgets.coingecko.com/gecko-coin-converter-widget.js",
+    "https://widgets.coingecko.com/gecko-coin-compare-chart-widget.js",
+    "https://widgets.coingecko.com/gecko-coin-market-ticker-list-widget.js",
+    "https://widgets.coingecko.com/gecko-coin-heatmap-widget.js",
+    "https://widgets.coingecko.com/gecko-random-coin-widget.js",
+    "https://widgets.coingecko.com/gecko-coin-price-static-headline-widget.js",
+    "https://assets.coingecko.com/coins/images/1/large/bitcoin.png",
+    "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

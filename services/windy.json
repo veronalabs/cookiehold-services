@@ -1,0 +1,60 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "windy",
+  "version": 1,
+  "name": "Windy",
+  "provider": "Windyty, SE",
+  "category": "media",
+  "purpose": "Shows embedded weather maps.",
+  "privacyUrl": "https://account.windy.com/agreements/windy-privacy-policy",
+  "dataCountry": "EU (Czech Republic and Germany), USA and Taiwan",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "api.windy.com",
+      "node.windy.com",
+      "tiles.windy.com",
+      "tiles-s.windy.com",
+      "ims.windy.com",
+      "ims-s.windy.com"
+    ],
+    "frames": [
+      "embed.windy.com"
+    ],
+    "inline": [
+      "windyInit("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "webGLtest3"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "map",
+  "wordpress": {
+    "plugins": [
+      "weather-map-widget/weather-map.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://account.windy.com/agreements/windy-privacy-policy",
+    "https://embed.windy.com/config/map",
+    "https://embed.windy.com/embed.html?type=map&location=coordinates&metricRain=default&metricTemp=default&metricWind=default&zoom=5&overlay=wind&product=ecmwf&level=surface&lat=50.088&lon=14.421",
+    "https://embed.windy.com/embed2.html?lat=50.088&lon=14.421&zoom=5&level=surface&overlay=wind",
+    "https://embed.windy.com/v/41.1.0.emb.b79a/embed2.js",
+    "https://api.windy.com/map-forecast/docs",
+    "https://api.windy.com/map-forecast/tutorials/hello-world",
+    "https://api.windy.com/assets/map-forecast/libBoot.js",
+    "https://wordpress.org/plugins/weather-map-widget/",
+    "https://plugins.svn.wordpress.org/weather-map-widget/trunk/",
+    "https://plugins.svn.wordpress.org/weather-map-widget/trunk/weather-map.php",
+    "https://plugins.svn.wordpress.org/weather-map-widget/trunk/classes/class-ventus.php",
+    "https://plugins.svn.wordpress.org/weather-map-widget/trunk/classes/class-ventus-shortcode.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

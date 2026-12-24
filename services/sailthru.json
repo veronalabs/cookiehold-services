@@ -1,0 +1,111 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "sailthru",
+  "version": 1,
+  "name": "Sailthru",
+  "provider": "Zeta Global Corporation",
+  "category": "marketing",
+  "purpose": "Tracks visits for email and personalization.",
+  "privacyUrl": "https://www.zetaglobal.com/privacy-policy-recently-acquired-zeta-companies/",
+  "dataCountry": "USA, UK, EU, Australia and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "sail-horizon.com",
+      "api.sail-personalize.com",
+      "horizon.sailthru.com"
+    ],
+    "inline": [
+      "Sailthru.init(",
+      "Sailthru.setup("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "sailthru_hid",
+      "lifetime": "1 year",
+      "purpose": "Identifies known users across browsing sessions."
+    },
+    {
+      "name": "sailthru_visitor",
+      "lifetime": "1 year",
+      "purpose": "Identifies visitors to track page views."
+    },
+    {
+      "name": "sailthru_content",
+      "lifetime": "1 year",
+      "purpose": "Records recent pages viewed for personalization."
+    },
+    {
+      "name": "sailthru_pc",
+      "lifetime": "1 year",
+      "purpose": "Tracks clicks on personalized recommendations."
+    },
+    {
+      "name": "sailthru_pageviews",
+      "lifetime": "30 minutes",
+      "purpose": "Counts page views during a browsing session."
+    },
+    {
+      "name": "sailthru_overlays",
+      "lifetime": "30 minutes",
+      "purpose": "Tracks site overlays shown during the session."
+    },
+    {
+      "name": "sailthru_no_cookies",
+      "lifetime": "1 year",
+      "purpose": "Remembers that the visitor opted out of tracking."
+    },
+    {
+      "name": "sailthru_test_id",
+      "lifetime": "1 year",
+      "purpose": "Assigns the visitor to an optimization test group."
+    },
+    {
+      "name": "sailthru_recommendation_hidden",
+      "lifetime": "30 days",
+      "purpose": "Remembers that the visitor closed recommendations."
+    },
+    {
+      "name": "sailthru_session_overlay",
+      "lifetime": "Session",
+      "purpose": "Tracks overlay display state during the session."
+    },
+    {
+      "name": "sailthru_dismiss_overlay",
+      "lifetime": "Session",
+      "purpose": "Remembers overlays dismissed during the session."
+    },
+    {
+      "name": "sailthru_sess_overlay_params",
+      "lifetime": "Session",
+      "purpose": "Stores query parameters for session overlay targeting."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "sailthru-widget/plugin.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.zetaglobal.com/privacy-policy-recently-acquired-zeta-companies/",
+    "https://products.zetaglobal.com/sailthru/Content/site/personalization-engine/pe-setup.html",
+    "https://products.zetaglobal.com/sailthru/Content/developers/api-client/javascript.html",
+    "https://products.zetaglobal.com/sailthru/Content/privacy/tracking-tech.html",
+    "https://products.zetaglobal.com/sailthru/Content/privacy/data-transfers.html",
+    "https://ak.sail-horizon.com/spm/spm.v1.min.js",
+    "https://ak.sail-horizon.com/horizon/v1.js",
+    "https://wordpress.org/plugins/sailthru-widget/",
+    "https://plugins.svn.wordpress.org/sailthru-widget/trunk/plugin.php",
+    "https://plugins.svn.wordpress.org/sailthru-widget/trunk/classes/class-sailthru-horizon.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

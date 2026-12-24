@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "growave",
+  "version": 1,
+  "name": "Growave",
+  "provider": "LLC \"Growave\"",
+  "category": "marketing",
+  "purpose": "Provides loyalty, wishlist and review widgets.",
+  "privacyUrl": "https://www.growave.io/legal/privacy-app",
+  "dataCountry": "USA; development and support access from Kyrgyzstan",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "static.growave.io",
+      "app.growave.io",
+      "translations.growave.io",
+      "api.growave.io",
+      "img1.socialshopwave.com",
+      "static.socialshopwave.com"
+    ],
+    "inline": [
+      "static.growave.io/bootstrap_growave.js",
+      "GW_GROWAVE_LOADED",
+      "window.gw.sdk",
+      "gwWebpackGlobal",
+      "gwSdkReady"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "GW_TOKEN",
+    "GW_TOKEN__DESIGN_MODE",
+    "GW_RECENTLY_VIEWED_PRODUCTS",
+    "runIfModuleReady_called_date"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.growave.io/legal",
+    "https://www.growave.io/legal/privacy-app",
+    "https://www.growave.io/legal/dpa-eu",
+    "https://www.growave.io/legal/cookies",
+    "https://docs.growave.io/docs/Sdk/custom_storefront",
+    "https://docs.growave.io/docs/Sdk/modules/common/methods/setTrackingConsent",
+    "https://static.growave.io/bootstrap_growave.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

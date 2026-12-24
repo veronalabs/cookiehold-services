@@ -1,0 +1,85 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "tradingview",
+  "version": 1,
+  "name": "TradingView",
+  "provider": "TradingView, Inc.",
+  "category": "media",
+  "purpose": "Shows embedded market charts and widgets.",
+  "privacyUrl": "https://www.tradingview.com/privacy-policy/",
+  "dataCountry": "USA, EU and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "s3.tradingview.com",
+      "tradingview-widget.com",
+      "widgetdata.tradingview.com",
+      "widgetdata-backup.tradingview.com",
+      "snowplow-pixel.tradingview.com"
+    ],
+    "frames": [
+      "s.tradingview.com/widgetembed/",
+      "s.tradingview.com/eventswidgetembed/"
+    ],
+    "inline": [
+      "new TradingView.widget(",
+      "new TradingView.MediumWidget("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "sp",
+      "lifetime": "1 year",
+      "purpose": "Identifies the browser for widget usage analytics.",
+      "httpOnly": true
+    },
+    {
+      "name": "_sp_id.*",
+      "lifetime": "2 years",
+      "purpose": "Identifies returning visitors for usage analytics."
+    },
+    {
+      "name": "_sp_ses.*",
+      "lifetime": "30 minutes",
+      "purpose": "Tracks the active visit for usage analytics."
+    }
+  ],
+  "storage": [
+    "tvlocalstorage.available"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "allwallst-market-widgets-tradingview/market-widgets.php",
+      "embed-charts/embed-charts.php"
+    ],
+    "handles": [
+      "allwallst-mw-embed"
+    ]
+  },
+  "sources": [
+    "https://www.tradingview.com/privacy-policy/",
+    "https://www.tradingview.com/cookies-policy/",
+    "https://www.tradingview.com/policies/",
+    "https://www.tradingview.com/widget-docs/widgets/",
+    "https://www.tradingview.com/widget-docs/widgets/charts/advanced-chart/",
+    "https://s3.tradingview.com/tv.js",
+    "https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js",
+    "https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js",
+    "https://www.tradingview-widget.com/embed-widget/advanced-chart/",
+    "https://www.tradingview-widget.com/embed-widget/ticker-tape/",
+    "https://s.tradingview.com/widgetembed/?symbol=NASDAQ:AAPL",
+    "https://snowplow-pixel.tradingview.com/i",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/allwallst-market-widgets-tradingview/",
+    "https://plugins.svn.wordpress.org/allwallst-market-widgets-tradingview/trunk/market-widgets.php",
+    "https://plugins.svn.wordpress.org/allwallst-market-widgets-tradingview/trunk/assets/js/frontend.js",
+    "https://wordpress.org/plugins/embed-charts/",
+    "https://plugins.svn.wordpress.org/embed-charts/trunk/embed-charts.php"
+  ],
+  "checked": "2026-12-24"
+}

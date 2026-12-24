@@ -1,0 +1,58 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "beyondwords",
+  "version": 1,
+  "name": "BeyondWords",
+  "provider": "Lstn Ltd",
+  "category": "media",
+  "purpose": "Plays embedded article audio.",
+  "privacyUrl": "https://beyondwords.io/privacy/",
+  "dataCountry": "UK and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "proxy.beyondwords.io",
+      "cdn.beyondwords.io",
+      "api.beyondwords.io"
+    ],
+    "frames": [
+      "audio.beyondwords.io"
+    ],
+    "inline": [
+      "new BeyondWords.Player("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "beyondwords"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "audio",
+  "wordpress": {
+    "plugins": [
+      "speechkit/speechkit.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://beyondwords.io/privacy/",
+    "https://beyondwords.io/terms/",
+    "https://beyondwords.io/dpa/",
+    "https://docs.beyondwords.io/docs-and-guides/widget/installation/javascript-sdk",
+    "https://docs.beyondwords.io/docs-and-guides/migration-guides/player-legacy",
+    "https://docs.beyondwords.io/docs-and-guides/widget/developer-guides/custom-cdn-domain",
+    "https://docs.beyondwords.io/docs-and-guides/integrations/publishing-platforms/wordpress",
+    "https://proxy.beyondwords.io/npm/@beyondwords/player@latest/dist/umd.js",
+    "https://proxy.beyondwords.io/npm/@beyondwords/audio-player@latest/dist/module/iframe-helper.js",
+    "https://wordpress.org/plugins/speechkit/",
+    "https://plugins.svn.wordpress.org/speechkit/trunk/speechkit.php",
+    "https://plugins.svn.wordpress.org/speechkit/trunk/src/core/class-urls.php",
+    "https://plugins.svn.wordpress.org/speechkit/trunk/src/player/renderer/class-javascript.php",
+    "https://plugins.svn.wordpress.org/speechkit/trunk/src/player/renderer/class-amp.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

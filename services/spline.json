@@ -1,0 +1,59 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "spline",
+  "version": 1,
+  "name": "Spline",
+  "provider": "Spline, Inc.",
+  "category": "media",
+  "purpose": "Shows embedded interactive 3D scenes.",
+  "privacyUrl": "https://spline.design/privacy",
+  "dataCountry": "USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "prod.spline.design",
+      "cdn.spline.design",
+      "unpkg.com/@splinetool/viewer",
+      "cdn.jsdelivr.net/npm/@splinetool/viewer",
+      "unpkg.com/@splinetool/runtime",
+      "cdn.jsdelivr.net/npm/@splinetool/runtime"
+    ],
+    "frames": [
+      "my.spline.design"
+    ],
+    "inline": [
+      "spline-viewer"
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "akdev-spline-animation/akdev-spline-animation.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://spline.design/privacy",
+    "https://spline.design/terms",
+    "https://spline.design/security",
+    "https://docs.spline.design/exporting-your-scene/web/exporting-as-public-ur-ls",
+    "https://docs.spline.design/exporting-your-scene/web/exporting-as-spline-viewer",
+    "https://docs.spline.design/exporting-your-scene/web/exporting-as-code",
+    "https://viewer.spline.design/",
+    "https://prod.spline.design/UWoeqiir20o49Dah/scene.splinecode",
+    "https://unpkg.com/@splinetool/viewer",
+    "https://cdn.jsdelivr.net/npm/@splinetool/viewer",
+    "https://unpkg.com/@splinetool/runtime",
+    "https://cdn.jsdelivr.net/npm/@splinetool/runtime",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/akdev-spline-animation/",
+    "https://plugins.svn.wordpress.org/akdev-spline-animation/trunk/akdev-spline-animation.php"
+  ],
+  "checked": "2026-12-24"
+}

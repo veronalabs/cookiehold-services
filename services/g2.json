@@ -1,0 +1,88 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "g2",
+  "version": 1,
+  "name": "G2",
+  "provider": "G2.com, Inc.",
+  "category": "media",
+  "purpose": "Shows G2 software reviews, ratings and badges.",
+  "privacyUrl": "https://legal.g2.com/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "g2.com/assets/write_a_review_entry.js",
+      "g2.com/products/*/widgets/",
+      "images.g2crowd.com/uploads/report_medal_translation/"
+    ],
+    "frames": [
+      "g2.com/categories/*/grids.embed",
+      "g2.com/reports/*/products/*/grid.embed",
+      "g2.com/products/*/testimonials/",
+      "g2.com/products/widget.embed",
+      "g2.com/products/*/take_unclaimed_survey.embed",
+      "g2.com/partnerships/*/users/login.embed"
+    ],
+    "inline": [
+      "G2WriteAReview",
+      "g2('write-a-review'",
+      "g2('write-a-review-popup'"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "events_distinct_id",
+      "lifetime": "Session",
+      "purpose": "Identifies a visitor across G2 widget events."
+    },
+    {
+      "name": "_g2_session_id",
+      "lifetime": "Session",
+      "purpose": "Maintains the visitor session inside G2 embeds.",
+      "httpOnly": true
+    },
+    {
+      "name": "ue-event-snowplow-*",
+      "lifetime": "2 minutes",
+      "purpose": "Queues review form view events for G2 analytics."
+    },
+    {
+      "name": "va_sidenav_open",
+      "lifetime": "1 year",
+      "purpose": "Remembers sidebar state in G2 testimonial embeds."
+    }
+  ],
+  "storage": [
+    "widget_events_distinct_id",
+    "g2_review_popup:snooze",
+    "g2_review_popup:snooze_expiration"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://legal.g2.com/privacy-policy",
+    "https://legal.g2.com/cookie-policy",
+    "https://legal.g2.com/eea-supplemental-data-protection-law-disclosures",
+    "https://legal.g2.com/eu-us-data-privacy-framework-notice",
+    "https://documentation.g2.com/docs/widgets",
+    "https://documentation.g2.com/docs/g2-badges",
+    "https://documentation.g2.com/docs/review-collection-widgets",
+    "https://documentation.g2.com/docs/set-up-g2-review-prompts",
+    "https://www.g2.com/assets/write_a_review_entry.js",
+    "https://www.g2.com/categories/buyer-intent-data-providers/grids.embed?filters%5Bcompany_segment%5D=&wid=1724175717",
+    "https://www.g2.com/products/g2-seller-solutions/testimonials/21772.embed",
+    "https://www.g2.com/products/widget.embed?id=13096&max=4&product_id=g2&version=2&wid=1794939649&text_style=text-light",
+    "https://www.g2.com/products/g2-seller-solutions/widgets/stars?color=white&type=read",
+    "https://www.g2.com/products/g2-seller-solutions/take_unclaimed_survey.embed",
+    "https://images.g2crowd.com/uploads/report_medal_translation/image/25341/medal.svg",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

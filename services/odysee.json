@@ -1,0 +1,46 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "odysee",
+  "version": 1,
+  "name": "Odysee",
+  "provider": "Space Odysee Inc.",
+  "category": "media",
+  "purpose": "Shows embedded videos.",
+  "privacyUrl": "https://odysee.com/$/privacypolicy",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "frames": [
+      "odysee.com/$/embed/",
+      "odysee.com/%24/embed/"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "initial-quality-change",
+    "playlist-preserve-fullscreen"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "video",
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://odysee.com/$/privacypolicy",
+    "https://odysee.com/$/tos",
+    "https://odysee.com/$/oembed?url=https%3A%2F%2Fodysee.com%2F%40corkboardtv%3Aa%2Fwhat-is-odysee%3A0&format=json",
+    "https://odysee.com/$/embed/what-is-odysee/c",
+    "https://raw.githubusercontent.com/OdyseeTeam/odysee-frontend/master/web/page/privacypolicy/view.tsx",
+    "https://raw.githubusercontent.com/OdyseeTeam/odysee-frontend/master/web/page/tos/view.tsx",
+    "https://raw.githubusercontent.com/OdyseeTeam/odysee-frontend/master/ui/util/embed.ts",
+    "https://raw.githubusercontent.com/OdyseeTeam/odysee-frontend/master/ui/util/web.ts",
+    "https://raw.githubusercontent.com/OdyseeTeam/odysee-frontend/master/ui/component/viewers/videoViewer/view.tsx",
+    "https://raw.githubusercontent.com/OdyseeTeam/odysee-frontend/master/web/src/oEmbed.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

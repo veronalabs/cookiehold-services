@@ -1,0 +1,98 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "partnerstack",
+  "version": 1,
+  "name": "PartnerStack",
+  "provider": "PartnerStack LLC.",
+  "category": "marketing",
+  "purpose": "Tracks referrals and sales from partner links.",
+  "privacyUrl": "https://partnerstack.com/legal/privacy-policy",
+  "dataCountry": "USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "js.partnerstack.com",
+      "grsm.io",
+      "partnerlinks.io"
+    ],
+    "inline": [
+      "js.partnerstack.com/v1/",
+      "growsumo._initialize(",
+      "growsumo.createSignup(",
+      "growsumo.data.",
+      "growsumoInit"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "ps_partner_key",
+      "lifetime": "90 days",
+      "purpose": "Remembers which partner referred the visitor."
+    },
+    {
+      "name": "growSumoPartnerKey",
+      "lifetime": "90 days",
+      "purpose": "Remembers which partner referred the visitor."
+    },
+    {
+      "name": "ps_xid",
+      "lifetime": "90 days",
+      "purpose": "Stores the unique ID of a partner referral click."
+    },
+    {
+      "name": "gsxid",
+      "lifetime": "90 days",
+      "purpose": "Stores the unique ID of a partner referral click."
+    },
+    {
+      "name": "pscd",
+      "lifetime": "90 days",
+      "purpose": "Remembers the partner program's custom tracking domain."
+    },
+    {
+      "name": "ps_rc_fallback",
+      "lifetime": "90 days",
+      "purpose": "Marks that referral data came from a fallback cookie."
+    },
+    {
+      "name": "_ps_partner_key_*",
+      "lifetime": "90 days",
+      "purpose": "Stores the partner referral key during link redirect."
+    },
+    {
+      "name": "_ps_xid_*",
+      "lifetime": "90 days",
+      "purpose": "Stores the referral click ID during link redirect."
+    },
+    {
+      "name": "_grsmpk*",
+      "lifetime": "90 days",
+      "purpose": "Stores the partner referral key during link redirect."
+    },
+    {
+      "name": "_gsxid*",
+      "lifetime": "90 days",
+      "purpose": "Stores the referral click ID during link redirect."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://partnerstack.com/legal/privacy-policy",
+    "https://partnerstack.com/legal/sub-processors",
+    "https://partnerstack.com/legal/data-processing-addendum",
+    "https://partnerstack.com/legal/data-protection-transfer-impact-assessment-dpia",
+    "https://docs.partnerstack.com/docs/partnerstackjs",
+    "https://js.partnerstack.com/v1/",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}
