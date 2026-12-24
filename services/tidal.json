@@ -11,6 +11,9 @@
   "legalBasis": "consent",
   "match": {
     "hosts": [
+      "embed.tidal.com/tidal-embed.js"
+    ],
+    "frames": [
       "embed.tidal.com"
     ]
   },

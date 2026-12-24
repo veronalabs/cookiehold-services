@@ -12,11 +12,7 @@
   "match": {
     "hosts": [
       "api.observablehq.com",
-      "static.observableusercontent.com",
-      "cdn.jsdelivr.net/npm/@observablehq/runtime",
-      "cdn.jsdelivr.net/npm/@observablehq/inspector",
-      "unpkg.com/@observablehq/runtime",
-      "unpkg.com/@observablehq/inspector"
+      "static.observableusercontent.com"
     ],
     "frames": [
       "observablehq.com/embed/"
