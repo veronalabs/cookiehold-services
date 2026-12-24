@@ -2,6 +2,58 @@
 
 Every release, newest first. Sites pick up a release within a week.
 
+## 1.20.0 (2026-12-24)
+
+- 165 new verified services across five themed batches (#94, #95, #96, #97,
+  #98), bringing the catalog from 796 to 961 services, with full machine
+  translations across all eight languages (`ar`, `de`, `es`, `fr`, `it`,
+  `nl`, `pl`, `pt`) and 31 new 2-decimal CC0 logos from Simple Icons and
+  gilbarbara/logos (319 logos).
+- Essential infrastructure (#94): 30 Essential services covering global and
+  regional payment gateways and subscription billing (Airwallex, Bolt
+  Checkout, Chargebee, Cybersource, dLocal, FastSpring, HiPay, Moneris,
+  Nuvei, Payrexx, Paysafe, Recurly, Verifone, Viva.com, Worldpay, Yoco),
+  pickup maps and shipping protection (Boxtal, Route), anti-bot and fraud
+  defense (Akamai Bot Manager, DataDome, Forter, HUMAN Security, Imperva,
+  Riskified, Signifyd), and authentication and asset CDNs (Cloudimage,
+  Filestack, Microsoft Entra ID, Okta, Stytch), plus 3 Functional
+  order-tracking widgets (17TRACK, AfterShip, ParcelPanel).
+- Statistics, RUM, feature flags and CDPs (#95): 33 Statistics entries
+  covering A/B testing and feature flags (ABlyft, Adobe Target, Flagsmith,
+  GrowthBook, SiteSpect, Split, Statsig), RUM and error monitoring
+  (Airbrake, AppDynamics, Azure Application Insights, Blue Triangle,
+  DebugBear, Grafana Faro, Honeybadger, SpeedCurve, Splunk RUM, TrackJS),
+  CDPs and attribution (BlueConic, Commanders Act, JENTIS, mParticle,
+  Northbeam, Stape, Triple Whale, Zeotap), and product/publisher analytics
+  (Countly, Glassbox, INFOnline, Marfeel, OpenPanel, Piano Composer,
+  Qualaroo, Sprig).
+- Functional widgets, chat, booking and comments (#96): 33 Functional
+  entries covering live chat, helpdesk and onboarding (3CX Live Chat,
+  Chameleon, Kustomer, LiveAgent, Manychat, UserGuiding), scheduling and
+  healthcare/hospitality booking (Booksy, Chili Piper, Doctolib, Jane App,
+  SimplePractice, Toast, Tock, Vagaro), surveys, calculators and forms
+  (Alchemer, Calconic, Interact, Outgrow, Tripetto, Typebot), comments and
+  communities (Circle, FastComments, giscus, Hyvor Talk, OpenWeb, Viafoura),
+  and search, translation, status and IDX (Atlassian Statuspage, Bablic,
+  Better Stack, Constructor, ConveyThis, Coveo, IDX Broker).
+- External media, reviews and non-TCF marketing growth (#97): 21 Media
+  entries covering maps and weather (HERE Maps, meteoblue, TomTom Maps,
+  Waze, Windy), finance, BI, code and 3D embeds (CoinGecko, Microsoft 365
+  embeds, Power BI, Spline, StackBlitz, TradingView), video and audio
+  (BeyondWords, ElevenLabs Audio Native, Kick, Odysee, Spotlightr), and
+  review/trustmark badges (Capterra, Clutch, G2, TrustedSite, Yelp), plus
+  12 Marketing entries for affiliates, loyalty, email and B2B growth
+  (Bloomreach Engagement, Eloqua, Gleam, Growave, Partnerize, PartnerStack,
+  Refersion, Sailthru, Smile.io, Spotify Ad Analytics, Swym, Warmly).
+- Regional payments, ATS, ticketing, media and analytics (#98): 7 Essential
+  entries (BitPay, EBANX, Fingerprint, NOWPayments, Paydock, PayHere,
+  Satispay), 10 Functional entries (Appointlet, Breezy HR, Humanitix,
+  JazzHR, Koalendar, pretix, Retently, SmartRecruiters, Teamtailor, Tito),
+  10 Media entries (Amazon Music, Behance, iHeartRadio, Junip, Mentimeter,
+  Observable, Okendo, Pitch, PowerReviews, TIDAL), and 6 Statistics and
+  Marketing entries (Demandbase, Dreamdata, Factors.ai, Snitcher,
+  TelemetryDeck, Travelpayouts).
+
 ## 1.19.0 (2026-12-24)
 
 - Translations now include optional `provider` (for the generic
