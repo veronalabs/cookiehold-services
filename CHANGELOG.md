@@ -2,6 +2,21 @@
 
 Every release, newest first. Sites pick up a release within a week.
 
+## 1.19.0 (2026-12-24)
+
+- Translations now include optional `provider` (for the generic
+  `"This website"` provider on seven self-hosted services), `country`
+  (all 620 services with a `dataCountry`) and `lifetimes` (all 101
+  non-standard cookie durations) across all eight languages (`ar`, `de`,
+  `es`, `fr`, `it`, `nl`, `pl`, `pt`), while remaining backwards-compatible
+  with Format 1 clients (#90, #63, #64, #57).
+- 285 of 288 one-colour SVG logos were optimized to 2-decimal precision on
+  their 24×24 viewBoxes, cutting `dist/logos.json` from 292 KB to 208 KB
+  raw (-29%) and 114.5 KB to 78.6 KB gzip (-31%) (#91).
+- Added a monthly report-only catalog audit script (`npm run audit:catalog`)
+  and GitHub Actions workflow using `lychee` to track aging verification
+  dates and broken privacy policy links (#92, #87).
+
 ## 1.18.1 (2026-12-23)
 
 - Cal.com's inline rules no longer match SavvyCal snippets (#84).
