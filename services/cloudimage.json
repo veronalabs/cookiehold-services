@@ -1,0 +1,65 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "cloudimage",
+  "version": 1,
+  "name": "Cloudimage",
+  "provider": "Scaleflex SAS",
+  "category": "essential",
+  "purpose": "Serves the site's images and videos faster.",
+  "privacyUrl": "https://legal.scaleflex.com/privacy-and-data-processing/global-privacy-policy/global-privacy-policy",
+  "dataCountry": "EU (France and Ireland), UK, Canada, Singapore and USA; global CDN",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "cloudimg.io",
+      "cdn.scaleflex.it"
+    ],
+    "inline": [
+      "new window.CIResponsive(",
+      "new CIResponsive("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "cloudimage/cloudimage.php",
+      "scaleflex-vxp-dam-dmo/scaleflex-vxp.php"
+    ],
+    "handles": [
+      "cloudimage-script",
+      "cloudimage-lazyload-script",
+      "cloudimage-config-script",
+      "js-cloudimage-responsive",
+      "sfx-dmo-script",
+      "sfx-dmo-lazyload-script",
+      "sfx-dmo-config-script"
+    ]
+  },
+  "sources": [
+    "https://legal.scaleflex.com/privacy-and-data-processing/global-privacy-policy/global-privacy-policy",
+    "https://legal.scaleflex.com/privacy-and-data-processing/global-privacy-policy/cookies-and-similar-tracking-technologies-policy",
+    "https://legal.scaleflex.com/privacy-and-data-processing/global-privacy-policy/sub-processors",
+    "https://legal.scaleflex.com/privacy-and-data-processing/global-privacy-policy/data-privacy-addendum/schedule-5-cross-border-transfers",
+    "https://docs.cloudimage.io/",
+    "https://docs.cloudimage.io/implementation/url-api-implementation",
+    "https://docs.cloudimage.io/implementation/responsive-images-js-plugin",
+    "https://docs.cloudimage.io/implementation/cms-plugins/wordpress",
+    "https://raw.githubusercontent.com/scaleflex/js-cloudimage-responsive/master/README.md",
+    "https://cdn.scaleflex.it/plugins/js-cloudimage-responsive/latest/wp/js-cloudimage-responsive.min.js",
+    "https://scaleflex.cloudimg.io/v7/plugins/js-cloudimage-responsive/js-cloudimage-responsive.min.js",
+    "https://wordpress.org/plugins/cloudimage/",
+    "https://plugins.svn.wordpress.org/cloudimage/trunk/cloudimage.php",
+    "https://plugins.svn.wordpress.org/cloudimage/trunk/v4/cloudimage.php",
+    "https://plugins.svn.wordpress.org/cloudimage/trunk/public/class-cloudimage-public.php",
+    "https://wordpress.org/plugins/scaleflex-vxp-dam-dmo/",
+    "https://plugins.svn.wordpress.org/scaleflex-vxp-dam-dmo/trunk/scaleflex-vxp.php",
+    "https://plugins.svn.wordpress.org/scaleflex-vxp-dam-dmo/trunk/function/register-action.php"
+  ],
+  "checked": "2026-12-24"
+}

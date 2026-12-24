@@ -1,0 +1,134 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "microsoft-entra-id",
+  "version": 1,
+  "name": "Microsoft Entra ID",
+  "provider": "Microsoft Ireland Operations Limited",
+  "category": "essential",
+  "purpose": "Handles visitor sign-in with Microsoft accounts.",
+  "privacyUrl": "https://www.microsoft.com/en-us/privacy/privacystatement",
+  "dataCountry": "EU, USA (EU-US Data Privacy Framework) and other regions",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "alcdn.msauth.net",
+      "alcdn.msftauth.net",
+      "aadcdn.msauth.net",
+      "aadcdn.msftauth.net",
+      "login.microsoftonline.com",
+      "b2clogin.com",
+      "ciamlogin.com",
+      "cdn.jsdelivr.net/npm/@azure/msal-browser",
+      "unpkg.com/@azure/msal-browser"
+    ],
+    "inline": [
+      "new msal.PublicClientApplication(",
+      "msal.createStandardPublicClientApplication(",
+      "msal.createNestablePublicClientApplication(",
+      "PublicClientApplication.createPublicClientApplication("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "ESTSAUTH",
+      "lifetime": "Session",
+      "purpose": "Maintains the temporary single sign-on session.",
+      "httpOnly": true
+    },
+    {
+      "name": "ESTSAUTHPERSISTENT",
+      "lifetime": "Up to 90 days",
+      "purpose": "Maintains the persistent single sign-on session.",
+      "httpOnly": true
+    },
+    {
+      "name": "ESTSAUTHLIGHT",
+      "lifetime": "Session",
+      "purpose": "Stores lightweight session state for OpenID Connect sign-out."
+    },
+    {
+      "name": "SignInStateCookie",
+      "lifetime": "Session",
+      "purpose": "Tracks signed-in services to coordinate sign-out.",
+      "httpOnly": true
+    },
+    {
+      "name": "esctx",
+      "lifetime": "Session",
+      "purpose": "Binds sign-in requests to the browser for CSRF protection.",
+      "httpOnly": true
+    },
+    {
+      "name": "esctx-*",
+      "lifetime": "25 minutes",
+      "purpose": "Binds individual sign-in flows to the browser for CSRF protection.",
+      "httpOnly": true
+    },
+    {
+      "name": "buid",
+      "lifetime": "30 days",
+      "purpose": "Tracks browser metadata for security and sign-in protection.",
+      "httpOnly": true
+    },
+    {
+      "name": "fpc",
+      "lifetime": "30 days",
+      "purpose": "Tracks sign-in requests and enforces rate throttling.",
+      "httpOnly": true
+    },
+    {
+      "name": "x-ms-gateway-slice",
+      "lifetime": "Session",
+      "purpose": "Routes sign-in requests through the Entra gateway.",
+      "httpOnly": true
+    },
+    {
+      "name": "stsservicecookie",
+      "lifetime": "Session",
+      "purpose": "Tracks gateway routing for sign-in requests.",
+      "httpOnly": true
+    },
+    {
+      "name": "msal.cache.encryption",
+      "lifetime": "Session",
+      "purpose": "Stores the session key used to encrypt cached auth tokens."
+    }
+  ],
+  "storage": [
+    "msal.*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "wpo365-login/wpo365-login.php",
+      "sso-for-azure-ad/sso-for-azure-ad.php",
+      "login-with-azure/mo_oauth_settings.php",
+      "sso-for-microsoft-entra/sso-for-microsoft-entra.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.microsoft.com/en-us/privacy/privacystatement",
+    "https://www.dataprivacyframework.gov/list",
+    "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-web-browser-cookies",
+    "https://learn.microsoft.com/en-us/entra/identity/authentication/concepts-azure-multi-factor-authentication-prompts-session-lifetime",
+    "https://learn.microsoft.com/en-us/entra/fundamentals/data-residency",
+    "https://learn.microsoft.com/en-us/entra/identity-platform/msal-js-initializing-client-applications",
+    "https://learn.microsoft.com/en-us/entra/identity-platform/reference-third-party-cookies-spas",
+    "https://raw.githubusercontent.com/AzureAD/microsoft-authentication-library-for-js/dev/lib/msal-browser/docs/caching.md",
+    "https://raw.githubusercontent.com/AzureAD/microsoft-authentication-library-for-js/dev/lib/msal-browser/docs/cdn-usage.md",
+    "https://raw.githubusercontent.com/AzureAD/microsoft-authentication-library-for-js/dev/lib/msal-browser/docs/initialization.md",
+    "https://alcdn.msauth.net/browser/2.38.0/js/msal-browser.min.js",
+    "https://alcdn.msftauth.net/browser/2.38.0/js/msal-browser.min.js",
+    "https://cdn.jsdelivr.net/npm/@azure/msal-browser/lib/msal-browser.js",
+    "https://plugins.svn.wordpress.org/wpo365-login/trunk/wpo365-login.php",
+    "https://plugins.svn.wordpress.org/sso-for-azure-ad/trunk/sso-for-azure-ad.php",
+    "https://plugins.svn.wordpress.org/login-with-azure/trunk/mo_oauth_settings.php",
+    "https://plugins.svn.wordpress.org/sso-for-microsoft-entra/trunk/sso-for-microsoft-entra.php"
+  ],
+  "checked": "2026-12-24"
+}

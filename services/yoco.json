@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "yoco",
+  "version": 1,
+  "name": "Yoco",
+  "provider": "Yoco Technologies (Pty) Ltd",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.yoco.com/za/legal/privacy-policy/",
+  "dataCountry": "South Africa and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "js.yoco.com",
+      "c.yoco.com/api",
+      "payments.yoco.com",
+      "payments-online.yoco.com",
+      "redirect-online.yoco.com"
+    ],
+    "frames": [
+      "c.yoco.com/checkout/"
+    ],
+    "inline": [
+      "new YocoSDK(",
+      "new BlackbirdSDK("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "yoco-payment-gateway/yoco_wc_payment_gateway.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.yoco.com/za/legal/privacy-policy/",
+    "https://www.yoco.com/za/legal/",
+    "https://a.storyblok.com/f/111633/x/2bedb6901b/privacy-policy-october-2026-pdf.pdf",
+    "https://a.storyblok.com/f/111633/x/b729a803bb/cookie-notice-05-july-2024-1.pdf",
+    "https://developer.yoco.com/docs/checkout-api.md",
+    "https://developer.yoco.com/api-reference/checkout-api/checkout/create-checkout.md",
+    "https://js.yoco.com/sdk/v2/blackbird-web-sdk.js",
+    "https://wordpress.org/plugins/yoco-payment-gateway/",
+    "https://plugins.svn.wordpress.org/yoco-payment-gateway/trunk/yoco_wc_payment_gateway.php",
+    "https://plugins.svn.wordpress.org/yoco-payment-gateway/trunk/src/Core/Dependencies.php",
+    "https://plugins.svn.wordpress.org/yoco-payment-gateway/trunk/src/Gateway/BlocksCheckout.php"
+  ],
+  "checked": "2026-12-24"
+}

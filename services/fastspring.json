@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "fastspring",
+  "version": 1,
+  "name": "FastSpring",
+  "provider": "Bright Market, LLC",
+  "category": "essential",
+  "purpose": "Runs the checkout and processes payments.",
+  "privacyUrl": "https://fastspring.com/privacy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "sbl.onfastspring.com",
+      "epml.onfastspring.com",
+      "d1f8f9xcsvx3ha.cloudfront.net"
+    ],
+    "frames": [
+      "onfastspring.com"
+    ],
+    "inline": [
+      "fastspring.builder.",
+      "fastspring.epml."
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "fsBrowserTabId",
+    "fscLatestSession-*",
+    "fscSerial-*",
+    "fastspring_pml_*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://fastspring.com/privacy/",
+    "https://fastspring.com/privacy/cookies/",
+    "https://fastspring.com/legal/terms-sale/",
+    "https://fastspring.com/terms-use/subprocessors/",
+    "https://developer.fastspring.com/reference/store-builder-library-overview.md",
+    "https://developer.fastspring.com/reference/embedded-payment-management-library.md",
+    "https://developer.fastspring.com/docs/embed-your-checkout.md",
+    "https://sbl.onfastspring.com/sbl/1.0.6/fastspring-builder.min.js",
+    "https://epml.onfastspring.com/epml/epml.min.js",
+    "https://d1f8f9xcsvx3ha.cloudfront.net/sbl/0.8.5/fastspring-builder.min.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

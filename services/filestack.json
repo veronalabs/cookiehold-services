@@ -1,0 +1,70 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "filestack",
+  "version": 1,
+  "name": "Filestack",
+  "provider": "Filestack, Inc.",
+  "category": "essential",
+  "purpose": "Handles file uploads and delivers media faster.",
+  "privacyUrl": "https://www.filestack.com/privacy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework); global CDN",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "static.filestackapi.com",
+      "cdn.filestackcontent.com",
+      "process.filestackapi.com",
+      "cloud.filestackapi.com",
+      "upload.filestackapi.com",
+      "www.filestackapi.com",
+      "api.filestackapi.com"
+    ],
+    "inline": [
+      "filestack.init("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "__fs_picker_token"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "filestack-upload/filestack-wordpress-upload.php",
+      "filepicker-media-uploader/filepicker.php"
+    ],
+    "handles": [
+      "filestack-js",
+      "filestack-transforms-ui-js",
+      "filestack-wordpress",
+      "filestack-callbacks",
+      "filepicker_debug",
+      "filepicker_for_wordpress"
+    ]
+  },
+  "sources": [
+    "https://www.filestack.com/privacy/",
+    "https://www.ideracorp.com/Legal/Idera-Inc-Universal-Cookie-Policy",
+    "https://www.ideracorp.com/legal/filestack",
+    "https://www.ideracorp.com/legal/filestack/filestack-data-processing-terms",
+    "https://www.ideracorp.com/legal/filestack/subprocessors",
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.filestack.com/docs/uploads/pickers/web/",
+    "https://www.filestack.com/docs/delivery/cdn/",
+    "https://www.filestack.com/docs/api/file/",
+    "https://static.filestackapi.com/filestack-js/3.x.x/filestack.min.js",
+    "https://static.filestackapi.com/filestack-js/4.x.x/filestack.min.js",
+    "https://api.filestackapi.com/filestack.js",
+    "https://wordpress.org/plugins/filestack-upload/",
+    "https://plugins.svn.wordpress.org/filestack-upload/trunk/filestack-wordpress-upload.php",
+    "https://plugins.svn.wordpress.org/filestack-upload/trunk/lib/scripts.php",
+    "https://wordpress.org/plugins/filepicker-media-uploader/",
+    "https://plugins.svn.wordpress.org/filepicker-media-uploader/trunk/filepicker.php",
+    "https://plugins.svn.wordpress.org/filepicker-media-uploader/trunk/lib/scripts.php"
+  ],
+  "checked": "2026-12-24"
+}

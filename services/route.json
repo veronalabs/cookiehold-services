@@ -1,0 +1,80 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "route",
+  "version": 1,
+  "name": "Route",
+  "provider": "Route App, Inc.",
+  "category": "essential",
+  "purpose": "Offers shipping protection and package tracking.",
+  "privacyUrl": "https://www.route.com/privacy",
+  "dataCountry": "USA, Australia and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "protection-widget.route.com",
+      "protect-lightning-bolt-widget.route.com",
+      "stage-protect-lightning-bolt-widget.route.com",
+      "protect-quote-q.route.com",
+      "protect-quote-q-stage.route.com",
+      "api.route.com",
+      "api-stage.route.com",
+      "cdn.routeapp.io"
+    ],
+    "inline": [
+      "Route.Protection.render(",
+      "Routeapp.analytics."
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_route_pa_sid",
+      "lifetime": "7 days",
+      "purpose": "Identifies the shipping protection session."
+    },
+    {
+      "name": "_route_pa_session_start",
+      "lifetime": "7 days",
+      "purpose": "Records when the protection session started."
+    },
+    {
+      "name": "_route_pa_cart_created",
+      "lifetime": "7 days",
+      "purpose": "Links the cart to a shipping protection quote."
+    },
+    {
+      "name": "_route_pa_application_started_on",
+      "lifetime": "7 days",
+      "purpose": "Records when the protection widget loaded."
+    }
+  ],
+  "storage": [
+    "_route_protect_widget"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "routeapp/routeapp.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.route.com/privacy",
+    "https://www.dataprivacyframework.gov/list",
+    "https://protection-widget.route.com/route-protection-widget.js",
+    "https://protect-lightning-bolt-widget.route.com/protect.widget.js",
+    "https://cdn.routeapp.io/route-widget/stable/route-widget-stable.min.js",
+    "https://cdn.routeapp.io/route-analytics/route-analytics.js",
+    "https://cdn.routeapp.io/route-analytics/index.html",
+    "https://wordpress.org/plugins/routeapp/",
+    "https://plugins.svn.wordpress.org/routeapp/trunk/routeapp.php",
+    "https://plugins.svn.wordpress.org/routeapp/trunk/public/class-routeapp-public.php",
+    "https://plugins.svn.wordpress.org/routeapp/trunk/public/js/routeapp-public-pbc.js",
+    "https://plugins.svn.wordpress.org/routeapp/trunk/public/js/routeapp-analytics.js",
+    "https://plugins.svn.wordpress.org/routeapp/trunk/includes/class-routeapp-consent.php"
+  ],
+  "checked": "2026-12-24"
+}

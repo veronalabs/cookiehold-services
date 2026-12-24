@@ -1,0 +1,65 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "akamai-bot-manager",
+  "version": 1,
+  "name": "Akamai Bot Manager",
+  "provider": "",
+  "category": "essential",
+  "purpose": "Protects the site from automated bots.",
+  "privacyUrl": "https://www.akamai.com/legal/privacy-statement",
+  "dataCountry": "EU, USA (EU-US Data Privacy Framework) and other countries",
+  "legalBasis": "legitimate-interest",
+  "match": {},
+  "cookies": [
+    {
+      "name": "_abck",
+      "lifetime": "1 year",
+      "purpose": "Tracks browser checks to distinguish humans from bots."
+    },
+    {
+      "name": "bm_sz",
+      "lifetime": "4 hours",
+      "purpose": "Stores session state for bot detection."
+    },
+    {
+      "name": "bm_sv",
+      "lifetime": "2 hours",
+      "purpose": "Helps distinguish human requests from bots."
+    },
+    {
+      "name": "bm_mi",
+      "lifetime": "2 hours",
+      "purpose": "Inspects browser requests for automated bot activity."
+    },
+    {
+      "name": "ak_bmsc",
+      "lifetime": "2 hours",
+      "purpose": "Supports bot detection and site performance."
+    },
+    {
+      "name": "bm_so",
+      "lifetime": "1 day",
+      "purpose": "Stores bot detection session state."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.akamai.com/legal/privacy-statement",
+    "https://techdocs.akamai.com/cloud-security/docs/about-bots",
+    "https://techdocs.akamai.com/cloud-security/docs/detection-methods",
+    "https://techdocs.akamai.com/cloud-security/docs/handle-adversarial-bots",
+    "https://techdocs.akamai.com/",
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.dataprivacyframework.gov/participant/5353"
+  ],
+  "checked": "2026-12-24"
+}

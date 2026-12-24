@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "forter",
+  "version": 1,
+  "name": "Forter",
+  "provider": "Forter, Ltd.",
+  "category": "essential",
+  "purpose": "Detects and prevents payment and account fraud.",
+  "privacyUrl": "https://www.forter.com/services-privacy-policy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework), Israel and other countries",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "cdn0.forter.com",
+      "cdn2.forter.com",
+      "cdn3.forter.com",
+      "cdn4.forter.com",
+      "cdn6.forter.com",
+      "cdn8.forter.com",
+      "cdn9.forter.com",
+      "cdn.forter.com"
+    ],
+    "inline": [
+      "window.ftr__config",
+      "ftr__script",
+      "ftr:tokenReady"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "forterToken",
+      "lifetime": "400 days",
+      "purpose": "Identifies the browser session to prevent fraud."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.forter.com/services-privacy-policy/",
+    "https://www.forter.com/data-privacy-framework-statement/",
+    "https://docs.forter.com/front-end-integration",
+    "https://docs.forter.com/session-protection",
+    "https://js.xendit.co/v1/xendit.min.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.dataprivacyframework.gov/participant/4966"
+  ],
+  "checked": "2026-12-24"
+}

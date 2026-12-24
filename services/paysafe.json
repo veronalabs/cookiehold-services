@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "paysafe",
+  "version": 1,
+  "name": "Paysafe",
+  "provider": "Paysafe Payment Solutions Limited",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.paysafe.com/en/paysafegroup/comprehensive-privacy-notice/",
+  "dataCountry": "EU/EEA, UK, Canada, USA and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "hosted.paysafe.com",
+      "hosted.test.paysafe.com",
+      "api.paysafe.com",
+      "api.test.paysafe.com"
+    ],
+    "inline": [
+      "paysafe.fields.setup(",
+      "paysafe.checkout.setup(",
+      "paysafe.threedsecure.start("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "paysafe-checkout/paysafe-checkout.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.paysafe.com/en/paysafegroup/comprehensive-privacy-notice/",
+    "https://www.paysafe.com/en/paysafegroup/cookie-policy/",
+    "https://www.paysafe.com/en/paysafegroup/regulatory-disclosures/",
+    "https://hosted.paysafe.com/js/v1/latest/paysafe.min.js",
+    "https://hosted.test.paysafe.com/js/v1/latest/paysafe.min.js",
+    "https://hosted.paysafe.com/checkout/v2/paysafe.checkout.min.js",
+    "https://hosted.test.paysafe.com/checkout/v2/paysafe.checkout.min.js",
+    "https://hosted.paysafe.com/threedsecure/js/latest/paysafe.threedsecure.min.js",
+    "https://hosted.test.paysafe.com/threedsecure/js/latest/paysafe.threedsecure.min.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/paysafe-checkout/",
+    "https://plugins.svn.wordpress.org/paysafe-checkout/trunk/paysafe-checkout.php",
+    "https://plugins.svn.wordpress.org/paysafe-checkout/trunk/includes/gateway/class-wc-gateway-paysafe-base.php",
+    "https://plugins.svn.wordpress.org/paysafe-checkout/trunk/paysafe-sdk/Connectors/PaysafeApiBaseConnector.php"
+  ],
+  "checked": "2026-12-24"
+}

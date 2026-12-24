@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "datadome",
+  "version": 1,
+  "name": "DataDome",
+  "provider": "DataDome SAS",
+  "category": "essential",
+  "purpose": "Protects the site from bots and online fraud.",
+  "privacyUrl": "https://datadome.co/privacy-policy/",
+  "dataCountry": "EU, USA and other countries",
+  "legalBasis": "legitimate-interest",
+  "match": {
+    "hosts": [
+      "js.datadome.co",
+      "api-js.datadome.co",
+      "geo.captcha-delivery.com",
+      "ct.captcha-delivery.com",
+      "captcha-delivery.com"
+    ],
+    "inline": [
+      "window.ddjskey",
+      "window.ddoptions"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "datadome",
+      "lifetime": "1 year",
+      "purpose": "Stores an encrypted token to detect bots."
+    },
+    {
+      "name": "dd_testcookie",
+      "lifetime": "Deleted after check",
+      "purpose": "Checks whether the browser can save cookies."
+    }
+  ],
+  "storage": [
+    "ddSession",
+    "ddOriginalReferrer"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "datadome/datadome.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://datadome.co/privacy-policy/",
+    "https://datadome.co/cookies-policy/",
+    "https://datadome.co/trust-center/subprocessors/",
+    "https://docs.datadome.co/docs/javascript-tag",
+    "https://docs.datadome.co/docs/how-to-configure-the-javascript-tag",
+    "https://docs.datadome.co/docs/cookie-session-storage",
+    "https://docs.datadome.co/docs/data-privacy",
+    "https://docs.datadome.co/docs/api-server",
+    "https://js.datadome.co/tags.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/datadome/",
+    "https://plugins.svn.wordpress.org/datadome/trunk/datadome.php"
+  ],
+  "checked": "2026-12-24"
+}

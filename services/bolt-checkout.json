@@ -1,0 +1,69 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "bolt-checkout",
+  "version": 1,
+  "name": "Bolt",
+  "provider": "Bolt Financial, Inc.",
+  "category": "essential",
+  "purpose": "Processes one-click checkout and payments.",
+  "privacyUrl": "https://www.boltapp.com/privacy/",
+  "dataCountry": "USA",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "connect.boltapp.com",
+      "connect-sandbox.boltapp.com",
+      "account.boltapp.com",
+      "account-sandbox.boltapp.com",
+      "tokenizer.boltapp.com",
+      "api.boltapp.com",
+      "connect.bolt.com",
+      "connect-sandbox.bolt.com",
+      "account.bolt.com"
+    ],
+    "inline": [
+      "BoltCheckout.configure(",
+      "BoltConnect.configure(",
+      "Bolt.initialize("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "client_device_id_*",
+      "lifetime": "1 year",
+      "purpose": "Identifies the browser for checkout and fraud checks."
+    }
+  ],
+  "storage": [
+    "bolt_client_device_id",
+    "bolt_merchant_client_device_id",
+    "bolt_checkout_page_id",
+    "bolt_device_id"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "bolt-checkout-woocommerce/bolt-checkout-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.boltapp.com/privacy/",
+    "https://connect.boltapp.com/connect.js",
+    "https://connect.boltapp.com/track.js",
+    "https://connect.boltapp.com/embed.js",
+    "https://account.boltapp.com/account.js",
+    "https://help.boltapp.com/products/bolt-connect/set-up-bolt-connect-sdk/set-up-boltconnect-sdk/",
+    "https://help.boltapp.com/products/checkout/embeddable-checkout/api-implementation/",
+    "https://wordpress.org/plugins/bolt-checkout-woocommerce/",
+    "https://plugins.svn.wordpress.org/bolt-checkout-woocommerce/trunk/bolt-checkout-woocommerce.php",
+    "https://plugins.svn.wordpress.org/bolt-checkout-woocommerce/trunk/includes/public/class-bolt-payment-gateway-public.php",
+    "https://plugins.svn.wordpress.org/bolt-checkout-woocommerce/trunk/includes/classes/class-bolt-settings.php",
+    "https://plugins.svn.wordpress.org/bolt-checkout-woocommerce/trunk/includes/view/bolt_cart.js.php"
+  ],
+  "checked": "2026-12-24"
+}

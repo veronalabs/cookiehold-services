@@ -1,0 +1,48 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "payrexx",
+  "version": 1,
+  "name": "Payrexx",
+  "provider": "Payrexx AG",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://payrexx.com/en/legal/privacy-policy",
+  "dataCountry": "Switzerland, EU, USA and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "media.payrexx.com"
+    ],
+    "frames": [
+      "payrexx.com"
+    ],
+    "inline": [
+      ".payrexxModal("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "woo-payrexx-gateway/woo-payrexx-gateway.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://payrexx.com/en/legal/privacy-policy",
+    "https://www.payrexx.com/en/legal/imprint",
+    "https://framerusercontent.com/assets/fJZsCOkaNukPQCGQDoTXui2PVEQ.pdf",
+    "https://framerusercontent.com/assets/l8iuh4e7J2hw7jLcp8ClRbM3iM8.pdf",
+    "https://framerusercontent.com/assets/EQ2NidqgdEOy3rOy6rMIlDgqis.pdf",
+    "https://docs.payrexx.com/merchant/english/account/tools/pages/website-integration",
+    "https://media.payrexx.com/modal/v1/modal.min.js",
+    "https://wordpress.org/plugins/woo-payrexx-gateway/",
+    "https://plugins.svn.wordpress.org/woo-payrexx-gateway/trunk/woo-payrexx-gateway.php"
+  ],
+  "checked": "2026-12-24"
+}

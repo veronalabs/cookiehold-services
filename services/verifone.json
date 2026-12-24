@@ -1,0 +1,74 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "verifone",
+  "version": 1,
+  "name": "Verifone",
+  "provider": "",
+  "category": "essential",
+  "purpose": "Processes online payments.",
+  "privacyUrl": "https://www.verifone.com/legal/umbrella-privacy-notice-for-payments-entities",
+  "dataCountry": "EU/EEA, UK, USA and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "2pay-js.2checkout.com",
+      "2pay-api.2checkout.com",
+      "secure.2checkout.com",
+      "api.2checkout.com",
+      "secure.avangate.com",
+      "emea.jsclient.verifone.cloud",
+      "us.jsclient.verifone.cloud",
+      "nz.jsclient.verifone.cloud",
+      "cst.jsclient.vficloud.net",
+      "uscst.jsclient.vficloud.net",
+      "emea.gsc.verifone.cloud",
+      "us.gsc.verifone.cloud",
+      "nz.gsc.verifone.cloud",
+      "epayment1.point.fi",
+      "epayment2.point.fi"
+    ],
+    "inline": [
+      "new TwoPayClient(",
+      "TwoCoInlineCart.setup.",
+      "TwoCoInlineCart.cart.",
+      "verifone.encryptCard("
+    ]
+  },
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "woo-2checkout/woo-2checkout.php",
+      "verifone-bluecommerce-for-woocommerce/verifone-bluecommerce-for-woocommerce.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.verifone.com/legal/umbrella-privacy-notice-for-payments-entities",
+    "https://www.verifone.com/legal/gdpr-privacy-policy-uk-and-european-economic-area",
+    "https://www.verifone.com/legal/cookie-policy",
+    "https://2pay-js.2checkout.com/v1/2pay.js",
+    "https://2pay-js.2checkout.com/v1/private.html",
+    "https://2pay-js.2checkout.com/v1/app.12cbf4aed2b24aa713f8.js",
+    "https://secure.2checkout.com/checkout/client/twoCoInlineCart.js",
+    "https://api.2checkout.com/2co/order_api/2co.min.js",
+    "https://emea.jsclient.verifone.cloud/verifone.js",
+    "https://us.jsclient.verifone.cloud/verifone.js",
+    "https://nz.jsclient.verifone.cloud/verifone.js",
+    "https://cst.jsclient.vficloud.net/verifone.js",
+    "https://uscst.jsclient.vficloud.net/verifone.js",
+    "https://www.dataprivacyframework.gov/list",
+    "https://wordpress.org/plugins/woo-2checkout/",
+    "https://plugins.svn.wordpress.org/woo-2checkout/trunk/woo-2checkout.php",
+    "https://plugins.svn.wordpress.org/woo-2checkout/trunk/includes/API.php",
+    "https://wordpress.org/plugins/verifone-bluecommerce-for-woocommerce/",
+    "https://plugins.svn.wordpress.org/verifone-bluecommerce-for-woocommerce/trunk/verifone-bluecommerce-for-woocommerce.php",
+    "https://plugins.svn.wordpress.org/verifone-bluecommerce-for-woocommerce/trunk/includes/helpers/wc-verifone-urls.php"
+  ],
+  "checked": "2026-12-24"
+}

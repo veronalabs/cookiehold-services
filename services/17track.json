@@ -1,0 +1,86 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "17track",
+  "version": 1,
+  "name": "17TRACK",
+  "provider": "VASTAR SINGAPORE TECHNOLOGY PTE. LTD.",
+  "category": "functional",
+  "purpose": "Embeds a parcel tracking lookup widget.",
+  "privacyUrl": "https://www.17track.net/en/about/privacy",
+  "dataCountry": "China and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "www.17track.net/externalcall.js",
+      "extcall.17track.net/externalcall.js",
+      "res.17track.net",
+      "t.17track.net/track/restapi",
+      "ads.17track.net",
+      "asset.17track.net",
+      "static.17track.net",
+      "p.17track.net"
+    ],
+    "frames": [
+      "extcall.17track.net",
+      "t.17track.net"
+    ],
+    "inline": [
+      "YQV5.trackSingle(",
+      "YQV5.trackMulti(",
+      "YQV5.trackSingleF1(",
+      "YQV5.trackSingleF2(",
+      "yqtrack_v4("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_yq_bid",
+      "lifetime": "Up to 20 years",
+      "purpose": "Identifies the browser and protects service security."
+    },
+    {
+      "name": "Country",
+      "lifetime": "1 week",
+      "purpose": "Remembers the visitor's country or region."
+    },
+    {
+      "name": "v5_Culture",
+      "lifetime": "1 year",
+      "purpose": "Remembers the selected display language."
+    },
+    {
+      "name": "v5_AppIconsVersion",
+      "lifetime": "1 year",
+      "purpose": "Remembers dismissed app badge notifications."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "17track/17TRACK.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.17track.net/en/about/privacy",
+    "https://www.17track.net/privacy-en.html",
+    "https://www.dataprivacyframework.gov/list",
+    "https://extcall.17track.net/en",
+    "https://www.17track.net/externalcall.js",
+    "https://extcall.17track.net/en/track",
+    "https://extcall.17track.net/en/multiline",
+    "https://res.17track.net/extcall/js/yqga.min.js",
+    "https://res.17track.net/extcall/js/yqad.min.js",
+    "https://res.17track.net/extcall/js/api-common.min.js",
+    "https://res.17track.net/extcall/js/yq-track-core.min.js",
+    "https://res.17track.net/global-v2/merge-js/base-site/base-site.min.js",
+    "https://wordpress.org/plugins/17track/",
+    "https://plugins.svn.wordpress.org/17track/trunk/17TRACK.php"
+  ],
+  "checked": "2026-12-24"
+}

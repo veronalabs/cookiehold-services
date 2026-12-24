@@ -1,0 +1,56 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "parcelpanel",
+  "version": 1,
+  "name": "CWILL (ParcelPanel)",
+  "provider": "CWILL INC",
+  "category": "functional",
+  "purpose": "Shows order tracking and product recommendations.",
+  "privacyUrl": "https://www.cwill.com/privacy-policy/",
+  "dataCountry": "USA and other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "wp.parcelwill.net",
+      "cdn.parcelpanel.net",
+      "cdn.parcelpanel.com"
+    ],
+    "inline": [
+      "window.pp_tracking_data",
+      "window.pp_track_weglot",
+      "setProStorageID("
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "ppWcProCheck"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": "generic",
+  "wordpress": {
+    "plugins": [
+      "parcelpanel/parcelpanel.php"
+    ],
+    "handles": [
+      "pp-user-track-page-new"
+    ]
+  },
+  "sources": [
+    "https://www.cwill.com/privacy-policy/",
+    "https://www.cwill.com/cookie/",
+    "https://www.dataprivacyframework.gov/list",
+    "https://help.post-purchase.cwill.com/woocommerce",
+    "https://cdn.parcelpanel.net/woocommerce/assets/plugin/arrow.svg",
+    "https://cdn.parcelpanel.com/woocommerce/assets/plugin/arrow.svg",
+    "https://wordpress.org/plugins/parcelpanel/",
+    "https://plugins.svn.wordpress.org/parcelpanel/trunk/parcelpanel.php",
+    "https://plugins.svn.wordpress.org/parcelpanel/trunk/includes/ParcelPanel.php",
+    "https://plugins.svn.wordpress.org/parcelpanel/trunk/includes/Action/UserTrackPage.php",
+    "https://plugins.svn.wordpress.org/parcelpanel/trunk/includes/Api/Api.php",
+    "https://plugins.svn.wordpress.org/parcelpanel/trunk/assets/tracking/index.js"
+  ],
+  "checked": "2026-12-24"
+}

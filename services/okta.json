@@ -1,0 +1,95 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "okta",
+  "version": 1,
+  "name": "Okta",
+  "provider": "Okta, Inc.",
+  "category": "essential",
+  "purpose": "Handles visitor sign-in and accounts.",
+  "privacyUrl": "https://www.okta.com/legal/privacy-policy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU and other countries",
+  "legalBasis": "contract",
+  "match": {
+    "hosts": [
+      "oktacdn.com",
+      "oktapreview.com",
+      "okta-emea.com",
+      "okta-gov.com",
+      "okta.com/oauth2/",
+      "okta.com/api/v1/",
+      "okta.com/idp/idx/",
+      "okta.com/login/",
+      "cdn.jsdelivr.net/npm/@okta/okta-auth-js",
+      "cdn.jsdelivr.net/npm/@okta/okta-signin-widget",
+      "unpkg.com/@okta/okta-auth-js",
+      "unpkg.com/@okta/okta-signin-widget"
+    ],
+    "inline": [
+      "new OktaSignIn(",
+      "new OktaAuth("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "idx",
+      "lifetime": "Session",
+      "purpose": "Maintains the Okta Identity Engine sign-in session.",
+      "httpOnly": true
+    },
+    {
+      "name": "okta-oauth-state",
+      "lifetime": "Session",
+      "purpose": "Protects OAuth sign-in requests against CSRF attacks."
+    },
+    {
+      "name": "okta-oauth-nonce",
+      "lifetime": "Session",
+      "purpose": "Verifies sign-in ID tokens against replay attacks."
+    },
+    {
+      "name": "okta-oauth-redirect-params",
+      "lifetime": "Session",
+      "purpose": "Stores temporary OAuth redirect state during sign-in."
+    },
+    {
+      "name": "oktaStateToken",
+      "lifetime": "Session",
+      "purpose": "Tracks multi-step authentication transaction state."
+    }
+  ],
+  "storage": [
+    "okta-token-storage",
+    "okta-cache-storage",
+    "okta-transaction-storage",
+    "okta-shared-transaction-storage",
+    "okta-original-uri-storage",
+    "okta-pkce-storage",
+    "okta-idx-response-storage"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.okta.com/legal/privacy-policy/",
+    "https://www.dataprivacyframework.gov/list",
+    "https://help.okta.com/en-us/content/topics/security/ip-address-allow-listing.htm",
+    "https://help.okta.com/oie/en-us/content/topics/security/okta-allow-cookies.htm",
+    "https://help.okta.com/oie/en-us/content/topics/security/healthinsight/session-lifetime.htm",
+    "https://developer.okta.com/docs/guides/embedded-siw/main/",
+    "https://developer.okta.com/docs/guides/auth-js/main/",
+    "https://developer.okta.com/docs/guides/session-cookie/main/",
+    "https://developer.okta.com/docs/guides/oie-upgrade-sessions-api/main/",
+    "https://developer.okta.com/blog/2024/02/29/third-party-cookies",
+    "https://global.oktacdn.com/okta-signin-widget/7.25.0/js/okta-sign-in.min.js",
+    "https://global.oktacdn.com/okta-auth-js/7.10.1/okta-auth-js.min.js",
+    "https://cdn.jsdelivr.net/npm/@okta/okta-auth-js/dist/okta-auth-js.umd.js",
+    "https://raw.githubusercontent.com/okta/okta-auth-js/master/lib/constants.ts"
+  ],
+  "checked": "2026-12-24"
+}
