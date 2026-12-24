@@ -1,0 +1,75 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "jentis",
+  "version": 1,
+  "name": "JENTIS",
+  "provider": "JENTIS GmbH",
+  "category": "statistics",
+  "purpose": "Collects analytics via server-side tracking.",
+  "privacyUrl": "https://www.jentis.com/privacy-policy",
+  "dataCountry": "EU",
+  "legalBasis": "consent",
+  "match": {
+    "inline": [
+      "window._jts",
+      "_jts.push(",
+      "window.jentis.config",
+      "jts_preview_version"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "jts-rw",
+      "lifetime": "13 months",
+      "purpose": "Assigns a first-party visitor ID."
+    },
+    {
+      "name": "jctr_sid",
+      "lifetime": "30 minutes",
+      "purpose": "Identifies the current browsing session."
+    },
+    {
+      "name": "jts_log",
+      "lifetime": "1 year",
+      "purpose": "Enables the JENTIS debug log in preview mode."
+    }
+  ],
+  "storage": [
+    "jentis.consent.data",
+    "jentis.core.tracker.rawdata-controller",
+    "jts_preview_version",
+    "jts_debug",
+    "ongoingSession",
+    "jts_cached_monitorlogs",
+    "jts_interval_loop_counter"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "jentis/jentis.php"
+    ],
+    "handles": [
+      "no-spex-footer-js"
+    ]
+  },
+  "sources": [
+    "https://www.jentis.com/privacy-policy",
+    "https://www.jentis.com/imprint",
+    "https://docs.jentis.com/core-concepts/jentis-cookies",
+    "https://docs.jentis.com/data-capture/web-tracking-setup/install-the-jentis-web-tag",
+    "https://docs.jentis.com/getting-started/quickstart/make-tracking-first-party-set-your-dns",
+    "https://docs.jentis.com/privacy-documentation/frequently-asked-questions/where-does-the-data-processing-take-place",
+    "https://docs.jentis.com/privacy-documentation/frequently-asked-questions/how-are-the-jentis-cookies-used-and-how-long-are-they-stored",
+    "https://docs.jentis.com/privacy-documentation/jentis-and-privacy-use-cases/international-data-transfers",
+    "https://jk8s20.jentis.com/get/stage/web/_/hpb4vp.js",
+    "https://wordpress.org/plugins/jentis/",
+    "https://plugins.svn.wordpress.org/jentis/trunk/jentis.php",
+    "https://plugins.svn.wordpress.org/jentis/trunk/inc/scripts.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

@@ -52,6 +52,28 @@
     },
     "machine": true
   },
+  "ablyft": {
+    "purpose": "Przeprowadza testy A/B i mierzy ich wyniki.",
+    "country": "UE (Niemcy)",
+    "cookies": {
+      "ablyft_exps": "Zapamiętuje wyświetloną wersję testu.",
+      "ablyft_uvs": "Liczy wizyty i odsłony stron na potrzeby testów.",
+      "ablyft_queue": "Przechowuje zdarzenia testowe do czasu ich wysłania.",
+      "ablyft_tgoals": "Zapamiętuje cele już osiągnięte przez odwiedzającego.",
+      "ablyft_tracking_consent": "Zapamiętuje zgodę odwiedzającego na śledzenie.",
+      "ablyft_opt_out": "Zapamiętuje, że odwiedzający zrezygnował z testów.",
+      "ablyft_redirect": "Zapobiega pętlom przekierowań podczas testów."
+    },
+    "lifetimes": {
+      "ablyft_exps": "Określane przez konto witryny",
+      "ablyft_uvs": "Określane przez konto witryny",
+      "ablyft_tgoals": "Określane przez konto witryny",
+      "ablyft_tracking_consent": "Określane przez konto witryny",
+      "ablyft_opt_out": "Określane przez konto witryny",
+      "ablyft_redirect": "Określane przez konto witryny"
+    },
+    "machine": true
+  },
   "acast": {
     "purpose": "Odtwarza osadzone podcasty.",
     "country": "UE (Szwecja) i inne kraje",
@@ -188,6 +210,16 @@
     "country": "Cały świat, w tym USA (Ramy ochrony danych UE-USA)",
     "machine": true
   },
+  "adobe-target": {
+    "purpose": "Testuje wersje stron i personalizuje treści.",
+    "country": "USA (Ramy ochrony danych UE-USA), UE (Irlandia), Singapur i regiony brzegowe",
+    "cookies": {
+      "mbox": "Zapisuje identyfikatory odwiedzającego i sesji do testów A/B.",
+      "at_check": "Sprawdza, czy przeglądarka zezwala na ciasteczka.",
+      "mboxEdgeCluster": "Kieruje żądania do najbliższego serwera Adobe."
+    },
+    "machine": true
+  },
   "adroll": {
     "purpose": "Wyświetla spersonalizowane reklamy dawnym odwiedzającym.",
     "country": "USA i inne kraje",
@@ -235,6 +267,11 @@
   "ahrefs-analytics": {
     "purpose": "Mierzy wizyty i interakcje w witrynie.",
     "country": "USA",
+    "machine": true
+  },
+  "airbrake": {
+    "purpose": "Śledzi błędy i wydajność witryny.",
+    "country": "USA i inne kraje",
     "machine": true
   },
   "airtable": {
@@ -363,6 +400,15 @@
   "appcues": {
     "purpose": "Wyświetla przewodniki po produkcie i wskazówki na start.",
     "country": "UE i USA (Ramy ochrony danych UE-USA)",
+    "machine": true
+  },
+  "appdynamics": {
+    "purpose": "Mierzy wydajność i błędy witryny.",
+    "country": "USA (Ramy ochrony danych UE-USA), UE (Niemcy), Wielka Brytania i inne regiony",
+    "cookies": {
+      "ADRUM": "Mierzy czas wczytywania strony między przejściami.",
+      "ADRUM_BT*": "Łączy wskaźniki wydajności przeglądarki z transakcjami serwera."
+    },
     "machine": true
   },
   "apple-mapkit": {
@@ -509,6 +555,16 @@
     },
     "machine": true
   },
+  "azure-application-insights": {
+    "purpose": "Śledzi błędy, korzystanie i wydajność witryny.",
+    "country": "UE, USA (Ramy ochrony danych UE-USA) i inne regiony",
+    "cookies": {
+      "ai_user": "Identyfikuje powracających odwiedzających do statystyk użycia.",
+      "ai_session": "Grupuje odsłony stron i zdarzenia w jedną sesję.",
+      "ai_authUser": "Łączy telemetrię z zalogowanym użytkownikiem po włączeniu."
+    },
+    "machine": true
+  },
   "baidu-tongji": {
     "purpose": "Mierzy wizyty i zachowanie odwiedzających.",
     "country": "Chiny",
@@ -621,6 +677,33 @@
     "cookies": {
       "b24_crm_guest_utm": "Zapamiętuje kampanię, z której pochodzi wizyta.",
       "b24_sitebutton_hello": "Zapamiętuje zamknięcie powitania na czacie."
+    },
+    "machine": true
+  },
+  "blue-triangle": {
+    "purpose": "Mierzy szybkość, błędy witryny i ścieżki odwiedzających.",
+    "country": "USA lub UE (Niemcy; region konta)",
+    "cookies": {
+      "BTT_X0siD": "Grupuje odsłony stron w ramach sesji.",
+      "BTT_Collect": "Określa, czy w sesji zbierane są dane o wydajności.",
+      "BTT_ERR_COLLECT": "Określa, czy w sesji zbierane są błędy JavaScript.",
+      "BTT_WCD_Collect": "Określa, czy w sesji zbierane są dane czasowe wczytywania zasobów.",
+      "BTT_GUID_PV": "Odróżnia nowych i powracających odwiedzających oraz zlicza odsłony stron.",
+      "BTT_ULTM": "Zapisuje czas zamykania strony do pomiaru wydajności."
+    },
+    "machine": true
+  },
+  "blueconic": {
+    "purpose": "Zbiera dane o wizytach, aby tworzyć profile odwiedzających.",
+    "country": "USA (Ramy ochrony danych UE-USA), UE (Irlandia) lub Singapur (wybrany region)",
+    "cookies": {
+      "BCSessionID": "Identyfikuje profil odwiedzającego.",
+      "BCTempID": "Tymczasowo identyfikuje odwiedzającego przed ustawieniem BCSessionID.",
+      "BCRefusedObjectives": "Zapamiętuje cele prywatności odrzucone przez odwiedzającego.",
+      "BCRevision*": "Przechowuje niewysłane aktualizacje profilu między wczytaniami stron.",
+      "BCTracking": "Śledzi kanał zewnętrznego narzędzia śledzącego.",
+      "BCZoneID": "Zapamiętuje strefę przepisów o prywatności odwiedzającego.",
+      "last_visit_bc": "Zapisuje czas ostatniej wizyty odwiedzającego."
     },
     "machine": true
   },
@@ -1177,6 +1260,27 @@
     "country": "USA, Kanada, Europa lub Singapur (zależnie od wdrożenia)",
     "machine": true
   },
+  "commanders-act": {
+    "purpose": "Zarządza tagami witryny i mierzy dane o odwiedzających.",
+    "country": "UE",
+    "cookies": {
+      "CAID": "Identyfikuje odwiedzających do śledzenia własnego.",
+      "TCID": "Identyfikuje odwiedzających do statystyk bez duplikatów.",
+      "WID": "Grupuje odsłony stron w sesję przeglądania.",
+      "tc_sample_*": "Steruje próbkowaniem odwiedzających i sesji w regułach tagów.",
+      "TCREDIRECT_DEDUP": "Oznacza przekierowania kampanii do deduplikacji tagów.",
+      "TC_CHECK_COOKIES_SUPPORT": "Sprawdza, czy przeglądarka zezwala na ciasteczka.",
+      "tc_cj_v2": "Zapisuje kanał i źródło do deduplikacji ścieżki odwiedzającego.",
+      "tc_cj_v2_cmp": "Zapisuje dane kampanii do deduplikacji ścieżki odwiedzającego.",
+      "tc_cj_v2_med": "Zapisuje dane nośnika ruchu do deduplikacji ścieżki odwiedzającego.",
+      "TCSESSION": "Identyfikuje sesję na potrzeby pomiaru kampanii.",
+      "TCREDIRECT": "Zapobiega wielokrotnemu zliczaniu kliknięć przy przekierowaniach.",
+      "TCLANDINGURL": "Zapisuje adres URL strony docelowej do pomiarów kampanii.",
+      "TCAUDIENCE": "Zapisuje segmenty odbiorców na potrzeby kierowania treści.",
+      "_TCCookieSync": "Zapisuje datę ostatniej synchronizacji ciasteczek z partnerami."
+    },
+    "machine": true
+  },
   "commission-factory": {
     "purpose": "Śledzi sprzedaż z linków partnerskich.",
     "cookies": {
@@ -1241,6 +1345,28 @@
   "convertbox": {
     "purpose": "Wyświetla okienka pop-up, formularze i spersonalizowane wiadomości.",
     "country": "USA",
+    "machine": true
+  },
+  "countly": {
+    "purpose": "Mierzy wizyty i działania użytkowników w aplikacjach webowych.",
+    "country": "Wybór witryny (własny serwer lub region chmury); Wielka Brytania, UE i USA",
+    "cookies": {
+      "cly_id": "Identyfikuje przeglądarkę odwiedzającego między wizytami.",
+      "cly_id_type": "Zapisuje sposób wygenerowania identyfikatora odwiedzającego.",
+      "cly_session": "Śledzi, kiedy wygasa bieżąca sesja analityczna.",
+      "cly_queue": "Kolejkuje oczekujące żądania analityczne do czasu wysłania.",
+      "cly_event": "Kolejkuje śledzone zdarzenia niestandardowe przed wysłaniem.",
+      "cly_ignore": "Zapamiętuje, że odwiedzający zrezygnował ze śledzenia.",
+      "cly_cmp_id": "Zapisuje identyfikator kampanii na potrzeby atrybucji.",
+      "cly_cmp_uid": "Zapisuje identyfikator użytkownika kampanii na potrzeby atrybucji.",
+      "cly_remote_configs": "Przechowuje w pamięci podręcznej zdalną konfigurację witryny.",
+      "cly_fb_widgets": "Przechowuje w pamięci podręcznej konfiguracje widżetów opinii.",
+      "cly_config": "Przechowuje w pamięci podręcznej konfigurację SDK pobraną z serwera.",
+      "cly_token": "Przechowuje tymczasowy token uwierzytelniania dla żądań.",
+      "cly_old_token": "Śledzi poprzedni token, aby wykrywać jego zmiany.",
+      "cly_hc_*": "Przechowuje liczniki błędów i stanu działania SDK.",
+      "cly_push_*": "Przechowuje stan subskrypcji powiadomień web push."
+    },
     "machine": true
   },
   "crazy-egg": {
@@ -1403,6 +1529,14 @@
   "datawrapper": {
     "purpose": "Wyświetla osadzone interaktywne wykresy i mapy.",
     "country": "UE (Niemcy, Szwecja), USA i globalna sieć CDN",
+    "machine": true
+  },
+  "debugbear": {
+    "purpose": "Mierzy szybkość witryny i wskaźniki Core Web Vitals.",
+    "country": "Wielka Brytania i USA; opcjonalny serwer proxy w UE (Niemcy)",
+    "cookies": {
+      "dbb_rum": "Grupuje odsłony stron w sesję, gdy funkcja jest włączona."
+    },
     "machine": true
   },
   "deezer": {
@@ -1786,6 +1920,11 @@
     },
     "machine": true
   },
+  "flagsmith": {
+    "purpose": "Steruje funkcjami witryny i przeprowadza testy A/B.",
+    "country": "Wielka Brytania, USA i inne kraje (globalne API brzegowe)",
+    "machine": true
+  },
   "flickr": {
     "purpose": "Wyświetla osadzone zdjęcia.",
     "country": "USA i inne kraje",
@@ -2037,6 +2176,16 @@
     },
     "machine": true
   },
+  "glassbox": {
+    "purpose": "Nagrywa sesje i analizuje ścieżki odwiedzających.",
+    "country": "UE, USA i inne kraje",
+    "cookies": {
+      "_cls_s": "Identyfikuje bieżącą sesję przeglądania.",
+      "_cls_v": "Identyfikuje odwiedzającego na potrzeby analityki sesji.",
+      "_cls_cfgver": "Zapisuje wersję konfiguracji skryptu wykrywającego."
+    },
+    "machine": true
+  },
   "global-payments": {
     "purpose": "Przetwarza płatności online.",
     "country": "USA i inne kraje",
@@ -2233,6 +2382,11 @@
     "country": "USA, UE i Australia; wsparcie w Kanadzie i Serbii",
     "machine": true
   },
+  "grafana-faro": {
+    "purpose": "Mierzy wydajność i błędy witryny.",
+    "country": "USA (Ramy ochrony danych UE-USA), UE, Wielka Brytania i inne regiony",
+    "machine": true
+  },
   "gravatar": {
     "purpose": "Wyświetla zdjęcia profilowe przy komentarzach.",
     "country": "USA i inne kraje",
@@ -2255,6 +2409,15 @@
   "greenhouse": {
     "purpose": "Wyświetla osadzone oferty pracy.",
     "country": "USA (Ramy ochrony danych UE-USA), UE (Niemcy) i inne kraje",
+    "machine": true
+  },
+  "growthbook": {
+    "purpose": "Przeprowadza testy A/B i mierzy ich wyniki.",
+    "country": "USA; opcjonalne przechowywanie zdarzeń w UE (Irlandia)",
+    "cookies": {
+      "gbuuid": "Odróżnia odwiedzających.",
+      "gbStickyBuckets__*": "Zapamiętuje wyświetloną wersję testu."
+    },
     "machine": true
   },
   "gtranslate": {
@@ -2358,6 +2521,11 @@
   },
   "hitpay": {
     "purpose": "Przetwarza płatności online.",
+    "machine": true
+  },
+  "honeybadger": {
+    "purpose": "Śledzi błędy i wydajność witryny.",
+    "country": "USA lub UE (Niemcy; region konta)",
     "machine": true
   },
   "hostinger-reach": {
@@ -2505,6 +2673,22 @@
     "country": "Szwajcaria",
     "machine": true
   },
+  "infonline": {
+    "purpose": "Mierzy wizyty w witrynie i zasięg odbiorców.",
+    "country": "UE (Niemcy)",
+    "cookies": {
+      "i00": "Odróżnia odwiedzających w uczestniczących witrynach.",
+      "ioam2018": "Identyfikuje przeglądarkę na potrzeby pomiaru odbiorców.",
+      "iom_consent": "Zapisuje wybory zgody na pomiar odbiorców.",
+      "ioamout": "Zapamiętuje, że odwiedzający zrezygnował z pomiaru.",
+      "iom_cookie_check": "Sprawdza, czy można zapisać ciasteczka w przeglądarce."
+    },
+    "lifetimes": {
+      "ioamout": "Domyślnie 1 dzień",
+      "iom_cookie_check": "Usuwane po sprawdzeniu"
+    },
+    "machine": true
+  },
   "inpost": {
     "purpose": "Umożliwia finalizację zakupu i wybór punktu odbioru.",
     "machine": true
@@ -2606,6 +2790,16 @@
   "jameda": {
     "purpose": "Wyświetla opinie o lekarzach i umożliwia umawianie wizyt.",
     "country": "USA, Wielka Brytania i Australia",
+    "machine": true
+  },
+  "jentis": {
+    "purpose": "Zbiera dane analityczne przez śledzenie po stronie serwera.",
+    "country": "UE",
+    "cookies": {
+      "jts-rw": "Przypisuje własny identyfikator odwiedzającego.",
+      "jctr_sid": "Identyfikuje bieżącą sesję przeglądania.",
+      "jts_log": "Włącza dziennik debugowania JENTIS w trybie podglądu."
+    },
     "machine": true
   },
   "jetpack-comments": {
@@ -3133,6 +3327,32 @@
     },
     "machine": true
   },
+  "marfeel": {
+    "purpose": "Mierzy wizyty i zaangażowanie czytelników.",
+    "country": "UE (Hiszpania, Niemcy, Finlandia i Francja)",
+    "cookies": {
+      "___nrbi": "Zapisuje trwałe dane odwiedzającego i historię wizyt.",
+      "___nrbi_*": "Zapisuje dane odwiedzającego i historię wizyt w ramach konta.",
+      "___nrbic": "Zapisuje dane o przeglądaniu i źródle bieżącej sesji.",
+      "___nrbic_*": "Zapisuje dane o przeglądaniu i źródle sesji w ramach konta.",
+      "_nrbi": "Zapisuje trwałe dane odwiedzającego i historię wizyt.",
+      "_nrbic": "Zapisuje dane o przeglądaniu i źródle bieżącej sesji.",
+      "compass_uid": "Identyfikuje powracających odwiedzających dla analityki Compass.",
+      "compass_sid": "Identyfikuje bieżącą wizytę dla analityki Compass.",
+      "mrf_cookie": "Sprawdza, czy można zapisać ciasteczka w domenie."
+    },
+    "lifetimes": {
+      "___nrbi": "Domyślnie 180 dni",
+      "___nrbi_*": "Domyślnie 180 dni",
+      "___nrbic": "Domyślnie 180 dni",
+      "___nrbic_*": "Domyślnie 180 dni",
+      "_nrbi": "Domyślnie 180 dni",
+      "_nrbic": "Domyślnie 180 dni",
+      "compass_uid": "Domyślnie 180 dni",
+      "mrf_cookie": "Usuwane po sprawdzeniu"
+    },
+    "machine": true
+  },
   "marker-io": {
     "purpose": "Zbiera wizualne zgłoszenia błędów i opinie.",
     "country": "UE (Irlandia), USA, Wielka Brytania i inne kraje",
@@ -3457,6 +3677,15 @@
     "country": "Arabia Saudyjska",
     "machine": true
   },
+  "mparticle": {
+    "purpose": "Zbiera dane o wizytach dla pozostałych narzędzi witryny.",
+    "country": "USA (Ramy ochrony danych UE-USA), UE lub Australia (wybrany pod)",
+    "cookies": {
+      "mprtcl-v4*": "Zapisuje dane odwiedzającego, sesji i zgody.",
+      "mprtcl-v3": "Zapisuje dane odwiedzającego i sesji w starszych wersjach SDK."
+    },
+    "machine": true
+  },
   "mtcaptcha": {
     "purpose": "Chroni formularze przed spamem i botami.",
     "country": "UE (Irlandia), USA (Ramy ochrony danych UE-USA) i inne kraje",
@@ -3559,6 +3788,15 @@
     "country": "USA, UE i inne kraje",
     "cookies": {
       "clientside-cookie": "Identyfikuje przeglądarkę, aby zapobiegać nadużyciom płatniczym."
+    },
+    "machine": true
+  },
+  "northbeam": {
+    "purpose": "Mierzy wizyty i przypisuje sprzedaż w sklepie.",
+    "country": "USA",
+    "cookies": {
+      "_nb_sp_id.*": "Odróżnia odwiedzających.",
+      "_nb_sp_ses.*": "Utrzymuje bieżącą wizytę."
     },
     "machine": true
   },
@@ -3668,6 +3906,11 @@
   "openfreemap": {
     "purpose": "Wyświetla osadzone mapy.",
     "country": "UE (Węgry); może korzystać z globalnej sieci CDN Cloudflare",
+    "machine": true
+  },
+  "openpanel": {
+    "purpose": "Mierzy wizyty, zdarzenia i nagrania sesji.",
+    "country": "UE (Niemcy); USA dla opcjonalnych funkcji AI",
     "machine": true
   },
   "openpay": {
@@ -3997,6 +4240,25 @@
     },
     "machine": true
   },
+  "piano-composer": {
+    "purpose": "Śledzi wizyty do obsługi płatnego dostępu i ofert.",
+    "country": "USA, UE, Japonia lub Australia (zależnie od regionu hostingu)",
+    "cookies": {
+      "xbc": "Śledzi stan wyświetlanych treści, limity i testy A/B.",
+      "__tbc": "Identyfikuje przeglądarkę na potrzeby ofert i konwersji.",
+      "__pvi": "Zapisuje poprzednią wizytę, aby odróżniać wizyty.",
+      "__pat": "Zapisuje przesunięcie strefy czasowej odwiedzającego.",
+      "__pls*": "Zapamiętuje subskrypcje newsletterów i list powiadomień push.",
+      "__pc_*": "Zapisuje własne wartości kierowania ustawione w Composer.",
+      "_pc_*": "Zapisuje własne wartości kierowania ustawione w Composer.",
+      "_pcus": "Zapisuje segmenty odbiorców odwiedzającego.",
+      "_pcer": "Łączy treści z sieci brzegowej z treściami witryny.",
+      "_pcfe": "Ogranicza częstotliwość wyświetlania oferty.",
+      "__pnahc": "Sprawdza, czy wykryto bloker reklam.",
+      "tpcc_*": "Śledzi kody kampanii na potrzeby przypisywania konwersji."
+    },
+    "machine": true
+  },
   "pingdom": {
     "purpose": "Mierzy wydajność witryny.",
     "cookies": {
@@ -4217,6 +4479,21 @@
   },
   "qliro-promo": {
     "purpose": "Wyświetla oferty płatności odroczonych.",
+    "machine": true
+  },
+  "qualaroo": {
+    "purpose": "Zbiera opinie za pomocą ankiet w witrynie.",
+    "country": "USA i inne kraje",
+    "cookies": {
+      "ki_r": "Zapisuje początkowy adres URL źródła do kierowania ankiet.",
+      "ki_s": "Śledzi wyświetlone, wypełnione i zminimalizowane ankiety.",
+      "ki_t": "Zapisuje znaczniki czasu wizyt i liczbę odsłon stron.",
+      "ki_u": "Przypisuje anonimowy identyfikator odwiedzającego do odpowiedzi w ankietach.",
+      "ki_rec_saw": "Zapisuje, kiedy wyświetlono zaproszenie do ankiety.",
+      "ki_rec_res": "Zapisuje, kiedy wypełniono lub odrzucono ankietę.",
+      "ki_return_user": "Identyfikuje powracających odwiedzających do analityki ankiet.",
+      "ki_v_*": "Śledzi przypisanie wariantu ankiety odwiedzającym."
+    },
     "machine": true
   },
   "qualified": {
@@ -4767,6 +5044,28 @@
     },
     "machine": true
   },
+  "sitespect": {
+    "purpose": "Przeprowadza testy A/B i mierzy ich wyniki.",
+    "country": "USA (Ramy ochrony danych UE-USA) i Wielka Brytania",
+    "cookies": {
+      "SSID": "Śledzi odwiedzających i przypisane eksperymenty w czasie.",
+      "SSRT": "Śledzi ostatnie żądania, aby wykrywać wygaśnięcia sesji i boty.",
+      "SSOD": "Przechowuje dodatkowe dane kampanii i metryki z wizyty.",
+      "SSRO": "Łączy dane ostatnich żądań i kampanii w jednym ciasteczku.",
+      "SSSC": "Przesyła dane przypisania do kampanii na serwer do zapisu w dziennikach.",
+      "SSLB": "Wskazuje, jak równoważenie obciążenia ma kierować żądania odwiedzających.",
+      "SSPV": "Identyfikuje sesje podglądu kampanii lub dziennika debugowania."
+    },
+    "lifetimes": {
+      "SSID": "Określane w ustawieniach witryny",
+      "SSRT": "Określane w ustawieniach witryny",
+      "SSOD": "Określane w ustawieniach witryny",
+      "SSRO": "Określane w ustawieniach witryny",
+      "SSLB": "Określane w ustawieniach witryny",
+      "SSPV": "Określane przez usługę"
+    },
+    "machine": true
+  },
   "six-sense": {
     "purpose": "Rozpoznaje odwiedzające firmy dla celów marketingowych.",
     "country": "USA (Ramy ochrony danych UE-USA) i inne kraje",
@@ -4961,9 +5260,31 @@
     },
     "machine": true
   },
+  "speedcurve": {
+    "purpose": "Mierzy szybkość witryny u rzeczywistych odwiedzających.",
+    "country": "USA",
+    "cookies": {
+      "lux_uid": "Grupuje odsłony stron w ramach sesji."
+    },
+    "machine": true
+  },
   "speedvitals": {
     "purpose": "Mierzy szybkość witryny u rzeczywistych odwiedzających.",
     "country": "UE (Holandia)",
+    "machine": true
+  },
+  "split-io": {
+    "purpose": "Przeprowadza testy A/B i mierzy ich wyniki.",
+    "country": "USA lub UE, zgodnie z regionem konta",
+    "machine": true
+  },
+  "splunk-rum": {
+    "purpose": "Mierzy wydajność witryny i sesje użytkowników.",
+    "country": "USA (Ramy ochrony danych UE-USA), UE, Wielka Brytania, Japonia, Australia lub Singapur",
+    "cookies": {
+      "_splunk_rum_sid": "Grupuje dane wydajności w ramach jednej sesji.",
+      "_splunk_rum_user_anonymousId": "Identyfikuje anonimowych odwiedzających między sesjami."
+    },
     "machine": true
   },
   "spothopper": {
@@ -4989,6 +5310,11 @@
     "country": "Europa i USA",
     "machine": true
   },
+  "sprig": {
+    "purpose": "Zbiera opinie w produkcie i nagrania sesji.",
+    "country": "USA (Ramy ochrony danych UE-USA) i inne kraje",
+    "machine": true
+  },
   "sproutvideo": {
     "purpose": "Wyświetla osadzone filmy wideo.",
     "country": "USA; globalna sieć CDN",
@@ -5012,11 +5338,32 @@
     },
     "machine": true
   },
+  "stape": {
+    "purpose": "Hostuje śledzenie Google Tag Manager po stronie serwera.",
+    "country": "USA (Ramy ochrony danych UE-USA) lub UE (region konta); inne kraje",
+    "cookies": {
+      "_sbp": "Zapisuje identyfikator odwiedzającego Cookie Keeper do przywracania ciasteczek.",
+      "_dcid": "Identyfikuje odwiedzających dla Stape Data Client.",
+      "stape": "Identyfikuje powracających odwiedzających dla Cookie Keeper.",
+      "_sbpee": "Przechowuje zaszyfrowane dane odwiedzającego do wzbogacania zdarzeń.",
+      "stape_klaviyo_kx": "Zapisuje identyfikator śledzenia Klaviyo do zdarzeń po stronie serwera.",
+      "stape_klaviyo_email": "Zapisuje adres e-mail odwiedzającego do zdarzeń Klaviyo po stronie serwera."
+    },
+    "machine": true
+  },
   "statcounter": {
     "purpose": "Mierzy wizyty i aktywność odwiedzających.",
     "cookies": {
       "sc_is_visitor_unique": "Odróżnia odwiedzających i liczy ponowne wizyty.",
       "sc_session_fallback": "Zachowuje ustawienia śledzenia, gdy pamięć sesji nie działa."
+    },
+    "machine": true
+  },
+  "statsig": {
+    "purpose": "Przeprowadza testy A/B i mierzy ich wyniki.",
+    "country": "USA (Ramy ochrony danych UE-USA); opcjonalny hosting w UE",
+    "cookies": {
+      "statsig.stable_id.*": "Odróżnia odwiedzających między subdomenami."
     },
     "machine": true
   },
@@ -5328,6 +5675,17 @@
     "country": "USA i Singapur (wybrane metody płatności)",
     "machine": true
   },
+  "trackjs": {
+    "purpose": "Śledzi błędy JavaScript w witrynie.",
+    "country": "Kanada i USA",
+    "cookies": {
+      "TrackJS": "Łączy zgłoszenia błędów z jednej przeglądarki, gdy funkcja jest włączona."
+    },
+    "lifetimes": {
+      "TrackJS": "Ponad 10 lat"
+    },
+    "machine": true
+  },
   "tradedoubler": {
     "purpose": "Śledzi sprzedaż z linków partnerskich.",
     "cookies": {
@@ -5366,6 +5724,11 @@
     "cookies": {
       "TADCID": "Śledzi odwiedzających i prowizje za polecenia."
     },
+    "machine": true
+  },
+  "triple-whale": {
+    "purpose": "Mierzy wizyty i sprzedaż w sklepie z reklam.",
+    "country": "USA (Ramy ochrony danych UE-USA), UE i Izrael",
     "machine": true
   },
   "trusted-shops": {
@@ -6071,6 +6434,19 @@
       "__zlcmid": "Identyfikuje odwiedzającego czatu.",
       "__zlcprivacy": "Zapamiętuje wybór odwiedzającego dotyczący ciasteczek na czacie.",
       "zte2095": "Identyfikuje witrynę, na której działa widżet czatu."
+    },
+    "machine": true
+  },
+  "zeotap": {
+    "purpose": "Zbiera dane o wizytach, aby tworzyć profile odwiedzających.",
+    "country": "UE",
+    "cookies": {
+      "zpstorage_*": "Zapisuje identyfikator odwiedzającego, sesji i tożsamości użytkownika.",
+      "IDP": "Zapisuje identyfikator użytkownika powiązany z logowaniem.",
+      "idp_expires": "Zapisuje czas wygaśnięcia ciasteczka IDP.",
+      "zc": "Odróżnia odwiedzających podczas kolejnych wizyt.",
+      "zsc": "Ogranicza częstotliwość synchronizacji ciasteczek z partnerami.",
+      "zuc": "Zapisuje wybór odwiedzającego dotyczący zgody."
     },
     "machine": true
   },

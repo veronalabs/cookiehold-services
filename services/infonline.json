@@ -1,0 +1,93 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "infonline",
+  "version": 1,
+  "name": "INFOnline",
+  "provider": "INFOnline GmbH",
+  "category": "statistics",
+  "purpose": "Measures website visits and audience reach.",
+  "privacyUrl": "https://www.infonline.de/en/datenschutzerklaerung/",
+  "dataCountry": "EU (Germany)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "ioam.de",
+      "iocnt.net"
+    ],
+    "inline": [
+      "iom.c(",
+      "iam_data",
+      "IOMm('configure'",
+      "IOMm(\"configure\"",
+      "IOMp('configure'",
+      "IOMp(\"configure\"",
+      "IOMb('configure'",
+      "IOMb(\"configure\"",
+      "IOMmGlobalObject",
+      "/iomm/latest/",
+      "/iomb/latest/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "i00",
+      "lifetime": "Up to 1 year",
+      "purpose": "Tells visitors apart across participating sites."
+    },
+    {
+      "name": "ioam2018",
+      "lifetime": "Up to 1 year",
+      "purpose": "Identifies the browser for audience measurement."
+    },
+    {
+      "name": "iom_consent",
+      "lifetime": "28 days",
+      "purpose": "Stores consent choices for audience measurement."
+    },
+    {
+      "name": "ioamout",
+      "lifetime": "1 day by default",
+      "purpose": "Remembers that the visitor opted out of measurement."
+    },
+    {
+      "name": "iom_cookie_check",
+      "lifetime": "Deleted after check",
+      "purpose": "Checks whether cookies can be set in the browser."
+    }
+  ],
+  "storage": [
+    "ioOId",
+    "ioam_smi",
+    "ioam_site",
+    "ioam_bo",
+    "ioamplusdata",
+    "ioamplusttl"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.infonline.de/en/datenschutzerklaerung/",
+    "https://www.infonline.de/datenschutz/",
+    "https://www.infonline.de/impressum/",
+    "https://www.infonline.de/en/about-us/",
+    "https://docs.infonline.de/infonline-measurement/integration/web/",
+    "https://docs.infonline.de/infonline-measurement/integration/web/measurement_manager/",
+    "https://docs.infonline.de/infonline-measurement/integration/web/measurement_manager_gtm/",
+    "https://docs.infonline.de/infonline-measurement/integration/web/ohne_measurement_manager/",
+    "https://docs.infonline.de/infonline-measurement/getting-started/rechtliche-auswirkungen/",
+    "https://docs.infonline.de/infonline-measurement/getting-started/verfahrensbeschreibung/",
+    "https://docs.infonline.de/infonline-measurement/integration/web/cmp_vendoren/",
+    "https://script.ioam.de/iam.js",
+    "https://script.ioam.de/sensor/latest/standalone/base/es6/bundle.js",
+    "https://script.ioam.de/iomm/latest/manager/base/es6/bundle.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "grafana-faro",
+  "version": 1,
+  "name": "Grafana Faro",
+  "provider": "Grafana Labs Inc.",
+  "category": "statistics",
+  "purpose": "Measures website performance and errors.",
+  "privacyUrl": "https://grafana.com/legal/privacy-policy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU, UK and other regions",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "grafana.net/collect/",
+      "unpkg.com/@grafana/faro-web-sdk",
+      "unpkg.com/@grafana/faro-web-tracing",
+      "cdn.jsdelivr.net/npm/@grafana/faro-web-sdk",
+      "cdn.jsdelivr.net/npm/@grafana/faro-web-tracing"
+    ],
+    "inline": [
+      "initializeFaro(",
+      "GrafanaFaroWebSdk",
+      "GrafanaFaroWebTracing"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "com.grafana.faro.session",
+    "com.grafana.faro.lastNavigationId",
+    "__faro_storage_test__"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://grafana.com/legal/privacy-policy/",
+    "https://grafana.com/legal/list-of-subprocessors/",
+    "https://grafana.com/legal/terms/",
+    "https://grafana.com/legal/msa/",
+    "https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/frontend-observability/",
+    "https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/frontend-observability/instrument/faro/",
+    "https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/frontend-observability/instrument/session-tracking/",
+    "https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/frontend-observability/instrument/opentelemetry-js/",
+    "https://grafana.com/docs/grafana-cloud/platform/security-and-account-management/account-management/regional-availability/",
+    "https://grafana.com/docs/grafana-cloud/security-and-account-management/region-url-formats/",
+    "https://cdn.jsdelivr.net/npm/@grafana/faro-web-sdk@2.18.0/dist/bundle/faro-web-sdk.iife.js",
+    "https://cdn.jsdelivr.net/npm/@grafana/faro-web-tracing@2.18.0/dist/bundle/faro-web-tracing.iife.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

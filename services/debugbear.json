@@ -1,0 +1,53 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "debugbear",
+  "version": 1,
+  "name": "DebugBear",
+  "provider": "DebugBear Ltd",
+  "category": "statistics",
+  "purpose": "Measures website speed and Core Web Vitals.",
+  "privacyUrl": "https://www.debugbear.com/privacy-policy",
+  "dataCountry": "UK and USA; optional EU (Germany) proxy",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.debugbear.com",
+      "eu-cdn.debugbear.com",
+      "data.debugbear.com"
+    ],
+    "inline": [
+      "window.dbbRum",
+      "_dbbRumConfig"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "dbb_rum",
+      "lifetime": "1 hour",
+      "purpose": "Groups page views into a session when enabled."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.debugbear.com/privacy-policy",
+    "https://www.debugbear.com/dpa",
+    "https://www.debugbear.com/subprocessors",
+    "https://www.debugbear.com/docs/rum/setup",
+    "https://www.debugbear.com/docs/rum/data-privacy",
+    "https://www.debugbear.com/docs/rum/proxy",
+    "https://www.debugbear.com/docs/rum/conversion-tracking",
+    "https://cdn.debugbear.com/8XbtWYsBxRww.js",
+    "https://www.debugbear.com/rum-1.2.1.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

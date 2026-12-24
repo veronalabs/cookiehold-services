@@ -1,0 +1,129 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "commanders-act",
+  "version": 1,
+  "name": "Commanders Act",
+  "provider": "Fjord Technologies SAS",
+  "category": "statistics",
+  "purpose": "Manages website tags and measures visitor data.",
+  "privacyUrl": "https://www.commandersact.com/privacy/",
+  "dataCountry": "EU",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.tagcommander.com",
+      "manager.tagcommander.com",
+      "tagcommander.com",
+      "collect.commander1.com",
+      "engage.commander1.com",
+      "mix.commander1.com",
+      "sync.commander1.com",
+      "canext.commander1.com"
+    ],
+    "inline": [
+      "tc_vars",
+      "tC.event.",
+      "cdn.tagcommander.com/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "CAID",
+      "lifetime": "1 year",
+      "purpose": "Identifies visitors for first-party tracking."
+    },
+    {
+      "name": "TCID",
+      "lifetime": "1 year",
+      "purpose": "Identifies visitors for deduplicated statistics."
+    },
+    {
+      "name": "WID",
+      "lifetime": "Session",
+      "purpose": "Groups page views into a browsing session."
+    },
+    {
+      "name": "tc_sample_*",
+      "lifetime": "Session",
+      "purpose": "Controls visitor and session sampling in tag rules."
+    },
+    {
+      "name": "TCREDIRECT_DEDUP",
+      "lifetime": "Session",
+      "purpose": "Flags campaign redirects for tag deduplication."
+    },
+    {
+      "name": "TC_CHECK_COOKIES_SUPPORT",
+      "lifetime": "Session",
+      "purpose": "Checks whether the browser allows cookies."
+    },
+    {
+      "name": "tc_cj_v2",
+      "lifetime": "1 year",
+      "purpose": "Stores channel and source for journey deduplication."
+    },
+    {
+      "name": "tc_cj_v2_cmp",
+      "lifetime": "1 year",
+      "purpose": "Stores campaign data for journey deduplication."
+    },
+    {
+      "name": "tc_cj_v2_med",
+      "lifetime": "1 year",
+      "purpose": "Stores medium data for journey deduplication."
+    },
+    {
+      "name": "TCSESSION",
+      "lifetime": "Session",
+      "purpose": "Identifies a session for campaign measurement."
+    },
+    {
+      "name": "TCREDIRECT",
+      "lifetime": "Session",
+      "purpose": "Prevents duplicate click counting on redirects."
+    },
+    {
+      "name": "TCLANDINGURL",
+      "lifetime": "Session",
+      "purpose": "Stores the landing page URL for campaign metrics."
+    },
+    {
+      "name": "TCAUDIENCE",
+      "lifetime": "1 year",
+      "purpose": "Stores audience segments for visitor targeting."
+    },
+    {
+      "name": "_TCCookieSync",
+      "lifetime": "1 year",
+      "purpose": "Records the date of the last partner cookie sync."
+    }
+  ],
+  "storage": [
+    "tC_Sync",
+    "_TCCookieSync",
+    "TC_REFERRER",
+    "tc_session_info",
+    "tc_utm_captured"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.commandersact.com/privacy/",
+    "https://www.commandersact.com/legal/",
+    "https://doc.commandersact.com/configure/cookies/cookies-commanders-act",
+    "https://doc.commandersact.com/developers/content-security-policy",
+    "https://doc.commandersact.com/features/sources/sources-catalog/web/containers/user-guides-for-browser-side-platform/data-layer-and-data-types/external-variables",
+    "https://doc.commandersact.com/features/sources/sources-catalog/web/containers/user-guides-for-browser-side-platform/data-layer-and-data-types/data-storage",
+    "https://doc.commandersact.com/features/consent-management/responsability-of-actors",
+    "https://cdn.tagcommander.com/7261/tc_CANext_20.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

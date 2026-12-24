@@ -1,0 +1,78 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "mparticle",
+  "version": 1,
+  "name": "mParticle",
+  "provider": "mParticle, Inc.",
+  "category": "statistics",
+  "purpose": "Collects visit data for the site's other tools.",
+  "privacyUrl": "https://www.rokt.com/policies/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU or Australia (selected pod)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "jssdkcdns.mparticle.com",
+      "jssdks.mparticle.com",
+      "identity.mparticle.com",
+      "nativesdks.mparticle.com",
+      "jssdks.us1.mparticle.com",
+      "jssdks.us2.mparticle.com",
+      "jssdks.eu1.mparticle.com",
+      "jssdks.au1.mparticle.com",
+      "identity.us1.mparticle.com",
+      "identity.us2.mparticle.com",
+      "identity.eu1.mparticle.com",
+      "identity.au1.mparticle.com",
+      "nativesdks.us1.mparticle.com",
+      "nativesdks.us2.mparticle.com",
+      "nativesdks.eu1.mparticle.com",
+      "nativesdks.au1.mparticle.com"
+    ],
+    "inline": [
+      "window.mParticle",
+      "mParticle.init("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "mprtcl-v4*",
+      "lifetime": "1 year",
+      "purpose": "Stores visitor, session and consent data."
+    },
+    {
+      "name": "mprtcl-v3",
+      "lifetime": "1 year",
+      "purpose": "Stores visitor and session data in older SDK versions."
+    }
+  ],
+  "storage": [
+    "mprtcl-v4*",
+    "mprtcl-prodv4*",
+    "mprtcl-v3"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.rokt.com/policies/privacy-policy",
+    "https://www.mparticle.com/privacypolicy/",
+    "https://raw.githubusercontent.com/mParticle/mparticle-web-sdk/master/src/constants.ts",
+    "https://raw.githubusercontent.com/mParticle/mparticle-web-sdk/master/src/persistence.ts",
+    "https://raw.githubusercontent.com/mParticle/mparticle-web-sdk/master/src/store.ts",
+    "https://raw.githubusercontent.com/mParticle/mparticle-web-sdk/master/src/helpers.ts",
+    "https://raw.githubusercontent.com/mParticle/docs/development/src/pages/developers/sdk/web/initialization/index.md",
+    "https://raw.githubusercontent.com/mParticle/docs/development/src/pages/developers/sdk/web/configuration/index.md",
+    "https://raw.githubusercontent.com/mParticle/docs/development/src/pages/developers/sdk/web/persistence/index.md",
+    "https://raw.githubusercontent.com/mParticle/docs/development/src/pages/developers/data-localization/index.md",
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.dataprivacyframework.gov/participant/4826",
+    "https://www.dataprivacyframework.gov/participant/9823"
+  ],
+  "checked": "2026-12-24"
+}

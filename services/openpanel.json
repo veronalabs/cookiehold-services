@@ -1,0 +1,66 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "openpanel",
+  "version": 1,
+  "name": "OpenPanel",
+  "provider": "OpenPanel AB",
+  "category": "statistics",
+  "purpose": "Measures visits, events, and session replays.",
+  "privacyUrl": "https://openpanel.dev/privacy",
+  "dataCountry": "EU (Germany); USA for optional AI features",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "openpanel.dev/op1.js",
+      "openpanel.dev/op1-replay.js",
+      "api.openpanel.dev",
+      "cdn.jsdelivr.net/npm/@openpanel/web",
+      "unpkg.com/@openpanel/web"
+    ],
+    "inline": [
+      "window.op('init'",
+      "window.op(\"init\"",
+      "new OpenPanel(",
+      "@openpanel/web",
+      "openpanel.dev/op1.js"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "openpanel-pending-revenues"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "openpanel/openpanel.php",
+      "kd-tracking-connector-openpanel/kd-tracking-connector-openpanel.php"
+    ],
+    "handles": [
+      "op-inline-stub",
+      "openpanel-op1",
+      "opsh-tracking"
+    ]
+  },
+  "sources": [
+    "https://openpanel.dev/privacy",
+    "https://openpanel.dev/cookies",
+    "https://openpanel.dev/dpa",
+    "https://openpanel.dev/terms",
+    "https://openpanel.dev/docs/sdks/script",
+    "https://openpanel.dev/docs/sdks/web",
+    "https://openpanel.dev/docs/api/track",
+    "https://openpanel.dev/op1.js",
+    "https://openpanel.dev/op1-replay.js",
+    "https://cdn.jsdelivr.net/npm/@openpanel/web",
+    "https://unpkg.com/@openpanel/web",
+    "https://wordpress.org/plugins/openpanel/",
+    "https://plugins.svn.wordpress.org/openpanel/trunk/openpanel.php",
+    "https://wordpress.org/plugins/kd-tracking-connector-openpanel/",
+    "https://plugins.svn.wordpress.org/kd-tracking-connector-openpanel/trunk/kd-tracking-connector-openpanel.php"
+  ],
+  "checked": "2026-12-24"
+}

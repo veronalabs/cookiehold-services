@@ -1,0 +1,81 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "zeotap",
+  "version": 1,
+  "name": "Zeotap",
+  "provider": "zeotap GmbH",
+  "category": "statistics",
+  "purpose": "Collects visit data to build visitor profiles.",
+  "privacyUrl": "https://zeotap.com/privacy-policy/",
+  "dataCountry": "EU",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "content.zeotap.com",
+      "spl.zeotap.com",
+      "idplus.zeotap.com",
+      "mwzeom.zeotap.com"
+    ],
+    "inline": [
+      "window.zeotap",
+      "content.zeotap.com/sdk/zeotap"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "zpstorage_*",
+      "lifetime": "1 year",
+      "purpose": "Stores the visitor ID, session ID and user identities."
+    },
+    {
+      "name": "IDP",
+      "lifetime": "1 year",
+      "purpose": "Stores the login-based user identifier."
+    },
+    {
+      "name": "idp_expires",
+      "lifetime": "1 year",
+      "purpose": "Stores the expiration time of the IDP cookie."
+    },
+    {
+      "name": "zc",
+      "lifetime": "2 years",
+      "purpose": "Tells visitors apart across visits."
+    },
+    {
+      "name": "zsc",
+      "lifetime": "1 day",
+      "purpose": "Limits how often cookies are synced with partners."
+    },
+    {
+      "name": "zuc",
+      "lifetime": "1 year",
+      "purpose": "Stores the visitor's consent choice."
+    }
+  ],
+  "storage": [
+    "zpstorage_*",
+    "IDP",
+    "idp_expires"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://zeotap.com/privacy-policy/",
+    "https://docs.zeotap.com/articles/sdks/web-js/quick-start",
+    "https://docs.zeotap.com/articles/sdks/web-js/faq/cookie-sync",
+    "https://docs.zeotap.com/articles/sdks/web-js/configurations/persistence-in-cookie-storage",
+    "https://docs.zeotap.com/articles/sdks/web-js/configurations/allow-cookie-sync",
+    "https://docs.zeotap.com/articles/sdks/web-js/consent/gdpr",
+    "https://content.zeotap.com/sdk/zeotap.min.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

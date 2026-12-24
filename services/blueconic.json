@@ -1,0 +1,90 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "blueconic",
+  "version": 1,
+  "name": "BlueConic",
+  "provider": "BlueConic, Inc.",
+  "category": "statistics",
+  "purpose": "Collects visit data to build visitor profiles.",
+  "privacyUrl": "https://www.blueconic.com/legal/privacy-policy",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU (Ireland) or Singapore (selected region)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.blueconic.net",
+      "blueconic.net"
+    ],
+    "inline": [
+      "blueConicClient",
+      "onBlueConicLoaded"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "BCSessionID",
+      "lifetime": "1 year",
+      "purpose": "Identifies the visitor's profile."
+    },
+    {
+      "name": "BCTempID",
+      "lifetime": "10 minutes",
+      "purpose": "Temporarily identifies the visitor before BCSessionID is set."
+    },
+    {
+      "name": "BCRefusedObjectives",
+      "lifetime": "1 year",
+      "purpose": "Remembers privacy objectives the visitor refused."
+    },
+    {
+      "name": "BCRevision*",
+      "lifetime": "1 year",
+      "purpose": "Holds unsent profile updates between page loads."
+    },
+    {
+      "name": "BCTracking",
+      "lifetime": "10 seconds",
+      "purpose": "Tracks the channel of an external tracker."
+    },
+    {
+      "name": "BCZoneID",
+      "lifetime": "5 minutes",
+      "purpose": "Remembers the visitor's privacy legislation zone."
+    },
+    {
+      "name": "last_visit_bc",
+      "lifetime": "1 year",
+      "purpose": "Records the time of the visitor's last visit."
+    }
+  ],
+  "storage": [
+    "BCRefusedObjectives",
+    "BCRevision*",
+    "BCZoneID"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "blueconic/blueconic.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.blueconic.com/legal/privacy-policy",
+    "https://www.blueconic.com/legal/terms",
+    "https://www.blueconic.com/trust-center",
+    "https://support.blueconic.com/en/articles/247830-faq-blueconic-cookies-and-itp",
+    "https://support.blueconic.com/en/articles/247532-placing-the-blueconic-script-on-your-website-pages",
+    "https://support.blueconic.com/en/articles/247524-blueconic-data-security-and-privacy-overview",
+    "https://support.blueconic.com/en/articles/248051-javascript-front-end-api",
+    "https://pl21.blueconic.com/script.js",
+    "https://wordpress.org/plugins/blueconic/",
+    "https://plugins.svn.wordpress.org/blueconic/trunk/blueconic.php",
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.dataprivacyframework.gov/participant/5663"
+  ],
+  "checked": "2026-12-24"
+}

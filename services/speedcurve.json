@@ -1,0 +1,58 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "speedcurve",
+  "version": 1,
+  "name": "SpeedCurve",
+  "provider": "Embrace Mobile, Inc.",
+  "category": "statistics",
+  "purpose": "Measures website speed for real visitors.",
+  "privacyUrl": "https://www.speedcurve.com/terms/#privacy-policy",
+  "dataCountry": "USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.speedcurve.com",
+      "lux.speedcurve.com",
+      "beacon.speedcurve.com"
+    ],
+    "inline": [
+      "LUX.init",
+      "LUX.mark(",
+      "LUX.addData(",
+      "LUX.measure(",
+      "LUX.send(",
+      "window.LUX_ae"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "lux_uid",
+      "lifetime": "30 minutes",
+      "purpose": "Groups page views within a session."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.speedcurve.com/terms/",
+    "https://www.speedcurve.com/terms/#privacy-policy",
+    "https://embrace.io/docs/privacy-policy/",
+    "https://embrace.io/docs/dpa/",
+    "https://support.speedcurve.com/docs/cookies",
+    "https://support.speedcurve.com/docs/cookie-consent-banners",
+    "https://support.speedcurve.com/docs/add-rum-to-your-csp",
+    "https://support.speedcurve.com/docs/rum-data",
+    "https://support.speedcurve.com/docs/rum-js-api",
+    "https://cdn.speedcurve.com/js/lux.js?id=10001",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

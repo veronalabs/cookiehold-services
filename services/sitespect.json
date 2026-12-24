@@ -1,0 +1,83 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "sitespect",
+  "version": 1,
+  "name": "SiteSpect",
+  "provider": "Monetate, Inc.",
+  "category": "statistics",
+  "purpose": "Runs A/B tests and measures their results.",
+  "privacyUrl": "https://monetate.com/platform-privacy-policy/",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and UK",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "sitespect.net"
+    ],
+    "inline": [
+      "/__ssobj/core.js",
+      "SS.EventTrack.",
+      "SS.Require("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "SSID",
+      "lifetime": "Set in site settings",
+      "purpose": "Tracks visitors and experiment assignments over time."
+    },
+    {
+      "name": "SSRT",
+      "lifetime": "Set in site settings",
+      "purpose": "Tracks recent requests to detect session timeouts and bots."
+    },
+    {
+      "name": "SSOD",
+      "lifetime": "Set in site settings",
+      "purpose": "Stores additional campaign and metric data for the visit."
+    },
+    {
+      "name": "SSRO",
+      "lifetime": "Set in site settings",
+      "purpose": "Combines recent request and campaign data in one cookie."
+    },
+    {
+      "name": "SSSC",
+      "lifetime": "Session",
+      "purpose": "Sends campaign assignment data to the web server for logging."
+    },
+    {
+      "name": "SSLB",
+      "lifetime": "Set in site settings",
+      "purpose": "Indicates how load balancers should route visitor requests."
+    },
+    {
+      "name": "SSPV",
+      "lifetime": "Set by the service",
+      "purpose": "Identifies campaign preview or debug logging sessions."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://monetate.com/platform-privacy-policy/",
+    "https://monetate.com/website-privacy/",
+    "https://doc.sitespect.com/knowledge/sitespects-cookies",
+    "https://doc.sitespect.com/knowledge/site-settings",
+    "https://doc.sitespect.com/knowledge/cookie-consent",
+    "https://doc.sitespect.com/knowledge/gdpr-compliance",
+    "https://doc.sitespect.com/knowledge/deploying-client-side-libraries",
+    "https://doc.sitespect.com/knowledge/using-eventtrack-for-advanced-visitor-tracking",
+    "https://doc.sitespect.com/knowledge/engine-api-reference",
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.dataprivacyframework.gov/participant/2546"
+  ],
+  "checked": "2026-12-24"
+}

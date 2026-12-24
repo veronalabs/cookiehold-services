@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "flagsmith",
+  "version": 1,
+  "name": "Flagsmith",
+  "provider": "Bullet Train Limited",
+  "category": "statistics",
+  "purpose": "Controls site features and runs A/B tests.",
+  "privacyUrl": "https://www.flagsmith.com/privacy-policy",
+  "dataCountry": "UK, USA and other countries (global edge API)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "edge.api.flagsmith.com",
+      "events.api.flagsmith.com",
+      "api.flagsmith.com",
+      "realtime.flagsmith.com",
+      "cdn.jsdelivr.net/npm/flagsmith",
+      "cdn.jsdelivr.net/npm/@flagsmith/flagsmith",
+      "unpkg.com/flagsmith",
+      "unpkg.com/@flagsmith/flagsmith"
+    ],
+    "inline": [
+      "flagsmith.init(",
+      "@flagsmith/flagsmith"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "FLAGSMITH_DB_*",
+    "FLAGSMITH_EVENT*",
+    "BULLET_TRAIN_DB",
+    "BULLET_TRAIN_EVENT"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.flagsmith.com/privacy-policy",
+    "https://www.flagsmith.com/gdpr-sub-processor-list",
+    "https://docs.flagsmith.com/performance/edge-api",
+    "https://docs.flagsmith.com/integrating-with-flagsmith/sdks/client-side-sdks/javascript",
+    "https://cdn.jsdelivr.net/npm/@flagsmith/flagsmith@12.6.1/index.js",
+    "https://cdn.jsdelivr.net/npm/flagsmith@10.0.0/index.js",
+    "https://cdn.jsdelivr.net/npm/flagsmith@5.0.0/index.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

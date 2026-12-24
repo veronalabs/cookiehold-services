@@ -1,0 +1,63 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "appdynamics",
+  "version": 1,
+  "name": "AppDynamics",
+  "provider": "Cisco Systems, Inc.",
+  "category": "statistics",
+  "purpose": "Measures website performance and errors.",
+  "privacyUrl": "https://www.cisco.com/c/en/us/about/legal/privacy-full.html",
+  "dataCountry": "USA (EU-US Data Privacy Framework), EU (Germany), UK and other regions",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.appdynamics.com",
+      "eum-appdynamics.com"
+    ],
+    "inline": [
+      "adrum-start-time",
+      "adrum-config",
+      "adrum-app-key",
+      "ADRUM.command("
+    ]
+  },
+  "cookies": [
+    {
+      "name": "ADRUM",
+      "lifetime": "Session",
+      "purpose": "Measures page load timing across navigations."
+    },
+    {
+      "name": "ADRUM_BT*",
+      "lifetime": "Session",
+      "purpose": "Links browser performance metrics to backend transactions."
+    }
+  ],
+  "storage": [
+    "ADRUM_AGENT_INFO",
+    "ADRUM_CLIENTINFO",
+    "ADRUM_PERSISTED_SEGMENTS",
+    "ADRUM_SESSION_TRACKING",
+    "ADRUM_XD_AGENT_ID",
+    "ADRUM_XD_AGENT_INFO"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.cisco.com/c/en/us/about/legal/privacy-full.html",
+    "https://www.appdynamics.com/legal/privacy-policy",
+    "https://trustportal.cisco.com/",
+    "https://help.splunk.com/en/appdynamics-saas",
+    "https://cdn.appdynamics.com/adrum/adrum-latest.js",
+    "https://cdn.appdynamics.com/adrum-ext.b5670ee02cea89158a710705f2152002.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

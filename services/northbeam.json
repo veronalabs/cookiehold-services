@@ -1,0 +1,64 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "northbeam",
+  "version": 1,
+  "name": "Northbeam",
+  "provider": "North Beam, Inc.",
+  "category": "statistics",
+  "purpose": "Measures visits and attributes shop sales.",
+  "privacyUrl": "https://www.northbeam.io/privacy",
+  "dataCountry": "USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "j.northbeam.io",
+      "i.northbeam.io"
+    ],
+    "inline": [
+      "window.Northbeam",
+      "j.northbeam.io/ota-sp/"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_nb_sp_id.*",
+      "lifetime": "2 years",
+      "purpose": "Tells visitors apart."
+    },
+    {
+      "name": "_nb_sp_ses.*",
+      "lifetime": "30 minutes",
+      "purpose": "Keeps the current visit."
+    }
+  ],
+  "storage": [
+    "_nb_sp_id.*",
+    "_nb_sp_ses.*",
+    "snowplowOutQueue_nb_*",
+    "spBeaconPreflight_nb_*",
+    "nb__region_code",
+    "nb__currency_code"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.northbeam.io/privacy",
+    "https://www.northbeam.io/cookie-policy",
+    "https://www.northbeam.io/gdpr",
+    "https://www.northbeam.io/subprocessors",
+    "https://docs.northbeam.io/docs/add-pixel",
+    "https://docs.northbeam.io/docs/non-shopify-installation",
+    "https://docs.northbeam.io/docs/page-view-events",
+    "https://docs.northbeam.io/docs/setting-up-custom-goals",
+    "https://j.northbeam.io/vendor/nb-sp.min.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

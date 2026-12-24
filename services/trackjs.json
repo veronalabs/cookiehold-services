@@ -1,0 +1,53 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "trackjs",
+  "version": 1,
+  "name": "TrackJS",
+  "provider": "TrackJS LLC",
+  "category": "statistics",
+  "purpose": "Tracks JavaScript errors on the site.",
+  "privacyUrl": "https://trackjs.com/privacy/",
+  "dataCountry": "Canada and USA",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.trackjs.com",
+      "capture.trackjs.com",
+      "usage.trackjs.com"
+    ],
+    "inline": [
+      "window._trackJs",
+      "TrackJS.install(",
+      "window.TrackJS"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "TrackJS",
+      "lifetime": "More than 10 years",
+      "purpose": "Links error reports from one browser when enabled."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://trackjs.com/privacy/",
+    "https://trackjs.com/dpa/",
+    "https://trackjs.com/security/",
+    "https://docs.trackjs.com/browser-agent/installation/",
+    "https://docs.trackjs.com/browser-agent/sdk-reference/agent-config/",
+    "https://docs.trackjs.com/browser-agent/tips-and-tricks/gdpr-consent/",
+    "https://cdn.trackjs.com/agent/v3/latest/t.js",
+    "https://cdn.trackjs.com/releases/current/tracker.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

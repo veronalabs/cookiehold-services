@@ -1,0 +1,94 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "stape",
+  "version": 1,
+  "name": "Stape",
+  "provider": "Stape, Inc.",
+  "category": "statistics",
+  "purpose": "Hosts server-side Google Tag Manager tracking.",
+  "privacyUrl": "https://stape.io/privacy-notice",
+  "dataCountry": "USA (EU-US Data Privacy Framework) or EU (account region); other countries",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.stape.io",
+      "stape.io",
+      "stape.net",
+      "stape.de",
+      "stape.work",
+      "stape.ca",
+      "stape.info",
+      "stape.ac",
+      "stape.bz"
+    ],
+    "inline": [
+      "stapeUserId",
+      "gtmServerSideSameOriginBase",
+      "pluginGtmServerSide",
+      "varGtmServerSide"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "_sbp",
+      "lifetime": "2 years",
+      "purpose": "Stores the Cookie Keeper visitor ID to restore cookies."
+    },
+    {
+      "name": "_dcid",
+      "lifetime": "13 months",
+      "purpose": "Identifies visitors for the Stape Data Client."
+    },
+    {
+      "name": "stape",
+      "lifetime": "13 months",
+      "purpose": "Identifies returning visitors for Cookie Keeper."
+    },
+    {
+      "name": "_sbpee",
+      "lifetime": "400 days",
+      "purpose": "Stores encrypted visitor data for event enrichment."
+    },
+    {
+      "name": "stape_klaviyo_kx",
+      "lifetime": "400 days",
+      "purpose": "Stores the Klaviyo tracking ID for server-side events."
+    },
+    {
+      "name": "stape_klaviyo_email",
+      "lifetime": "400 days",
+      "purpose": "Stores the visitor email for server-side Klaviyo events."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "gtm-server-side/gtm-server-side.php"
+    ],
+    "handles": [
+      "gtm-server-side"
+    ]
+  },
+  "sources": [
+    "https://stape.io/privacy-notice",
+    "https://stape.io/eu-privacy-notice",
+    "https://stape.io/helpdesk/documentation/cookie-keeper-power-up",
+    "https://stape.io/helpdesk/documentation/custom-loader-power-up",
+    "https://stape.io/helpdesk/documentation/enricher-power-up",
+    "https://stape.io/helpdesk/documentation/data-client",
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.dataprivacyframework.gov/participant/10202",
+    "https://wordpress.org/plugins/gtm-server-side/",
+    "https://plugins.svn.wordpress.org/gtm-server-side/trunk/gtm-server-side.php",
+    "https://plugins.svn.wordpress.org/gtm-server-side/trunk/bootstrap.php",
+    "https://plugins.svn.wordpress.org/gtm-server-side/trunk/includes/class-gtm-server-side-tracking-code.php",
+    "https://plugins.svn.wordpress.org/gtm-server-side/trunk/includes/class-gtm-server-side-frontend-assets.php",
+    "https://plugins.svn.wordpress.org/gtm-server-side/trunk/includes/class-gtm-server-side-helpers.php"
+  ],
+  "checked": "2026-12-24"
+}

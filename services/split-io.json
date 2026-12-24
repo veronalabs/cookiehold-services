@@ -1,0 +1,58 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "split-io",
+  "version": 1,
+  "name": "Split by Harness",
+  "provider": "Harness Inc.",
+  "category": "statistics",
+  "purpose": "Runs A/B tests and measures their results.",
+  "privacyUrl": "https://www.harness.io/legal/privacy",
+  "dataCountry": "USA or EU, according to account region",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "sdk.split.io",
+      "events.split.io",
+      "streaming.split.io",
+      "auth.split.io",
+      "telemetry.split.io",
+      "cdn.split.io",
+      "sdk.eu.split.io",
+      "events.eu.split.io",
+      "streaming.eu.split.io",
+      "auth.eu.split.io",
+      "telemetry.eu.split.io",
+      "cdn.jsdelivr.net/npm/@splitsoftware/",
+      "unpkg.com/@splitsoftware/"
+    ],
+    "inline": [
+      "SplitFactory(",
+      "@splitsoftware/splitio"
+    ]
+  },
+  "cookies": [],
+  "storage": [
+    "SPLITIO.*"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [],
+    "handles": []
+  },
+  "sources": [
+    "https://www.harness.io/legal/privacy",
+    "https://www.harness.io/legal/dpa",
+    "https://developer.harness.io/feature-management-experimentation/new-to-fme/get-started",
+    "https://developer.harness.io/feature-management-experimentation/new-to-fme/sdks-and-customer-deployed-components/client-side-sdks/client-side-standard-sdks/browser-sdk",
+    "https://developer.harness.io/feature-management-experimentation/new-to-fme/sdks-and-customer-deployed-components/client-side-sdks/client-side-standard-sdks/javascript-sdk",
+    "https://cdn.split.io/sdk/split-11.12.2.min.js",
+    "https://cdn.jsdelivr.net/npm/@splitsoftware/splitio-commons@1.7.1/cjs/storages/KeyBuilder.js",
+    "https://cdn.jsdelivr.net/npm/@splitsoftware/splitio-commons@1.7.1/cjs/storages/KeyBuilderCS.js",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}

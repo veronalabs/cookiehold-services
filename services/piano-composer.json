@@ -1,0 +1,139 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "piano-composer",
+  "version": 1,
+  "name": "Piano Composer",
+  "provider": "Piano Software Inc.",
+  "category": "statistics",
+  "purpose": "Tracks visits to run paywalls and user offers.",
+  "privacyUrl": "https://www.piano.io/legal/privacy-policy",
+  "dataCountry": "USA, EU, Japan or Australia (depending on hosting region)",
+  "legalBasis": "consent",
+  "match": {
+    "hosts": [
+      "cdn.tinypass.com",
+      "experience.tinypass.com",
+      "sandbox.tinypass.com",
+      "cdn-eu.piano.io",
+      "cdn-ap.piano.io",
+      "cdn-au.piano.io",
+      "experience.piano.io",
+      "experience-eu.piano.io",
+      "experience-ap.piano.io",
+      "experience-au.piano.io",
+      "c2.piano.io",
+      "c2-eu.piano.io",
+      "c2-ap.piano.io",
+      "c2-au.piano.io",
+      "c2-sandbox.piano.io",
+      "api.piano.io",
+      "api-eu.piano.io",
+      "api-ap.piano.io",
+      "api-au.piano.io",
+      "sandbox.piano.io"
+    ],
+    "inline": [
+      "tp.push(",
+      "tinypass.min.js"
+    ]
+  },
+  "cookies": [
+    {
+      "name": "xbc",
+      "lifetime": "2 years",
+      "purpose": "Tracks experience state, meters and A/B tests."
+    },
+    {
+      "name": "__tbc",
+      "lifetime": "2 years",
+      "purpose": "Identifies the browser for offers and conversions."
+    },
+    {
+      "name": "__pvi",
+      "lifetime": "1 day",
+      "purpose": "Records the previous visit to tell visits apart."
+    },
+    {
+      "name": "__pat",
+      "lifetime": "30 days",
+      "purpose": "Stores the visitor's time zone offset."
+    },
+    {
+      "name": "__pls*",
+      "lifetime": "2 years",
+      "purpose": "Remembers newsletter and push list subscriptions."
+    },
+    {
+      "name": "__pc_*",
+      "lifetime": "2 years",
+      "purpose": "Stores custom targeting values set in Composer."
+    },
+    {
+      "name": "_pc_*",
+      "lifetime": "2 years",
+      "purpose": "Stores custom targeting values set in Composer."
+    },
+    {
+      "name": "_pcus",
+      "lifetime": "1 year",
+      "purpose": "Stores the visitor's audience segments."
+    },
+    {
+      "name": "_pcer",
+      "lifetime": "Session",
+      "purpose": "Links edge and site experiences."
+    },
+    {
+      "name": "_pcfe",
+      "lifetime": "90 days",
+      "purpose": "Limits how often an offer is shown."
+    },
+    {
+      "name": "__pnahc",
+      "lifetime": "90 days",
+      "purpose": "Tracks whether an ad blocker was detected."
+    },
+    {
+      "name": "tpcc_*",
+      "lifetime": "90 days",
+      "purpose": "Tracks campaign codes for conversion attribution."
+    }
+  ],
+  "storage": [
+    "__pnml",
+    "__tp-customVariables*",
+    "__tp-gaAccount*",
+    "__tp-trackOnlyAids*",
+    "__tp-metricsGAAccount*",
+    "__tp-exrs*",
+    "tp__unprocessedCookies",
+    "_pcfe",
+    "_pcch",
+    "__pianoParams"
+  ],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "piano/piano.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://www.piano.io/legal/privacy-policy",
+    "https://www.piano.io/legal/msa-dpa",
+    "https://docs.piano.io/en/subscriptions/composer-cookies",
+    "https://docs.piano.io/en/subscriptions/composer-integration-script",
+    "https://cdn.tinypass.com/api/tinypass.min.js",
+    "https://cdn-eu.piano.io/api/tinypass.min.js",
+    "https://wordpress.org/plugins/piano/",
+    "https://plugins.svn.wordpress.org/piano/trunk/piano.php",
+    "https://plugins.svn.wordpress.org/piano/trunk/include/constants.php",
+    "https://plugins.svn.wordpress.org/piano/trunk/views/script.php",
+    "https://www.dataprivacyframework.gov/list"
+  ],
+  "checked": "2026-12-24"
+}
