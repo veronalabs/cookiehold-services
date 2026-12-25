@@ -11,6 +11,7 @@ const load = (path) => JSON.parse(readFileSync(resolve(ROOT, path), 'utf8'));
 const ajv = new Ajv2020({ allErrors: true, strict: true });
 const validateService = ajv.compile(load('schema/service.json'));
 const validateTranslation = ajv.compile(load('schema/translation.json'));
+const validateCookieTranslation = ajv.compile(load('schema/cookie-translation.json'));
 
 const describe = (errors) => (errors ?? []).map((e) => `${e.instancePath || '/'} ${e.message}`);
 
@@ -311,6 +312,93 @@ export function checkTranslationCompleteness(locale, { data }, services) {
       if (!STANDARD_LIFETIME.test(cookie.lifetime) && !Object.hasOwn(lifetimes, cookie.name)) {
         problems.push(`${where}: ${id} is missing lifetime translation for "${cookie.name}".`);
       }
+    }
+  }
+
+  return problems;
+}
+
+/**
+ * Canonical lookup key for a row in cookies/open-cookie-database.json:
+ * exact name when wildcard is 0, or prefix followed by `*` when wildcard is 1.
+ *
+ * @param {[string, number, ...unknown[]]} row
+ * @returns {string}
+ */
+export const cookieKey = ([name, wildcard]) => (wildcard === 1 ? `${name}*` : name);
+
+/**
+ * Matchable pattern keys from cookies/open-cookie-database.json. Wildcards
+ * shorter than 3 characters are skipped so they cannot claim unrelated cookies.
+ *
+ * @param {Array<[string, number, ...unknown[]]>} cookies
+ * @returns {Set<string>}
+ */
+export function openCookieKeys(cookies) {
+  const keys = new Set();
+  for (const row of cookies) {
+    if (!Array.isArray(row) || typeof row[0] !== 'string' || row[0] === '') continue;
+    if (row[1] === 1 && row[0].length < 3) continue;
+    keys.add(cookieKey(row));
+  }
+  return keys;
+}
+
+/**
+ * @param {string} locale
+ * @param {{text: string, data: unknown}} file translations/cookies/<locale>.json
+ * @param {Set<string>} cookieKeys matchable keys from cookies/open-cookie-database.json
+ * @param {Set<string>} [locales] locales that have translations/<locale>.json
+ * @returns {string[]}
+ */
+export function checkCookieTranslation(locale, { text, data }, cookieKeys, locales) {
+  const where = `translations/cookies/${locale}.json`;
+  const problems = [];
+
+  if (!/^[a-z]{2,3}(_[A-Z]{2})?$/.test(locale)) problems.push(`${where}: name the file after a WordPress locale, such as de or pt_BR.`);
+  if (locales !== undefined && !locales.has(locale)) problems.push(`${where}: no matching translations/${locale}.json file.`);
+  if (!validateCookieTranslation(data)) return [...problems, ...describe(validateCookieTranslation.errors).map((e) => `${where}: ${e}`)];
+  if (text !== format(data)) problems.push(`${where}: not formatted. Run npm run format.`);
+
+  for (const [name, entry] of Object.entries(data)) {
+    if (!cookieKeys.has(name)) {
+      problems.push(`${where}: "${name}" is not in cookies/open-cookie-database.json.`);
+    }
+    if (/[<>]/.test(entry.description)) problems.push(`${where}: ${name} contains HTML: "${entry.description}".`);
+    if (/https?:\/\//.test(entry.description)) problems.push(`${where}: ${name} contains a web address: "${entry.description}".`);
+  }
+
+  return problems;
+}
+
+/**
+ * Checks that every bundled locale covers the same set of translated Open
+ * Cookie Database cookies. Run before releases (`npm run check:i18n`) rather
+ * than blocking contributor PRs.
+ *
+ * @param {Map<string, {data: Record<string, {description: string}>}>} cookieTranslations
+ * @param {Iterable<string>} locales bundled locales from translations/<locale>.json
+ * @returns {string[]}
+ */
+export function checkCookieTranslationCompleteness(cookieTranslations, locales) {
+  const keys = new Set();
+  for (const { data } of cookieTranslations.values()) {
+    if (!data || typeof data !== 'object' || Array.isArray(data)) continue;
+    for (const key of Object.keys(data)) keys.add(key);
+  }
+  if (keys.size === 0) return [];
+
+  const sorted = [...keys].sort();
+  const problems = [];
+  for (const locale of locales) {
+    const where = `translations/cookies/${locale}.json`;
+    const file = cookieTranslations.get(locale);
+    if (!file || !file.data || typeof file.data !== 'object' || Array.isArray(file.data)) {
+      problems.push(`${where}: missing cookie translations file.`);
+      continue;
+    }
+    for (const key of sorted) {
+      if (!Object.hasOwn(file.data, key)) problems.push(`${where}: missing cookie "${key}".`);
     }
   }
 

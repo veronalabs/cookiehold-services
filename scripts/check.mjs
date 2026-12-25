@@ -10,7 +10,7 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { checkCommon, checkLogo, checkLogoCredits, checkPublic, checkServices, checkTranslation, checkTranslationCompleteness, format } from './lib/rules.mjs';
+import { checkCommon, checkCookieTranslation, checkCookieTranslationCompleteness, checkLogo, checkLogoCredits, checkPublic, checkServices, checkTranslation, checkTranslationCompleteness, format, openCookieKeys } from './lib/rules.mjs';
 import { checkGuidance, parseGuidance } from './lib/guidance.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
@@ -71,6 +71,21 @@ for (const [locale, file] of translations) {
   if (strictI18n) problems.push(...checkTranslationCompleteness(locale, file, valid));
 }
 
+const openCookies = JSON.parse(readFileSync(resolve(ROOT, 'cookies/open-cookie-database.json'), 'utf8'));
+const cookieKeys = openCookieKeys(openCookies.cookies);
+const cookieTranslations = existsSync(resolve(ROOT, 'translations/cookies')) ? read('translations/cookies') : new Map();
+const validCookieTranslations = new Map();
+const translationLocales = new Set(translations.keys());
+for (const [locale, file] of cookieTranslations) {
+  if ('error' in file.data) {
+    problems.push(`translations/cookies/${locale}.json: ${file.data.error}`);
+    continue;
+  }
+  validCookieTranslations.set(locale, file);
+  problems.push(...checkCookieTranslation(locale, file, cookieKeys, translationLocales));
+}
+if (strictI18n) problems.push(...checkCookieTranslationCompleteness(validCookieTranslations, translationLocales));
+
 const logos = existsSync(resolve(ROOT, 'logos')) ? readdirSync(resolve(ROOT, 'logos')).filter((f) => f !== '.gitkeep') : [];
 const logoIds = [];
 for (const name of logos) {
@@ -105,4 +120,4 @@ if (problems.length > 0) {
   process.exit(1);
 }
 
-console.log(`${services.size} services, ${guidance.size} guidance entries, ${logos.length} logos, ${translations.size} translations and ${tracked.length} files checked.`);
+console.log(`${services.size} services, ${guidance.size} guidance entries, ${logos.length} logos, ${translations.size} translations, ${cookieTranslations.size} cookie translations and ${tracked.length} files checked.`);

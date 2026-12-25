@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/cookie-translation.json",
+  "title": "Cookie translation",
+  "description": "The visitor-facing descriptions of Open Cookie Database cookies in one language, keyed by exact cookie name or wildcard prefix ending in *. Every file in translations/cookies/ must validate against this schema.",
+  "type": "object",
+  "propertyNames": {
+    "minLength": 1
+  },
+  "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["description"],
+    "properties": {
+      "description": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 150,
+        "description": "The cookie's visitor-facing description in this language."
+      },
+      "machine": {
+        "const": true,
+        "description": "Machine-translated and not yet confirmed by a person who speaks the language. Remove it when someone does."
+      }
+    }
+  }
+}

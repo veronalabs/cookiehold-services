@@ -84,9 +84,13 @@ A logo is optional. A service without one shows its initials.
 
 ## Translations
 
-Texts are in `translations/<locale>.json`, using WordPress locale names (`de`,
-`fr`, `pt_BR`). They follow each language's established WordPress
-terminology and its polite form where it has one (German "Sie").
+Service texts are in `translations/<locale>.json`, using WordPress locale names
+(`de`, `fr`, `pt_BR`). Common Open Cookie Database cookie descriptions live in
+`translations/cookies/<locale>.json` (validated against
+[`schema/cookie-translation.json`](schema/cookie-translation.json)), keyed by
+exact cookie name or wildcard prefix ending in `*`. Both follow each language's
+established WordPress terminology and its polite form where it has one (German
+"Sie").
 
 Never translate a service's name, a vendor's company name, a cookie name or a
 web address (only the generic `"This website"` provider gets a `provider`

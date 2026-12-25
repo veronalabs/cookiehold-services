@@ -1,9 +1,10 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
+import { build, FORMAT } from './build.mjs';
 import { convert } from './convert-cookies.mjs';
 import { parseCsv } from './lib/csv.mjs';
-import { checkCommon, checkLogo, checkLogoCredits, checkPublic, checkServices, checkTranslation, checkTranslationCompleteness, format } from './lib/rules.mjs';
+import { checkCommon, checkCookieTranslation, checkCookieTranslationCompleteness, checkLogo, checkLogoCredits, checkPublic, checkServices, checkTranslation, checkTranslationCompleteness, cookieKey, format, openCookieKeys } from './lib/rules.mjs';
 
 const service = (overrides = {}) => ({
   $schema: 'https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json',
@@ -360,4 +361,76 @@ test('the cookie conversion maps categories and drops duplicates', () => {
     ['_ga', 0, 'statistics', 'Google', '2 years', 'Tells users apart.'],
     ['_hj', 1, 'marketing', 'Hotjar', '1 year', 'Prefix.'],
   ]);
+});
+
+test('cookie keys map exact and matchable wildcard entries from the Open Cookie Database', () => {
+  assert.equal(cookieKey(['PHPSESSID', 0]), 'PHPSESSID');
+  assert.equal(cookieKey(['wp-settings-', 1]), 'wp-settings-*');
+  const keys = openCookieKeys([
+    ['PHPSESSID', 0, 'essential', 'PHP.net', 'Sessions', 'Session.'],
+    ['wp-settings-', 1, 'essential', 'WordPress', '1 year', 'Settings.'],
+    ['_s', 1, 'statistics', 'Marfeel', 'Session', 'Short wildcard skipped.'],
+    ['', 0, 'essential', 'Site', 'Session', 'Empty name skipped.'],
+  ]);
+  assert.deepEqual([...keys].sort(), ['PHPSESSID', 'wp-settings-*']);
+});
+
+test('cookie translations must match real Open Cookie Database entries and follow formatting rules', () => {
+  const keys = new Set(['PHPSESSID', 'wp-settings-*']);
+  const locales = new Set(['de', 'pt_BR']);
+  const valid = {
+    PHPSESSID: { description: 'Behält die PHP-Sitzung bei.', machine: true },
+    'wp-settings-*': { description: 'Speichert WordPress-Einstellungen.' },
+  };
+  assert.deepEqual(checkCookieTranslation('de', translation(valid), keys, locales), []);
+  assert.deepEqual(checkCookieTranslation('pt_BR', translation({}), keys, locales), []);
+  assert.equal(only(checkCookieTranslation('German', translation(valid), keys, new Set(['German'])), 'WordPress locale').length, 1);
+  assert.equal(only(checkCookieTranslation('sv', translation(valid), keys, locales), 'no matching translations/sv.json').length, 1);
+  assert.equal(only(checkCookieTranslation('de', { text: JSON.stringify(valid), data: valid }, keys, locales), 'not formatted').length, 1);
+  assert.equal(only(checkCookieTranslation('de', translation({ unknown_cookie: { description: 'Test.' } }), keys, locales), 'not in cookies/open-cookie-database.json').length, 1);
+  assert.equal(only(checkCookieTranslation('de', translation({ PHPSESSID: { description: '<b>Test</b>.' } }), keys, locales), 'HTML').length, 1);
+  assert.equal(only(checkCookieTranslation('de', translation({ PHPSESSID: { description: 'Siehe https://example.com.' } }), keys, locales), 'web address').length, 1);
+  assert.notDeepEqual(checkCookieTranslation('de', translation({ PHPSESSID: { description: 'x'.repeat(151) } }), keys, locales), []);
+  assert.notDeepEqual(checkCookieTranslation('de', translation({ '': { description: 'Empty key.' } }), keys, locales), []);
+  assert.notDeepEqual(checkCookieTranslation('de', translation({ PHPSESSID: { purpose: 'Wrong field.' } }), keys, locales), []);
+});
+
+test('cookie translation completeness checks locale parity safely', () => {
+  const locales = new Set(['de', 'fr']);
+  assert.deepEqual(checkCookieTranslationCompleteness(new Map(), locales), []);
+  const full = new Map([
+    ['de', translation({ PHPSESSID: { description: 'Sitzung.' }, constructor: { description: 'Proto.' } })],
+    ['fr', translation({ PHPSESSID: { description: 'Session.' }, constructor: { description: 'Proto.' } })],
+  ]);
+  assert.deepEqual(checkCookieTranslationCompleteness(full, locales), []);
+  const partial = new Map([
+    ['de', translation({ PHPSESSID: { description: 'Sitzung.' }, constructor: { description: 'Proto.' }, toString: { description: 'Proto.' } })],
+    ['fr', translation({ PHPSESSID: { description: 'Session.' } })],
+  ]);
+  const problems = checkCookieTranslationCompleteness(partial, locales);
+  assert.equal(only(problems, 'missing cookie "constructor"').length, 1);
+  assert.equal(only(problems, 'missing cookie "toString"').length, 1);
+  const missingLocale = new Map([['de', translation({ PHPSESSID: { description: 'Sitzung.' } })]]);
+  assert.equal(only(checkCookieTranslationCompleteness(missingLocale, locales), 'missing cookie translations file').length, 1);
+});
+
+test('build embeds cookie translations in i18n bundles with machine stripped', () => {
+  const out = build();
+  const runtimeIndex = JSON.parse(out['index.json']);
+  assert.equal(runtimeIndex.format, FORMAT);
+  for (const entry of runtimeIndex.files) {
+    assert.match(entry.path, /^(services|cookies|logos)\.json$|^i18n\/[a-z]{2,3}(_[A-Za-z0-9]+)*\.json$/);
+  }
+  for (const locale of ['ar', 'de', 'es', 'fr', 'it', 'nl', 'pl', 'pt']) {
+    const bundle = JSON.parse(out[`i18n/${locale}.json`]);
+    assert.equal(bundle.format, FORMAT);
+    assert.equal(bundle.locale, locale);
+    assert.ok(bundle.cookies && typeof bundle.cookies === 'object' && !Array.isArray(bundle.cookies), `i18n/${locale}.json has cookies map`);
+    const source = JSON.parse(readFileSync(new URL(`../translations/cookies/${locale}.json`, import.meta.url), 'utf8'));
+    assert.deepEqual(Object.keys(bundle.cookies), Object.keys(source));
+    for (const [key, value] of Object.entries(bundle.cookies)) {
+      assert.equal(typeof value, 'string');
+      assert.equal(value, source[key].description);
+    }
+  }
 });
