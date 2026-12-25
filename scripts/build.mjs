@@ -51,7 +51,17 @@ export function build() {
   for (const file of list('translations')) {
     const locale = file.replace(/\.json$/, '');
     const texts = Object.fromEntries(Object.entries(json(`translations/${file}`)).map(([id, { machine, ...entry }]) => [id, entry]));
-    files[`i18n/${locale}.json`] = { format: FORMAT, version, locale, services: texts };
+    const cookiePath = resolve(ROOT, 'translations/cookies', file);
+    const cookieTexts = existsSync(cookiePath)
+      ? Object.fromEntries(Object.entries(json(`translations/cookies/${file}`)).map(([name, { description }]) => [name, description]))
+      : {};
+    files[`i18n/${locale}.json`] = {
+      format: FORMAT,
+      version,
+      locale,
+      services: texts,
+      ...(Object.keys(cookieTexts).length ? { cookies: cookieTexts } : {}),
+    };
   }
 
   // Each logo's paths become one path, drawn in the site's own colour. A site

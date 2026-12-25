@@ -1,0 +1,954 @@
+{
+  ".AspNetCore.Antiforgery.*": {
+    "description": "Beschermt tegen CSRF-aanvallen (cross-site request forgery).",
+    "machine": true
+  },
+  "ACCOUNT_CHOOSER": {
+    "description": "Wordt gebruikt om in te loggen met een Google-account.",
+    "machine": true
+  },
+  "AEC": {
+    "description": "Controleert of sessieverzoeken van de bezoeker komen en voorkomt schadelijke cross-site-verzoeken.",
+    "machine": true
+  },
+  "AKA_A2": {
+    "description": "Verbetert de laadsnelheid van pagina's via Akamai-versnelling.",
+    "machine": true
+  },
+  "ARRAffinity": {
+    "description": "Stuurt sessieverzoeken van een bezoeker naar dezelfde Microsoft Azure-server voor taakverdeling.",
+    "machine": true
+  },
+  "ARRAffinitySameSite": {
+    "description": "Stuurt sessieverzoeken van een bezoeker naar dezelfde Microsoft Azure-server voor taakverdeling.",
+    "machine": true
+  },
+  "ASP.NET_SessionId": {
+    "description": "Identificeert de serversessie van de bezoeker over paginaverzoeken heen.",
+    "machine": true
+  },
+  "AWSALB": {
+    "description": "Stuurt verzoeken van een bezoeker naar dezelfde server voor AWS-taakverdeling.",
+    "machine": true
+  },
+  "AWSALBAPP-*": {
+    "description": "Koppelt de sessie van een bezoeker aan een doelserver voor AWS-taakverdeling.",
+    "machine": true
+  },
+  "AWSALBCORS": {
+    "description": "Houdt serverkoppeling voor AWS-taakverdeling actief bij cross-origin-verzoeken.",
+    "machine": true
+  },
+  "AWSALBTG": {
+    "description": "Stuurt verzoeken van een bezoeker naar dezelfde servergroep voor AWS-taakverdeling.",
+    "machine": true
+  },
+  "AWSALBTGCORS": {
+    "description": "Houdt servergroepkoppeling voor AWS-taakverdeling actief bij cross-origin-verzoeken.",
+    "machine": true
+  },
+  "AWSELB": {
+    "description": "Koppelt de sessie van een bezoeker aan een serverinstantie voor AWS-taakverdeling.",
+    "machine": true
+  },
+  "AWSELBCORS": {
+    "description": "Houdt serverkoppeling van AWS Classic Load Balancer actief bij cross-origin-verzoeken.",
+    "machine": true
+  },
+  "ApplicationGatewayAffinity": {
+    "description": "Houdt de sessie van een bezoeker op dezelfde Microsoft Azure-server.",
+    "machine": true
+  },
+  "ApplicationGatewayAffinityCORS": {
+    "description": "Houdt de sessie van een bezoeker op dezelfde Microsoft Azure-server bij cross-origin-verzoeken.",
+    "machine": true
+  },
+  "BIGipServer*": {
+    "description": "Stuurt verzoeken van een bezoeker naar dezelfde server voor taakverdeling met F5 BIG-IP.",
+    "machine": true
+  },
+  "CGIC": {
+    "description": "Verbetert Google-zoekresultaten door zoekopdrachten automatisch aan te vullen op basis van invoer.",
+    "machine": true
+  },
+  "CGISESSID": {
+    "description": "Houdt de Perl-sessiestatus van de bezoeker over pagina's heen bij.",
+    "machine": true
+  },
+  "CONSENT": {
+    "description": "Slaat de cookietoestemmingsstatus van de bezoeker voor Google op.",
+    "machine": true
+  },
+  "CookieConsent": {
+    "description": "Slaat de cookietoestemmingsstatus van de bezoeker voor het huidige domein op.",
+    "machine": true
+  },
+  "CookieConsentBulkSetting-*": {
+    "description": "Maakt gedeelde voorkeuren voor cookietoestemming op meerdere websites mogelijk.",
+    "machine": true
+  },
+  "CookieConsentBulkTicket": {
+    "description": "Maakt het delen van voorkeuren voor cookietoestemming tussen domeinen mogelijk.",
+    "machine": true
+  },
+  "CookieControl": {
+    "description": "Onthoudt de voorkeuren van de bezoeker voor cookietoestemming.",
+    "machine": true
+  },
+  "CookieLawInfoConsent": {
+    "description": "Slaat op of de bezoeker toestemming heeft gegeven voor cookies.",
+    "machine": true
+  },
+  "CookieScriptConsent": {
+    "description": "Onthoudt de voorkeuren van de bezoeker voor cookietoestemming in Cookie-Script.",
+    "machine": true
+  },
+  "CrossConsent": {
+    "description": "Slaat de cookietoestemmingsstatus van de bezoeker voor het huidige domein op.",
+    "machine": true
+  },
+  "Datadome": {
+    "description": "Beschermt de site door bots en schadelijk verkeer te detecteren.",
+    "machine": true
+  },
+  "FPGSID": {
+    "description": "Beheert een ingelogde Google-sessie en beschermt het account tegen ongeautoriseerde verzoeken.",
+    "machine": true
+  },
+  "FPID": {
+    "description": "Slaat een interne analyse-ID op om websitegedrag te meten.",
+    "machine": true
+  },
+  "FPLC": {
+    "description": "Koppelt een analyse-ID over domeinen heen voor domeinoverschrijdende metingen.",
+    "machine": true
+  },
+  "GCLB": {
+    "description": "Verdeelt verkeer over servers voor taakverdeling.",
+    "machine": true
+  },
+  "INGRESSCOOKIE": {
+    "description": "Stuurt verzoeken van een bezoeker naar hetzelfde servercluster voor taakverdeling.",
+    "machine": true
+  },
+  "JSESSIONID*": {
+    "description": "Behoudt de serversessie van de bezoeker over paginaverzoeken heen.",
+    "machine": true
+  },
+  "NEXT_LOCALE": {
+    "description": "Onthoudt de gekozen taal van de bezoeker voor taalroutering.",
+    "machine": true
+  },
+  "NSC_*": {
+    "description": "Stuurt verzoeken van een bezoeker naar dezelfde server voor taakverdeling met Citrix NetScaler.",
+    "machine": true
+  },
+  "OneTrustWPCCPAGoogleOptOut": {
+    "description": "Legt de CCPA-toestemmingsvoorkeur van de bezoeker voor Google vast.",
+    "machine": true
+  },
+  "OptanonAlertBoxClosed": {
+    "description": "Legt vast of de bezoeker de OneTrust-cookiemelding heeft gesloten.",
+    "machine": true
+  },
+  "OptanonConsent": {
+    "description": "Slaat de toestemmingskeuzes van de bezoeker voor cookies per categorie op.",
+    "machine": true
+  },
+  "OptanonControl": {
+    "description": "Slaat de toestemmingskeuzes van de bezoeker voor cookies per categorie op.",
+    "machine": true
+  },
+  "PHPSESSID": {
+    "description": "Behoudt de PHP-sessie van de bezoeker over paginaverzoeken heen.",
+    "machine": true
+  },
+  "PLESKSESSID": {
+    "description": "Behoudt een actieve Plesk-sessie.",
+    "machine": true
+  },
+  "PREF": {
+    "description": "Slaat voorkeuren voor YouTube en Google op, zoals taal en afspeelinstellingen.",
+    "machine": true
+  },
+  "Player": {
+    "description": "Onthoudt de voorkeuren van de bezoeker voor de Vimeo-videospeler.",
+    "machine": true
+  },
+  "SEARCH_SAMESITE": {
+    "description": "Beschermt tegen cross-origin-gegevenslekken en cross-site request forgery.",
+    "machine": true
+  },
+  "SERVERID": {
+    "description": "Stuurt verzoeken van een bezoeker naar dezelfde server voor taakverdeling.",
+    "machine": true
+  },
+  "SOCS": {
+    "description": "Slaat de keuzes van de bezoeker voor Google-cookietoestemming op.",
+    "machine": true
+  },
+  "TawkCookie": {
+    "description": "Houdt de livechatwidget van Tawk.to werkend.",
+    "machine": true
+  },
+  "X-PP-L7": {
+    "description": "Maakt basisfuncties van de PayPal-website en veilige sessienavigatie mogelijk.",
+    "machine": true
+  },
+  "X-PP-SILOVER": {
+    "description": "Ondersteunt betaaldiensten van PayPal op de website.",
+    "machine": true
+  },
+  "XSRF-TOKEN": {
+    "description": "Beschermt de site tegen CSRF-aanvallen (cross-site request forgery).",
+    "machine": true
+  },
+  "ZD-launcherLabelRemoved": {
+    "description": "Onthoudt dat de bezoeker het startbericht van de Zendesk-chat heeft weggeklikt.",
+    "machine": true
+  },
+  "ZD-settings": {
+    "description": "Bewaart instellingen van de Zendesk-widget in de cache om serververzoeken te beperken.",
+    "machine": true
+  },
+  "ZD-store": {
+    "description": "Houdt de weergave van de Zendesk-widget consistent over pagina's heen.",
+    "machine": true
+  },
+  "ZD-widgetOpen": {
+    "description": "Onthoudt over pagina's heen of de Zendesk-widget open of gesloten is.",
+    "machine": true
+  },
+  "_Secure-ENID": {
+    "description": "Onthoudt Google-voorkeuren, zoals taal en zoekinstellingen.",
+    "machine": true
+  },
+  "_Secure-YEC": {
+    "description": "Detecteert spam, fraude en misbruik om YouTube te beschermen.",
+    "machine": true
+  },
+  "__RequestVerificationToken*": {
+    "description": "Beschermt ASP.NET-formulieren tegen CSRF-aanvallen (cross-site request forgery).",
+    "machine": true
+  },
+  "__Secure-ENID": {
+    "description": "Voorkomt frauduleuze inlogpogingen bij Google en ondersteunt functies voor ingelogde accounts.",
+    "machine": true
+  },
+  "__Secure-PHPSESSID": {
+    "description": "Behoudt de beveiligde PHP-sessie van de bezoeker over paginaverzoeken heen.",
+    "machine": true
+  },
+  "__cf_bm": {
+    "description": "Herkent en blokkeert geautomatiseerd botverkeer voor botbeveiliging van Cloudflare.",
+    "machine": true
+  },
+  "__cfduid": {
+    "description": "Herkent vertrouwd webverkeer voor Cloudflare.",
+    "machine": true
+  },
+  "__cflb": {
+    "description": "Stuurt verzoeken van een bezoeker naar dezelfde bronserver voor Cloudflare Load Balancer.",
+    "machine": true
+  },
+  "__cfruid": {
+    "description": "Herkent vertrouwd webverkeer om het aantal verzoeken bij Cloudflare te beperken.",
+    "machine": true
+  },
+  "__cfseq": {
+    "description": "Volgt de volgorde en timing van verzoeken voor reeksbeveiliging van Cloudflare.",
+    "machine": true
+  },
+  "__cfwaitingroom": {
+    "description": "Behoudt de plek van de bezoeker in een Cloudflare Waiting Room.",
+    "machine": true
+  },
+  "__eoi": {
+    "description": "Verifieert verzoeken en beschermt tegen fraude.",
+    "machine": true
+  },
+  "__hs_cookie_cat_pref": {
+    "description": "Legt vast voor welke cookiecategorieën de bezoeker toestemming heeft gegeven in HubSpot.",
+    "machine": true
+  },
+  "__hs_do_not_track": {
+    "description": "Voorkomt dat de trackingcode van HubSpot bezoekersgegevens verzendt.",
+    "machine": true
+  },
+  "__hs_gpc_banner_dismiss": {
+    "description": "Onthoudt dat de melding van Global Privacy Control is weggeklikt.",
+    "machine": true
+  },
+  "__hs_initial_opt_in": {
+    "description": "Voorkomt dat de toestemmingsbanner van HubSpot opnieuw verschijnt in strikte browsemodus.",
+    "machine": true
+  },
+  "__hs_notify_banner_dismiss": {
+    "description": "Onthoudt dat de toestemmingsmelding van HubSpot is weggeklikt.",
+    "machine": true
+  },
+  "__hs_opt_out": {
+    "description": "Onthoudt om de bezoeker niet opnieuw te vragen HubSpot-cookies te accepteren.",
+    "machine": true
+  },
+  "__hsmem": {
+    "description": "Houdt bezoekers ingelogd op een site die door HubSpot wordt gehost.",
+    "machine": true
+  },
+  "__livechat": {
+    "description": "Onthoudt de weergave-instellingen van de bezoeker voor de LiveChat-widget.",
+    "machine": true
+  },
+  "__tawkuuid": {
+    "description": "Onderscheidt bezoekers van elkaar in de livechatwidget van Tawk.to.",
+    "machine": true
+  },
+  "__tlbcpv": {
+    "description": "Legt de voorkeuren van de bezoeker voor cookietoestemming in Termly vast.",
+    "machine": true
+  },
+  "__tltpl_*": {
+    "description": "Legt vast voor welke beleidsregels de bezoeker toestemming heeft gegeven in Termly.",
+    "machine": true
+  },
+  "__tluid": {
+    "description": "Wijst een willekeurige ID toe om beleids- en cookietoestemmingskeuzes op te slaan.",
+    "machine": true
+  },
+  "__utma": {
+    "description": "Identificeert bezoekers en sessies voor oudere versies van Google Analytics.",
+    "machine": true
+  },
+  "__utmb": {
+    "description": "Herkent nieuwe sessies en bezoeken voor oudere versies van Google Analytics.",
+    "machine": true
+  },
+  "__utmc": {
+    "description": "Onderscheidt nieuwe sessies en bezoeken voor oudere versies van Google Analytics.",
+    "machine": true
+  },
+  "__utmt": {
+    "description": "Beperkt het aantal verzoeken dat naar Google Analytics wordt verzonden.",
+    "machine": true
+  },
+  "__utmv": {
+    "description": "Slaat aangepaste bezoekerssegmenten op voor oudere versies van Google Analytics.",
+    "machine": true
+  },
+  "__utmz": {
+    "description": "Legt vast via welke verkeersbron of campagne de bezoeker op de site kwam.",
+    "machine": true
+  },
+  "_answer_bot_service_session": {
+    "description": "Identificeert een bezoekerssessie voor aanbevelingen van Zendesk Answer Bot.",
+    "machine": true
+  },
+  "_cfuvid": {
+    "description": "Onderscheidt bezoekers met een gedeeld IP-adres om het aantal verzoeken bij Cloudflare te beperken.",
+    "machine": true
+  },
+  "_dc_gtm_*": {
+    "description": "Beperkt het aantal verzoeken dat naar Google Analytics wordt verzonden.",
+    "machine": true
+  },
+  "_gac_*": {
+    "description": "Slaat campagnegegevens op die worden gedeeld tussen Google Ads en Google Analytics.",
+    "machine": true
+  },
+  "_gaexp": {
+    "description": "Legt vast of een bezoeker deelneemt aan een Google Optimize-experiment.",
+    "machine": true
+  },
+  "_gali": {
+    "description": "Bepaalt op welke links op een pagina wordt geklikt voor Google Analytics.",
+    "machine": true
+  },
+  "_help_center_session": {
+    "description": "Identificeert een bezoekerssessie in het Zendesk Help Center.",
+    "machine": true
+  },
+  "_hjAbsoluteSessionInProgress": {
+    "description": "Detecteert de eerste paginaweergavesessie van de bezoeker voor Hotjar.",
+    "machine": true
+  },
+  "_hjCookieTest": {
+    "description": "Controleert of de browser toestaat dat Hotjar cookies plaatst.",
+    "machine": true
+  },
+  "_hjFirstSeen": {
+    "description": "Detecteert de eerste sessie van een bezoeker voor Hotjar.",
+    "machine": true
+  },
+  "_hjIncludedInPageviewSample": {
+    "description": "Legt vast of de bezoeker deel uitmaakt van de steekproef voor paginaweergaven van Hotjar.",
+    "machine": true
+  },
+  "_hjIncludedInSessionSample*": {
+    "description": "Legt vast of de bezoeker deel uitmaakt van de dagelijkse sessiesteekproef van Hotjar.",
+    "machine": true
+  },
+  "_hjLocalStorageTest": {
+    "description": "Controleert of de browser toestaat dat Hotjar lokale opslag gebruikt.",
+    "machine": true
+  },
+  "_hjSessionRejected": {
+    "description": "Stopt de opname van Hotjar voor de sessie als servers overbelast zijn.",
+    "machine": true
+  },
+  "_hjSessionResumed": {
+    "description": "Legt vast wanneer een Hotjar-sessie opnieuw verbinding maakt na een onderbreking.",
+    "machine": true
+  },
+  "_hjSessionStorageTest": {
+    "description": "Controleert of de browser toestaat dat Hotjar sessieopslag gebruikt.",
+    "machine": true
+  },
+  "_hjSessionTooLarge": {
+    "description": "Stopt de gegevensverzameling van Hotjar als de sessie de maximale grootte overschrijdt.",
+    "machine": true
+  },
+  "_hjTLDTest": {
+    "description": "Controleert welk domeinpad Hotjar kan gebruiken om cookies op te slaan.",
+    "machine": true
+  },
+  "_iub_cs-*": {
+    "description": "Slaat de keuzes van de bezoeker voor cookietoestemming in iubenda op.",
+    "machine": true
+  },
+  "_rails_session": {
+    "description": "Behoudt de versleutelde Ruby on Rails-sessie van de bezoeker.",
+    "machine": true
+  },
+  "_zendesk_authenticated": {
+    "description": "Markeert een ingelogde Zendesk-gebruiker zodat actuele inhoud wordt getoond.",
+    "machine": true
+  },
+  "_zendesk_cookie": {
+    "description": "Slaat voorkeuren, apparaatinstellingen en instellingen voor tweefactorauthenticatie in Zendesk op.",
+    "machine": true
+  },
+  "_zendesk_session": {
+    "description": "Slaat gegevens op voor sessieroutering en bescherming tegen cross-site request forgery in Zendesk.",
+    "machine": true
+  },
+  "_zendesk_shared_session": {
+    "description": "Ondersteunt anonieme sessieauthenticatie in Zendesk.",
+    "machine": true
+  },
+  "apbct_antibot": {
+    "description": "Onderscheidt menselijke bezoekers van bots voor spambeveiliging van CleanTalk.",
+    "machine": true
+  },
+  "aws-waf-token": {
+    "description": "Legt vast dat de bezoeker een beveiligings- of CAPTCHA-controle van AWS WAF heeft doorstaan.",
+    "machine": true
+  },
+  "axeptio_all_vendors": {
+    "description": "Somt de leveranciers op waarvoor toestemming van de bezoeker geldt in Axeptio.",
+    "machine": true
+  },
+  "axeptio_authorized_vendors": {
+    "description": "Somt de leveranciers op waarvoor de bezoeker toestemming heeft gegeven in Axeptio.",
+    "machine": true
+  },
+  "axeptio_cookies": {
+    "description": "Slaat de keuzes van de bezoeker voor cookietoestemming in Axeptio op.",
+    "machine": true
+  },
+  "borlabs-cookie": {
+    "description": "Slaat de cookietoestemmingsstatus van de bezoeker voor het huidige domein op.",
+    "machine": true
+  },
+  "browserupdateorg": {
+    "description": "Onthoudt of de bezoeker de melding over een verouderde browser heeft weggeklikt.",
+    "machine": true
+  },
+  "cf_chl_2": {
+    "description": "Voert JavaScript- of CAPTCHA-beveiligingscontroles van Cloudflare uit.",
+    "machine": true
+  },
+  "cf_chl_rc_i": {
+    "description": "Helpt Cloudflare problemen met beveiligingscontroles in de browser te onderzoeken.",
+    "machine": true
+  },
+  "cf_chl_rc_m": {
+    "description": "Helpt Cloudflare problemen met beveiligingscontroles in de browser te onderzoeken.",
+    "machine": true
+  },
+  "cf_chl_rc_ni": {
+    "description": "Helpt Cloudflare problemen met beveiligingscontroles in de browser te onderzoeken.",
+    "machine": true
+  },
+  "cf_clearance": {
+    "description": "Legt vast dat de bezoeker een beveiligings- of CAPTCHA-controle van Cloudflare heeft doorstaan.",
+    "machine": true
+  },
+  "cf_ob_info": {
+    "description": "Biedt diagnostische gegevens voor Cloudflare wanneer een verzoek aan de bronserver mislukt.",
+    "machine": true
+  },
+  "cf_use_ob": {
+    "description": "Geeft aan Cloudflare door om een opgeslagen kopie uit Always Online te tonen.",
+    "machine": true
+  },
+  "ci_session": {
+    "description": "Behoudt de CodeIgniter-sessie en toegangsstatus van de bezoeker.",
+    "machine": true
+  },
+  "cky-action": {
+    "description": "Onthoudt de toestemmingsactie van de bezoeker in CookieYes.",
+    "machine": true
+  },
+  "cky-consent": {
+    "description": "Onthoudt de instellingen van de bezoeker voor cookietoestemming in CookieYes.",
+    "machine": true
+  },
+  "cli_user_preference": {
+    "description": "Slaat op of de bezoeker toestemming heeft gegeven voor cookies.",
+    "machine": true
+  },
+  "cmplz_banner-status": {
+    "description": "Onthoudt of de cookiebanner van Complianz is weggeklikt.",
+    "machine": true
+  },
+  "cmplz_choice": {
+    "description": "Onthoudt of een melding van Complianz is weggeklikt.",
+    "machine": true
+  },
+  "cmplz_consented_services": {
+    "description": "Slaat op voor welke diensten de bezoeker toestemming heeft gegeven in Complianz.",
+    "machine": true
+  },
+  "cmplz_functional": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor functionele cookies op.",
+    "machine": true
+  },
+  "cmplz_id": {
+    "description": "Slaat de voorkeuren van de bezoeker voor cookietoestemming in Complianz op.",
+    "machine": true
+  },
+  "cmplz_marketing": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor marketingcookies op.",
+    "machine": true
+  },
+  "cmplz_policy_id": {
+    "description": "Slaat de ID van het geaccepteerde cookiebeleid in Complianz op.",
+    "machine": true
+  },
+  "cmplz_preferences": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor voorkeurscookies op.",
+    "machine": true
+  },
+  "cmplz_saved_categories": {
+    "description": "Bewaart de opgeslagen keuzes van de bezoeker voor cookiecategorieën in Complianz.",
+    "machine": true
+  },
+  "cmplz_saved_services": {
+    "description": "Bewaart de opgeslagen toestemmingskeuzes van de bezoeker voor diensten in Complianz.",
+    "machine": true
+  },
+  "cmplz_statistics": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor statistiekcookies op.",
+    "machine": true
+  },
+  "cmplz_stats": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor statistiekcookies op.",
+    "machine": true
+  },
+  "cmplz_user_data": {
+    "description": "Bepaalt welke cookiebanner van Complianz wordt getoond.",
+    "machine": true
+  },
+  "co_consent": {
+    "description": "Slaat de keuzes van de bezoeker voor cookietoestemming in CookieOfficer op.",
+    "machine": true
+  },
+  "comment_author_*": {
+    "description": "Onthoudt bij toestemming de naam van de bezoeker voor toekomstige WordPress-reacties.",
+    "machine": true
+  },
+  "comment_author_url_*": {
+    "description": "Onthoudt bij toestemming het websiteadres van de bezoeker voor toekomstige WordPress-reacties.",
+    "machine": true
+  },
+  "complianz_consent_status": {
+    "description": "Slaat de huidige cookietoestemmingsstatus van de bezoeker in Complianz op.",
+    "machine": true
+  },
+  "complianz_policy_id": {
+    "description": "Slaat de geaccepteerde versie van het Complianz-cookiebeleid voor het domein op.",
+    "machine": true
+  },
+  "connect.sid": {
+    "description": "Behoudt de sessie van de bezoeker over pagina's heen.",
+    "machine": true
+  },
+  "consentUUID": {
+    "description": "Wijst een unieke ID toe om cookietoestemming in Cookiebot vast te leggen.",
+    "machine": true
+  },
+  "continuous_play_v3": {
+    "description": "Onthoudt of doorlopend afspelen van video's is ingeschakeld in Vimeo.",
+    "machine": true
+  },
+  "cookiePreferences": {
+    "description": "Slaat de cookievoorkeuren van de bezoeker op.",
+    "machine": true
+  },
+  "cookie_notice_accepted": {
+    "description": "Legt vast of de bezoeker de cookiemelding heeft geaccepteerd.",
+    "machine": true
+  },
+  "cookieconsent_status": {
+    "description": "Onthoudt of de bezoeker toestemming heeft gegeven voor cookies.",
+    "machine": true
+  },
+  "cookiefirst-consent": {
+    "description": "Slaat de voorkeuren van de bezoeker voor cookietoestemming in CookieFirst op.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-advertisement": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor advertentiecookies op.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-analytics": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor analysecookies op.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-functional": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor functionele cookies op.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-marketing": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor marketingcookies op.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-necessary": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor noodzakelijke cookies op.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-non-necessary": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor niet-noodzakelijke cookies op.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-others": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor overige cookies op.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-performance": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor prestatiecookies op.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-preferences": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor voorkeurscookies op.",
+    "machine": true
+  },
+  "cookieyes-advertisement": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor advertentiecookies op.",
+    "machine": true
+  },
+  "cookieyes-analytics": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor analysecookies op.",
+    "machine": true
+  },
+  "cookieyes-consent": {
+    "description": "Onthoudt de voorkeuren van de bezoeker voor cookietoestemming in CookieYes.",
+    "machine": true
+  },
+  "cookieyes-functional": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor functionele cookies op.",
+    "machine": true
+  },
+  "cookieyes-necessary": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor noodzakelijke cookies op.",
+    "machine": true
+  },
+  "cookieyes-performance": {
+    "description": "Slaat de toestemmingskeuze van de bezoeker voor prestatiecookies op.",
+    "machine": true
+  },
+  "cookieyesID": {
+    "description": "Wijst een unieke toestemmings-ID toe aan bezoekers in CookieYes.",
+    "machine": true
+  },
+  "ct_check_js": {
+    "description": "Detecteert spam en beschermt de beveiliging van de site voor CleanTalk.",
+    "machine": true
+  },
+  "ct_sfw_": {
+    "description": "Ondersteunt de bescherming van CleanTalk SpamFireWall tegen bots en spam.",
+    "machine": true
+  },
+  "devicePixelRatio": {
+    "description": "Past afbeeldingen en lay-out aan de schermresolutie van de bezoeker aan.",
+    "machine": true
+  },
+  "didomi_token": {
+    "description": "Slaat de toestemmingskeuzes van de bezoeker voor Didomi op.",
+    "machine": true
+  },
+  "django_language": {
+    "description": "Onthoudt de gekozen taal van de bezoeker in Django.",
+    "machine": true
+  },
+  "drift_*": {
+    "description": "Ondersteunt de livechatwidget van Drift.",
+    "machine": true
+  },
+  "enforce_policy": {
+    "description": "Ondersteunt veilige betalingstransacties via PayPal.",
+    "machine": true
+  },
+  "euconsent-v2": {
+    "description": "Slaat de toestemmingskeuzes van de bezoeker voor het IAB Transparency and Consent Framework op.",
+    "machine": true
+  },
+  "g_enabled_idps": {
+    "description": "Ondersteunt inloggen met Google.",
+    "machine": true
+  },
+  "hjViewportId": {
+    "description": "Slaat de grootte van het weergavegebied in de browser op voor Hotjar.",
+    "machine": true
+  },
+  "hs-membership-csrf": {
+    "description": "Beschermt het inloggen voor HubSpot-lidmaatschappen tegen vervalsing.",
+    "machine": true
+  },
+  "hs_ab_test": {
+    "description": "Toont de bezoeker consequent dezelfde paginaversie bij een A/B-test in HubSpot.",
+    "machine": true
+  },
+  "hs_langswitcher_choice": {
+    "description": "Onthoudt de gekozen taal van de bezoeker op meertalige HubSpot-pagina's.",
+    "machine": true
+  },
+  "jetpackState": {
+    "description": "Behoudt de verbindings- en sessiestatus van Jetpack in WordPress.",
+    "machine": true
+  },
+  "jpp_math_pass": {
+    "description": "Controleert of de bezoeker de rekensom bij het inloggen van Jetpack heeft opgelost.",
+    "machine": true
+  },
+  "l7_az": {
+    "description": "Ondersteunt de inlogfunctie van PayPal op de website.",
+    "machine": true
+  },
+  "laravel_session": {
+    "description": "Identificeert de actieve Laravel-sessie van de bezoeker.",
+    "machine": true
+  },
+  "m": {
+    "description": "Ondersteunt betalingsverwerking en fraudepreventie van Stripe.",
+    "machine": true
+  },
+  "matomo_ignore": {
+    "description": "Onthoudt de afmelding van de bezoeker voor Matomo-analyse.",
+    "machine": true
+  },
+  "matomo_sessid": {
+    "description": "Beschermt het formulier voor afmelding van Matomo-analyse tegen vervalsing.",
+    "machine": true
+  },
+  "mc_cid": {
+    "description": "Legt de ID van de e-mailcampagne van Mailchimp vast.",
+    "machine": true
+  },
+  "mc_eid": {
+    "description": "Legt de ID van de e-mailontvanger in Mailchimp vast.",
+    "machine": true
+  },
+  "mc_landing_site": {
+    "description": "Legt de eerste bezochte pagina vanuit een Mailchimp-campagne vast.",
+    "machine": true
+  },
+  "moove_gdpr_popup": {
+    "description": "Slaat de voorkeuren van de bezoeker voor cookietoestemming op.",
+    "machine": true
+  },
+  "phpMyAdmin": {
+    "description": "Identificeert de actieve phpMyAdmin-sessie.",
+    "machine": true
+  },
+  "pll_language": {
+    "description": "Onthoudt de gekozen taal van de bezoeker in Polylang.",
+    "machine": true
+  },
+  "pmaAuth-*": {
+    "description": "Ondersteunt serverauthenticatie in phpMyAdmin.",
+    "machine": true
+  },
+  "pmaUser-*": {
+    "description": "Slaat de gebruikersnaam van de server op in phpMyAdmin.",
+    "machine": true
+  },
+  "pma_lang": {
+    "description": "Onthoudt de gekozen interfacetaal in phpMyAdmin.",
+    "machine": true
+  },
+  "presence": {
+    "description": "Slaat de Facebook-chatstatus van de bezoeker op.",
+    "machine": true
+  },
+  "pvc_visits[0]": {
+    "description": "Telt berichtweergaven en voorkomt dubbele telling bij herhaalde bezoeken van dezelfde bezoeker.",
+    "machine": true
+  },
+  "rack.session": {
+    "description": "Behoudt de Ruby Rack-sessie van de bezoeker over pagina's heen.",
+    "machine": true
+  },
+  "showComments": {
+    "description": "Onthoudt of de bezoeker reacties liever toont of verbergt.",
+    "machine": true
+  },
+  "spbc_2fa_passed": {
+    "description": "Legt vast dat tweefactorauthenticatie is voltooid in het dashboard.",
+    "machine": true
+  },
+  "spbc_cookies_test": {
+    "description": "Controleert of cookies goed werken voor de beveiliging van CleanTalk.",
+    "machine": true
+  },
+  "spbc_firewall_pass_key": {
+    "description": "Legt vast dat de bezoeker de CleanTalk Security Firewall is gepasseerd.",
+    "machine": true
+  },
+  "spbc_is_logged_in": {
+    "description": "Legt vast of een gebruiker is ingelogd op het WordPress-dashboard.",
+    "machine": true
+  },
+  "spbc_log_id": {
+    "description": "Identificeert de dashboardgebruiker voor beveiligingslogboeken van CleanTalk.",
+    "machine": true
+  },
+  "spbc_timer": {
+    "description": "Meet de tijd op de dashboardpagina voor de beveiliging van CleanTalk.",
+    "machine": true
+  },
+  "stnojs": {
+    "description": "Onthoudt of de bezoeker liever geen JavaScript uitvoert.",
+    "machine": true
+  },
+  "store_notice*": {
+    "description": "Onthoudt wanneer een bezoeker de winkelmelding van WooCommerce wegklikt.",
+    "machine": true
+  },
+  "tawk_*": {
+    "description": "Behoudt de livechatsessie en bezoekers-ID van Tawk.to.",
+    "machine": true
+  },
+  "tk_ai": {
+    "description": "Slaat een anonieme dashboard-ID op voor gebruikstracking van WooCommerce en Jetpack.",
+    "machine": true
+  },
+  "tk_lr": {
+    "description": "Slaat een verwijzings-ID van Jetpack op voor gebruiksanalyse.",
+    "machine": true
+  },
+  "tk_or": {
+    "description": "Slaat een verwijzings-ID van Jetpack op voor gebruiksanalyse.",
+    "machine": true
+  },
+  "tk_qs": {
+    "description": "Slaat een tijdelijke anonieme analyse-ID van Jetpack op.",
+    "machine": true
+  },
+  "tk_r3d": {
+    "description": "Meet interne bezoekersactiviteit voor Jetpack.",
+    "machine": true
+  },
+  "tk_tc": {
+    "description": "Legt voor Jetpack vast hoe bezoekers met de website omgaan.",
+    "machine": true
+  },
+  "usprivacy": {
+    "description": "Slaat de Amerikaanse privacytoestemmingscode van de bezoeker op.",
+    "machine": true
+  },
+  "viewed_cookie_policy": {
+    "description": "Slaat op of de bezoeker toestemming heeft gegeven voor cookies.",
+    "machine": true
+  },
+  "wa_lang_pref": {
+    "description": "Onthoudt de taalvoorkeur van de bezoeker voor WhatsApp.",
+    "machine": true
+  },
+  "wa_ul": {
+    "description": "Ondersteunt toegang tot de WhatsApp-dienst.",
+    "machine": true
+  },
+  "wd": {
+    "description": "Slaat de grootte van het browservenster op om de weergave van Facebook te optimaliseren.",
+    "machine": true
+  },
+  "welcome-*": {
+    "description": "Onthoudt of de bezoeker het welkomstbericht van WordPress heeft weggeklikt.",
+    "machine": true
+  },
+  "woocommerce_cart_hash": {
+    "description": "Detecteert wanneer de inhoud van de WooCommerce-winkelwagen verandert.",
+    "machine": true
+  },
+  "woocommerce_dismissed_suggestions__*": {
+    "description": "Telt weggeklikte suggesties in het WooCommerce-dashboard.",
+    "machine": true
+  },
+  "woocommerce_items_in_cart": {
+    "description": "Detecteert of er artikelen in de WooCommerce-winkelwagen zitten.",
+    "machine": true
+  },
+  "woocommerce_recently_viewed": {
+    "description": "Zorgt ervoor dat de widget voor recent bekeken producten van WooCommerce werkt.",
+    "machine": true
+  },
+  "woocommerce_snooze_suggestions__*": {
+    "description": "Onthoudt wanneer dashboardgebruikers suggesties van WooCommerce Marketplace uitstellen.",
+    "machine": true
+  },
+  "wordpress_google_apps_login": {
+    "description": "Ondersteunt inloggen op WordPress met een Google-account.",
+    "machine": true
+  },
+  "wordpress_logged_in_*": {
+    "description": "Houdt een WordPress-gebruiker ingelogd over pagina's heen.",
+    "machine": true
+  },
+  "wordpress_test_cookie": {
+    "description": "Controleert of de browser van de bezoeker cookies accepteert.",
+    "machine": true
+  },
+  "wp-postpass_*": {
+    "description": "Geeft toegang tot een met een wachtwoord beveiligd WordPress-bericht.",
+    "machine": true
+  },
+  "wp-saving-post": {
+    "description": "Maakt het herstellen van niet-opgeslagen wijzigingen bij het bewerken van een WordPress-bericht mogelijk.",
+    "machine": true
+  },
+  "wp-settings-*": {
+    "description": "Slaat de voorkeuren van een ingelogde gebruiker voor de WordPress-beheerinterface op.",
+    "machine": true
+  },
+  "wp-settings-time-*": {
+    "description": "Slaat op wanneer de voorkeuren voor de WordPress-beheerinterface voor het laatst zijn ingesteld.",
+    "machine": true
+  },
+  "wp-wpml_current_language": {
+    "description": "Onthoudt de gekozen taal van de bezoeker in WPML.",
+    "machine": true
+  },
+  "wp_lang": {
+    "description": "Onthoudt de gekozen taal in WordPress.",
+    "machine": true
+  },
+  "wp_woocommerce_session_*": {
+    "description": "Koppelt een bezoeker aan de bijbehorende WooCommerce-winkelwagengegevens in de database.",
+    "machine": true
+  },
+  "yith_wcwl_session_": {
+    "description": "Slaat de verlanglijst van de bezoeker op in YITH WooCommerce Wishlist.",
+    "machine": true
+  }
+}

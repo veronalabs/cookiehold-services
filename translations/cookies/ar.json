@@ -1,0 +1,954 @@
+{
+  ".AspNetCore.Antiforgery.*": {
+    "description": "يحمي من هجمات تزوير الطلبات عبر المواقع (CSRF).",
+    "machine": true
+  },
+  "ACCOUNT_CHOOSER": {
+    "description": "يُستخدم لتسجيل الدخول باستخدام حساب Google.",
+    "machine": true
+  },
+  "AEC": {
+    "description": "يضمن صدور طلبات جلسة التصفح عن الزائر ويمنع الطلبات الضارة عبر المواقع.",
+    "machine": true
+  },
+  "AKA_A2": {
+    "description": "يحسّن أداء تحميل الصفحات عبر تسريع Akamai.",
+    "machine": true
+  },
+  "ARRAffinity": {
+    "description": "يوجّه طلبات جلسة الزائر إلى خادم Microsoft Azure نفسه لموازنة الأحمال.",
+    "machine": true
+  },
+  "ARRAffinitySameSite": {
+    "description": "يوجّه طلبات جلسة الزائر إلى خادم Microsoft Azure نفسه لموازنة الأحمال.",
+    "machine": true
+  },
+  "ASP.NET_SessionId": {
+    "description": "يحدّد جلسة الزائر على الخادم عبر طلبات الصفحات.",
+    "machine": true
+  },
+  "AWSALB": {
+    "description": "يوجّه طلبات الزائر إلى الخادم نفسه لموازنة الأحمال على AWS.",
+    "machine": true
+  },
+  "AWSALBAPP-*": {
+    "description": "يربط جلسة الزائر بخادم مستهدف لموازنة الأحمال على AWS.",
+    "machine": true
+  },
+  "AWSALBCORS": {
+    "description": "يحافظ على ثبات الخادم في موازنة أحمال AWS للطلبات عبر المصادر.",
+    "machine": true
+  },
+  "AWSALBTG": {
+    "description": "يوجّه طلبات الزائر إلى المجموعة المستهدفة نفسها لموازنة الأحمال على AWS.",
+    "machine": true
+  },
+  "AWSALBTGCORS": {
+    "description": "يحافظ على ثبات المجموعة المستهدفة في موازنة أحمال AWS للطلبات عبر المصادر.",
+    "machine": true
+  },
+  "AWSELB": {
+    "description": "يربط جلسة الزائر بمثيل خادم لموازنة الأحمال على AWS.",
+    "machine": true
+  },
+  "AWSELBCORS": {
+    "description": "يحافظ على ثبات التوجيه في AWS Classic Load Balancer للطلبات عبر المصادر.",
+    "machine": true
+  },
+  "ApplicationGatewayAffinity": {
+    "description": "يُبقي جلسة الزائر على خادم Microsoft Azure نفسه.",
+    "machine": true
+  },
+  "ApplicationGatewayAffinityCORS": {
+    "description": "يُبقي جلسة الزائر على خادم Microsoft Azure نفسه للطلبات عبر المصادر.",
+    "machine": true
+  },
+  "BIGipServer*": {
+    "description": "يوجّه طلبات الزائر إلى الخادم نفسه لموازنة الأحمال عبر F5 BIG-IP.",
+    "machine": true
+  },
+  "CGIC": {
+    "description": "يحسّن أداء بحث Google عبر الإكمال التلقائي للاستعلامات حسب الإدخال.",
+    "machine": true
+  },
+  "CGISESSID": {
+    "description": "يحافظ على حالة جلسة Perl للزائر عبر الصفحات.",
+    "machine": true
+  },
+  "CONSENT": {
+    "description": "يحفظ حالة موافقة الزائر على ملفات تعريف الارتباط لدى Google.",
+    "machine": true
+  },
+  "CookieConsent": {
+    "description": "يحفظ حالة موافقة الزائر على ملفات تعريف الارتباط للنطاق الحالي.",
+    "machine": true
+  },
+  "CookieConsentBulkSetting-*": {
+    "description": "يتيح مشاركة تفضيلات الموافقة على ملفات تعريف الارتباط عبر عدة مواقع.",
+    "machine": true
+  },
+  "CookieConsentBulkTicket": {
+    "description": "يتيح مشاركة تفضيلات الموافقة على ملفات تعريف الارتباط عبر النطاقات.",
+    "machine": true
+  },
+  "CookieControl": {
+    "description": "يتذكر تفضيلات موافقة الزائر على ملفات تعريف الارتباط.",
+    "machine": true
+  },
+  "CookieLawInfoConsent": {
+    "description": "يحفظ ما إذا كان الزائر قد وافق على ملفات تعريف الارتباط.",
+    "machine": true
+  },
+  "CookieScriptConsent": {
+    "description": "يتذكر تفضيلات موافقة الزائر على ملفات تعريف الارتباط في Cookie-Script.",
+    "machine": true
+  },
+  "CrossConsent": {
+    "description": "يحفظ حالة موافقة الزائر على ملفات تعريف الارتباط للنطاق الحالي.",
+    "machine": true
+  },
+  "Datadome": {
+    "description": "يحمي الموقع عبر اكتشاف الروبوتات وحركة المرور الضارة.",
+    "machine": true
+  },
+  "FPGSID": {
+    "description": "يدير جلسة تسجيل الدخول في Google ويحمي الحساب من الطلبات غير المصرّح بها.",
+    "machine": true
+  },
+  "FPID": {
+    "description": "يحفظ معرّف تحليلات داخليًا لقياس سلوك التصفح على الموقع.",
+    "machine": true
+  },
+  "FPLC": {
+    "description": "يربط معرّف التحليلات عبر النطاقات للقياس بين النطاقات.",
+    "machine": true
+  },
+  "GCLB": {
+    "description": "يوزّع حركة المرور عبر الخوادم لموازنة الأحمال.",
+    "machine": true
+  },
+  "INGRESSCOOKIE": {
+    "description": "يوجّه طلبات الزائر إلى مجموعة الخوادم نفسها لموازنة الأحمال.",
+    "machine": true
+  },
+  "JSESSIONID*": {
+    "description": "يحافظ على جلسة الزائر على الخادم عبر طلبات الصفحات.",
+    "machine": true
+  },
+  "NEXT_LOCALE": {
+    "description": "يتذكر اللغة التي اختارها الزائر لتوجيه الإعدادات المحلية.",
+    "machine": true
+  },
+  "NSC_*": {
+    "description": "يوجّه طلبات الزائر إلى الخادم نفسه لموازنة الأحمال عبر Citrix NetScaler.",
+    "machine": true
+  },
+  "OneTrustWPCCPAGoogleOptOut": {
+    "description": "يسجّل تفضيل موافقة الزائر وفق قانون CCPA لدى Google.",
+    "machine": true
+  },
+  "OptanonAlertBoxClosed": {
+    "description": "يسجّل ما إذا كان الزائر قد أغلق إشعار ملفات تعريف الارتباط من OneTrust.",
+    "machine": true
+  },
+  "OptanonConsent": {
+    "description": "يحفظ خيارات موافقة الزائر على ملفات تعريف الارتباط حسب الفئة.",
+    "machine": true
+  },
+  "OptanonControl": {
+    "description": "يحفظ خيارات موافقة الزائر على ملفات تعريف الارتباط حسب الفئة.",
+    "machine": true
+  },
+  "PHPSESSID": {
+    "description": "يحافظ على جلسة PHP للزائر عبر طلبات الصفحات.",
+    "machine": true
+  },
+  "PLESKSESSID": {
+    "description": "يحافظ على جلسة Plesk النشطة.",
+    "machine": true
+  },
+  "PREF": {
+    "description": "يحفظ تفضيلات YouTube وGoogle مثل اللغة وإعدادات التشغيل.",
+    "machine": true
+  },
+  "Player": {
+    "description": "يتذكر تفضيلات الزائر لمشغّل فيديو Vimeo.",
+    "machine": true
+  },
+  "SEARCH_SAMESITE": {
+    "description": "يحمي من تسرّب المعلومات عبر المصادر وتزوير الطلبات عبر المواقع.",
+    "machine": true
+  },
+  "SERVERID": {
+    "description": "يوجّه طلبات الزائر إلى الخادم نفسه لموازنة الأحمال.",
+    "machine": true
+  },
+  "SOCS": {
+    "description": "يحفظ خيارات موافقة الزائر على ملفات تعريف الارتباط لدى Google.",
+    "machine": true
+  },
+  "TawkCookie": {
+    "description": "يحافظ على عمل أداة الدردشة المباشرة من Tawk.to.",
+    "machine": true
+  },
+  "X-PP-L7": {
+    "description": "يتيح الميزات الأساسية لموقع PayPal والتنقل الآمن خلال الجلسة.",
+    "machine": true
+  },
+  "X-PP-SILOVER": {
+    "description": "يدعم خدمات الدفع من PayPal على الموقع.",
+    "machine": true
+  },
+  "XSRF-TOKEN": {
+    "description": "يحمي الموقع من هجمات تزوير الطلبات عبر المواقع (CSRF).",
+    "machine": true
+  },
+  "ZD-launcherLabelRemoved": {
+    "description": "يتذكر إغلاق الزائر لرسالة تشغيل الدردشة في Zendesk.",
+    "machine": true
+  },
+  "ZD-settings": {
+    "description": "يخزّن إعدادات أداة Zendesk مؤقتًا لتقليل الطلبات على الخادم.",
+    "machine": true
+  },
+  "ZD-store": {
+    "description": "يحافظ على ثبات مظهر أداة Zendesk عبر الصفحات.",
+    "machine": true
+  },
+  "ZD-widgetOpen": {
+    "description": "يتذكر ما إذا كانت أداة Zendesk مفتوحة أم مغلقة عبر الصفحات.",
+    "machine": true
+  },
+  "_Secure-ENID": {
+    "description": "يتذكر تفضيلات Google مثل اللغة وإعدادات البحث.",
+    "machine": true
+  },
+  "_Secure-YEC": {
+    "description": "يكتشف الرسائل المزعجة والاحتيال وإساءة الاستخدام لحماية YouTube.",
+    "machine": true
+  },
+  "__RequestVerificationToken*": {
+    "description": "يحمي نماذج ASP.NET من هجمات تزوير الطلبات عبر المواقع (CSRF).",
+    "machine": true
+  },
+  "__Secure-ENID": {
+    "description": "يمنع محاولات تسجيل الدخول الاحتيالية إلى Google ويدعم ميزات الحساب عند تسجيل الدخول.",
+    "machine": true
+  },
+  "__Secure-PHPSESSID": {
+    "description": "يحافظ على جلسة PHP الآمنة للزائر عبر طلبات الصفحات.",
+    "machine": true
+  },
+  "__cf_bm": {
+    "description": "يحدّد حركة مرور الروبوتات الآلية ويحظرها للحماية من الروبوتات في Cloudflare.",
+    "machine": true
+  },
+  "__cfduid": {
+    "description": "يحدّد حركة مرور الويب الموثوقة لدى Cloudflare.",
+    "machine": true
+  },
+  "__cflb": {
+    "description": "يوجّه طلبات الزائر إلى الخادم الأصلي نفسه عبر Cloudflare Load Balancer.",
+    "machine": true
+  },
+  "__cfruid": {
+    "description": "يحدّد حركة مرور الويب الموثوقة لتحديد معدل الطلبات في Cloudflare.",
+    "machine": true
+  },
+  "__cfseq": {
+    "description": "يتتبع ترتيب الطلبات وتوقيتها لقواعد أمان التسلسل في Cloudflare.",
+    "machine": true
+  },
+  "__cfwaitingroom": {
+    "description": "يحافظ على دور الزائر في Cloudflare Waiting Room.",
+    "machine": true
+  },
+  "__eoi": {
+    "description": "يوثّق الطلبات ويحمي من الاحتيال.",
+    "machine": true
+  },
+  "__hs_cookie_cat_pref": {
+    "description": "يسجّل فئات ملفات تعريف الارتباط التي وافق عليها الزائر في HubSpot.",
+    "machine": true
+  },
+  "__hs_do_not_track": {
+    "description": "يمنع رمز تتبع HubSpot من إرسال بيانات الزائر.",
+    "machine": true
+  },
+  "__hs_gpc_banner_dismiss": {
+    "description": "يتذكر إغلاق إشعار Global Privacy Control.",
+    "machine": true
+  },
+  "__hs_initial_opt_in": {
+    "description": "يمنع إعادة ظهور شريط موافقة HubSpot في وضع التصفح الصارم.",
+    "machine": true
+  },
+  "__hs_notify_banner_dismiss": {
+    "description": "يتذكر إغلاق شريط إشعار الموافقة من HubSpot.",
+    "machine": true
+  },
+  "__hs_opt_out": {
+    "description": "يتذكر عدم مطالبة الزائر بقبول ملفات تعريف الارتباط من HubSpot مجددًا.",
+    "machine": true
+  },
+  "__hsmem": {
+    "description": "يُبقي الزوار مسجّلي الدخول في موقع مستضاف على HubSpot.",
+    "machine": true
+  },
+  "__livechat": {
+    "description": "يتذكر إعدادات عرض أداة LiveChat للزائر.",
+    "machine": true
+  },
+  "__tawkuuid": {
+    "description": "يميّز بين الزوار في أداة الدردشة المباشرة من Tawk.to.",
+    "machine": true
+  },
+  "__tlbcpv": {
+    "description": "يسجّل تفضيلات موافقة الزائر على ملفات تعريف الارتباط في Termly.",
+    "machine": true
+  },
+  "__tltpl_*": {
+    "description": "يسجّل السياسات التي وافق عليها الزائر في Termly.",
+    "machine": true
+  },
+  "__tluid": {
+    "description": "يخصّص معرّفًا عشوائيًا لحفظ خيارات الموافقة على السياسات وملفات تعريف الارتباط.",
+    "machine": true
+  },
+  "__utma": {
+    "description": "يميّز بين الزوار والجلسات في الإصدار القديم من Google Analytics.",
+    "machine": true
+  },
+  "__utmb": {
+    "description": "يحدّد الجلسات والزيارات الجديدة في الإصدار القديم من Google Analytics.",
+    "machine": true
+  },
+  "__utmc": {
+    "description": "يميّز الجلسات والزيارات الجديدة في الإصدار القديم من Google Analytics.",
+    "machine": true
+  },
+  "__utmt": {
+    "description": "يحدّ من معدل الطلبات المرسلة إلى Google Analytics.",
+    "machine": true
+  },
+  "__utmv": {
+    "description": "يحفظ قيم شرائح الزوار المخصصة في الإصدار القديم من Google Analytics.",
+    "machine": true
+  },
+  "__utmz": {
+    "description": "يسجّل مصدر الزيارة أو الحملة التي جلبت الزائر إلى الموقع.",
+    "machine": true
+  },
+  "_answer_bot_service_session": {
+    "description": "يحدّد جلسة الزائر لتوصيات Zendesk Answer Bot.",
+    "machine": true
+  },
+  "_cfuvid": {
+    "description": "يميّز بين الزوار المشتركين في عنوان IP واحد لتحديد معدل الطلبات في Cloudflare.",
+    "machine": true
+  },
+  "_dc_gtm_*": {
+    "description": "يحدّ من معدل الطلبات المرسلة إلى Google Analytics.",
+    "machine": true
+  },
+  "_gac_*": {
+    "description": "يحفظ تفاصيل الحملة المشتركة بين Google Ads وGoogle Analytics.",
+    "machine": true
+  },
+  "_gaexp": {
+    "description": "يسجّل ما إذا كان الزائر مشمولًا في تجربة Google Optimize.",
+    "machine": true
+  },
+  "_gali": {
+    "description": "يحدّد الروابط التي يُنقر عليها في الصفحة لصالح Google Analytics.",
+    "machine": true
+  },
+  "_help_center_session": {
+    "description": "يحدّد جلسة الزائر في Zendesk Help Center.",
+    "machine": true
+  },
+  "_hjAbsoluteSessionInProgress": {
+    "description": "يرصد جلسة مشاهدة الصفحة الأولى للزائر في Hotjar.",
+    "machine": true
+  },
+  "_hjCookieTest": {
+    "description": "يتحقق مما إذا كان المتصفح يسمح لـ Hotjar بوضع ملفات تعريف الارتباط.",
+    "machine": true
+  },
+  "_hjFirstSeen": {
+    "description": "يرصد الجلسة الأولى للزائر في Hotjar.",
+    "machine": true
+  },
+  "_hjIncludedInPageviewSample": {
+    "description": "يسجّل ما إذا كان الزائر مشمولًا في عينة مشاهدات الصفحات لدى Hotjar.",
+    "machine": true
+  },
+  "_hjIncludedInSessionSample*": {
+    "description": "يسجّل ما إذا كان الزائر مشمولًا في عينة الجلسات اليومية لدى Hotjar.",
+    "machine": true
+  },
+  "_hjLocalStorageTest": {
+    "description": "يتحقق مما إذا كان المتصفح يسمح لـ Hotjar باستخدام التخزين المحلي.",
+    "machine": true
+  },
+  "_hjSessionRejected": {
+    "description": "يوقف تسجيل Hotjar للجلسة عند زيادة الحمل على الخوادم.",
+    "machine": true
+  },
+  "_hjSessionResumed": {
+    "description": "يسجّل إعادة اتصال جلسة Hotjar بعد انقطاع الاتصال.",
+    "machine": true
+  },
+  "_hjSessionStorageTest": {
+    "description": "يتحقق مما إذا كان المتصفح يسمح لـ Hotjar باستخدام تخزين الجلسة.",
+    "machine": true
+  },
+  "_hjSessionTooLarge": {
+    "description": "يوقف جمع بيانات Hotjar إذا تجاوزت الجلسة حدود الحجم.",
+    "machine": true
+  },
+  "_hjTLDTest": {
+    "description": "يتحقق من مسار النطاق الذي يمكن لـ Hotjar استخدامه لحفظ ملفات تعريف الارتباط.",
+    "machine": true
+  },
+  "_iub_cs-*": {
+    "description": "يحفظ خيارات موافقة الزائر على ملفات تعريف الارتباط في iubenda.",
+    "machine": true
+  },
+  "_rails_session": {
+    "description": "يحافظ على جلسة Ruby on Rails المشفّرة للزائر.",
+    "machine": true
+  },
+  "_zendesk_authenticated": {
+    "description": "يميّز مستخدم Zendesk المسجّل لعرض المحتوى المحدّث.",
+    "machine": true
+  },
+  "_zendesk_cookie": {
+    "description": "يحفظ إعدادات التفضيلات والجهاز والمصادقة الثنائية في Zendesk.",
+    "machine": true
+  },
+  "_zendesk_session": {
+    "description": "يحفظ بيانات توجيه جلسة Zendesk والحماية من تزوير الطلبات عبر المواقع.",
+    "machine": true
+  },
+  "_zendesk_shared_session": {
+    "description": "يدعم مصادقة الجلسة المجهولة في Zendesk.",
+    "machine": true
+  },
+  "apbct_antibot": {
+    "description": "يميّز بين الزوار البشر والروبوتات للحماية من الرسائل المزعجة في CleanTalk.",
+    "machine": true
+  },
+  "aws-waf-token": {
+    "description": "يسجّل اجتياز الزائر لفحص الأمان أو تحدي CAPTCHA في AWS WAF.",
+    "machine": true
+  },
+  "axeptio_all_vendors": {
+    "description": "يسرد المورّدين الخاضعين لموافقة الزائر في Axeptio.",
+    "machine": true
+  },
+  "axeptio_authorized_vendors": {
+    "description": "يسرد المورّدين الذين وافق عليهم الزائر في Axeptio.",
+    "machine": true
+  },
+  "axeptio_cookies": {
+    "description": "يحفظ خيارات موافقة الزائر على ملفات تعريف الارتباط في Axeptio.",
+    "machine": true
+  },
+  "borlabs-cookie": {
+    "description": "يحفظ حالة موافقة الزائر على ملفات تعريف الارتباط للنطاق الحالي.",
+    "machine": true
+  },
+  "browserupdateorg": {
+    "description": "يتذكر ما إذا كان الزائر قد أغلق إشعار المتصفح القديم.",
+    "machine": true
+  },
+  "cf_chl_2": {
+    "description": "يشغّل تحديات أمان JavaScript أو CAPTCHA في Cloudflare.",
+    "machine": true
+  },
+  "cf_chl_rc_i": {
+    "description": "يساعد Cloudflare على تشخيص مشكلات تحديات الأمان من جهة العميل.",
+    "machine": true
+  },
+  "cf_chl_rc_m": {
+    "description": "يساعد Cloudflare على تشخيص مشكلات تحديات الأمان من جهة العميل.",
+    "machine": true
+  },
+  "cf_chl_rc_ni": {
+    "description": "يساعد Cloudflare على تشخيص مشكلات تحديات الأمان من جهة العميل.",
+    "machine": true
+  },
+  "cf_clearance": {
+    "description": "يسجّل اجتياز الزائر لفحص الأمان أو تحدي CAPTCHA في Cloudflare.",
+    "machine": true
+  },
+  "cf_ob_info": {
+    "description": "يوفّر تفاصيل تشخيصية لـ Cloudflare عند فشل الطلب إلى الخادم الأصلي.",
+    "machine": true
+  },
+  "cf_use_ob": {
+    "description": "يوجّه Cloudflare لعرض نسخة مخزّنة مؤقتًا من Always Online.",
+    "machine": true
+  },
+  "ci_session": {
+    "description": "يحافظ على جلسة CodeIgniter وحالة الوصول للزائر.",
+    "machine": true
+  },
+  "cky-action": {
+    "description": "يتذكر إجراء الموافقة الذي اتخذه الزائر في CookieYes.",
+    "machine": true
+  },
+  "cky-consent": {
+    "description": "يتذكر إعدادات موافقة الزائر على ملفات تعريف الارتباط في CookieYes.",
+    "machine": true
+  },
+  "cli_user_preference": {
+    "description": "يحفظ ما إذا كان الزائر قد وافق على ملفات تعريف الارتباط.",
+    "machine": true
+  },
+  "cmplz_banner-status": {
+    "description": "يتذكر ما إذا كان شريط ملفات تعريف الارتباط من Complianz قد أُغلق.",
+    "machine": true
+  },
+  "cmplz_choice": {
+    "description": "يتذكر ما إذا كانت رسالة إشعار من Complianz قد أُغلقت.",
+    "machine": true
+  },
+  "cmplz_consented_services": {
+    "description": "يحفظ الخدمات التي وافق عليها الزائر في Complianz.",
+    "machine": true
+  },
+  "cmplz_functional": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف الارتباط الوظيفية.",
+    "machine": true
+  },
+  "cmplz_id": {
+    "description": "يحفظ تفضيلات موافقة الزائر على ملفات تعريف الارتباط في Complianz.",
+    "machine": true
+  },
+  "cmplz_marketing": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف الارتباط التسويقية.",
+    "machine": true
+  },
+  "cmplz_policy_id": {
+    "description": "يحفظ معرّف سياسة ملفات تعريف الارتباط المقبولة في Complianz.",
+    "machine": true
+  },
+  "cmplz_preferences": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف ارتباط التفضيلات.",
+    "machine": true
+  },
+  "cmplz_saved_categories": {
+    "description": "يحفظ خيارات فئات ملفات تعريف الارتباط المحفوظة للزائر في Complianz.",
+    "machine": true
+  },
+  "cmplz_saved_services": {
+    "description": "يحفظ خيارات موافقة الزائر المحفوظة للخدمات في Complianz.",
+    "machine": true
+  },
+  "cmplz_statistics": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف ارتباط الإحصاءات.",
+    "machine": true
+  },
+  "cmplz_stats": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف ارتباط الإحصاءات.",
+    "machine": true
+  },
+  "cmplz_user_data": {
+    "description": "يحدّد شريط ملفات تعريف الارتباط من Complianz الذي سيُعرض.",
+    "machine": true
+  },
+  "co_consent": {
+    "description": "يحفظ خيارات موافقة الزائر على ملفات تعريف الارتباط في CookieOfficer.",
+    "machine": true
+  },
+  "comment_author_*": {
+    "description": "يتذكر اسم الزائر لتعليقات WordPress المستقبلية عند الموافقة على ذلك.",
+    "machine": true
+  },
+  "comment_author_url_*": {
+    "description": "يتذكر عنوان موقع الزائر لتعليقات WordPress المستقبلية عند الموافقة على ذلك.",
+    "machine": true
+  },
+  "complianz_consent_status": {
+    "description": "يحفظ حالة موافقة الزائر الحالية على ملفات تعريف الارتباط في Complianz.",
+    "machine": true
+  },
+  "complianz_policy_id": {
+    "description": "يحفظ إصدار سياسة ملفات تعريف الارتباط المقبول في Complianz لهذا النطاق.",
+    "machine": true
+  },
+  "connect.sid": {
+    "description": "يحافظ على جلسة الزائر عبر الصفحات.",
+    "machine": true
+  },
+  "consentUUID": {
+    "description": "يخصّص معرّفًا فريدًا لتسجيل الموافقة على ملفات تعريف الارتباط في Cookiebot.",
+    "machine": true
+  },
+  "continuous_play_v3": {
+    "description": "يتذكر ما إذا كان التشغيل المستمر للفيديو مفعّلًا في Vimeo.",
+    "machine": true
+  },
+  "cookiePreferences": {
+    "description": "يحفظ تفضيلات الزائر لملفات تعريف الارتباط.",
+    "machine": true
+  },
+  "cookie_notice_accepted": {
+    "description": "يسجّل ما إذا كان الزائر قد قَبِل إشعار ملفات تعريف الارتباط.",
+    "machine": true
+  },
+  "cookieconsent_status": {
+    "description": "يتذكر ما إذا كان الزائر قد وافق على ملفات تعريف الارتباط.",
+    "machine": true
+  },
+  "cookiefirst-consent": {
+    "description": "يحفظ تفضيلات موافقة الزائر على ملفات تعريف الارتباط في CookieFirst.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-advertisement": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف ارتباط الإعلانات.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-analytics": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف ارتباط التحليلات.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-functional": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف الارتباط الوظيفية.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-marketing": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف الارتباط التسويقية.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-necessary": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف الارتباط الضرورية.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-non-necessary": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف الارتباط غير الضرورية.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-others": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف الارتباط الأخرى.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-performance": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف ارتباط الأداء.",
+    "machine": true
+  },
+  "cookielawinfo-checkbox-preferences": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف ارتباط التفضيلات.",
+    "machine": true
+  },
+  "cookieyes-advertisement": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف ارتباط الإعلانات.",
+    "machine": true
+  },
+  "cookieyes-analytics": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف ارتباط التحليلات.",
+    "machine": true
+  },
+  "cookieyes-consent": {
+    "description": "يتذكر تفضيلات موافقة الزائر على ملفات تعريف الارتباط في CookieYes.",
+    "machine": true
+  },
+  "cookieyes-functional": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف الارتباط الوظيفية.",
+    "machine": true
+  },
+  "cookieyes-necessary": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف الارتباط الضرورية.",
+    "machine": true
+  },
+  "cookieyes-performance": {
+    "description": "يحفظ خيار موافقة الزائر على ملفات تعريف ارتباط الأداء.",
+    "machine": true
+  },
+  "cookieyesID": {
+    "description": "يخصّص معرّف موافقة فريدًا للزوار في CookieYes.",
+    "machine": true
+  },
+  "ct_check_js": {
+    "description": "يكتشف الرسائل المزعجة ويحمي أمان الموقع لصالح CleanTalk.",
+    "machine": true
+  },
+  "ct_sfw_": {
+    "description": "يدعم حماية CleanTalk SpamFireWall من الروبوتات والرسائل المزعجة.",
+    "machine": true
+  },
+  "devicePixelRatio": {
+    "description": "يكيّف الصور والتخطيط بما يتناسب مع دقة شاشة الزائر.",
+    "machine": true
+  },
+  "didomi_token": {
+    "description": "يحفظ خيارات موافقة الزائر في Didomi.",
+    "machine": true
+  },
+  "django_language": {
+    "description": "يتذكر اللغة التي اختارها الزائر في Django.",
+    "machine": true
+  },
+  "drift_*": {
+    "description": "يدعم أداة الدردشة المباشرة من Drift.",
+    "machine": true
+  },
+  "enforce_policy": {
+    "description": "يدعم معاملات الدفع الآمنة عبر PayPal.",
+    "machine": true
+  },
+  "euconsent-v2": {
+    "description": "يحفظ خيارات موافقة الزائر وفق إطار IAB Transparency and Consent Framework.",
+    "machine": true
+  },
+  "g_enabled_idps": {
+    "description": "يدعم تسجيل الدخول باستخدام Google.",
+    "machine": true
+  },
+  "hjViewportId": {
+    "description": "يحفظ حجم نافذة العرض في متصفح الزائر لصالح Hotjar.",
+    "machine": true
+  },
+  "hs-membership-csrf": {
+    "description": "يحمي عمليات تسجيل الدخول إلى عضوية HubSpot من التزوير.",
+    "machine": true
+  },
+  "hs_ab_test": {
+    "description": "يعرض للزائر نسخة صفحة اختبار A/B نفسها باستمرار في HubSpot.",
+    "machine": true
+  },
+  "hs_langswitcher_choice": {
+    "description": "يتذكر اللغة المختارة للزائر في صفحات HubSpot متعددة اللغات.",
+    "machine": true
+  },
+  "jetpackState": {
+    "description": "يحافظ على حالة اتصال وجلسة Jetpack في WordPress.",
+    "machine": true
+  },
+  "jpp_math_pass": {
+    "description": "يتحقق من حل الزائر للمسألة الحسابية عند تسجيل الدخول في Jetpack.",
+    "machine": true
+  },
+  "l7_az": {
+    "description": "يدعم ميزة تسجيل الدخول عبر PayPal على الموقع.",
+    "machine": true
+  },
+  "laravel_session": {
+    "description": "يحدّد جلسة Laravel النشطة للزائر.",
+    "machine": true
+  },
+  "m": {
+    "description": "يدعم معالجة مدفوعات Stripe ومنع الاحتيال.",
+    "machine": true
+  },
+  "matomo_ignore": {
+    "description": "يتذكر رفض الزائر لتحليلات Matomo.",
+    "machine": true
+  },
+  "matomo_sessid": {
+    "description": "يحمي نموذج رفض تحليلات Matomo من التزوير.",
+    "machine": true
+  },
+  "mc_cid": {
+    "description": "يسجّل معرّف حملة البريد الإلكتروني من Mailchimp.",
+    "machine": true
+  },
+  "mc_eid": {
+    "description": "يسجّل معرّف مستلم البريد الإلكتروني في Mailchimp.",
+    "machine": true
+  },
+  "mc_landing_site": {
+    "description": "يسجّل أول صفحة تمت زيارتها من حملة Mailchimp.",
+    "machine": true
+  },
+  "moove_gdpr_popup": {
+    "description": "يحفظ تفضيلات موافقة الزائر على ملفات تعريف الارتباط.",
+    "machine": true
+  },
+  "phpMyAdmin": {
+    "description": "يحدّد جلسة phpMyAdmin النشطة.",
+    "machine": true
+  },
+  "pll_language": {
+    "description": "يتذكر اللغة التي اختارها الزائر في Polylang.",
+    "machine": true
+  },
+  "pmaAuth-*": {
+    "description": "يدعم مصادقة الخادم في phpMyAdmin.",
+    "machine": true
+  },
+  "pmaUser-*": {
+    "description": "يحفظ اسم مستخدم الخادم في phpMyAdmin.",
+    "machine": true
+  },
+  "pma_lang": {
+    "description": "يتذكر لغة الواجهة المختارة في phpMyAdmin.",
+    "machine": true
+  },
+  "presence": {
+    "description": "يحفظ حالة دردشة Facebook للزائر.",
+    "machine": true
+  },
+  "pvc_visits[0]": {
+    "description": "يحصي مشاهدات المقالة ويتجنب احتساب الزيارات المتكررة من الزائر نفسه.",
+    "machine": true
+  },
+  "rack.session": {
+    "description": "يحافظ على جلسة Ruby Rack للزائر عبر الصفحات.",
+    "machine": true
+  },
+  "showComments": {
+    "description": "يتذكر ما إذا كان الزائر يفضّل إظهار التعليقات أو إخفاءها.",
+    "machine": true
+  },
+  "spbc_2fa_passed": {
+    "description": "يسجّل إتمام المصادقة الثنائية في لوحة التحكم.",
+    "machine": true
+  },
+  "spbc_cookies_test": {
+    "description": "يتحقق من عمل ملفات تعريف الارتباط بشكل صحيح لأمان CleanTalk.",
+    "machine": true
+  },
+  "spbc_firewall_pass_key": {
+    "description": "يسجّل اجتياز الزائر لـ CleanTalk Security Firewall.",
+    "machine": true
+  },
+  "spbc_is_logged_in": {
+    "description": "يسجّل ما إذا كان المستخدم مسجّل الدخول إلى لوحة تحكم WordPress.",
+    "machine": true
+  },
+  "spbc_log_id": {
+    "description": "يحدّد مستخدم لوحة التحكم لتسجيل أحداث الأمان في CleanTalk.",
+    "machine": true
+  },
+  "spbc_timer": {
+    "description": "يقيس الوقت المستغرق في صفحة لوحة التحكم لأمان CleanTalk.",
+    "machine": true
+  },
+  "stnojs": {
+    "description": "يتذكر ما إذا كان الزائر يفضّل عدم تشغيل JavaScript.",
+    "machine": true
+  },
+  "store_notice*": {
+    "description": "يتذكر إغلاق الزائر لإشعار متجر WooCommerce.",
+    "machine": true
+  },
+  "tawk_*": {
+    "description": "يحافظ على جلسة الدردشة المباشرة ومعرّف الزائر في Tawk.to.",
+    "machine": true
+  },
+  "tk_ai": {
+    "description": "يحفظ معرّفًا مجهولًا للوحة التحكم لتتبع استخدام WooCommerce وJetpack.",
+    "machine": true
+  },
+  "tk_lr": {
+    "description": "يحفظ معرّف إحالة Jetpack لأغراض التحليلات.",
+    "machine": true
+  },
+  "tk_or": {
+    "description": "يحفظ معرّف إحالة Jetpack لأغراض التحليلات.",
+    "machine": true
+  },
+  "tk_qs": {
+    "description": "يحفظ معرّف تحليلات مؤقتًا ومجهولًا لـ Jetpack.",
+    "machine": true
+  },
+  "tk_r3d": {
+    "description": "يقيس مؤشرات نشاط الزائر الداخلية لصالح Jetpack.",
+    "machine": true
+  },
+  "tk_tc": {
+    "description": "يسجّل كيفية تفاعل الزوار مع الموقع لصالح Jetpack.",
+    "machine": true
+  },
+  "usprivacy": {
+    "description": "يحفظ سلسلة موافقة الخصوصية الأمريكية للزائر.",
+    "machine": true
+  },
+  "viewed_cookie_policy": {
+    "description": "يحفظ ما إذا كان الزائر قد وافق على ملفات تعريف الارتباط.",
+    "machine": true
+  },
+  "wa_lang_pref": {
+    "description": "يتذكر لغة WhatsApp المفضلة لدى الزائر.",
+    "machine": true
+  },
+  "wa_ul": {
+    "description": "يدعم الوصول إلى خدمة WhatsApp.",
+    "machine": true
+  },
+  "wd": {
+    "description": "يحفظ حجم نافذة المتصفح لتحسين عرض Facebook.",
+    "machine": true
+  },
+  "welcome-*": {
+    "description": "يتذكر ما إذا كان الزائر قد أغلق رسالة الترحيب في WordPress.",
+    "machine": true
+  },
+  "woocommerce_cart_hash": {
+    "description": "يكتشف تغيّر محتويات سلة التسوق في WooCommerce.",
+    "machine": true
+  },
+  "woocommerce_dismissed_suggestions__*": {
+    "description": "يحصي اقتراحات لوحة تحكم WooCommerce التي أُغلقت.",
+    "machine": true
+  },
+  "woocommerce_items_in_cart": {
+    "description": "يكتشف ما إذا كانت هناك منتجات في سلة التسوق في WooCommerce.",
+    "machine": true
+  },
+  "woocommerce_recently_viewed": {
+    "description": "يشغّل أداة المنتجات التي شوهدت مؤخرًا في WooCommerce.",
+    "machine": true
+  },
+  "woocommerce_snooze_suggestions__*": {
+    "description": "يتذكر تأجيل مستخدمي لوحة التحكم لاقتراحات WooCommerce Marketplace.",
+    "machine": true
+  },
+  "wordpress_google_apps_login": {
+    "description": "يدعم تسجيل الدخول إلى WordPress باستخدام حساب Google.",
+    "machine": true
+  },
+  "wordpress_logged_in_*": {
+    "description": "يُبقي مستخدم WordPress مسجّل الدخول عبر الصفحات.",
+    "machine": true
+  },
+  "wordpress_test_cookie": {
+    "description": "يتحقق مما إذا كان متصفح الزائر يقبل ملفات تعريف الارتباط.",
+    "machine": true
+  },
+  "wp-postpass_*": {
+    "description": "يمنح الوصول إلى مقالة WordPress محمية بكلمة مرور.",
+    "machine": true
+  },
+  "wp-saving-post": {
+    "description": "يتيح استعادة التغييرات غير المحفوظة عند تحرير مقالة في WordPress.",
+    "machine": true
+  },
+  "wp-settings-*": {
+    "description": "يحفظ تفضيلات واجهة إدارة WordPress للمستخدم المسجّل.",
+    "machine": true
+  },
+  "wp-settings-time-*": {
+    "description": "يحفظ وقت آخر تعديل لتفضيلات واجهة إدارة WordPress.",
+    "machine": true
+  },
+  "wp-wpml_current_language": {
+    "description": "يتذكر اللغة التي اختارها الزائر في WPML.",
+    "machine": true
+  },
+  "wp_lang": {
+    "description": "يتذكر اللغة المختارة في WordPress.",
+    "machine": true
+  },
+  "wp_woocommerce_session_*": {
+    "description": "يربط الزائر ببيانات سلة التسوق الخاصة به في WooCommerce ضمن قاعدة البيانات.",
+    "machine": true
+  },
+  "yith_wcwl_session_": {
+    "description": "يحفظ قائمة أمنيات الزائر في YITH WooCommerce Wishlist.",
+    "machine": true
+  }
+}

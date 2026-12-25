@@ -77,7 +77,7 @@ main ones:
 
 ### Translations
 
-`translations/de.json` holds German texts, keyed by service id:
+`translations/de.json` holds German texts for services, keyed by service id:
 
 ```json
 {
@@ -97,6 +97,26 @@ non-standard cookie lifetimes that plugins cannot format from numbers alone.
 `"machine": true` marks a machine translation that no native speaker has
 confirmed yet; it is left out of the built files.
 
+`translations/cookies/de.json` holds German descriptions for common Open Cookie
+Database cookies (such as WordPress, WooCommerce, PHP and Cloudflare cookies),
+keyed by exact cookie name or wildcard prefix ending in `*`:
+
+```json
+{
+  "PHPSESSID": {
+    "description": "Behält die PHP-Sitzung über Seitenaufrufe hinweg bei.",
+    "machine": true
+  },
+  "wp_woocommerce_session_*": {
+    "description": "Ordnet dem Besucher die eigenen WooCommerce-Warenkorbdaten zu.",
+    "machine": true
+  }
+}
+```
+
+The build merges these into `dist/i18n/<locale>.json` under a top-level
+`cookies` map alongside `services`, stripping `machine`.
+
 ## Using the data
 
 Each release builds `dist/`:
@@ -106,7 +126,7 @@ Each release builds `dist/`:
 | `dist/index.json` | The runtime format, version and date, and runtime files with their size and sha256. |
 | `dist/services.json` | All services. |
 | `dist/cookies.json` | The converted Open Cookie Database: `[name, wildcard, category, platform, retention, description]` rows. |
-| `dist/i18n/<locale>.json` | One language's texts. |
+| `dist/i18n/<locale>.json` | One language's service texts (`services`) and optional common Open Cookie Database descriptions (`cookies`). |
 | `dist/logos.json` | `{ "logos": { "<id>": "<path data>" } }`: each logo as one path on a 24×24 grid, to fill with a single colour. |
 
 Read the index from the newest release of format 1:
