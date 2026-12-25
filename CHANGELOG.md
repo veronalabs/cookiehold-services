@@ -2,6 +2,10 @@
 
 Every release, newest first. Sites pick up a release within a week.
 
+## 1.21.0 (2026-12-25)
+
+- Translate 238 common Open Cookie Database descriptions in all 8 locales (#101)
+
 ## 1.20.0 (2026-12-24)
 
 - 165 new verified services across five themed batches (#94, #95, #96, #97,
