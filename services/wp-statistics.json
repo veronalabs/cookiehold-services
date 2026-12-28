@@ -1,0 +1,33 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "wp-statistics",
+  "version": 1,
+  "name": "WP Statistics",
+  "provider": "This website",
+  "category": "statistics",
+  "purpose": "Counts visits to this site.",
+  "privacyUrl": "",
+  "dataCountry": "Stays on this website",
+  "legalBasis": "consent",
+  "match": {},
+  "cookies": [],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "wp-statistics/wp-statistics.php",
+      "wp-statistics-premium/wp-statistics-premium.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://github.com/veronalabs/cookiehold-services/issues/103",
+    "https://wp-statistics.com/",
+    "https://wordpress.org/plugins/wp-statistics/"
+  ],
+  "checked": "2026-12-29"
+}
