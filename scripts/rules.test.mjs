@@ -35,6 +35,39 @@ test('a valid service passes', () => {
   assert.deepEqual(checkServices(files(service())), []);
 });
 
+test('a plugin that handles consent itself needs no blocking patterns or cookies', () => {
+  const wordpress = { plugins: ['example/example.php'], handles: [] };
+  assert.deepEqual(checkServices(files(service({ match: {}, cookies: [], wordpress }))), []);
+});
+
+test('a service without patterns or cookies must identify a plugin and cannot block handles', () => {
+  for (const wordpress of [
+    { plugins: [], handles: [] },
+    { plugins: ['example/example.php'], handles: ['example-script'] },
+  ]) {
+    const problems = checkServices(files(service({ match: {}, cookies: [], wordpress })));
+    assert.ok(only(problems, 'anyOf').length > 0);
+  }
+});
+
+test('cookie-only services still work without a WordPress plugin', () => {
+  assert.deepEqual(checkServices(files(service({ match: {} }))), []);
+});
+
+test('WP Statistics is listed for both plugin editions without blocking the tracker', () => {
+  const { services } = JSON.parse(build()['services.json']);
+  const entry = services.find(({ id }) => id === 'wp-statistics');
+  assert.equal(entry.category, 'statistics');
+  assert.equal(entry.legalBasis, 'consent');
+  assert.deepEqual(entry.wordpress, {
+    plugins: ['wp-statistics/wp-statistics.php', 'wp-statistics-premium/wp-statistics-premium.php'],
+    handles: [],
+  });
+  assert.deepEqual(entry.match, {});
+  assert.deepEqual(entry.cookies, []);
+  assert.deepEqual(entry.storage, []);
+});
+
 test('WordPress plugin names can use capitals in the main file only', () => {
   const check = (path) => checkServices(files(service({ wordpress: { plugins: [path], handles: [] } })));
   assert.deepEqual(check('zoho-forms/zohoForms.php'), []);
