@@ -7040,6 +7040,12 @@
     },
     "machine": true
   },
+  "wp-statistics": {
+    "purpose": "Compte les visites sur ce site.",
+    "provider": "Ce site",
+    "country": "Reste sur ce site",
+    "machine": true
+  },
   "wpmudev-cdn": {
     "purpose": "Fournit plus vite les images et fichiers du site.",
     "country": "Monde entier",
