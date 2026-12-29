@@ -115,6 +115,23 @@ test('a service may be known by its frames alone', () => {
   assert.deepEqual(checkServices(files(service({ match: { frames: ['book.booking.example'] } }))), []);
 });
 
+test('a consent-aware first-party WordPress plugin may have empty match and cookies', () => {
+  const consentAware = service({
+    id: 'wp-statistics',
+    name: 'WP Statistics',
+    provider: 'This website',
+    privacyUrl: '',
+    dataCountry: 'Stays on this website',
+    match: {},
+    cookies: [],
+    storage: [],
+    wordpress: { plugins: ['wp-statistics/wp-statistics.php'], handles: [] },
+  });
+  assert.deepEqual(checkServices(files(consentAware)), []);
+  assert.notDeepEqual(checkServices(files(service({ match: {}, cookies: [], wordpress: { plugins: [], handles: [] } }))), []);
+  assert.notDeepEqual(checkServices(files(service({ match: {}, cookies: [], wordpress: { plugins: ['wp-statistics/wp-statistics.php'], handles: ['wps-tracker'] } }))), []);
+});
+
 test('a wildcard may not cover another service\'s pattern', () => {
   const wild = service({ match: { hosts: ['cdn.example.com/*/x.js'] } });
   const literal = service({ id: 'second', match: { hosts: ['cdn.example.com/en/x.js'] } });

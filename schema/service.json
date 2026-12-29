@@ -10,7 +10,21 @@
     { "properties": { "match": { "type": "object", "required": ["hosts"], "properties": { "hosts": { "type": "array", "minItems": 1 } } } } },
     { "properties": { "match": { "type": "object", "required": ["inline"], "properties": { "inline": { "type": "array", "minItems": 1 } } } } },
     { "properties": { "match": { "type": "object", "required": ["frames"], "properties": { "frames": { "type": "array", "minItems": 1 } } } } },
-    { "properties": { "match": { "type": "object", "maxProperties": 0 }, "cookies": { "type": "array", "minItems": 1 } } }
+    { "properties": { "match": { "type": "object", "maxProperties": 0 }, "cookies": { "type": "array", "minItems": 1 } } },
+    {
+      "properties": {
+        "match": { "type": "object", "maxProperties": 0 },
+        "cookies": { "type": "array", "maxItems": 0 },
+        "wordpress": {
+          "type": "object",
+          "required": ["plugins"],
+          "properties": {
+            "plugins": { "type": "array", "minItems": 1 },
+            "handles": { "type": "array", "maxItems": 0 }
+          }
+        }
+      }
+    }
   ],
   "properties": {
     "$schema": { "const": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json" },
@@ -50,7 +64,7 @@
     "match": {
       "type": "object",
       "additionalProperties": false,
-      "description": "How the service is recognised. A URL matches a host pattern when its host equals the pattern's host or is a subdomain of it, and its path and query start with the pattern's rest. The longest matching pattern across all services wins. Frame patterns count only when an iframe shows the address, never for a script, an image, a request or a URL that inline code mentions. Empty only for a service known by its cookies alone.",
+      "description": "How the service is recognised. A URL matches a host pattern when its host equals the pattern's host or is a subdomain of it, and its path and query start with the pattern's rest. The longest matching pattern across all services wins. Frame patterns count only when an iframe shows the address, never for a script, an image, a request or a URL that inline code mentions. Empty only for a service known by its cookies alone, or a first-party WordPress plugin that handles consent itself.",
       "properties": {
         "hosts": {
           "type": "array",
