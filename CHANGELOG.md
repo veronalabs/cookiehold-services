@@ -2,6 +2,10 @@
 
 Every release, newest first. Sites pick up a release within a week.
 
+## 1.22.0 (2026-12-29)
+
+- Add consent-aware WP Statistics service entry (#105)
+
 ## 1.21.0 (2026-12-25)
 
 - Translate 238 common Open Cookie Database descriptions in all 8 locales (#101)
