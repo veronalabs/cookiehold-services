@@ -2,6 +2,10 @@
 
 Every release, newest first. Sites pick up a release within a week.
 
+## 1.22.1 (2026-12-29)
+
+- Add 90 service logos from open icon sets, WordPress.org plugins, and official brand marks (#107)
+
 ## 1.22.0 (2026-12-29)
 
 - Add consent-aware WP Statistics service entry (#105)
