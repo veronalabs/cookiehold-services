@@ -402,7 +402,6 @@ supplied.
   symbol from its logo
 - doppler: Doppler brand mark https://fromdoppler.com/
 - easypay: easypay brand mark (via Wikimedia Commons https://commons.wikimedia.org/wiki/File%3AEasypay_logo_AM.svg)
-- ecomail: Ecomail brand mark https://ecomail.app/
 - ecwid: Ecwid media page https://www.ecwid.com/media. The cart icon from its
   logo
 - elfsight: Elfsight brand mark https://elfsight.com/. The circular symbol
@@ -579,6 +578,7 @@ supplied.
 - payplug: Payplug brand mark https://payplug.com/
 - paysera: Paysera marketing guidelines
   https://www.paysera.com/v2/en/marketing-guidelines. The symbol from its logo
+- paystack: Paystack brand mark (via Wikimedia Commons https://commons.wikimedia.org/wiki/File:Paystack_Logo.svg). The symbol from its logo
 - paytabs: PayTabs brand mark https://paytabs.com/
 - peach-payments: Peach Payments brand kit
   https://app.brandbay.io/brand/peach-payments-1. Its icon, as supplied
