@@ -2,6 +2,12 @@
 
 Every release, newest first. Sites pick up a release within a week.
 
+## 1.23.0 (2026-12-29)
+
+- Add 92 service logos (Wave 4: DOM, press/docs, Wikimedia, open packs) (#111)
+- Add 159 service logos (Wave 3: verified official vendor marks) (#110)
+- Add 74 service logos (Wave 2: open icon sets, WordPress.org plugins, official marks) (#109)
+
 ## 1.22.1 (2026-12-29)
 
 - Add 90 service logos from open icon sets, WordPress.org plugins, and official brand marks (#107)
