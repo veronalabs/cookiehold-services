@@ -156,6 +156,7 @@ appcues (`public/icons/appcues/default.svg`),
 beehiiv (`public/icons/beehiiv/default.svg`),
 bitpay (`public/icons/bitpay-badge/default.svg`),
 constant-contact (`public/icons/constant-contact/default.svg`),
+countly (`public/icons/countly/default.svg`),
 datatables (`public/icons/datatables/default.svg`),
 flagsmith (`public/icons/flagsmith/default.svg`),
 fullstory (`public/icons/fullstory/default.svg`),
@@ -311,7 +312,6 @@ supplied.
   https://www.cognitoforms.com/newsroom/media-kit
 - comm100: Comm100 newsroom https://www.comm100.com/newsroom/. The symbol from
   its monochrome logo
-- countly: Countly brand mark https://countly.com/. The `123` symbol from its logo
 - crazy-egg: Crazy Egg brand mark https://www.crazyegg.com/. The egg drop
   symbol from its logo
 - crisp: Crisp brand assets, https://crisp.chat/en/about/
