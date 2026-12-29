@@ -151,20 +151,101 @@ ahrefs-analytics (`static/library/ahrefs.svg`), hcaptcha (`static/library/hcaptc
 https://github.com/glincker/thesvg, commit 066b478, MIT licence, copyright (c)
 2025 thesvg.org. Background containers dropped and colours merged into one.
 
-affirm (`public/icons/affirm/mono.svg`), appcues (`public/icons/appcues/default.svg`), beehiiv (`public/icons/beehiiv/default.svg`),
-constant-contact (`public/icons/constant-contact/default.svg`), datatables (`public/icons/datatables/default.svg`),
-flagsmith (`public/icons/flagsmith/default.svg`), fullstory (`public/icons/fullstory/default.svg`),
-openreplay (`public/icons/openreplay/default.svg`), pipedrive (`public/icons/pipedrive/default.svg`),
-statsig (`public/icons/statsig/default.svg`), userpilot (`public/icons/userpilot/default.svg`).
+affirm (`public/icons/affirm/mono.svg`),
+appcues (`public/icons/appcues/default.svg`),
+beehiiv (`public/icons/beehiiv/default.svg`),
+bitpay (`public/icons/bitpay-badge/default.svg`),
+constant-contact (`public/icons/constant-contact/default.svg`),
+datatables (`public/icons/datatables/default.svg`),
+flagsmith (`public/icons/flagsmith/default.svg`),
+fullstory (`public/icons/fullstory/default.svg`),
+goatcounter (`public/icons/goatcounter-badge/default.svg`),
+mollie (`public/icons/mollie-badge/default.svg`),
+openreplay (`public/icons/openreplay/default.svg`),
+pipedrive (`public/icons/pipedrive/default.svg`),
+statsig (`public/icons/statsig/default.svg`),
+userpilot (`public/icons/userpilot/default.svg`),
+wikiloc (`public/icons/wikiloc/default.svg`),
+wpmudev-cdn (`public/icons/wpmu-dev-badge/default.svg`).
+
+### Dashboard Icons
+
+https://github.com/homarr-labs/dashboard-icons, commit a3b1928, Apache-2.0
+licence. Colours merged into one and background shapes dropped where needed.
+
+3cx-live-chat (`svg/3cx.svg`), pretix (`svg/pretix.svg`), teamtailor (`svg/teamtailor.svg`).
+
+### VectorLogoZone
+
+https://github.com/VectorLogoZone/vectorlogozone, commit 7442420. Logo
+modifications are in the public domain; trademarks remain their owners'
+property. Colours merged into one and background shapes dropped where needed.
+
+addtoany (`src/content/logos/addtoany/addtoany-icon.svg`),
+audioeye (`src/content/logos/audioeye/audioeye-icon.svg`),
+chartbeat (`src/content/logos/chartbeat/chartbeat-icon.svg`),
+checkfront (`src/content/logos/checkfront/checkfront-icon.svg`),
+ebanx (`src/content/logos/ebanx/ebanx-icon.svg`),
+freshdesk (`src/content/logos/freshdesk/freshdesk-icon.svg`),
+gocardless (`src/content/logos/gocardless/gocardless-icon.svg`),
+monsido (`src/content/logos/acquia/acquia-icon.svg`),
+myfonts (`src/content/logos/myfonts/myfonts-icon.svg`),
+opentable (`src/content/logos/opentable/opentable-icon.svg`),
+shareaholic (`src/content/logos/shareaholic/shareaholic-icon.svg`),
+tito (`src/content/logos/tito/tito-icon.svg`).
 
 ### WordPress.org GPL plugins
 
 Official plugin icons distributed under the GPL-2.0-or-later licence in the
 WordPress.org plugin directory, made one colour.
 
+- 17track: 17TRACK plugin icon https://plugins.svn.wordpress.org/17track/assets/icon.svg
+- accessibe: accessiBe plugin icon https://plugins.svn.wordpress.org/accessibe/assets/icon.svg
+- addsearch: AddSearch plugin icon https://plugins.svn.wordpress.org/addsearch-instant-search/assets/icon.svg
+- beamer: Beamer plugin icon https://plugins.svn.wordpress.org/beamer/assets/icon.svg
+- bold: Bold plugin icon https://plugins.svn.wordpress.org/bold-pagos-en-linea/assets/icon.svg
+- calameo: Calaméo plugin icon https://plugins.svn.wordpress.org/wp-calameo/assets/icon.svg
+- calenso: Calenso plugin icon https://plugins.svn.wordpress.org/calenso-booking/assets/icon.svg
+- calltrackingmetrics: CallTrackingMetrics plugin icon https://plugins.svn.wordpress.org/call-tracking-metrics/assets/icon.svg
+- chili-piper: Chili Piper plugin icon https://plugins.svn.wordpress.org/chili-piper/assets/icon.svg
+- clicky: Clicky plugin icon https://plugins.svn.wordpress.org/clicky/assets/icon.svg
+- colissimo: Colissimo (cube mark) plugin icon https://plugins.svn.wordpress.org/colissimo-shipping-methods-for-woocommerce/assets/icon.svg
+- feedback-company: Feedback Company plugin icon https://plugins.svn.wordpress.org/the-feedback-company/assets/icon.svg
+- flockler: Flockler plugin icon https://plugins.svn.wordpress.org/flockler/assets/icon.svg
+- futy: Futy plugin icon https://plugins.svn.wordpress.org/futy-widget/assets/icon.svg
+- geidea: Geidea plugin icon https://plugins.svn.wordpress.org/geidea-online-payments/assets/icon.svg
+- gumlet: Gumlet plugin icon https://plugins.svn.wordpress.org/gumlet-video/assets/icon.svg
+- helpcrunch: HelpCrunch plugin icon https://plugins.svn.wordpress.org/helpcrunch-live-chat/assets/icon.svg
 - independent-analytics: Independent Analytics plugin icon https://plugins.svn.wordpress.org/independent-analytics/assets/icon.svg
+- interact: Interact plugin icon https://plugins.svn.wordpress.org/interact-quiz-embed/assets/icon.svg
+- involve-me: involve.me plugin icon https://plugins.svn.wordpress.org/involve-me/assets/icon.svg
 - koko-analytics: Koko Analytics plugin icon https://plugins.svn.wordpress.org/koko-analytics/assets/icon.svg
+- leadinfo: Leadinfo plugin icon https://plugins.svn.wordpress.org/leadinfo/assets/icon.svg
+- lucky-orange: Lucky Orange plugin icon https://plugins.svn.wordpress.org/lucky-orange/assets/icon.svg
+- memberful: Memberful plugin icon https://plugins.svn.wordpress.org/memberful-wp/assets/icon.svg
+- montonio: Montonio plugin icon https://plugins.svn.wordpress.org/montonio-for-woocommerce/assets/icon.svg
+- opinionstage: Opinion Stage plugin icon https://plugins.svn.wordpress.org/social-polls-by-opinionstage/assets/icon.svg
+- pagar-me: Stone (Pagar.me) plugin icon https://plugins.svn.wordpress.org/pagarme-payments-for-woocommerce/assets/icon.svg
+- payu: PayU plugin icon https://plugins.svn.wordpress.org/woo-payu-payment-gateway/assets/icon.svg
+- payu-promo: PayU (as for payu) plugin icon https://plugins.svn.wordpress.org/woo-payu-payment-gateway/assets/icon.svg
+- piano-composer: Piano plugin icon https://plugins.svn.wordpress.org/piano/assets/icon.svg
+- pushalert: PushAlert plugin icon https://plugins.svn.wordpress.org/pushalert-web-push-notifications/assets/icon.svg
+- pushengage: PushEngage plugin icon https://plugins.svn.wordpress.org/pushengage/assets/icon.svg
+- responsivevoice: ResponsiveVoice plugin icon https://plugins.svn.wordpress.org/responsivevoice-text-to-speech/assets/icon.svg
+- revi: Revi plugin icon https://plugins.svn.wordpress.org/revi-io-customer-and-product-reviews/assets/icon.svg
 - slimstat: SlimStat Analytics plugin icon https://plugins.svn.wordpress.org/wp-slimstat/assets/icon.svg
+- snapwidget: SnapWidget plugin icon https://plugins.svn.wordpress.org/snapwidget-wp-instagram-widget/assets/icon.svg
+- spotler: Spotler Mail+ plugin icon https://plugins.svn.wordpress.org/mailplus-forms/assets/icon.svg
+- statcounter: Statcounter plugin icon https://plugins.svn.wordpress.org/official-statcounter-plugin-for-wordpress/assets/icon.svg
+- steady: Steady plugin icon https://plugins.svn.wordpress.org/steady-wp/assets/icon.svg
+- tradetracker: TradeTracker plugin icon https://plugins.svn.wordpress.org/tradetracker-connect/assets/icon.svg
+- travelpayouts: Travelpayouts plugin icon https://plugins.svn.wordpress.org/travelpayouts/assets/icon.svg
+- trustedsite: TrustedSite plugin icon https://plugins.svn.wordpress.org/trustedsite/assets/icon.svg
+- trustmate: TrustMate plugin icon https://plugins.svn.wordpress.org/trustmate-io-integration-for-woocommerce/assets/icon.svg
+- usermaven: Usermaven plugin icon https://plugins.svn.wordpress.org/usermaven/assets/icon.svg
+- userway: UserWay plugin icon https://plugins.svn.wordpress.org/userway-accessibility-widget/assets/icon.svg
+- wallee: wallee plugin icon https://plugins.svn.wordpress.org/woo-wallee/assets/icon.svg
+- wonderpush: WonderPush plugin icon https://plugins.svn.wordpress.org/wonderpush-web-push-notifications/assets/icon.svg
 - wordfence: Wordfence Security plugin icon https://plugins.svn.wordpress.org/wordfence/assets/icon.svg (shield mark)
 - wp-statistics: WP Statistics plugin icon https://plugins.svn.wordpress.org/wp-statistics/assets/icon.svg
 
@@ -196,12 +277,15 @@ supplied.
 - bamboohr: BambooHR brand mark https://www.bamboohr.com/. The `b` and leaf
   mark from its logo
 - birdeye: Birdeye press page https://birdeye.com/press/
+- bitrix24: Bitrix24 brand mark https://www.bitrix24.eu/. The `24` symbol from its logo
 - bookingkit: bookingkit press page https://bookingkit.com/press-page/. The
   cube from its logo
+- box-now: BOX NOW brand mark https://boxnow.gr/. Its monochrome pinned-tab icon
 - brightcove: Brightcove branding hub https://www.brightcove.com/branding-hub.
   Its logo as supplied
 - buzzsprout: Buzzsprout brand mark https://www.buzzsprout.com/. The sprout
   symbol from its logo
+- canva: Canva brand mark https://www.canva.dev/. Its script wordmark
 - capterra: Capterra brand mark https://www.capterra.com/. The arrow symbol
   from its logo
 - captivate: Captivate brand mark https://www.captivate.fm/. The circular
@@ -227,6 +311,7 @@ supplied.
   https://www.cognitoforms.com/newsroom/media-kit
 - comm100: Comm100 newsroom https://www.comm100.com/newsroom/. The symbol from
   its monochrome logo
+- countly: Countly brand mark https://countly.com/. The `123` symbol from its logo
 - crazy-egg: Crazy Egg brand mark https://www.crazyegg.com/. The egg drop
   symbol from its logo
 - crisp: Crisp brand assets, https://crisp.chat/en/about/
@@ -248,6 +333,7 @@ supplied.
   symbol from its logo
 - eversports: Eversports press page
   https://www.eversportsmanager.com/de-AT/presse
+- feedaty: Feedaty brand mark https://www.feedaty.com/. The checkmark symbol from its logo
 - feefo: Feefo brand mark https://www.feefo.com/. Its short wordmark and quote
   marks
 - flutterwave: Flutterwave brand mark https://flutterwave.com/. The butterfly
@@ -260,6 +346,7 @@ supplied.
 - getnet: Getnet brand guide
   https://www.getnet.net/br/boas-vindas/guia-digital-da-marca-getnet. Its
   black short logo, as supplied
+- getsitecontrol: Getsitecontrol brand mark https://getsitecontrol.com/. Its monochrome pinned-tab icon
 - givebutter: Givebutter brand mark https://givebutter.com/. The smiling cube
   symbol from its logo
 - gorgias: Gorgias brand mark https://www.gorgias.com/. The speech-bubble
@@ -292,16 +379,20 @@ supplied.
   supplied
 - mailerlite: MailerLite brand assets https://www.mailerlite.com/brand-assets.
   The `lite` badge from its logo
+- mapy: Mapy.com brand mark https://mapy.com/. Its monochrome pinned-tab icon
+- marker-io: Marker.io brand mark https://marker.io/. The `m` symbol from its logo
 - midtrans: Midtrans logo collection https://github.com/veritrans/logo (linked
   from
   https://docs.midtrans.com/docs/do-you-provide-logos-for-the-all-the-payment-types-on-midtrans).
   Its black logogram, as supplied
 - mouseflow: Mouseflow press page https://mouseflow.com/press-releases/
+- multisafepay: MultiSafepay brand mark https://www.multisafepay.com/. Its monochrome pinned-tab icon
 - novalnet: Novalnet logo page https://www.novalnet.de/service-novalnet-logos.
   Its wordmark, without "AG" and the tagline; Novalnet has no separate symbol
 - openai-ads: OpenAI design guidelines https://openai.com/brand/
   (openai-logos.zip). The black Blossom. Its terms: "Use the logo only when it
   directly relates to OpenAI services."
+- openpanel: OpenPanel brand mark https://openpanel.dev/. The symbol from its logo
 - optinmonster: OptinMonster press page https://optinmonster.com/press/. The
   Archie mascot
 - outbrain: Outbrain brand mark (via Wikimedia Commons
