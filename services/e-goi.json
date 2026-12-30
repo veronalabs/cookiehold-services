@@ -48,26 +48,6 @@
       "purpose": "Remembers the E-goi account used for tracking."
     },
     {
-      "name": "_pk_id.*",
-      "lifetime": "13 months",
-      "purpose": "Tells visitors apart."
-    },
-    {
-      "name": "_pk_ses.*",
-      "lifetime": "30 minutes",
-      "purpose": "Keeps the current visit."
-    },
-    {
-      "name": "_pk_ref.*",
-      "lifetime": "6 months",
-      "purpose": "Stores where the visitor came from."
-    },
-    {
-      "name": "_pk_cvar.*",
-      "lifetime": "30 minutes",
-      "purpose": "Stores custom details for this visit."
-    },
-    {
       "name": "_pk_Subscriber.*",
       "lifetime": "13 months",
       "purpose": "Identifies the subscribed contact."

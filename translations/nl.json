@@ -1928,10 +1928,6 @@
       "eg_params": "Onthoudt campagneparameters en de verwijzende pagina.",
       "key_egoi_data": "Identificeert het contact voor marketingtracking.",
       "key_egoi_client": "Onthoudt het E-goi-account dat voor tracking wordt gebruikt.",
-      "_pk_id.*": "Onderscheidt bezoekers van elkaar.",
-      "_pk_ses.*": "Houdt het huidige bezoek bij.",
-      "_pk_ref.*": "Bewaart waar de bezoeker vandaan kwam.",
-      "_pk_cvar.*": "Bewaart aangepaste gegevens over dit bezoek.",
       "_pk_Subscriber.*": "Identificeert het geabonneerde contact.",
       "_pk_CampaignId.*": "Onthoudt de marketingcampagne die de bezoeker heeft doorverwezen.",
       "_pk_ListId.*": "Onthoudt de E-goi-contactlijst die aan de bezoeker is gekoppeld."
@@ -1953,10 +1949,7 @@
     "cookies": {
       "ecvisits*": "Telt bezoeken om de weergave van aanmeldformulieren te regelen.",
       "ecsession*": "Groepeert bezoeken om de weergave van aanmeldformulieren te regelen.",
-      "ecmid*": "Koppelt activiteit op de website aan een e-mailcontact.",
-      "_sp_id.*": "Identificeert terugkerende bezoekers voor gebruiksanalyse.",
-      "_sp_ses.*": "Volgt het actieve bezoek voor gebruiksanalyse.",
-      "sp": "Identificeert de browser voor trackinggebeurtenissen."
+      "ecmid*": "Koppelt activiteit op de website aan een e-mailcontact."
     },
     "machine": true
   },
@@ -2563,9 +2556,7 @@
     "country": "VS (EU-VS Data Privacy Framework), Roemenië en andere landen",
     "cookies": {
       "gf.functionality.consent": "Slaat voorkeuren voor cookietoestemming op.",
-      "glf.functionality_consent": "Slaat voorkeuren voor cookietoestemming op.",
-      "_sp_id.*": "Onderscheidt bezoekers van elkaar.",
-      "_sp_ses.*": "Houdt het huidige bezoek bij."
+      "glf.functionality_consent": "Slaat voorkeuren voor cookietoestemming op."
     },
     "machine": true
   },

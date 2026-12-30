@@ -1928,10 +1928,6 @@
       "eg_params": "Zapamiętuje parametry kampanii i stronę odsyłającą.",
       "key_egoi_data": "Identyfikuje kontakt na potrzeby śledzenia marketingowego.",
       "key_egoi_client": "Zapamiętuje konto E-goi używane do śledzenia.",
-      "_pk_id.*": "Odróżnia odwiedzających.",
-      "_pk_ses.*": "Utrzymuje bieżącą wizytę.",
-      "_pk_ref.*": "Zapisuje, skąd przyszedł odwiedzający.",
-      "_pk_cvar.*": "Zapisuje niestandardowe dane tej wizyty.",
       "_pk_Subscriber.*": "Identyfikuje zapisany kontakt.",
       "_pk_CampaignId.*": "Zapamiętuje kampanię marketingową, z której przyszedł odwiedzający.",
       "_pk_ListId.*": "Zapamiętuje listę kontaktów E-goi powiązaną z odwiedzającym."
@@ -1953,10 +1949,7 @@
     "cookies": {
       "ecvisits*": "Zlicza wizyty, aby sterować wyświetlaniem formularza zapisu.",
       "ecsession*": "Grupuje wizyty, aby sterować wyświetlaniem formularza zapisu.",
-      "ecmid*": "Łączy aktywność w witrynie z kontaktem e-mailowym.",
-      "_sp_id.*": "Identyfikuje powracających odwiedzających do analityki użycia.",
-      "_sp_ses.*": "Śledzi aktywną wizytę do analityki użycia.",
-      "sp": "Identyfikuje przeglądarkę do śledzenia zdarzeń."
+      "ecmid*": "Łączy aktywność w witrynie z kontaktem e-mailowym."
     },
     "machine": true
   },
@@ -2563,9 +2556,7 @@
     "country": "USA (Ramy ochrony danych UE-USA), Rumunia i inne kraje",
     "cookies": {
       "gf.functionality.consent": "Zapisuje preferencje dotyczące zgody na ciasteczka.",
-      "glf.functionality_consent": "Zapisuje preferencje dotyczące zgody na ciasteczka.",
-      "_sp_id.*": "Odróżnia odwiedzających.",
-      "_sp_ses.*": "Utrzymuje bieżącą wizytę."
+      "glf.functionality_consent": "Zapisuje preferencje dotyczące zgody na ciasteczka."
     },
     "machine": true
   },

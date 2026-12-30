@@ -1928,10 +1928,6 @@
       "eg_params": "Merkt sich Kampagnenparameter und die verweisende Seite.",
       "key_egoi_data": "Identifiziert den Kontakt für Marketing-Tracking.",
       "key_egoi_client": "Merkt sich das für Tracking verwendete E-goi-Konto.",
-      "_pk_id.*": "Unterscheidet Besucher.",
-      "_pk_ses.*": "Behält den aktuellen Besuch bei.",
-      "_pk_ref.*": "Speichert, woher der Besucher gekommen ist.",
-      "_pk_cvar.*": "Speichert eigene Angaben zu diesem Besuch.",
       "_pk_Subscriber.*": "Identifiziert den abonnierten Kontakt.",
       "_pk_CampaignId.*": "Merkt sich die Marketingkampagne, über die der Besucher kam.",
       "_pk_ListId.*": "Merkt sich die dem Besucher zugeordnete E-goi-Kontaktliste."
@@ -1953,10 +1949,7 @@
     "cookies": {
       "ecvisits*": "Zählt Besuche, um die Anzeige von Anmeldeformularen zu steuern.",
       "ecsession*": "Gruppiert Besuche, um die Anzeige von Anmeldeformularen zu steuern.",
-      "ecmid*": "Verknüpft Aktivitäten auf der Website mit einem E-Mail-Kontakt.",
-      "_sp_id.*": "Identifiziert wiederkehrende Besucher für die Nutzungsanalyse.",
-      "_sp_ses.*": "Verfolgt den aktiven Besuch für die Nutzungsanalyse.",
-      "sp": "Identifiziert den Browser für Tracking-Ereignisse."
+      "ecmid*": "Verknüpft Aktivitäten auf der Website mit einem E-Mail-Kontakt."
     },
     "machine": true
   },
@@ -2563,9 +2556,7 @@
     "country": "USA (EU-US Data Privacy Framework), Rumänien und weitere Länder",
     "cookies": {
       "gf.functionality.consent": "Speichert Einstellungen zur Cookie-Einwilligung.",
-      "glf.functionality_consent": "Speichert Einstellungen zur Cookie-Einwilligung.",
-      "_sp_id.*": "Unterscheidet Besucher.",
-      "_sp_ses.*": "Behält den aktuellen Besuch bei."
+      "glf.functionality_consent": "Speichert Einstellungen zur Cookie-Einwilligung."
     },
     "machine": true
   },

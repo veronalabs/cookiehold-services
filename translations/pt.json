@@ -1928,10 +1928,6 @@
       "eg_params": "Lembra os parâmetros da campanha e a página de origem.",
       "key_egoi_data": "Identifica a ficha para rastreio de marketing.",
       "key_egoi_client": "Lembra a conta E-goi usada para rastreio.",
-      "_pk_id.*": "Distingue os visitantes.",
-      "_pk_ses.*": "Mantém a visita atual.",
-      "_pk_ref.*": "Guarda a origem do visitante.",
-      "_pk_cvar.*": "Guarda dados personalizados desta visita.",
       "_pk_Subscriber.*": "Identifica a ficha subscrita.",
       "_pk_CampaignId.*": "Lembra a campanha de marketing que trouxe o visitante.",
       "_pk_ListId.*": "Lembra a lista de fichas da E-goi associada ao visitante."
@@ -1953,10 +1949,7 @@
     "cookies": {
       "ecvisits*": "Conta visitas para controlar a apresentação de formulários de subscrição.",
       "ecsession*": "Agrupa visitas para controlar a apresentação de formulários de subscrição.",
-      "ecmid*": "Liga a atividade no site a uma ficha de e-mail.",
-      "_sp_id.*": "Identifica visitantes recorrentes para análise de uso.",
-      "_sp_ses.*": "Acompanha a visita ativa para análise de uso.",
-      "sp": "Identifica o navegador para eventos de rastreio."
+      "ecmid*": "Liga a atividade no site a uma ficha de e-mail."
     },
     "machine": true
   },
@@ -2563,9 +2556,7 @@
     "country": "EUA (Quadro de Privacidade de Dados UE-EUA), Roménia e outros países",
     "cookies": {
       "gf.functionality.consent": "Guarda preferências de consentimento de cookies.",
-      "glf.functionality_consent": "Guarda preferências de consentimento de cookies.",
-      "_sp_id.*": "Distingue os visitantes.",
-      "_sp_ses.*": "Mantém a visita atual."
+      "glf.functionality_consent": "Guarda preferências de consentimento de cookies."
     },
     "machine": true
   },

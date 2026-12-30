@@ -30,16 +30,6 @@
       "name": "glf.functionality_consent",
       "lifetime": "2 years",
       "purpose": "Stores cookie consent preferences."
-    },
-    {
-      "name": "_sp_id.*",
-      "lifetime": "2 years",
-      "purpose": "Tells visitors apart."
-    },
-    {
-      "name": "_sp_ses.*",
-      "lifetime": "30 minutes",
-      "purpose": "Keeps the current visit."
     }
   ],
   "storage": [
