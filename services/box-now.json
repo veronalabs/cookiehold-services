@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "box-now",
-  "version": 1,
+  "version": 2,
   "name": "BOX NOW",
   "provider": "",
   "category": "essential",
@@ -14,7 +14,8 @@
       "widget-cdn.boxnow.gr/map-widget/client/",
       "widget-cdn.boxnow.bg/map-widget/client/",
       "widget-cdn.boxnow.cy/map-widget/client/",
-      "widget-cdn.boxnow.hr/map-widget/client/"
+      "widget-cdn.boxnow.hr/map-widget/client/",
+      "widget-cdn.boxnow.si/map-widget/client/"
     ],
     "frames": [
       "widget-v5.boxnow.gr",
@@ -75,7 +76,9 @@
     "https://plugins.svn.wordpress.org/box-now-delivery-croatia/trunk/readme.txt",
     "https://plugins.svn.wordpress.org/box-now-delivery-croatia/trunk/js/box-now-delivery.js",
     "https://plugins.svn.wordpress.org/box-now-delivery-croatia/trunk/js/box-now-delivery-blocks.js",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://widget-cdn.boxnow.si/map-widget/client/v5.js",
+    "https://map-docs.boxnow.si/integration"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "paypal-marketing",
-  "version": 3,
+  "version": 4,
   "name": "PayPal marketing",
   "provider": "PayPal (Europe) S.à r.l. et Cie, S.C.A.",
   "category": "marketing",
@@ -30,7 +30,9 @@
   "sources": [
     "https://www.paypal.com/ie/legalhub/paypal/privacy-full",
     "https://developer.paypal.com/docs/archive/marketing-solutions/",
-    "https://wordpress.org/plugins/woocommerce-paypal-payments/"
+    "https://wordpress.org/plugins/woocommerce-paypal-payments/",
+    "https://developer.paypal.com/archive/marketing-solutions"
   ],
-  "checked": "2026-10-28"
+  "checked": "2026-12-30",
+  "retired": true
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "elevenlabs-audio-native",
-  "version": 1,
+  "version": 2,
   "name": "ElevenLabs Audio Native",
   "provider": "ElevenLabs Poland sp. z o.o.",
   "category": "media",
@@ -11,9 +11,9 @@
   "legalBasis": "consent",
   "match": {
     "hosts": [
-      "elevenlabs.io/player/",
       "api.us.elevenlabs.io/v1/audio-native/",
-      "eleven-public-cdn.elevenlabs.io/audio-native/"
+      "eleven-public-cdn.elevenlabs.io/audio-native/",
+      "elevenlabs.io/player"
     ]
   },
   "cookies": [],
@@ -42,5 +42,5 @@
     "https://elevenlabs.io/player/assets/index-Darg3JH-.js",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

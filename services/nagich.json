@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "nagich",
-  "version": 1,
+  "version": 2,
   "name": "נגיש בקליק",
   "provider": "נגיש בקליק בע\"מ",
   "category": "functional",
@@ -13,7 +13,9 @@
     "hosts": [
       "aacdn.nagich.com",
       "access.nagich.com",
-      "cdn.nagich.co.il"
+      "cdn.nagich.co.il",
+      "js.nagich.co.il",
+      "access.nagich.co.il"
     ],
     "inline": [
       "aacdn.nagich.com/core/"
@@ -51,5 +53,5 @@
     "https://wordpress.org/plugins/equalweb/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

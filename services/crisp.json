@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "crisp",
-  "version": 4,
+  "version": 5,
   "name": "Crisp",
   "provider": "Crisp IM SAS",
   "category": "functional",
@@ -22,9 +22,31 @@
       "name": "crisp-client/*",
       "lifetime": "6 months by default",
       "purpose": "Keeps the chat history across pages and visits."
+    },
+    {
+      "name": "crisp-client%2Fsession%2F*",
+      "lifetime": "6 months",
+      "purpose": "Keeps the chat session across pages and visits."
+    },
+    {
+      "name": "crisp-client%2Fsocket%2F*",
+      "lifetime": "Up to 2 days",
+      "purpose": "Tracks the chat socket state."
+    },
+    {
+      "name": "crisp-client-session-*",
+      "lifetime": "6 months",
+      "purpose": "Maintains the visitor's chat session across the website."
+    },
+    {
+      "name": "crisp-client-*",
+      "lifetime": "Session",
+      "purpose": "Manages the WebSocket connection state for the chat widget."
     }
   ],
-  "storage": [],
+  "storage": [
+    "crisp-client/*"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -42,7 +64,9 @@
     "https://help.crisp.chat/en/article/crisp-chatbox-cookie-ip-policy-1147xor/",
     "https://help.crisp.chat/en/article/crisp-eu-gdpr-compliance-status-nhv54c/",
     "https://wordpress.org/plugins/crisp/",
-    "https://docs.crisp.chat/guides/chatbox-sdks/web-sdk/cookie-policies/"
+    "https://docs.crisp.chat/guides/chatbox-sdks/web-sdk/cookie-policies/",
+    "https://client.crisp.chat/l.js",
+    "https://client.crisp.chat/static/javascripts/client_default_c9b4961.js"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

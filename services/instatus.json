@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "instatus",
-  "version": 2,
+  "version": 3,
   "name": "Instatus",
   "provider": "Instatus, Inc.",
   "category": "functional",
@@ -12,7 +12,8 @@
   "match": {
     "hosts": [
       "instatus.com/widget/script.js",
-      "instatus.com/embed-status/"
+      "instatus.com/embed-status/",
+      "instatus.com/widget"
     ]
   },
   "cookies": [],
@@ -33,7 +34,8 @@
     "https://instatus.com/help/widget-badge-1.png",
     "https://instatus.instatus.com/widget/script.js",
     "https://instatus.com/policies/privacy",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://api.instatus.com/widget?host=instatus.instatus.com"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

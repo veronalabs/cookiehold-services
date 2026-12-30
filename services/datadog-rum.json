@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "datadog-rum",
-  "version": 3,
+  "version": 4,
   "name": "Datadog RUM",
   "provider": "Datadog, Inc.",
   "category": "statistics",
@@ -15,7 +15,8 @@
       "www.datadoghq-browser-agent.com/datadog-rum",
       "www.datadoghq-browser-agent.com/*/*/datadog-rum.",
       "www.datadoghq-browser-agent.com/datadog-rum-",
-      "www.datadoghq-browser-agent.com/datadog-rum."
+      "www.datadoghq-browser-agent.com/datadog-rum.",
+      "www.datadoghq-browser-agent.com/*/*/datadog-rum-"
     ],
     "inline": [
       "window.DD_RUM",
@@ -43,7 +44,8 @@
     "_dd_s*",
     "_dd_c_rum_*",
     "_dd_tab_id",
-    "_dd_test_*"
+    "_dd_test_*",
+    "dd_rc_*"
   ],
   "consentMode": {
     "google": false,
@@ -63,7 +65,10 @@
     "https://docs.datadoghq.com/getting_started/site/",
     "https://www.datadoghq-browser-agent.com/us1/v7/datadog-rum.js",
     "https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum.js",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://docs.datadoghq.com/real_user_monitoring/setup/install.md",
+    "https://www.datadoghq-browser-agent.com/us1/v6/datadog-rum-slim.js",
+    "https://www.datadoghq-browser-agent.com/us1/v7/datadog-rum-slim.js"
   ],
-  "checked": "2026-12-12"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "lucky-orange",
-  "version": 3,
+  "version": 4,
   "name": "Lucky Orange",
   "provider": "Lucky Orange LLC",
   "category": "statistics",
@@ -12,7 +12,12 @@
   "match": {
     "hosts": [
       "luckyorange.com",
-      "luckyorange.net"
+      "luckyorange.net",
+      "d10lpsik1i8c69.cloudfront.net",
+      "d20519brkbo4nz.cloudfront.net"
+    ],
+    "inline": [
+      "window.__lo_site_id"
     ]
   },
   "cookies": [
@@ -42,11 +47,6 @@
       "purpose": "Counts visits."
     },
     {
-      "name": "_lo_rid",
-      "lifetime": "30 minutes",
-      "purpose": "Joins page views into one recording."
-    },
-    {
       "name": "__lotl",
       "lifetime": "180 days",
       "purpose": "Stores the first landing page."
@@ -55,6 +55,11 @@
       "name": "__lotr",
       "lifetime": "180 days",
       "purpose": "Stores where the visitor came from."
+    },
+    {
+      "name": "_lorid",
+      "lifetime": "30 minutes",
+      "purpose": "Joins page views into one recording."
     }
   ],
   "storage": [
@@ -81,7 +86,10 @@
     "https://www.dataprivacyframework.gov/list",
     "https://wordpress.org/plugins/lucky-orange/",
     "https://github.com/jkwakman/Open-Cookie-Database",
-    "https://plugins.svn.wordpress.org/lucky-orange/trunk/lucky_wordpress.php"
+    "https://plugins.svn.wordpress.org/lucky-orange/trunk/lucky_wordpress.php",
+    "https://d10lpsik1i8c69.cloudfront.net/w.js",
+    "https://d10lpsik1i8c69.cloudfront.net/js/clickstream.js",
+    "https://d20519brkbo4nz.cloudfront.net/core/lo.js"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

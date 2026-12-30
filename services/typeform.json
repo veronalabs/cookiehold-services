@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "typeform",
-  "version": 3,
+  "version": 4,
   "name": "Typeform",
   "provider": "Typeform SL",
   "category": "functional",
@@ -11,7 +11,8 @@
   "legalBasis": "consent",
   "match": {
     "hosts": [
-      "typeform.com"
+      "typeform.com",
+      "typeform.eu"
     ]
   },
   "cookies": [
@@ -19,9 +20,16 @@
       "name": "tf_respondent_cc",
       "lifetime": "6 months",
       "purpose": "Keeps the form working."
+    },
+    {
+      "name": "tf-*",
+      "lifetime": "Session",
+      "purpose": "Remembers that a closed popup form should stay closed."
     }
   ],
-  "storage": [],
+  "storage": [
+    "tfNotificationData"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -39,7 +47,8 @@
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://wordpress.org/plugins/typeform/",
     "https://help.typeform.com/hc/en-us/articles/360029581691-What-happens-to-my-data",
-    "https://plugins.svn.wordpress.org/typeform/trunk/index.php"
+    "https://plugins.svn.wordpress.org/typeform/trunk/index.php",
+    "https://embed.typeform.com/next/embed.js"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

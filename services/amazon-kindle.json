@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "amazon-kindle",
-  "version": 1,
+  "version": 2,
   "name": "Kindle Instant Book Previews",
   "provider": "",
   "category": "media",
@@ -14,7 +14,16 @@
       "read.amazon.com/kp/",
       "read.amazon.co.uk/kp/",
       "read.amazon.com.au/kp/",
-      "read.amazon.in/kp/"
+      "read.amazon.in/kp/",
+      "read.amazon.ca/kp/",
+      "read.amazon.co.jp/kp/",
+      "lesen.amazon.de/kp/",
+      "lire.amazon.fr/kp/",
+      "leer.amazon.es/kp/",
+      "leggi.amazon.it/kp/",
+      "ler.amazon.com.br/kp/",
+      "leer.amazon.com.mx/kp/",
+      "lezen.amazon.nl/kp/"
     ]
   },
   "cookies": [],
@@ -32,7 +41,6 @@
     "handles": []
   },
   "sources": [
-    "https://kdp.amazon.com/en_US/help/topic/G201723090",
     "https://read.amazon.com/kp/api/oembed?url=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07D23CFGR&format=json&maxwidth=600&maxheight=800",
     "https://read.amazon.co.uk/kp/api/oembed?url=https%3A%2F%2Fwww.amazon.co.uk%2Fdp%2FB00Y7WCHQW&format=json",
     "https://read.amazon.com.au/kp/api/oembed?url=https%3A%2F%2Fwww.amazon.com.au%2Fdp%2FB07D23CFGR&format=json&maxwidth=600&maxheight=800",
@@ -44,7 +52,16 @@
     "https://digprjsurvey.amazon.co.uk/csad/help/node/GR2TDVTNRVM2PY2M",
     "https://digprjsurvey.amazon.co.uk/csad/help/node/GVASXV5UZ64R4Y25",
     "https://raw.githubusercontent.com/WordPress/WordPress/master/wp-includes/class-wp-oembed.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://read.amazon.ca/kp/api/oembed?url=https%3A%2F%2Fwww.amazon.ca%2Fdp%2FB07D23CFGR&format=json",
+    "https://read.amazon.co.jp/kp/api/oembed?url=https%3A%2F%2Fwww.amazon.co.jp%2Fdp%2FB07D23CFGR&format=json",
+    "https://lesen.amazon.de/kp/api/oembed?url=https%3A%2F%2Fwww.amazon.de%2Fdp%2FB07D23CFGR&format=json",
+    "https://lire.amazon.fr/kp/api/oembed?url=https%3A%2F%2Fwww.amazon.fr%2Fdp%2FB07D23CFGR&format=json",
+    "https://leer.amazon.es/kp/api/oembed?url=https%3A%2F%2Fwww.amazon.es%2Fdp%2FB07D23CFGR&format=json",
+    "https://leggi.amazon.it/kp/api/oembed?url=https%3A%2F%2Fwww.amazon.it%2Fdp%2FB07D23CFGR&format=json",
+    "https://ler.amazon.com.br/kp/api/oembed?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB07D23CFGR&format=json",
+    "https://leer.amazon.com.mx/kp/api/oembed?url=https%3A%2F%2Fwww.amazon.com.mx%2Fdp%2FB07D23CFGR&format=json",
+    "https://lezen.amazon.nl/kp/api/oembed?url=https%3A%2F%2Fwww.amazon.nl%2Fdp%2FB07D23CFGR&format=json"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

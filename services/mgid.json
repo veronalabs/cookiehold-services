@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "mgid",
-  "version": 1,
+  "version": 2,
   "name": "MGID",
   "provider": "MGID Inc.",
   "category": "marketing",
@@ -11,12 +11,15 @@
   "legalBasis": "consent",
   "match": {
     "hosts": [
-      "jsc.mgid.com"
+      "jsc.mgid.com",
+      "a.mgid.com"
     ],
     "inline": [
       "_mgc.load",
       "MgSensor.invoke(",
-      "_mgq.push([\"MgSensorInvoke\""
+      "_mgq.push([\"MgSensorInvoke\"",
+      "MgSensorData",
+      "_mgq.push(['MgSensorInvoke'"
     ]
   },
   "cookies": [
@@ -50,7 +53,21 @@
     "mgMuidn",
     "MG_tcfv2Data",
     "MG_gppData",
-    "MG_uspString"
+    "MG_uspString",
+    "MgidSensorClid",
+    "MgSensorCids",
+    "MgSensorSentEhb",
+    "MgSensorSession",
+    "_mgSession*",
+    "_mgPvid*",
+    "_mgSharedId",
+    "_mgID5",
+    "_mgCriteoId",
+    "mgSnapShot*",
+    "MG_Session_*",
+    "_mgPage*",
+    "_mgAbTestScenario*",
+    "_mgViewrate*"
   ],
   "consentMode": {
     "google": false,
@@ -69,7 +86,8 @@
     "https://www.mgid.com/blog/tracking-conversions-on-the-mgid-platform",
     "https://help.mgid.com/mgid-pixel-js-code-direct-installation",
     "https://help.mgid.com/fr/installation-du-code-du-widget-mgid-sur-la-plateforme-blogger",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://a.mgid.com/mgsensor.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "payplug",
-  "version": 1,
+  "version": 2,
   "name": "Payplug",
   "provider": "PAYPLUG ENTERPRISE SAS",
   "category": "essential",
@@ -13,11 +13,14 @@
     "hosts": [
       "cdn.payplug.com",
       "secure.payplug.com",
-      "api.payplug.com/js/1/"
+      "api.payplug.com/js/1/",
+      "payment.payplug.com",
+      "dalenys.com"
     ],
     "inline": [
       "Payplug.IntegratedPayment(",
-      "Payplug.showPayment("
+      "Payplug.showPayment(",
+      "dalenys.hostedFields("
     ]
   },
   "cookies": [],
@@ -49,7 +52,11 @@
     "https://plugins.svn.wordpress.org/payplug/trunk/payplug-config.php",
     "https://wordpress.org/plugins/payplug/",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/payplug/trunk/src/Gateway/PayplugCreditCard.php",
+    "https://plugins.svn.wordpress.org/payplug/trunk/assets/js/payplug-hosted-fields.js",
+    "https://plugins.svn.wordpress.org/payplug/trunk/resources/js/frontend/wc-payplug-hostedFields-blocks.js",
+    "https://payment.payplug.com/ui/hosted-fields-lib/hosted-fields/v2.2.0/hosted-fields.min.js"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

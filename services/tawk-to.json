@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "tawk-to",
-  "version": 3,
+  "version": 4,
   "name": "tawk.to",
   "provider": "tawk.to, Inc.",
   "category": "functional",
   "purpose": "Live chat.",
   "privacyUrl": "https://www.tawk.to/privacy-policy/",
-  "dataCountry": "USA and other countries, including Ireland and the Netherlands",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -19,11 +19,6 @@
   },
   "cookies": [
     {
-      "name": "tawk_uuid_*",
-      "lifetime": "6 months",
-      "purpose": "Recognises returning chat visitors."
-    },
-    {
       "name": "twk_idm_key",
       "lifetime": "Session",
       "purpose": "Limits repeated chat connection requests."
@@ -32,11 +27,24 @@
       "name": "TawkConnectionTime",
       "lifetime": "Session",
       "purpose": "Manages the chat connection across tabs."
+    },
+    {
+      "name": "twk_uuid_*",
+      "lifetime": "6 months",
+      "purpose": "Recognises returning chat visitors."
+    },
+    {
+      "name": "Tawk_*",
+      "lifetime": "6 months",
+      "purpose": "Stores chat session data when local storage is blocked."
     }
   ],
   "storage": [
     "twk_token_*",
-    "PreviousNav"
+    "previousNav",
+    "twk_*",
+    "tawk_sv",
+    "tawk_has_register_visitor"
   ],
   "consentMode": {
     "google": false,
@@ -57,5 +65,5 @@
     "https://www.dataprivacyframework.gov/list",
     "https://www.tawk.to/data-protection/sub-processors/"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }
