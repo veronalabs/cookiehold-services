@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "naver-analytics",
-  "version": 1,
+  "version": 2,
   "name": "NAVER Analytics",
   "provider": "NAVER Corporation",
   "category": "marketing",
@@ -29,6 +29,46 @@
       "name": "_fwb",
       "lifetime": "More than 10 years",
       "purpose": "Tells visitors apart."
+    },
+    {
+      "name": "NVADID",
+      "lifetime": "30 days",
+      "purpose": "Stores ad click identifiers for conversion tracking."
+    },
+    {
+      "name": "NA_SA",
+      "lifetime": "20 days",
+      "purpose": "Stores search ad click data for conversion tracking."
+    },
+    {
+      "name": "NA_SAC",
+      "lifetime": "Session",
+      "purpose": "Prevents duplicate legacy conversion tracking."
+    },
+    {
+      "name": "NA_SAS",
+      "lifetime": "Session",
+      "purpose": "Marks a direct search ad click session."
+    },
+    {
+      "name": "NA_DA",
+      "lifetime": "30 days",
+      "purpose": "Stores display ad click data for conversion tracking."
+    },
+    {
+      "name": "NA_MI",
+      "lifetime": "Session",
+      "purpose": "Stores mileage inflow data for the session."
+    },
+    {
+      "name": "NA_CO",
+      "lifetime": "Session",
+      "purpose": "Stores checkout inflow data for the session."
+    },
+    {
+      "name": "NA_TRIDTP",
+      "lifetime": "1 day",
+      "purpose": "Prevents duplicate transaction conversion tracking."
     }
   ],
   "storage": [
@@ -61,7 +101,8 @@
     "https://wordpress.org/plugins/naver-analytics/",
     "https://plugins.svn.wordpress.org/naver-analytics/trunk/",
     "https://plugins.svn.wordpress.org/naver-analytics/trunk/naver-analytics.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://naver.github.io/conversion-tracking/pages/01_script_guide_wcstrans/"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

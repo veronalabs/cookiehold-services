@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "omnisend",
-  "version": 1,
+  "version": 2,
   "name": "Omnisend",
   "provider": "",
   "category": "marketing",
@@ -15,7 +15,11 @@
     ],
     "inline": [
       "window.omnisend = window.omnisend",
-      "omnisend.push([\"brandID\""
+      "omnisend.push([\"brandID\"",
+      "window.omnisend=window.omnisend",
+      "omnisend.push(['brandID'",
+      "omnisend.push(['accountID'",
+      "omnisend.push([\"accountID\""
     ]
   },
   "cookies": [
@@ -79,7 +83,8 @@
     "https://wordpress.org/plugins/omnisend/",
     "https://plugins.svn.wordpress.org/omnisend-connect/trunk/omnisend-woocommerce.php",
     "https://plugins.svn.wordpress.org/omnisend/trunk/class-omnisend-core-bootstrap.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/omnisend/trunk/view/snippet.html"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

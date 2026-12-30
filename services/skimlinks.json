@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "skimlinks",
-  "version": 1,
+  "version": 2,
   "name": "Skimlinks",
   "provider": "Skimbit Ltd",
   "category": "marketing",
@@ -17,7 +17,13 @@
       "skimlinks_domain"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "t_gid",
+      "lifetime": "1 year",
+      "purpose": "Personalizes and measures content via Taboola."
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -44,5 +50,5 @@
     "https://github.com/jkwakman/Open-Cookie-Database",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

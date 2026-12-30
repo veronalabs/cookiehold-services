@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "tradedoubler",
-  "version": 1,
+  "version": 2,
   "name": "Tradedoubler",
   "provider": "NYORDA AB",
   "category": "marketing",
@@ -48,6 +48,12 @@
       "name": "TRADEDOUBLER",
       "lifetime": "1 year",
       "purpose": "Remembers the affiliate click to credit a sale."
+    },
+    {
+      "name": "sGuid",
+      "lifetime": "1 year",
+      "purpose": "Remembers the affiliate click to credit a sale.",
+      "httpOnly": true
     }
   ],
   "storage": [
@@ -81,5 +87,5 @@
     "https://wordpress.org/plugins/tradedoubler-affiliate-tracker/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "sailthru",
-  "version": 1,
+  "version": 2,
   "name": "Sailthru",
   "provider": "Zeta Global Corporation",
   "category": "marketing",
@@ -13,7 +13,9 @@
     "hosts": [
       "sail-horizon.com",
       "api.sail-personalize.com",
-      "horizon.sailthru.com"
+      "horizon.sailthru.com",
+      "api.sail-track.com",
+      "overlay-track.sailthru.cloud"
     ],
     "inline": [
       "Sailthru.init(",
@@ -80,9 +82,33 @@
       "name": "sailthru_sess_overlay_params",
       "lifetime": "Session",
       "purpose": "Stores query parameters for session overlay targeting."
+    },
+    {
+      "name": "sailthru_bid",
+      "lifetime": "Set by the service",
+      "purpose": "Attributes onsite actions to an email link click."
+    },
+    {
+      "name": "sailthru_cid",
+      "lifetime": "Set by the service",
+      "purpose": "Records viewed content for anonymous tracking."
+    },
+    {
+      "name": "sailthru_sid",
+      "lifetime": "Set by the service",
+      "purpose": "Identifies the visitor for Sailthru tracking."
+    },
+    {
+      "name": "sailthru_rid",
+      "lifetime": "Set by the service",
+      "purpose": "Tracks clicks on personalized recommendations."
     }
   ],
-  "storage": [],
+  "storage": [
+    "sailthruOverlay",
+    "sailthru-overlay-info",
+    "sailthru-overlay-hit-count"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -105,7 +131,8 @@
     "https://wordpress.org/plugins/sailthru-widget/",
     "https://plugins.svn.wordpress.org/sailthru-widget/trunk/plugin.php",
     "https://plugins.svn.wordpress.org/sailthru-widget/trunk/classes/class-sailthru-horizon.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://products.zetaglobal.com/sailthru/Content/welcome/system/gdpr.html"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

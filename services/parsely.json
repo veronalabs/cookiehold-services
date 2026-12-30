@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "parsely",
-  "version": 1,
+  "version": 2,
   "name": "Parse.ly",
   "provider": "WPVIP Inc.",
   "category": "statistics",
@@ -13,11 +13,14 @@
     "hosts": [
       "cdn.parsely.com",
       "pixel.parsely.com",
-      "p1.parsely.com"
+      "p1.parsely.com",
+      "experiments.parsely.com",
+      "tr-experiments.parsely.com"
     ],
     "inline": [
       "cdn.parsely.com/keys/",
-      "parsely._snippetVersion"
+      "parsely._snippetVersion",
+      "window.VIP_EXP"
     ]
   },
   "cookies": [
@@ -72,7 +75,10 @@
     "https://wordpress.org/plugins/wp-parsely/",
     "https://plugins.svn.wordpress.org/wp-parsely/trunk/",
     "https://plugins.svn.wordpress.org/wp-parsely/trunk/wp-parsely.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://docs.parse.ly/installation-resources/add-on-features/install-headline-testing/",
+    "https://docs.parse.ly/troubleshooting-issues/headline-testing-network-calls/",
+    "https://plugins.svn.wordpress.org/wp-parsely/trunk/src/class-headline-testing.php"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "poptin",
-  "version": 2,
+  "version": 3,
   "name": "Poptin",
   "provider": "Poptin Ltd.",
   "category": "marketing",
@@ -22,7 +22,9 @@
     }
   ],
   "storage": [
-    "poptin_*"
+    "poptin_*",
+    "pop_urls",
+    "display_after_visit_page_active_*"
   ],
   "consentMode": {
     "google": false,
@@ -49,5 +51,5 @@
     "https://plugins.svn.wordpress.org/poptin/trunk/poptin.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

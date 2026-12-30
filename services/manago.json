@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "manago",
-  "version": 1,
+  "version": 2,
   "name": "Manago AI",
   "provider": "Benhauer sp. z o.o.",
   "category": "marketing",
@@ -53,6 +53,11 @@
       "name": "sm_token_check",
       "lifetime": "1 day",
       "purpose": "Remembers the notification registration check."
+    },
+    {
+      "name": "smevent",
+      "lifetime": "12 hours",
+      "purpose": "Stores cart event details for abandoned cart recovery."
     }
   ],
   "storage": [
@@ -103,7 +108,8 @@
     "https://www.salesmanago.pl/static/chunk/SocialProofStarter.f3d7029bb9f1c6df6892.js",
     "https://www.salesmanago.pl/static/chunk/LeadooTrackingIncluderModule.0fb18de7c5461fce6aec.js",
     "https://manago.ai/pl/cookies-information",
-    "https://manago.ai/cookies"
+    "https://manago.ai/cookies",
+    "https://plugins.svn.wordpress.org/salesmanago/trunk/src/Frontend/Model/CookieManager.php"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

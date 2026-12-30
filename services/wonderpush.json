@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "wonderpush",
-  "version": 1,
+  "version": 2,
   "name": "WonderPush",
   "provider": "WonderPush",
   "category": "marketing",
@@ -17,7 +17,13 @@
       "window.WonderPush = window.WonderPush || []"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "WonderPushInstallationId",
+      "lifetime": "1 day",
+      "purpose": "Stores the installation ID for cart reminders."
+    }
+  ],
   "storage": [
     "_wpinitialpermissionstate",
     "__wpfvdk"
@@ -47,7 +53,9 @@
     "https://cdn.by.wonderpush.com/sdk/1.1.47.0/wonderpush.min.js",
     "https://wordpress.org/plugins/wonderpush-web-push-notifications/",
     "https://plugins.svn.wordpress.org/wonderpush-web-push-notifications/trunk/wonderpush.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/wonderpush-web-push-notifications/trunk/wonderpush-public.php",
+    "https://plugins.svn.wordpress.org/wonderpush-web-push-notifications/trunk/wonderpush-utils.php"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

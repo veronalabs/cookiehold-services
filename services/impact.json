@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "impact",
-  "version": 1,
+  "version": 2,
   "name": "impact.com",
   "provider": "Impact Tech, Inc.",
   "category": "marketing",
@@ -40,6 +40,31 @@
       "name": "irclickid",
       "lifetime": "30 days",
       "purpose": "Remembers the affiliate click to credit a sale."
+    },
+    {
+      "name": "customer_user_agent",
+      "lifetime": "60 days",
+      "purpose": "Stores the visitor's browser user agent for affiliate attribution."
+    },
+    {
+      "name": "customer_ip_address",
+      "lifetime": "60 days",
+      "purpose": "Stores the visitor's IP address for affiliate attribution."
+    },
+    {
+      "name": "brwsr",
+      "lifetime": "365 days",
+      "purpose": "Identifies the visitor for affiliate attribution."
+    },
+    {
+      "name": "IR_*",
+      "lifetime": "Session",
+      "purpose": "Tracks web events for a specific campaign."
+    },
+    {
+      "name": "EPERSIST",
+      "lifetime": "Session",
+      "purpose": "Keeps the visitor routed to the same tracking server."
     }
   ],
   "storage": [],
@@ -52,7 +77,11 @@
     "plugins": [
       "impact-partnership-cloud/impact.php"
     ],
-    "handles": []
+    "handles": [
+      "impact-utt-script",
+      "impact-default-script",
+      "impact-utt-script-getclickid"
+    ]
   },
   "sources": [
     "https://impact.com/privacy-policy/",
@@ -66,7 +95,8 @@
     "https://plugins.svn.wordpress.org/impact-partnership-cloud/trunk/impact.php",
     "https://plugins.svn.wordpress.org/impact-partnership-cloud/trunk/includes/utt-script.php",
     "https://plugins.svn.wordpress.org/impact-partnership-cloud/trunk/js/scripts/impact-utt-getclickid.js",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/impact-partnership-cloud/trunk/js/scripts/impact-user-agent-script.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

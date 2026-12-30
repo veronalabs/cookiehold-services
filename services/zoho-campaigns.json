@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "zoho-campaigns",
-  "version": 2,
+  "version": 3,
   "name": "Zoho Campaigns",
   "provider": "Zoho Corporation B.V. or Zoho Corporation GmbH (depends on customer country)",
   "category": "marketing",
@@ -59,9 +59,26 @@
       "name": "zfccn",
       "lifetime": "Session",
       "purpose": "Keeps the form service secure."
+    },
+    {
+      "name": "zc_suc",
+      "lifetime": "31 days",
+      "purpose": "Remembers completed sign-up forms."
+    },
+    {
+      "name": "zc_cu",
+      "lifetime": "More than 10 years",
+      "purpose": "Tells visitors apart."
+    },
+    {
+      "name": "zc_wa",
+      "lifetime": "31 days",
+      "purpose": "Tracks form sign-up progress."
     }
   ],
-  "storage": [],
+  "storage": [
+    "zcSignedUp"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -93,5 +110,5 @@
     "https://github.com/Git-Commit-Show/landing-page/blob/master/index.html",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

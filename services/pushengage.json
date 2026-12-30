@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "pushengage",
-  "version": 1,
+  "version": 2,
   "name": "PushEngage",
   "provider": "Push Engage LLC",
   "category": "marketing",
@@ -22,7 +22,17 @@
   "storage": [
     "PushEngageSDK",
     "PushEngageSDKAddToHomeScreen",
-    "pe_chat_cta_clicked_*"
+    "pe_chat_cta_clicked_*",
+    "pe_wp_claimed_sid",
+    "pe_wp_synched_sid",
+    "PeWcBrowseProductIds",
+    "PeWcCartProductIds",
+    "PeWcCartSyncUpTime",
+    "PeWcCheckoutOrderIds",
+    "PeEddBrowseDownloadIds",
+    "PeEddCartDownloadIds",
+    "PeEddCartSyncUpTime",
+    "PeEddCheckoutOrderIds"
   ],
   "consentMode": {
     "google": false,
@@ -46,7 +56,15 @@
     "https://wordpress.org/plugins/pushengage/",
     "https://plugins.svn.wordpress.org/pushengage/trunk/main.php",
     "https://plugins.svn.wordpress.org/pushengage/trunk/app/Core.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/pushengage/trunk/assets/js/subscriber-sync.js",
+    "https://plugins.svn.wordpress.org/pushengage/trunk/app/Includes/SubscriberSync.php",
+    "https://plugins.svn.wordpress.org/pushengage/trunk/assets/js/woo/browse.js",
+    "https://plugins.svn.wordpress.org/pushengage/trunk/assets/js/woo/ajax-cart.js",
+    "https://plugins.svn.wordpress.org/pushengage/trunk/assets/js/woo/checkout.js",
+    "https://plugins.svn.wordpress.org/pushengage/trunk/assets/js/edd/browse.js",
+    "https://plugins.svn.wordpress.org/pushengage/trunk/assets/js/edd/cart.js",
+    "https://plugins.svn.wordpress.org/pushengage/trunk/assets/js/edd/checkout.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

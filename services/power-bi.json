@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "power-bi",
-  "version": 1,
+  "version": 2,
   "name": "Microsoft Power BI",
   "provider": "Microsoft Ireland Operations Limited",
   "category": "media",
@@ -30,6 +30,16 @@
       "name": "WFESessionId",
       "lifetime": "Session",
       "purpose": "Maintains the Power BI web session."
+    },
+    {
+      "name": "rurlcookie",
+      "lifetime": "Session",
+      "purpose": "Stores the report page URL for post-login redirect."
+    },
+    {
+      "name": "Oauth_User_Cookie",
+      "lifetime": "Session",
+      "purpose": "Marks an Azure AD single sign-on session."
     }
   ],
   "storage": [],
@@ -64,7 +74,8 @@
     "https://www.dataprivacyframework.gov/list",
     "https://wordpress.org/plugins/embed-power-bi-reports/",
     "https://plugins.svn.wordpress.org/embed-power-bi-reports/trunk/embed-microsoft-power-bi-reports.php",
-    "https://plugins.svn.wordpress.org/embed-power-bi-reports/trunk/Controller/powerBIConfig.php"
+    "https://plugins.svn.wordpress.org/embed-power-bi-reports/trunk/Controller/powerBIConfig.php",
+    "https://plugins.svn.wordpress.org/embed-power-bi-reports/trunk/LoginFlow/OAuthSSO.php"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

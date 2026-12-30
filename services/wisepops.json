@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "wisepops",
-  "version": 2,
+  "version": 3,
   "name": "Wisepops",
   "provider": "Wisepops SAS",
   "category": "marketing",
@@ -18,10 +18,15 @@
       "tracking.wisepops.com",
       "app.getwisp.co",
       "dx4nr741tfc02.cloudfront.net",
-      "wisp-production-storage.s3.amazonaws.com"
+      "wisp-production-storage.s3.amazonaws.com",
+      "cdn.wisepops.net",
+      "assets.wisepops.net"
     ],
     "inline": [
       "WisePopsObject"
+    ],
+    "frames": [
+      "notifications.wisepops.com"
     ]
   },
   "cookies": [
@@ -69,7 +74,8 @@
     "https://plugins.svn.wordpress.org/wisepops-popups/trunk/",
     "https://plugins.svn.wordpress.org/wisepops-popups/trunk/wisepops.php",
     "https://plugins.svn.wordpress.org/wisepops-popups/trunk/views/setup-code.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://wisepops.net/h/8Kgx900007/loader.js?v=3"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

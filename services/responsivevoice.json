@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "responsivevoice",
-  "version": 1,
+  "version": 2,
   "name": "ResponsiveVoice",
   "provider": "ResponsiveVoice Inc.",
   "category": "functional",
@@ -25,7 +25,8 @@
   "storage": [
     "rv-voice-cache*",
     "rv_welcomed_*",
-    "__rv_cache_test__"
+    "__rv_cache_test__",
+    "rv:*"
   ],
   "consentMode": {
     "google": false,
@@ -36,7 +37,11 @@
     "plugins": [
       "responsivevoice-text-to-speech/responsivevoice-text-to-speech.php"
     ],
-    "handles": []
+    "handles": [
+      "responsivevoice",
+      "rvtts-frontend",
+      "rvtts-sdk"
+    ]
   },
   "sources": [
     "https://responsivevoice.org/privacy-policy/",
@@ -52,7 +57,8 @@
     "https://plugins.svn.wordpress.org/responsivevoice-text-to-speech/trunk/readme.txt",
     "https://plugins.svn.wordpress.org/responsivevoice-text-to-speech/trunk/includes/AssetManager.php",
     "https://plugins.svn.wordpress.org/responsivevoice-text-to-speech/trunk/includes/SdkRuntime.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/responsivevoice-text-to-speech/trunk/build/core.js"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

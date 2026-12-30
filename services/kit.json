@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "kit",
-  "version": 2,
+  "version": 3,
   "name": "Kit",
   "provider": "Kit, Inc.",
   "category": "marketing",
@@ -36,6 +36,11 @@
       "name": "wordpress_ck_subscriber_id",
       "lifetime": "1 year",
       "purpose": "Remembers the subscriber for member content."
+    },
+    {
+      "name": "kit_pending_subscriber",
+      "lifetime": "30 days",
+      "purpose": "Stores a pending subscriber ID for verification."
     }
   ],
   "storage": [
@@ -67,7 +72,8 @@
     "https://plugins.svn.wordpress.org/convertkit/trunk/includes/class-convertkit-subscriber.php",
     "https://plugins.svn.wordpress.org/convertkit/trunk/resources/frontend/js/dist/frontend.min.js",
     "https://plugins.svn.wordpress.org/convertkit-for-woocommerce/trunk/woocommerce-convertkit.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/convertkit/trunk/resources/frontend/js/convertkit.js"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

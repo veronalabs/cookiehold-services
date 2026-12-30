@@ -1,9 +1,9 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "tidio",
-  "version": 3,
+  "version": 4,
   "name": "Tidio",
-  "provider": "Tidio LLC",
+  "provider": "Tidio LLC and Tidio Poland Sp. z o.o.",
   "category": "functional",
   "purpose": "Live chat.",
   "privacyUrl": "https://www.tidio.com/privacy-policy/",
@@ -16,7 +16,9 @@
     ]
   },
   "cookies": [],
-  "storage": [],
+  "storage": [
+    "tidio_state_*"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -31,7 +33,9 @@
   "sources": [
     "https://www.tidio.com/privacy-policy/",
     "https://wordpress.org/plugins/tidio-live-chat/",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://code.tidio.co/widget-v4/1_497_0/static/js/widget.5ce3133963429841.js",
+    "https://help.tidio.com/articles/visitors-remove-chat-history/"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

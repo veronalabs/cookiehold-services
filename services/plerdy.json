@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "plerdy",
-  "version": 1,
+  "version": 2,
   "name": "Plerdy",
   "provider": "Andrii Chornyi, individual entrepreneur (FOP)",
   "category": "statistics",
@@ -50,7 +50,11 @@
     "plerdy_click_id*",
     "session_plerdy_v:::/",
     "plerdy_url_visit:::/",
-    "plerdy_v3"
+    "plerdy_v3",
+    "sesNamePuserSes:::/",
+    "plerdy_qz_done",
+    "plerdy_qz_bar",
+    "plerdy_qz_seen"
   ],
   "consentMode": {
     "google": false,
@@ -78,7 +82,8 @@
     "https://plugins.svn.wordpress.org/plerdy-heatmap/trunk/assets/js/plerdy-ses-bridge.js",
     "https://plugins.svn.wordpress.org/plerdy-heatmap/trunk/includes/Woo/SessionBridge.php",
     "https://a.plerdy.com/ab-loader.js?suid=278",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://a.plerdy.com/public/js/tracker/quiz.js"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

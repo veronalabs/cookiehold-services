@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "rd-station",
-  "version": 1,
+  "version": 2,
   "name": "RD Station Marketing",
   "provider": "RD Gestão e Sistemas S.A",
   "category": "marketing",
@@ -25,11 +25,18 @@
       "name": "__trf.src",
       "lifetime": "1 year",
       "purpose": "Remembers how the visitor reached the site."
+    },
+    {
+      "name": "cmRzdGF0aW9uLXBvcHVwL*",
+      "lifetime": "Up to 360 days",
+      "purpose": "Remembers whether a popup was viewed or submitted."
     }
   ],
   "storage": [
     "rdtracker:identity",
-    "rdtracker:token"
+    "rdtracker:token",
+    "rd_cities",
+    "rd_cities_states"
   ],
   "consentMode": {
     "google": false,
@@ -59,5 +66,5 @@
     "https://plugins.svn.wordpress.org/integracao-rd-station/trunk/integracao-rd-station.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

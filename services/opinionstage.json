@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "opinionstage",
-  "version": 1,
+  "version": 2,
   "name": "Opinion Stage",
   "provider": "Opinion Stage Ltd.",
   "category": "functional",
@@ -52,6 +52,11 @@
       "name": "osft_time",
       "lifetime": "20 years",
       "purpose": "Records the first-touch visit timestamp."
+    },
+    {
+      "name": "osft_external_link",
+      "lifetime": "20 years",
+      "purpose": "Records the first-touch referring URL."
     }
   ],
   "storage": [],
@@ -82,5 +87,5 @@
     "https://plugins.svn.wordpress.org/social-polls-by-opinionstage/trunk/plugin.php",
     "https://plugins.svn.wordpress.org/social-polls-by-opinionstage/trunk/src/Modules/Shortcodes.php"
   ],
-  "checked": "2026-12-23"
+  "checked": "2026-12-30"
 }

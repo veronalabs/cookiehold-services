@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "pushalert",
-  "version": 1,
+  "version": 2,
   "name": "PushAlert",
   "provider": "InkWired Technologies Private Limited",
   "category": "marketing",
@@ -37,6 +37,16 @@
       "name": "pushalert_subs_id",
       "lifetime": "400 days",
       "purpose": "Identifies the notification subscription."
+    },
+    {
+      "name": "pushalert_woo",
+      "lifetime": "1 day",
+      "purpose": "Attributes WooCommerce orders to push notifications."
+    },
+    {
+      "name": "pushalert_*",
+      "lifetime": "Up to 400 days",
+      "purpose": "Stores push notification subscription and WooCommerce link state."
     }
   ],
   "storage": [
@@ -63,7 +73,9 @@
     "https://wordpress.org/plugins/pushalert-web-push-notifications/",
     "https://plugins.svn.wordpress.org/pushalert-web-push-notifications/trunk/pushalert.php",
     "https://plugins.svn.wordpress.org/pushalert-web-push-notifications/trunk/js/pushalert.js",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/pushalert-web-push-notifications/trunk/includes/woocommerce.php",
+    "https://plugins.svn.wordpress.org/pushalert-web-push-notifications/trunk/includes/api.php"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

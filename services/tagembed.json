@@ -1,9 +1,9 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "tagembed",
-  "version": 1,
+  "version": 2,
   "name": "Tagembed",
-  "provider": "",
+  "provider": "TAGWORKS LLP",
   "category": "media",
   "purpose": "Shows social media feeds and customer reviews.",
   "privacyUrl": "https://tagembed.com/privacy-policy/",
@@ -18,7 +18,11 @@
     ]
   },
   "cookies": [],
-  "storage": [],
+  "storage": [
+    "tb_wall_cache:*",
+    "tb_voter_id",
+    "tb_votes_*"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -48,7 +52,10 @@
     "https://wordpress.org/plugins/tagembed-widget/",
     "https://plugins.svn.wordpress.org/tagembed-widget/trunk/",
     "https://plugins.svn.wordpress.org/tagembed-widget/trunk/tagembed.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://widget.tagembed.com/widget/static/js/main.ColRdRrJ.js",
+    "https://widget.tagembed.com/widget/static/js/app.ColRdRrJ.js",
+    "https://widget.tagembed.com/widget/static/js/VoteButton.BrdZFEp6.chunk.js"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

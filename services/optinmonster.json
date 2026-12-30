@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "optinmonster",
-  "version": 1,
+  "version": 2,
   "name": "OptinMonster",
   "provider": "Retyp, LLC",
   "category": "marketing",
@@ -104,7 +104,8 @@
     "omFoldersClosed",
     "omLastSeen",
     "omVisitsFirst",
-    "omVisits"
+    "omVisits",
+    "omScrollHeight"
   ],
   "consentMode": {
     "google": false,
@@ -136,5 +137,5 @@
     "https://plugins.svn.wordpress.org/optinmonster/trunk/assets/js/mailpoet.js",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }

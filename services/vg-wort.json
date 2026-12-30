@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "vg-wort",
-  "version": 1,
+  "version": 2,
   "name": "VG WORT",
   "provider": "Verwertungsgesellschaft WORT (VG WORT)",
   "category": "statistics",
@@ -17,7 +17,13 @@
       "met.vgwort.de/na/"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "srp",
+      "lifetime": "Session",
+      "purpose": "Prevents duplicate read counts within a session."
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -40,7 +46,8 @@
     "https://wordpress.org/plugins/vgw-metis/",
     "https://plugins.svn.wordpress.org/vgw-metis/trunk/",
     "https://wordpress.org/plugins/wp-worthy/",
-    "https://plugins.svn.wordpress.org/wp-worthy/trunk/"
+    "https://plugins.svn.wordpress.org/wp-worthy/trunk/",
+    "https://vg01.met.vgwort.de/na/1234567890"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }

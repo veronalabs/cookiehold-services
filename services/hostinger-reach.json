@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "hostinger-reach",
-  "version": 1,
+  "version": 2,
   "name": "Hostinger Reach",
   "provider": "Hostinger International Ltd.",
   "category": "marketing",
@@ -20,7 +20,8 @@
   },
   "cookies": [],
   "storage": [
-    "reach_imp_*"
+    "reach_imp_*",
+    "reach_popup_*"
   ],
   "consentMode": {
     "google": false,
@@ -53,7 +54,8 @@
     "https://plugins.svn.wordpress.org/hostinger-reach/trunk/frontend/dist/blocks/subscription-view.js",
     "https://plugins.svn.wordpress.org/hostinger-reach/trunk/frontend/dist/abandoned-carts.js",
     "https://plugins.svn.wordpress.org/hostinger-reach/trunk/frontend/dist/optinmonster.js",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://cdn-reach.hostinger.com/js/popup.js"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "userpilot",
-  "version": 1,
+  "version": 2,
   "name": "Userpilot",
   "provider": "Userpilot, Inc.",
   "category": "functional",
@@ -40,7 +40,13 @@
       "Userpilot.initialize("
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "userpilot_cs",
+      "lifetime": "30 minutes",
+      "purpose": "Keeps the session across subdomains."
+    }
+  ],
   "storage": [
     "userpilotUser*",
     "userpilotSDK*",
@@ -76,7 +82,8 @@
     "https://js.userpilot.io/sdk/latest.js",
     "https://wordpress.org/plugins/userpilot/",
     "https://plugins.svn.wordpress.org/userpilot/trunk/userpilot.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://js.userpilot.io/sdk/version/1.13.0/app.js"
   ],
-  "checked": "2026-12-23"
+  "checked": "2026-12-30"
 }

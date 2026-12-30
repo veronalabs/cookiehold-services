@@ -3080,7 +3080,12 @@
       "IR_PI": "Herkent bezoekers om verkopen aan affiliates toe te wijzen.",
       "IRLD": "Onthoudt de laatste affiliateklik om dubbele tellingen te voorkomen.",
       "IR_GBD": "Herkent het basisdomein van de site voor tracking.",
-      "irclickid": "Onthoudt de affiliateklik om een verkoop toe te wijzen."
+      "irclickid": "Onthoudt de affiliateklik om een verkoop toe te wijzen.",
+      "customer_user_agent": "Bewaart de browser-user-agent van de bezoeker voor affiliatetoewijzing.",
+      "customer_ip_address": "Bewaart het IP-adres van de bezoeker voor affiliatetoewijzing.",
+      "brwsr": "Identificeert de bezoeker voor affiliatetoewijzing.",
+      "IR_*": "Volgt webgebeurtenissen voor een specifieke campagne.",
+      "EPERSIST": "Leidt de bezoeker steeds naar dezelfde trackingserver."
     },
     "machine": true
   },
@@ -3112,7 +3117,11 @@
   "infolinks": {
     "purpose": "Toont advertenties in tekst.",
     "country": "VS en andere landen",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "refc": "Bewaart de zoekverwijzer en zoekopdracht voor advertentietargeting.",
+      "logglytrackingsession": "Groepeert scriptfoutlogboeken binnen hetzelfde bezoek."
+    }
   },
   "infomaniak-vod": {
     "purpose": "Toont ingesloten video’s.",
@@ -3240,7 +3249,8 @@
       "izootoMDConfig": "Deelt gegevens over het pushabonnement tussen sitedomeinen.",
       "izootoActivePrompt": "Onthoudt wanneer het abonnementsverzoek actief is.",
       "IZCID": "Herkent een bezoeker op sites van iZooto.",
-      "izootoAllowedSites": "Onthoudt sites die aan de bezoeker zijn gekoppeld."
+      "izootoAllowedSites": "Onthoudt sites die aan de bezoeker zijn gekoppeld.",
+      "izootoWpConfig": "Bewaart instellingen voor WordPress-pushabonnementen."
     },
     "machine": true
   },
@@ -3279,7 +3289,11 @@
   "jetpack-comments": {
     "purpose": "Toont het reactieformulier met inloggen via sociale media.",
     "country": "VS en andere landen",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "jetpack_comment_identity_display": "Toont de naam en avatar van de ingelogde reageerder.",
+      "jetpack_comment_identity": "Onthoudt een reageerder die met WordPress.com is ingelogd."
+    }
   },
   "jetpack-stats": {
     "purpose": "Telt bezoeken.",
@@ -3384,7 +3398,8 @@
       "ck_subscriber_id": "Onthoudt de abonnee voor inhoud voor leden.",
       "ck_subscriber_id_signature": "Controleert of de abonnee-ID niet is gewijzigd.",
       "ck_non_inline_form_displayed": "Toont maximaal één pop-upformulier per bezoek.",
-      "wordpress_ck_subscriber_id": "Onthoudt de abonnee voor inhoud voor leden."
+      "wordpress_ck_subscriber_id": "Onthoudt de abonnee voor inhoud voor leden.",
+      "kit_pending_subscriber": "Slaat de ID van een wachtende abonnee op voor verificatie."
     },
     "machine": true
   },
@@ -3551,7 +3566,14 @@
   "leadpages": {
     "purpose": "Toont ingesloten aanmeldformulieren.",
     "country": "VS en andere landen",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "_hp_*": "Ondersteunt pagina-experimenten en personalisatie.",
+      "LB-*": "Onthoudt wanneer een Leadbox-pop-up voor het laatst is getoond."
+    },
+    "lifetimes": {
+      "_hp_*": "Bepaald door de dienst"
+    }
   },
   "lemon-squeezy": {
     "purpose": "Beheert de kassa en verwerkt betalingen.",
@@ -3656,7 +3678,8 @@
       "LPSessionID": "Herkent de huidige of laatste sessie van de bezoeker.",
       "LPCID-*": "Haalt gespreksgegevens op.",
       "LPCKEY-*": "Haalt gespreksgegevens op.",
-      "lpTestCookie*": "Controleert of de browser cookies accepteert."
+      "lpTestCookie*": "Controleert of de browser cookies accepteert.",
+      "LPVID": "Identificeert terugkerende bezoekers."
     },
     "machine": true
   },
@@ -3762,7 +3785,9 @@
     "cookies": {
       "mailerlite_session_id": "Onderscheidt bezoekers van elkaar.",
       "mailerlite_forms_shown_*": "Onthoudt dat een pop-upformulier is getoond.",
-      "mailerlite_forms_submitted_*": "Onthoudt dat een formulier is verzonden."
+      "mailerlite_forms_submitted_*": "Onthoudt dat een formulier is verzonden.",
+      "mailerlite_visitor_token": "Volgt bezoekers voor automatisering bij verlaten winkelwagens.",
+      "mailerlite_checkout_token": "Identificeert de afrekensessie voor synchronisatie van verlaten winkelwagens."
     },
     "lifetimes": {
       "mailerlite_forms_shown_*": "Bepaald door formulierinstellingen"
@@ -3796,7 +3821,9 @@
       "mailmunch_subscribed_*": "Onthoudt een aanmelding voor een mailinglijst.",
       "mailmunch_shown_*": "Onthoudt al getoonde formulieren.",
       "mailmunch_pageview_count": "Telt paginaweergaven voor regels voor formulierweergave.",
-      "mailmunch_second_pageview": "Ondersteunt regels voor formulierweergave."
+      "mailmunch_second_pageview": "Ondersteunt regels voor formulierweergave.",
+      "mm_sid": "Deelt een bezoekers-ID tussen subdomeinen.",
+      "mailmunch_known": "Onthoudt of de bezoeker een bekend contact is."
     },
     "lifetimes": {
       "mailmunch_shown_*": "Bepaald door de site"
@@ -3832,7 +3859,8 @@
       "smclient": "Koppelt bezoeken aan een geïdentificeerd contact.",
       "smvr": "Registreert aantallen bezoeken en paginaweergaven.",
       "_smwp_token": "Registreert de browser voor meldingen.",
-      "sm_token_check": "Onthoudt de controle van de registratie voor meldingen."
+      "sm_token_check": "Onthoudt de controle van de registratie voor meldingen.",
+      "smevent": "Slaat winkelwagengebeurtenissen op voor herstel van verlaten winkelwagens."
     },
     "machine": true
   },
@@ -4294,7 +4322,15 @@
     "purpose": "Meet bezoeken, advertenties en conversies.",
     "cookies": {
       "wcs_bt": "Onthoudt het laatste bezoek aan elke gemeten site.",
-      "_fwb": "Onderscheidt bezoekers van elkaar."
+      "_fwb": "Onderscheidt bezoekers van elkaar.",
+      "NVADID": "Slaat advertentieklik-ID's op voor conversietracking.",
+      "NA_SA": "Slaat gegevens van zoekadvertentieklikken op voor conversietracking.",
+      "NA_SAC": "Voorkomt dubbele tracking van oudere conversies.",
+      "NA_SAS": "Markeert een directe sessie via een zoekadvertentieklik.",
+      "NA_DA": "Slaat gegevens van displayadvertentieklikken op voor conversietracking.",
+      "NA_MI": "Slaat gegevens over punteninstroom op voor de sessie.",
+      "NA_CO": "Slaat gegevens over afrekeninstroom op voor de sessie.",
+      "NA_TRIDTP": "Voorkomt dubbele conversietracking van transacties."
     },
     "lifetimes": {
       "wcs_bt": "Meer dan 10 jaar",
@@ -4530,7 +4566,8 @@
       "anonymous_votes": "Onthoudt pollstemmen om dubbel stemmen te voorkomen.",
       "osft_full_url": "Legt de widget-URL bij het eerste contact vast.",
       "osft_user_agent": "Legt de browser-user-agent bij het eerste contact vast.",
-      "osft_time": "Legt het tijdstip van het eerste bezoek vast."
+      "osft_time": "Legt het tijdstip van het eerste bezoek vast.",
+      "osft_external_link": "Legt de verwijzende URL bij het eerste contact vast."
     },
     "lifetimes": {
       "anonymous_votes": "Bepaald door de dienst"
@@ -4890,17 +4927,22 @@
       "_pcer": "Koppelt edge- en site-ervaringen aan elkaar.",
       "_pcfe": "Beperkt hoe vaak een aanbieding wordt getoond.",
       "__pnahc": "Houdt bij of een advertentieblokker is gedetecteerd.",
-      "tpcc_*": "Volgt campagnecodes voor conversietoewijzing."
+      "tpcc_*": "Volgt campagnecodes voor conversietoewijzing.",
+      "__tac": "Slaat versleutelde toegangsrechten op voor edge-ervaringen.",
+      "__tae": "Slaat het vervaltijdstip van de toegangstoken-cookie op.",
+      "__adblocker": "Houdt bij of een advertentieblokker actief is in de browser."
     },
     "machine": true
   },
   "pingdom": {
     "purpose": "Meet de prestaties van de website.",
     "cookies": {
-      "pa-l": "Groepeert paginaweergaven en herkent terugkerende bezoeken."
+      "pa-l": "Groepeert paginaweergaven en herkent terugkerende bezoeken.",
+      "pa": "Groepeert paginaweergaven en herkent terugkerende bezoeken."
     },
     "lifetimes": {
-      "pa-l": "43 minuten en 12 seconden"
+      "pa-l": "43 minuten en 12 seconden",
+      "pa": "43 minuten en 12 seconden"
     },
     "machine": true
   },
@@ -5059,7 +5101,9 @@
     "purpose": "Toont ingesloten rapporten en dashboards.",
     "country": "EU, VS (EU-VS Data Privacy Framework) en andere regio's",
     "cookies": {
-      "WFESessionId": "Houdt de websessie van Power BI bij."
+      "WFESessionId": "Houdt de websessie van Power BI bij.",
+      "rurlcookie": "Slaat de URL van de rapportpagina op voor doorsturen na inloggen.",
+      "Oauth_User_Cookie": "Markeert een sessie met eenmalig inloggen via Azure AD."
     },
     "machine": true
   },
@@ -5075,7 +5119,8 @@
     "purpose": "Toont ingesloten inhoud en interactieve widgets.",
     "country": "VS en andere landen",
     "cookies": {
-      "powr_form_*": "Voorkomt herhaalde formulierinzendingen."
+      "powr_form_*": "Voorkomt herhaalde formulierinzendingen.",
+      "powr_modal_*": "Onthoudt de weergave van pop-ups en de status van formulierinzendingen."
     },
     "machine": true
   },
@@ -5143,7 +5188,9 @@
       "pushalert_subs_status": "Onthoudt de status van het meldingenabonnement.",
       "pushalert_subs_dialog": "Onthoudt of het abonnementsverzoek is getoond.",
       "pushalert_already_subscribed": "Onthoudt of meldingen zijn geabonneerd.",
-      "pushalert_subs_id": "Herkent het meldingenabonnement."
+      "pushalert_subs_id": "Herkent het meldingenabonnement.",
+      "pushalert_woo": "Wijst WooCommerce-bestellingen toe aan pushmeldingen.",
+      "pushalert_*": "Slaat het abonnement op pushmeldingen en de WooCommerce-koppeling op."
     },
     "machine": true
   },
@@ -5296,7 +5343,8 @@
     "country": "VS",
     "cookies": {
       "rdtrk": "Koppelt paginabezoeken aan een potentiële klant.",
-      "__trf.src": "Onthoudt hoe de bezoeker op de website kwam."
+      "__trf.src": "Onthoudt hoe de bezoeker op de website kwam.",
+      "cmRzdGF0aW9uLXBvcHVwL*": "Onthoudt of een pop-up is bekeken of verzonden."
     },
     "machine": true
   },
@@ -5524,9 +5572,19 @@
       "sailthru_recommendation_hidden": "Onthoudt dat de bezoeker aanbevelingen heeft gesloten.",
       "sailthru_session_overlay": "Volgt de weergavestatus van overlays tijdens de sessie.",
       "sailthru_dismiss_overlay": "Onthoudt overlays die tijdens de sessie zijn gesloten.",
-      "sailthru_sess_overlay_params": "Slaat queryparameters op voor het richten van sessie-overlays."
+      "sailthru_sess_overlay_params": "Slaat queryparameters op voor het richten van sessie-overlays.",
+      "sailthru_bid": "Wijst acties op de site toe aan een klik op een e-maillink.",
+      "sailthru_cid": "Registreert bekeken inhoud voor anonieme tracking.",
+      "sailthru_sid": "Identificeert de bezoeker voor Sailthru-tracking.",
+      "sailthru_rid": "Volgt klikken op gepersonaliseerde aanbevelingen."
     },
-    "machine": true
+    "machine": true,
+    "lifetimes": {
+      "sailthru_bid": "Bepaald door de dienst",
+      "sailthru_cid": "Bepaald door de dienst",
+      "sailthru_sid": "Bepaald door de dienst",
+      "sailthru_rid": "Bepaald door de dienst"
+    }
   },
   "salesforce-chat": {
     "purpose": "Livechat en supportberichten.",
@@ -5610,7 +5668,10 @@
   "sendpulse": {
     "purpose": "Toont aanmeldformulieren en webpushmeldingen.",
     "country": "EU (Duitsland) en VS",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "sendpulse_webpush_addinfo": "Geeft gegevens van geregistreerde gebruikers door voor webpush-segmentatie."
+    }
   },
   "senja": {
     "purpose": "Toont klantervaringen en videobeoordelingen.",
@@ -5667,7 +5728,8 @@
       "fpestid": "Onderscheidt bezoekers op deze website.",
       "__sharethis_cookie_test__": "Controleert of cookies kunnen worden geplaatst.",
       "st_samesite": "Controleert of cookies tussen websites worden ondersteund.",
-      "st_shares_*": "Onthoudt hoe vaak pagina's zijn gedeeld."
+      "st_shares_*": "Onthoudt hoe vaak pagina's zijn gedeeld.",
+      "st_reaction_*": "Onthoudt paginareacties van de bezoeker."
     },
     "machine": true
   },
@@ -5679,7 +5741,15 @@
       "SSCN_*": "Telt unieke bezoekers van onderdelen van de site.",
       "SUUID_*": "Onderscheidt bezoekers anoniem van elkaar.",
       "SSID_*": "Identificeert een anonieme browsersessie.",
-      "SSIDC_*": "Koppelt conversies aan een campagne."
+      "SSIDC_*": "Koppelt conversies aan een campagne.",
+      "SN_*": "Telt de bezoekfrequentie en terugkerende bezoekers.",
+      "SV_*": "Identificeert een anoniem bezoek.",
+      "TTR_*": "Meet de timing van paginavernieuwingen voor analyse.",
+      "trgg_*": "Slaat gegevens van het huidige bezoek op voor interactietriggers.",
+      "trggds_*": "Registreert datums van interactietriggers.",
+      "trggpu_*": "Beperkt hoe vaak interactieverzoeken opnieuw verschijnen.",
+      "trggvv_*": "Telt weergaven van interactieverzoeken.",
+      "b2bma_*": "Slaat gegevens van het huidige bezoek op voor B2B-analyse."
     },
     "machine": true
   },
@@ -5824,7 +5894,10 @@
   "skimlinks": {
     "purpose": "Maakt en volgt affiliatelinks.",
     "country": "EMEA, Azië en VS",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "t_gid": "Personaliseert en meet inhoud via Taboola."
+    }
   },
   "sklik": {
     "purpose": "Meet advertentieconversies en stemt advertenties af.",
@@ -5958,7 +6031,8 @@
     "purpose": "Livechat.",
     "country": "Europa, VS en andere landen (varieert per hosting en functie)",
     "cookies": {
-      "SnapABug*": "Bewaart de chat, de geschiedenis en de instellingen."
+      "SnapABug*": "Bewaart de chat, de geschiedenis en de instellingen.",
+      "isProactiveInvite": "Houdt bij of de huidige chat voortkomt uit een proactieve uitnodiging."
     },
     "lifetimes": {
       "SnapABug*": "Standaard maximaal 1 jaar"
@@ -6135,7 +6209,9 @@
       "stape": "Identificeert terugkerende bezoekers voor Cookie Keeper.",
       "_sbpee": "Slaat versleutelde bezoekersgegevens op voor het verrijken van gebeurtenissen.",
       "stape_klaviyo_kx": "Slaat de Klaviyo-tracking-ID op voor server-side gebeurtenissen.",
-      "stape_klaviyo_email": "Slaat het e-mailadres van de bezoeker op voor server-side Klaviyo-gebeurtenissen."
+      "stape_klaviyo_email": "Slaat het e-mailadres van de bezoeker op voor server-side Klaviyo-gebeurtenissen.",
+      "gtm_server_side_add_to_cart": "Volgt wachtende toevoegingen aan de winkelwagen over paginaladingen heen.",
+      "gtm_server_side_register": "Volgt wachtende aanmeldingsgebeurtenissen na registratie."
     },
     "machine": true
   },
@@ -6226,7 +6302,19 @@
     "country": "VS en andere landen",
     "cookies": {
       "__smVID": "Onderscheidt bezoekers van elkaar.",
-      "__smSubscribed": "Onthoudt een e-mailaanmelding voor de weergave van formulieren."
+      "__smSubscribed": "Onthoudt een e-mailaanmelding voor de weergave van formulieren.",
+      "__smListBuilderShown": "Onthoudt wanneer een List Builder-pop-up voor het laatst is getoond.",
+      "__smSmartBarShown": "Onthoudt wanneer een Smart Bar voor het laatst is getoond.",
+      "__smSmartbarShown": "Onthoudt wanneer een Smart Bar voor het laatst is getoond.",
+      "__smScrollBoxShown": "Onthoudt wanneer een Scroll Box voor het laatst is getoond.",
+      "__smWelcomeMatShown": "Onthoudt wanneer een Welcome Mat voor het laatst is getoond.",
+      "__smWelcomeMatEmbeddedShown": "Onthoudt wanneer een ingesloten Welcome Mat voor het laatst is getoond.",
+      "__smSlotShown_*": "Onthoudt wanneer een campagnevak voor het laatst is getoond.",
+      "__smAOVShown*": "Onthoudt of een kortingsbalk op bestelwaarde is getoond.",
+      "__smClicked": "Onthoudt een klik op een actieknop voor de formulierweergave.",
+      "__smPushSubscribed": "Onthoudt een abonnement op pushmeldingen.",
+      "__smAppliedDiscountId": "Slaat de ID van de toegepaste winkelwagenkorting op.",
+      "__smAppliedDiscountCampaignId": "Slaat de ID van de toegepaste kortingscampagne op."
     },
     "machine": true
   },
@@ -6539,7 +6627,8 @@
       "tdprog": "Onthoudt het affiliateprogramma.",
       "tdaff": "Onthoudt welke affiliate de bezoeker heeft doorgestuurd.",
       "tdclid_sn": "Koppelt een klik op een affiliatelink aan een conversie.",
-      "TRADEDOUBLER": "Onthoudt de klik op een affiliatelink om de verkoop toe te wijzen."
+      "TRADEDOUBLER": "Onthoudt de klik op een affiliatelink om de verkoop toe te wijzen.",
+      "sGuid": "Onthoudt de affiliateklik om een verkoop toe te wijzen."
     },
     "machine": true
   },
@@ -6551,7 +6640,8 @@
       "TTS_*": "Onthoudt de klik op een affiliatelink om de verkoop toe te wijzen.",
       "__tgdat*": "Onthoudt de klik op een affiliatelink om de verkoop toe te wijzen.",
       "__tdat*": "Onthoudt de klik op een affiliatelink om de verkoop toe te wijzen.",
-      "__bctdat": "Bewaart gegevens van een klik."
+      "__bctdat": "Bewaart gegevens van een klik.",
+      "uf": "Meet weergaven, klikken en conversies."
     },
     "machine": true
   },
@@ -6642,7 +6732,13 @@
   "trustpilot": {
     "purpose": "Toont beoordelingen van Trustpilot.",
     "country": "EU en VS",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "TrustboxSplitTest_*": "Onthoudt de TrustBox A/B-testgroep van de bezoeker."
+    },
+    "lifetimes": {
+      "TrustboxSplitTest_*": "Bepaald door de dienst"
+    }
   },
   "trustpilot-invitations": {
     "purpose": "Vraagt klanten hun aankoop te beoordelen.",
@@ -6662,7 +6758,8 @@
       "tp-shown-*": "Onthoudt bekeken meldingen en campagnes.",
       "tp-submitted-*": "Koppelt verzonden activiteit aan de bezoeker.",
       "tp-widgets-closed": "Onthoudt campagnes die de bezoeker heeft gesloten.",
-      "tp-analytics-captured": "Voorkomt dat dezelfde analyseweergave dubbel wordt geteld."
+      "tp-analytics-captured": "Voorkomt dat dezelfde analyseweergave dubbel wordt geteld.",
+      "tp-*": "Volgt het aantal bezoekers dat in een analysemelding wordt getoond."
     },
     "machine": true
   },
@@ -6767,7 +6864,10 @@
   "userpilot": {
     "purpose": "Toont productrondleidingen en introductietips.",
     "country": "VS (EU-VS Data Privacy Framework) of EU",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "userpilot_cs": "Behoudt de sessie over subdomeinen heen."
+    }
   },
   "usersnap": {
     "purpose": "Verzamelt feedback en foutmeldingen.",
@@ -6836,7 +6936,10 @@
   "vg-wort": {
     "purpose": "Telt hoe vaak teksten worden gelezen, zodat auteurs worden betaald.",
     "country": "EU (Duitsland)",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "srp": "Voorkomt dubbele leestellingen binnen een sessie."
+    }
   },
   "viafoura": {
     "purpose": "Sluit reacties, livechat en polls voor uitgevers in.",
@@ -7004,9 +7107,15 @@
       "_webpushrPageViews": "Telt paginaweergaven vóór het verzoek om pushmeldingen.",
       "_webpushrSubscriberID": "Onthoudt het pushabonnement op HTTP-sites.",
       "_webpushrEndPoint": "Bewaart het eindpunt van het pushabonnement.",
-      "_webpushrLastVisit": "Onthoudt het laatste bezoek van de abonnee."
+      "_webpushrLastVisit": "Onthoudt het laatste bezoek van de abonnee.",
+      "_webpushrEmailAction": "Onthoudt of de bezoeker het verzoek voor e-mailaanmelding heeft gebruikt of verzonden.",
+      "_webpushrTopicInterval": "Beperkt hoe vaak het verzoek voor voorkeuren van pushonderwerpen wordt getoond."
     },
-    "machine": true
+    "machine": true,
+    "country": "VS",
+    "lifetimes": {
+      "_webpushrTopicInterval": "Ingesteld in site-instellingen"
+    }
   },
   "webwinkelkeur": {
     "purpose": "Toont een keurmerk en klantbeoordelingen.",
@@ -7029,7 +7138,9 @@
       "WG_CHOOSE_ORIGINAL": "Onthoudt de keuze voor de oorspronkelijke taal.",
       "wglang": "Onthoudt de voorkeurstaal.",
       "wg_checkout_*": "Behoudt de taal tijdens het afrekenen bij Shopify.",
-      "wg-private-mode": "Onthoudt de voorbeeldmodus voor vertalingen."
+      "wg-private-mode": "Onthoudt de voorbeeldmodus voor vertalingen.",
+      "weglot_wp_rocket_cache": "Zorgt voor compatibiliteit met WP Rocket-cache bij automatisch doorsturen.",
+      "weglot_allow_private": "Maakt het bekijken van besloten of niet-gepubliceerde vertaalde pagina's mogelijk."
     },
     "machine": true
   },
@@ -7128,7 +7239,8 @@
   },
   "wolfram-cloud": {
     "purpose": "Toont ingesloten interactieve notebooks.",
-    "machine": true
+    "machine": true,
+    "country": "VS"
   },
   "wompi": {
     "purpose": "Verwerkt online betalingen.",
@@ -7140,7 +7252,10 @@
   "wonderpush": {
     "purpose": "Verstuurt pushmeldingen in de browser.",
     "country": "EU (België)",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "WonderPushInstallationId": "Slaat de installatie-ID op voor winkelwagenherinneringen."
+    }
   },
   "woocommerce-attribution": {
     "purpose": "Bewaart bij de bestelling waar het bezoek vandaan kwam.",
@@ -7317,7 +7432,8 @@
       "_ym_isad": "Detecteert advertentieblokkers.",
       "_ym_visorc*": "Voegt paginaweergaven samen tot één opname.",
       "_ym_metrika_enabled": "Controleert of cookies werken.",
-      "_ym_hostIndex": "Beperkt het aantal verzoeken."
+      "_ym_hostIndex": "Beperkt het aantal verzoeken.",
+      "_ym_fa": "Identificeert bezoekers samen met _ym_uid."
     },
     "machine": true
   },
@@ -7429,9 +7545,15 @@
       "zc_cmp": "Koppelt een formulierbezoek aan een e-mailcampagne.",
       "ZCAMPAIGN_CSRF_TOKEN": "Beschermt formulierinzendingen tegen vervalsing.",
       "zmpncc": "Houdt de formulierdienst veilig.",
-      "zfccn": "Houdt de formulierdienst veilig."
+      "zfccn": "Houdt de formulierdienst veilig.",
+      "zc_suc": "Onthoudt voltooide aanmeldformulieren.",
+      "zc_cu": "Onderscheidt bezoekers van elkaar.",
+      "zc_wa": "Volgt de voortgang van formulieraanmeldingen."
     },
-    "machine": true
+    "machine": true,
+    "lifetimes": {
+      "zc_cu": "Meer dan 10 jaar"
+    }
   },
   "zoho-desk": {
     "purpose": "Biedt een helpcentrum en supportwidget.",

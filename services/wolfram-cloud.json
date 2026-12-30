@@ -1,19 +1,20 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "wolfram-cloud",
-  "version": 2,
+  "version": 3,
   "name": "Wolfram Cloud",
-  "provider": "",
+  "provider": "Wolfram Research, Inc.",
   "category": "media",
   "purpose": "Shows embedded interactive notebooks.",
   "privacyUrl": "https://legal.wolfram.com/privacy/wolfram-privacy-policy/",
-  "dataCountry": "",
+  "dataCountry": "USA",
   "legalBasis": "consent",
   "match": {
     "hosts": [
       "www.wolframcloud.com/obj/",
       "www.wolframcloud.com/object/",
-      "unpkg.com/wolfram-notebook-embedder"
+      "unpkg.com/wolfram-notebook-embedder",
+      "www.wolframcdn.com/notebook-embedder"
     ],
     "inline": [
       "WolframNotebookEmbedder.embed("
@@ -50,9 +51,12 @@
     "https://wordpress.org/documentation/article/wolfram-embed/",
     "https://wordpress.org/plugins/wolfram-notebook-embedder/",
     "https://plugins.svn.wordpress.org/wolfram-notebook-embedder/trunk/",
-    "https://www.wolframcloud.com/oembed?url=https%3A%2F%2Fwww.wolframcloud.com%2Fobj%2F4beadfbb-84dd-4b26-87b6-bcd30b9abd65&format=json",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/wolfram-notebook-embedder/trunk/WneBlock.php",
+    "https://plugins.svn.wordpress.org/wolfram-notebook-embedder/trunk/WneQuicktag.php",
+    "https://www.wolframcdn.com/notebook-embedder/0.3/wolfram-notebook-embedder.min.js",
+    "https://www.wolfram.com/legal/terms/wolfram-cloud/"
   ],
-  "checked": "2026-12-23"
+  "checked": "2026-12-30"
 }

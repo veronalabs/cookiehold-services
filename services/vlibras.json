@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "vlibras",
-  "version": 1,
+  "version": 2,
   "name": "VLibras",
   "provider": "",
   "category": "functional",
@@ -23,7 +23,11 @@
     ]
   },
   "cookies": [],
-  "storage": [],
+  "storage": [
+    "@vlibras-widget",
+    "@vlibras/player",
+    "@vlibras-theme"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -49,7 +53,8 @@
     "https://wordpress.org/plugins/vlibras-widget/",
     "https://plugins.svn.wordpress.org/vlibras-widget/trunk/",
     "https://plugins.svn.wordpress.org/vlibras-widget/trunk/index.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://cdn.jsdelivr.net/gh/spbgovbr-vlibras/vlibras-portal@v7.12.3/app/vlibras-initial-CMx6VRWn.js"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }
