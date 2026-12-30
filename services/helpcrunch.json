@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "helpcrunch",
-  "version": 1,
+  "version": 2,
   "name": "HelpCrunch",
   "provider": "HelpCrunch Corporation",
   "category": "functional",
@@ -35,10 +35,16 @@
       "name": "hc-visitor-hash",
       "lifetime": "1 year",
       "purpose": "Counts automatic chat messages and pop-ups."
+    },
+    {
+      "name": "hc-logout",
+      "lifetime": "1 year",
+      "purpose": "Marks logout errors to clear auth data on reload."
     }
   ],
   "storage": [
-    "hc-visitor-hash"
+    "hc-visitor-hash",
+    "helpcrunch:*"
   ],
   "consentMode": {
     "google": false,
@@ -62,7 +68,10 @@
     "https://embed.helpcrunch.com/sdk-code.js",
     "https://wordpress.org/plugins/helpcrunch-live-chat/",
     "https://plugins.svn.wordpress.org/helpcrunch-live-chat/trunk/helpcrunch.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://docs.helpcrunch.com/en/chat-widget-sdk/data-storage-and-privacy",
+    "https://embed.helpcrunch.com/sdk.js",
+    "https://embed.helpcrunch.com/revisions/2026.1223.1838/sdk-code.js"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }

@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "hello-bar",
-  "version": 1,
+  "version": 2,
   "name": "Hello Bar",
   "provider": "Hello Bar LLC",
   "category": "marketing",
   "purpose": "Shows promotional bars and pop-ups.",
   "privacyUrl": "https://www.hellobar.com/privacy-policy/",
-  "dataCountry": "",
+  "dataCountry": "USA and other countries",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -21,7 +21,9 @@
     "hbs_*",
     "hb_form_session_id",
     "_hb_gam_*",
-    "_hbs_session_started_at"
+    "_hbs_session_started_at",
+    "hbuid",
+    "hbglc_*"
   ],
   "consentMode": {
     "google": false,
@@ -50,5 +52,5 @@
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

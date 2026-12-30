@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "gtranslate",
-  "version": 1,
+  "version": 2,
   "name": "GTranslate",
   "provider": "GTranslate Inc.",
   "category": "functional",
@@ -17,7 +17,13 @@
       "window.gtranslateSettings"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "gt_auto_switch",
+      "lifetime": "30 days",
+      "purpose": "Remembers that browser-language auto-redirect ran."
+    }
+  ],
   "storage": [
     "__GT_TRANSLATE_LANGS",
     "gt_autoswitch"
@@ -51,5 +57,5 @@
     "https://wordpress.org/plugins/google-language-translator/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }

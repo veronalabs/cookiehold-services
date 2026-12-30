@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "ecwid",
-  "version": 1,
+  "version": 2,
   "name": "Ecwid",
   "provider": "Ecwid, Inc.",
   "category": "functional",
@@ -50,6 +50,16 @@
       "name": "__eca_v_id_",
       "lifetime": "365 days",
       "purpose": "Tells visitors apart for store analytics."
+    },
+    {
+      "name": "ecwid-shopping-cart-recently-viewed",
+      "lifetime": "1 month",
+      "purpose": "Remembers recently viewed store products."
+    },
+    {
+      "name": "ec_store_dynamic_css",
+      "lifetime": "Session",
+      "purpose": "Stores the storefront dynamic stylesheet URL."
     }
   ],
   "storage": [
@@ -80,7 +90,9 @@
     "https://wordpress.org/plugins/ecwid-shopping-cart/",
     "https://plugins.svn.wordpress.org/ecwid-shopping-cart/trunk/",
     "https://plugins.svn.wordpress.org/ecwid-shopping-cart/trunk/ecwid-shopping-cart.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/ecwid-shopping-cart/trunk/js/recently-viewed-common.js",
+    "https://plugins.svn.wordpress.org/ecwid-shopping-cart/trunk/js/frontend.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

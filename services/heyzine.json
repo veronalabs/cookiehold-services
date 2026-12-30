@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "heyzine",
-  "version": 1,
+  "version": 2,
   "name": "Heyzine",
   "provider": "Heyzine Flipbooks SL",
   "category": "media",
@@ -25,7 +25,10 @@
     "heyzine-draw-settings",
     "heyzine-form-lead-*",
     "heyzine-reader-id",
-    "hz_cache_*"
+    "hz_cache_*",
+    "heyzine-highlights-*",
+    "heyzine-drawings-*",
+    "heyzine-input-*"
   ],
   "consentMode": {
     "google": false,
@@ -50,5 +53,5 @@
     "https://wordpress.org/plugins/pdf-flipbook-heyzine/",
     "https://plugins.svn.wordpress.org/pdf-flipbook-heyzine/trunk/pdf-flipbook-heyzine.php"
   ],
-  "checked": "2026-12-23"
+  "checked": "2026-12-30"
 }

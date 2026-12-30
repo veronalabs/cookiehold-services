@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "emailoctopus",
-  "version": 1,
+  "version": 2,
   "name": "EmailOctopus",
   "provider": "Three Hearts Digital Ltd",
   "category": "marketing",
@@ -15,7 +15,13 @@
       "emailoctopus.com/bundles/emailoctopuslist/"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "eoForm_*",
+      "lifetime": "Varies by form",
+      "purpose": "Remembers when a form was last shown."
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -34,13 +40,13 @@
     "https://emailoctopus.com/legal/subprocessors",
     "https://emailoctopus.com/legal/terms",
     "https://help.emailoctopus.com/article/250-how-to-create-a-pop-up-form",
-    "https://eocampaign1.com/form/XXX-XXX-XXX-XXX.js",
     "https://wordpress.org/plugins/emailoctopus/",
     "https://plugins.svn.wordpress.org/emailoctopus/trunk/emailoctopus.php",
     "https://plugins.svn.wordpress.org/emailoctopus/trunk/src/Form.php",
     "https://plugins.svn.wordpress.org/emailoctopus/trunk/public/build/legacy-frontend.js",
     "https://www.dataprivacyframework.gov/list",
-    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://help.emailoctopus.com/article/482-privacy-common-questions"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

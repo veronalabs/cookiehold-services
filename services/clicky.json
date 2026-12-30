@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "clicky",
-  "version": 1,
+  "version": 2,
   "name": "Clicky",
   "provider": "Roxr Software Ltd",
   "category": "statistics",
@@ -45,6 +45,26 @@
       "name": "_cky_ignore",
       "lifetime": "1 year",
       "purpose": "Excludes the site owner's own visits."
+    },
+    {
+      "name": "_first_pageview",
+      "lifetime": "10 minutes",
+      "purpose": "Marks the first page view of a visit."
+    },
+    {
+      "name": "_referrer_og",
+      "lifetime": "30 days",
+      "purpose": "Stores the external referrer for traffic attribution."
+    },
+    {
+      "name": "_utm_og",
+      "lifetime": "30 days",
+      "purpose": "Stores UTM campaign parameters for attribution."
+    },
+    {
+      "name": "_custom_data_*",
+      "lifetime": "30 days",
+      "purpose": "Caches custom tracking data during a visitor session."
     }
   ],
   "storage": [],
@@ -76,5 +96,5 @@
     "https://plugins.svn.wordpress.org/clicky/trunk/clicky.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

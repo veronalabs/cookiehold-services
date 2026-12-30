@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "clickcease",
-  "version": 1,
+  "version": 2,
   "name": "ClickCease",
   "provider": "CHEQ AI Technologies (2018) Ltd.",
   "category": "marketing",
   "purpose": "Detects fraudulent ad clicks.",
   "privacyUrl": "https://cheq.ai/website-privacy-policy/",
-  "dataCountry": "EU and USA",
+  "dataCountry": "Israel, EU and USA",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -22,6 +22,11 @@
   "cookies": [
     {
       "name": "_cheq_rti_en",
+      "lifetime": "Set by the service",
+      "purpose": "Helps detect bots and fraudulent visits."
+    },
+    {
+      "name": "_cheq_rti",
       "lifetime": "Set by the service",
       "purpose": "Helps detect bots and fraudulent visits."
     }
@@ -54,8 +59,6 @@
     "https://cheq.ai/data-processing-agreement/",
     "https://cheq.ai/cookie-policy/",
     "https://www.clickcease.com/monitor/stat.js",
-    "https://support.clickcease.com/hc/en-us/articles/11197184791313-Installing-ClickCease-Tracking-Code-on-a-WordPress-Based-Website-Manual-Installation",
-    "https://support.clickcease.com/hc/en-us/articles/11197138066449-ClickCease-Sub-Processors",
     "https://wordpress.org/plugins/clickcease-click-fraud-protection/",
     "https://plugins.svn.wordpress.org/clickcease-click-fraud-protection/trunk/clickcease.php",
     "https://plugins.svn.wordpress.org/clickcease-click-fraud-protection/trunk/classes/enums.php",
@@ -65,5 +68,5 @@
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://www.clickcease.com/press.html"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "arcgis",
-  "version": 1,
+  "version": 2,
   "name": "ArcGIS",
   "provider": "Environmental Systems Research Institute, Inc.",
   "category": "media",
@@ -12,7 +12,13 @@
   "match": {
     "hosts": [
       "arcgis.com/apps",
-      "js.arcgis.com"
+      "js.arcgis.com",
+      "storymaps.arcgis.com/embed/view"
+    ],
+    "frames": [
+      "arcg.is",
+      "experience.arcgis.com",
+      "storymaps.arcgis.com"
     ]
   },
   "cookies": [],
@@ -42,7 +48,10 @@
     "https://www.dataprivacyframework.gov/list",
     "https://wordpress.org/plugins/embed-webmap/",
     "https://plugins.svn.wordpress.org/embed-webmap/trunk/",
-    "https://plugins.svn.wordpress.org/embed-webmap/trunk/embed-webmap.php"
+    "https://plugins.svn.wordpress.org/embed-webmap/trunk/embed-webmap.php",
+    "https://experience.arcgis.com/",
+    "https://doc.arcgis.com/en/experience-builder/latest/configure-widgets/share-widget.htm",
+    "https://storymaps.arcgis.com/embed/view"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "crowdsignal",
-  "version": 1,
+  "version": 2,
   "name": "Crowdsignal",
   "provider": "Aut O’Mattic A8C Ireland Ltd.",
   "category": "functional",
   "purpose": "Shows embedded polls, surveys and ratings.",
   "privacyUrl": "https://automattic.com/privacy/",
-  "dataCountry": "",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -16,13 +16,18 @@
       "app.crowdsignal.com/survey.js",
       "polldaddy.com/survey.js",
       "polldaddy.com/js/rating/",
-      "crowdsignal.net"
+      "crowdsignal.net",
+      "api.crowdsignal.com",
+      "polls.polldaddy.com"
     ],
     "inline": [
       "var pd_tags",
       "polldaddy.add(",
       "polldaddy.com/survey.js",
       "PDRTJS_settings_"
+    ],
+    "frames": [
+      "survey.fm"
     ]
   },
   "cookies": [
@@ -35,9 +40,16 @@
       "name": "pd_embed_*",
       "lifetime": "2 days",
       "purpose": "Limits repeat popup displays."
+    },
+    {
+      "name": "cs-poll-*",
+      "lifetime": "1 year",
+      "purpose": "Prevents repeat votes on block polls."
     }
   ],
-  "storage": [],
+  "storage": [
+    "cs-nps-views-*"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -48,7 +60,13 @@
       "polldaddy/polldaddy.php",
       "crowdsignal-forms/crowdsignal-forms.php"
     ],
-    "handles": []
+    "handles": [
+      "crowdsignal-forms-poll",
+      "crowdsignal-forms-vote",
+      "crowdsignal-forms-applause",
+      "crowdsignal-forms-feedback",
+      "crowdsignal-forms-nps"
+    ]
   },
   "sources": [
     "https://crowdsignal.com/support/using-custom-tags-to-track-poll-votes/",
@@ -67,7 +85,13 @@
     "https://wordpress.org/plugins/polldaddy/",
     "https://wordpress.org/plugins/crowdsignal-forms/",
     "https://wordpress.org/documentation/article/crowdsignal-embed/",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/crowdsignal-forms/trunk/build/poll.js",
+    "https://plugins.svn.wordpress.org/crowdsignal-forms/trunk/build/vote.js",
+    "https://plugins.svn.wordpress.org/crowdsignal-forms/trunk/build/applause.js",
+    "https://plugins.svn.wordpress.org/crowdsignal-forms/trunk/build/nps.js",
+    "https://plugins.svn.wordpress.org/crowdsignal-forms/trunk/includes/frontend/class-crowdsignal-forms-blocks.php",
+    "https://plugins.svn.wordpress.org/crowdsignal-forms/trunk/includes/frontend/class-crowdsignal-forms-blocks-assets.php"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

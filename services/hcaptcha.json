@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "hcaptcha",
-  "version": 3,
+  "version": 4,
   "name": "hCaptcha",
   "provider": "Intuition Machines, Inc.",
   "category": "functional",
@@ -24,9 +24,52 @@
       "name": "hc_accessibility",
       "lifetime": "Up to 30 days",
       "purpose": "Enables hCaptcha's accessibility mode."
+    },
+    {
+      "name": "eael_login_error_*",
+      "lifetime": "Session",
+      "purpose": "Passes the login form error across redirect."
+    },
+    {
+      "name": "hcaptcha_support_candy_chat",
+      "lifetime": "15 minutes",
+      "purpose": "Signals when SupportCandy chatbot needs hCaptcha."
+    },
+    {
+      "name": "hcaptcha_content_protection",
+      "lifetime": "5 minutes",
+      "purpose": "Stores temporary verification for protected content.",
+      "httpOnly": true
+    },
+    {
+      "name": "hcaptcha_content_protection_session",
+      "lifetime": "Session",
+      "purpose": "Binds protected content verification to the session.",
+      "httpOnly": true
+    },
+    {
+      "name": "hcap_memberpress_signup_*",
+      "lifetime": "Session",
+      "purpose": "Verifies MemberPress signup payment attempts.",
+      "httpOnly": true
+    },
+    {
+      "name": "hcap_wpf_session_*",
+      "lifetime": "Session",
+      "purpose": "Identifies the session for WPForms file uploads.",
+      "httpOnly": true
+    },
+    {
+      "name": "hcaptcha_postpass_*",
+      "lifetime": "Up to 10 days",
+      "purpose": "Verifies captcha proof for password-protected posts.",
+      "httpOnly": true
     }
   ],
-  "storage": [],
+  "storage": [
+    "hcap_uj_e",
+    "hcaptcha-fst-token:*"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -41,7 +84,15 @@
   "sources": [
     "https://www.hcaptcha.com/privacy",
     "https://wordpress.org/plugins/hcaptcha-for-forms-and-more/",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://hcaptcha.com/1/api.js",
+    "https://plugins.svn.wordpress.org/hcaptcha-for-forms-and-more/trunk/src/php/ProtectContent/ProtectContent.php",
+    "https://plugins.svn.wordpress.org/hcaptcha-for-forms-and-more/trunk/src/php/SupportCandy/Chatbot.php",
+    "https://plugins.svn.wordpress.org/hcaptcha-for-forms-and-more/trunk/src/php/EssentialAddons/Base.php",
+    "https://plugins.svn.wordpress.org/hcaptcha-for-forms-and-more/trunk/src/php/MemberPress/SignupGrant.php",
+    "https://plugins.svn.wordpress.org/hcaptcha-for-forms-and-more/trunk/src/php/WPForms/Upload.php",
+    "https://plugins.svn.wordpress.org/hcaptcha-for-forms-and-more/trunk/src/php/WP/PasswordProtected.php",
+    "https://plugins.svn.wordpress.org/hcaptcha-for-forms-and-more/trunk/assets/js/hcaptcha-fst.js"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

@@ -1,23 +1,27 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "chatbase",
-  "version": 1,
+  "version": 2,
   "name": "Chatbase",
   "provider": "Chatbase Inc.",
   "category": "functional",
   "purpose": "Answers visitor questions with an AI chatbot.",
-  "privacyUrl": "https://www.chatbase.co/legal/privacy",
+  "privacyUrl": "https://www.chatbase.com/legal/privacy",
   "dataCountry": "USA",
   "legalBasis": "consent",
   "match": {
     "hosts": [
       "chatbase.co/embed.min.js",
       "chatbase.co/chatbot-iframe/",
-      "chatbase.co/api/embed/"
+      "chatbase.co/api/embed/",
+      "chatbase.com/embed.min.js",
+      "chatbase.com/chatbot-iframe/",
+      "chatbase.com/api/embed/"
     ],
     "inline": [
       "window.chatbase(\"getState\")",
-      "embeddedChatbotConfig"
+      "embeddedChatbotConfig",
+      "window.chatbase('getState')"
     ]
   },
   "cookies": [
@@ -29,7 +33,9 @@
   ],
   "storage": [
     "chatbase_traffic_roll_*",
-    "message_bubbles_have_been_shown"
+    "message_bubbles_have_been_shown",
+    "chatbase_chatted_*",
+    "chatbase_proactive_messages_*"
   ],
   "consentMode": {
     "google": false,
@@ -43,18 +49,20 @@
     "handles": []
   },
   "sources": [
-    "https://www.chatbase.co/docs/developer-guides/javascript-embed",
-    "https://www.chatbase.co/docs/developer-guides/website-integration/iframe",
-    "https://chatbase.co/docs/user-guides/integrations/wordpress",
     "https://www.chatbase.co/embed.min.js",
-    "https://www.chatbase.co/legal/privacy",
-    "https://www.chatbase.co/legal/dpa",
-    "https://www.chatbase.co/legal/cookie-policy",
-    "https://chatbase.co/docs/faq/faq",
-    "https://chatbase.co/docs/user-guides/chatbot/models-comparison",
     "https://wordpress.org/plugins/chatbase/",
     "https://plugins.svn.wordpress.org/chatbase/trunk/chatbase.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.chatbase.com/docs/developer-guides/website-integration/chat-bubble",
+    "https://www.chatbase.com/docs/developer-guides/website-integration/iframe",
+    "https://www.chatbase.com/docs/user-guides/integrations/wordpress",
+    "https://www.chatbase.com/embed.min.js",
+    "https://eu.chatbase.com/embed.min.js",
+    "https://www.chatbase.com/legal/privacy",
+    "https://www.chatbase.com/legal/dpa",
+    "https://www.chatbase.com/legal/cookie-policy",
+    "https://www.chatbase.com/docs/faq/faq",
+    "https://www.chatbase.com/docs/user-guides/chatbot/models-comparison"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }
