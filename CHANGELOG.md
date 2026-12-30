@@ -2,6 +2,10 @@
 
 Every release, newest first. Sites pick up a release within a week.
 
+## 1.24.1 (2026-12-30)
+
+- Verify seven vendor integrations and preserve opt-out choices (#370)
+
 ## 1.24.0 (2026-12-30)
 
 - Fix catalog metadata, broken URLs, lifetimes, and housekeeping (#368)
