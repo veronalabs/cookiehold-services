@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "callrail",
-  "version": 1,
+  "version": 2,
   "name": "CallRail",
   "provider": "CallRail, LLC",
   "category": "marketing",
@@ -17,7 +17,28 @@
       "cdn.callrail.com/companies/"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "calltrk_referrer",
+      "lifetime": "6 months",
+      "purpose": "Stores the referring URL for call attribution."
+    },
+    {
+      "name": "calltrk_landing",
+      "lifetime": "6 months",
+      "purpose": "Stores the landing page URL for call attribution."
+    },
+    {
+      "name": "calltrk_session_id",
+      "lifetime": "6 months",
+      "purpose": "Identifies the visitor session for call tracking."
+    },
+    {
+      "name": "calltrk_fcid",
+      "lifetime": "6 months",
+      "purpose": "Identifies the visitor across visits for call tracking."
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -41,14 +62,11 @@
     "https://support.callrail.com/hc/en-us/articles/5711641928077-Installing-CallRail-s-WordPress-plugin",
     "https://apidocs.callrail.com/",
     "https://www.callrail.com/legal/dpa/",
-    "https://cdn.callrail.com/companies/183570817/5706dbe6dc972c634a65/12/swap.js",
-    "https://cdn.callrail.com/companies/411892629/1dbf0fc11eabdc04483a/12/swap.js",
-    "https://cdn.callrail.com/companies/785622206/81fbf538633804b8dea6/12/swap.js",
     "https://wordpress.org/plugins/callrail-phone-call-tracking/",
     "https://plugins.svn.wordpress.org/callrail-phone-call-tracking/trunk/callrail.php",
     "https://www.dataprivacyframework.gov/list",
     "https://github.com/jkwakman/Open-Cookie-Database",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

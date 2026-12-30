@@ -126,7 +126,9 @@
     "purpose": "Affiche des formulaires d’inscription à la newsletter.",
     "country": "UE (Espagne)",
     "cookies": {
-      "cookie_acm_*": "Contrôle quand les formulaires d’inscription réapparaissent."
+      "cookie_acm_*": "Contrôle quand les formulaires d’inscription réapparaissent.",
+      "id_acb_ctmer": "Identifie l’acheteur pour la récupération de panier abandonné.",
+      "id_acb_cart": "Identifie le panier pour la récupération de panier abandonné."
     },
     "lifetimes": {
       "cookie_acm_*": "Varie selon le formulaire"
@@ -144,11 +146,16 @@
       "ADCELLpid*": "Mémorise le clic d’affiliation pour attribuer la vente.",
       "ADCELLspid*": "Mémorise le clic d’affiliation pour attribuer la vente.",
       "ADCELLvpid*": "Mémorise une vue de publicité pour attribuer la vente.",
-      "adcell_loyalty": "Mémorise une recommandation d’un affilié de fidélité."
+      "adcell_loyalty": "Mémorise une recommandation d’un affilié de fidélité.",
+      "adcell": "Mémorise le clic d’affiliation pour attribuer la vente.",
+      "adcell_bid": "Identifie le visiteur pour attribuer les ventes d’affiliation.",
+      "adcell_vc": "Mémorise une vue de publicité pour attribuer la vente.",
+      "ADCELLjh*": "Enregistre le parcours éditeur entre clics et vues de publicité."
     },
     "lifetimes": {
       "ADCELLpid*": "Selon le programme d’affiliation",
-      "ADCELLvpid*": "Selon le programme d’affiliation"
+      "ADCELLvpid*": "Selon le programme d’affiliation",
+      "ADCELLjh*": "Selon le programme d’affiliation"
     },
     "machine": true
   },
@@ -189,7 +196,8 @@
       "_aid": "Mémorise le clic d’affiliation pour attribuer la vente.",
       "tagtag_aid": "Mémorise le clic d’affiliation pour attribuer la vente.",
       "_ttgclid": "Relie un clic publicitaire à une vente d’affiliation.",
-      "tt_deduplication_cookie": "Mémorise la dernière source de trafic payant."
+      "tt_deduplication_cookie": "Mémorise la dernière source de trafic payant.",
+      "_tagtag_gclid": "Relie un clic sur une publicité à une vente d’affiliation."
     },
     "machine": true
   },
@@ -322,7 +330,9 @@
     "purpose": "Mesure les performances du site.",
     "country": "UE et États-Unis",
     "cookies": {
-      "BOOMR_CONSENT": "Mémorise le consentement à la mesure des performances."
+      "BOOMR_CONSENT": "Mémorise le consentement à la mesure des performances.",
+      "RT": "Mesure les temps de chargement des pages et suit la session.",
+      "BA": "Mémorise les résultats des tests de bande passante et de latence."
     },
     "machine": true
   },
@@ -563,12 +573,18 @@
   "avis-verifies": {
     "purpose": "Affiche les avis et notes des clients.",
     "country": "UE/EEE et autres pays non précisés",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "netreviews_helpful": "Mémorise les votes d’utilité du visiteur sur les avis produits."
+    }
   },
   "aweber": {
     "purpose": "Affiche des formulaires d’inscription à la newsletter.",
     "country": "États-Unis (Cadre de protection des données UE-États-Unis)",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "awt_": "Mesure les visites du site issues des campagnes par e-mail."
+    }
   },
   "awin": {
     "purpose": "Suit les ventes issues de liens d’affiliation.",
@@ -680,7 +696,9 @@
       "_BEAMER_LAST_UPDATE_*": "Enregistre la dernière vérification des mises à jour.",
       "_BEAMER_LAST_POST_SHOWN_*": "Mémorise le dernier aperçu d’annonce affiché.",
       "_BEAMER_LAST_PUSH_PROMPT_INTERACTION_*": "Mémorise la dernière interaction avec l’invite push.",
-      "_BEAMER_SOUND_PLAYED_*": "Mémorise si le son de notification a été joué."
+      "_BEAMER_SOUND_PLAYED_*": "Mémorise si le son de notification a été joué.",
+      "_BEAMER_FILTER_BY_URL_*": "Mémorise s’il faut filtrer les publications du fil par URL de page.",
+      "_BEAMER_NPS_LAST_SHOWN_*": "Enregistre quand l’enquête d’avis a été affichée pour la dernière fois."
     },
     "machine": true
   },
@@ -902,7 +920,11 @@
   "brevo": {
     "purpose": "Suit les visites et affiche formulaires d’inscription et discussion.",
     "country": "UE (France et Belgique), États-Unis (Cadre de protection des données UE-États-Unis) et Inde",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "BrevoConversations.chatOpened.*": "Mémorise si le widget de discussion a été ouvert.",
+      "BrevoConversations.*": "Mémorise l’état du visiteur dans la discussion si localStorage est indisponible."
+    }
   },
   "brightcove": {
     "purpose": "Affiche des vidéos embarquées.",
@@ -993,7 +1015,13 @@
   "callrail": {
     "purpose": "Suit les campagnes marketing qui génèrent des appels.",
     "country": "États-Unis",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "calltrk_referrer": "Mémorise l’URL référente pour l’attribution des appels.",
+      "calltrk_landing": "Mémorise l’URL de la page d’arrivée pour l’attribution des appels.",
+      "calltrk_session_id": "Identifie la session du visiteur pour le suivi des appels.",
+      "calltrk_fcid": "Identifie le visiteur d’une visite à l’autre pour le suivi des appels."
+    }
   },
   "calltrackingmetrics": {
     "purpose": "Suit les campagnes marketing qui génèrent des appels.",
@@ -1184,7 +1212,8 @@
       "cjuser": "Identifie les visiteurs pour attribuer les ventes aux affiliés.",
       "cjUser": "Identifie les visiteurs pour attribuer les ventes aux affiliés.",
       "cjevent_*": "Mémorise le clic d’affiliation ayant mené à une vente.",
-      "cjconsent": "Mémorise le choix de consentement du visiteur."
+      "cjconsent": "Mémorise le choix de consentement du visiteur.",
+      "cjevent": "Mémorise le clic d’affiliation ayant mené à une vente."
     },
     "machine": true
   },
@@ -1259,12 +1288,14 @@
   },
   "clickcease": {
     "purpose": "Détecte les clics frauduleux sur les publicités.",
-    "country": "UE et États-Unis",
+    "country": "Israël, UE et États-Unis",
     "cookies": {
-      "_cheq_rti_en": "Aide à détecter les robots et les visites frauduleuses."
+      "_cheq_rti_en": "Aide à détecter les robots et les visites frauduleuses.",
+      "_cheq_rti": "Aide à détecter les robots et les visites frauduleuses."
     },
     "lifetimes": {
-      "_cheq_rti_en": "Défini par le service"
+      "_cheq_rti_en": "Défini par le service",
+      "_cheq_rti": "Défini par le service"
     },
     "machine": true
   },
@@ -1280,7 +1311,11 @@
       "_heatmaps_g2g_*": "Mémorise si une visite est choisie pour les cartes de chaleur.",
       "_no_tracky_*": "Réduit les requêtes de suivi pour les visites filtrées.",
       "_cky_osa": "Authentifie le widget d’analyse du propriétaire sur le site.",
-      "_cky_ignore": "Exclut les visites du propriétaire du site."
+      "_cky_ignore": "Exclut les visites du propriétaire du site.",
+      "_first_pageview": "Indique la première page vue d’une visite.",
+      "_referrer_og": "Mémorise le site référent externe pour l’attribution du trafic.",
+      "_utm_og": "Mémorise les paramètres UTM de campagne pour l’attribution.",
+      "_custom_data_*": "Met en cache des données de suivi personnalisées pendant la session du visiteur."
     },
     "lifetimes": {
       "_cky_osa": "30 jours (90 jours via proxy)"
@@ -1545,7 +1580,14 @@
       "_ce.clock_data": "Synchronise l’horloge.",
       "_ce.clock_event": "Limite les requêtes d’horloge.",
       "cebs": "Conserve la session en cours.",
-      "cebsp_": "Conserve la session en cours."
+      "cebsp_": "Conserve la session en cours.",
+      "_CEFT": "Mémorise les attributions aux tests A/B.",
+      "ce_server_side_ab": "Mémorise les attributions aux tests A/B côté serveur.",
+      "_ce.seg.targeting": "Mémorise les données de ciblage par segment pendant la session.",
+      "ceft_variant_override": "Mémorise les attributions d’aperçu des tests A/B.",
+      "_ceir": "Identifie les visiteurs qui reviennent.",
+      "_cer.v": "Identifie les visiteurs qui reviennent.",
+      "_ce.irv": "Identifie les visiteurs qui reviennent pendant une session."
     },
     "machine": true
   },
@@ -1573,12 +1615,14 @@
     "purpose": "Affiche des sondages, enquêtes et notes embarqués.",
     "cookies": {
       "PD_poll_*": "Empêche les votes répétés.",
-      "pd_embed_*": "Limite les affichages répétés de fenêtres surgissantes."
+      "pd_embed_*": "Limite les affichages répétés de fenêtres surgissantes.",
+      "cs-poll-*": "Empêche les votes répétés dans les sondages par bloc."
     },
     "lifetimes": {
       "PD_poll_*": "30 jours (configurable)"
     },
-    "machine": true
+    "machine": true,
+    "country": "États-Unis (Cadre de protection des données UE-États-Unis) et autres pays"
   },
   "culqi": {
     "purpose": "Traite les paiements en ligne et prévient la fraude.",
@@ -1659,7 +1703,10 @@
     "cookies": {
       "DCI": "Mémorise le clic d’affiliation pour attribuer la vente.",
       "PDC": "Mémorise le clic d’affiliation pour attribuer la vente.",
-      "dci": "Mémorise le clic d’affiliation pour attribuer la vente."
+      "dci": "Mémorise le clic d’affiliation pour attribuer la vente.",
+      "ci_*": "Mémorise le clic d’affiliation pour attribuer la vente.",
+      "ca_*": "Mémorise le clic d’affiliation pour attribuer la vente.",
+      "si_*": "Mémorise le clic d’affiliation pour attribuer la vente."
     },
     "machine": true
   },
@@ -1753,7 +1800,11 @@
   "disqus": {
     "purpose": "Affiche la section des commentaires.",
     "country": "États-Unis, Inde et Philippines",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "disqus_unique": "Mesure les visiteurs anonymes pour les statistiques internes.",
+      "__jid": "Mémorise un identifiant d’impression pour la session en cours."
+    }
   },
   "dlocal": {
     "purpose": "Traite les paiements en ligne.",
@@ -1876,7 +1927,10 @@
       "egc_lifetime_*": "Limite la fréquence d’affichage d’un message marketing.",
       "eg_params": "Mémorise les paramètres de campagne et la page d’origine.",
       "key_egoi_data": "Identifie le contact pour le suivi marketing.",
-      "key_egoi_client": "Mémorise le compte E-goi utilisé pour le suivi."
+      "key_egoi_client": "Mémorise le compte E-goi utilisé pour le suivi.",
+      "_pk_Subscriber.*": "Identifie le contact abonné.",
+      "_pk_CampaignId.*": "Mémorise la campagne marketing qui a amené le visiteur.",
+      "_pk_ListId.*": "Mémorise la liste de contacts E-goi associée au visiteur."
     },
     "machine": true
   },
@@ -1908,7 +1962,9 @@
       "ec-user-response*": "Mémorise le consentement aux cookies et sa date.",
       "PSecwid__utm__storagePSutm__data*": "Mémorise les données de campagne pour l’analyse de la boutique.",
       "__eca_s_id_": "Regroupe les visites pour l’analyse de la boutique.",
-      "__eca_v_id_": "Distingue les visiteurs pour l’analyse de la boutique."
+      "__eca_v_id_": "Distingue les visiteurs pour l’analyse de la boutique.",
+      "ecwid-shopping-cart-recently-viewed": "Mémorise les produits de la boutique récemment consultés.",
+      "ec_store_dynamic_css": "Mémorise l’URL de la feuille de style dynamique de la boutique."
     },
     "lifetimes": {
       "ec-user-response*": "180 jours (UE/Royaume-Uni/Suisse) ; 365 jours"
@@ -1948,7 +2004,13 @@
   "emailoctopus": {
     "purpose": "Affiche des formulaires d’inscription à la newsletter par e-mail.",
     "country": "UE (principalement Irlande), États-Unis et autres pays",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "eoForm_*": "Mémorise la date du dernier affichage d’un formulaire."
+    },
+    "lifetimes": {
+      "eoForm_*": "Varie selon le formulaire"
+    }
   },
   "emarsys": {
     "purpose": "Suit les visites pour personnaliser le marketing.",
@@ -1983,7 +2045,17 @@
   },
   "equalweb": {
     "purpose": "Propose des outils d’accessibilité pour le site.",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "INDhideAccBtn": "Mémorise si le visiteur a masqué le bouton d’accessibilité.",
+      "_UserReference": "Mémorise la référence de session du widget.",
+      "HostMasterID": "Mémorise l’identifiant d’hôte du widget d’accessibilité."
+    },
+    "lifetimes": {
+      "INDhideAccBtn": "Défini par le service",
+      "_UserReference": "Défini par le service",
+      "HostMasterID": "Défini par le service"
+    }
   },
   "etermin": {
     "purpose": "Permet aux visiteurs de prendre rendez-vous en ligne.",
@@ -2162,7 +2234,9 @@
       "_fprom_track": "Mémorise l’identifiant d’une visite d’affiliation.",
       "_fprom_code": "Mémorise l’affilié qui a envoyé le visiteur.",
       "_fprom_signup": "Enregistre l’inscription d’un visiteur envoyé par un affilié.",
-      "_fprom_sale": "Enregistre l’achat d’un visiteur envoyé par un affilié."
+      "_fprom_sale": "Enregistre l’achat d’un visiteur envoyé par un affilié.",
+      "_fprom_landing_url": "Enregistre l’URL de la page d’arrivée pour l’attribution des parrainages.",
+      "_fprom_landing_referrer": "Enregistre l’URL référente pour l’attribution des parrainages."
     },
     "lifetimes": {
       "_fprom_tid": "60 jours par défaut",
@@ -2401,7 +2475,13 @@
   "getresponse": {
     "purpose": "Affiche des formulaires d’inscription et suit les visites.",
     "country": "États-Unis et Canada ; UE (Pologne) uniquement avec les offres MAX EU",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "gaVisitorUuid": "Distingue les visiteurs.",
+      "gaIsValuable": "Indique si le visiteur est identifié.",
+      "gaVisitorEId": "Mémorise un identifiant haché d’e-mail du visiteur.",
+      "gr4wp_cart_id": "Suit le panier du visiteur pour la récupération de panier abandonné."
+    }
   },
   "getsitecontrol": {
     "purpose": "Affiche des formulaires d’inscription et des fenêtres promotionnelles.",
@@ -2519,7 +2599,10 @@
     "purpose": "Affiche des formulaires, des agendas de réservation et une discussion.",
     "country": "États-Unis et Inde",
     "cookies": {
-      "lc_session_*": "Conserve la session de visite."
+      "lc_session_*": "Conserve la session de visite.",
+      "v2_contact_session_*": "Conserve l’identifiant de session du contact.",
+      "v2_user_session_event_*": "Mémorise l’empreinte de la session.",
+      "v3_first_session_event_*": "Mémorise l’attribution au premier contact de la visite."
     },
     "machine": true
   },
@@ -2545,7 +2628,10 @@
     "country": "Monde entier",
     "cookies": {
       "__gads": "Diffusion et mesure des publicités.",
-      "__gpi": "Diffusion et mesure des publicités."
+      "__gpi": "Diffusion et mesure des publicités.",
+      "__eoi": "Protège contre la fraude et les abus.",
+      "TESTCOOKIESENABLED": "Vérifie si le navigateur prend en charge les cookies.",
+      "FCNEC": "Mesure l’interaction avec le message de consentement."
     },
     "machine": true
   },
@@ -2715,7 +2801,10 @@
   "gtranslate": {
     "purpose": "Traduit la page dans d’autres langues.",
     "country": "États-Unis et UE",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "gt_auto_switch": "Mémorise l’exécution de la redirection selon la langue du navigateur."
+    }
   },
   "gumlet": {
     "purpose": "Affiche des vidéos embarquées.",
@@ -2744,7 +2833,14 @@
     "country": "États-Unis et autres pays",
     "cookies": {
       "hmt_id": "Statistiques du service et prise en charge de l’accessibilité.",
-      "hc_accessibility": "Active le mode d’accessibilité de hCaptcha."
+      "hc_accessibility": "Active le mode d’accessibilité de hCaptcha.",
+      "eael_login_error_*": "Transmet l’erreur du formulaire de connexion après redirection.",
+      "hcaptcha_support_candy_chat": "Indique quand le robot de discussion SupportCandy nécessite hCaptcha.",
+      "hcaptcha_content_protection": "Mémorise la vérification temporaire du contenu protégé.",
+      "hcaptcha_content_protection_session": "Lie la vérification du contenu protégé à la session.",
+      "hcap_memberpress_signup_*": "Vérifie les tentatives de paiement lors de l’inscription MemberPress.",
+      "hcap_wpf_session_*": "Identifie la session pour les téléversements de fichiers WPForms.",
+      "hcaptcha_postpass_*": "Vérifie la preuve captcha pour les articles protégés par mot de passe."
     },
     "machine": true
   },
@@ -2772,7 +2868,8 @@
   },
   "hello-bar": {
     "purpose": "Affiche des barres promotionnelles et des fenêtres surgissantes.",
-    "machine": true
+    "machine": true,
+    "country": "États-Unis et autres pays"
   },
   "helloasso": {
     "purpose": "Gère les dons et les paiements de cotisations.",
@@ -2789,7 +2886,8 @@
     "cookies": {
       "device-source": "Mémorise la page sur laquelle la discussion s’est chargée.",
       "device-referrer": "Mémorise la page d’où vient le visiteur.",
-      "hc-visitor-hash": "Compte les messages de discussion automatiques et les fenêtres contextuelles."
+      "hc-visitor-hash": "Compte les messages de discussion automatiques et les fenêtres contextuelles.",
+      "hc-logout": "Signale les erreurs de déconnexion pour effacer les données d’authentification au rechargement."
     },
     "machine": true
   },

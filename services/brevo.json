@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "brevo",
-  "version": 1,
+  "version": 2,
   "name": "Brevo",
   "provider": "Brevo SAS",
   "category": "marketing",
@@ -24,8 +24,22 @@
       "BrevoConversationsID"
     ]
   },
-  "cookies": [],
-  "storage": [],
+  "cookies": [
+    {
+      "name": "BrevoConversations.chatOpened.*",
+      "lifetime": "1 hour",
+      "purpose": "Remembers whether the chat widget was opened."
+    },
+    {
+      "name": "BrevoConversations.*",
+      "lifetime": "1 year",
+      "purpose": "Stores chat visitor state when localStorage is unavailable."
+    }
+  ],
+  "storage": [
+    "BrevoConversations.*",
+    "formIdRecapcha"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -55,7 +69,9 @@
     "https://help.brevo.com/hc/en-us/articles/208771869-Create-a-sign-up-form-in-Brevo",
     "https://plugins.svn.wordpress.org/mailin/trunk/sendinblue.php",
     "https://plugins.svn.wordpress.org/woocommerce-sendinblue-newsletter-subscription/trunk/woocommerce-sendinblue.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://conversations-widget.brevo.com/brevo-conversations.js",
+    "https://plugins.svn.wordpress.org/mailin/trunk/js/mailin-front.js"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }

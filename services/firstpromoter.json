@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "firstpromoter",
-  "version": 1,
+  "version": 2,
   "name": "FirstPromoter",
   "provider": "Igil Webs SRL",
   "category": "marketing",
@@ -19,7 +19,8 @@
       "w.fpr = w.fpr || function",
       "fpr(\"init\"",
       "fpr(\"referral\"",
-      "fpr('referral'"
+      "fpr('referral'",
+      "fpr('init'"
     ]
   },
   "cookies": [
@@ -63,6 +64,18 @@
       "name": "_fprom_sale",
       "lifetime": "60 days by default",
       "purpose": "Records that a referred visitor bought."
+    },
+    {
+      "name": "_fprom_landing_url",
+      "lifetime": "30 days",
+      "purpose": "Records the landing page URL for referral attribution.",
+      "httpOnly": true
+    },
+    {
+      "name": "_fprom_landing_referrer",
+      "lifetime": "30 days",
+      "purpose": "Records the referring URL for referral attribution.",
+      "httpOnly": true
     }
   ],
   "storage": [],
@@ -86,14 +99,14 @@
     "https://docs.firstpromoter.com/guides/proxy-setup",
     "https://docs.firstpromoter.com/integrations/tracking/platform/wordpress",
     "https://help.firstpromoter.com/en/articles/8971305-how-to-set-up-and-configure-a-campaign",
-    "https://firstpromoter.com/gdpr",
     "https://firstpromoter.com/privacy",
     "https://www.iubenda.com/privacy-policy/45807771/legal",
     "https://cdn.firstpromoter.com/fpr.js",
     "https://cdn.firstpromoter.com/fprom.js",
     "https://wordpress.org/plugins/firstpromoter/",
     "https://plugins.svn.wordpress.org/firstpromoter/trunk/",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/firstpromoter/trunk/firstpromoter.php"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }

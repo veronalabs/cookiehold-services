@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "akamai-mpulse",
-  "version": 1,
+  "version": 2,
   "name": "Akamai mPulse",
   "provider": "",
   "category": "statistics",
@@ -24,6 +24,16 @@
       "name": "BOOMR_CONSENT",
       "lifetime": "1 year",
       "purpose": "Remembers consent to performance measurement."
+    },
+    {
+      "name": "RT",
+      "lifetime": "7 days",
+      "purpose": "Measures page load times and tracks the session."
+    },
+    {
+      "name": "BA",
+      "lifetime": "7 days",
+      "purpose": "Stores bandwidth and latency test results."
     }
   ],
   "storage": [
@@ -60,5 +70,5 @@
     "https://plugins.svn.wordpress.org/mpulse-real-user-measurement/trunk/",
     "https://plugins.svn.wordpress.org/mpulse-real-user-measurement/trunk/mpulse-real-user-measurement.php"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

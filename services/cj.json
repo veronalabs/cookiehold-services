@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "cj",
-  "version": 1,
+  "version": 2,
   "name": "CJ Affiliate",
   "provider": "Epsilon International UK Ltd",
   "category": "marketing",
@@ -67,6 +67,11 @@
       "name": "cjconsent",
       "lifetime": "13 months",
       "purpose": "Remembers the visitor's consent choice."
+    },
+    {
+      "name": "cjevent",
+      "lifetime": "13 months",
+      "purpose": "Remembers the affiliate click that led to a sale."
     }
   ],
   "storage": [
@@ -92,8 +97,6 @@
     "https://docs.cj.com/docs/universal-tag",
     "https://docs.cj.com/docs/universal-tag-implementation.md",
     "https://docs.cj.com/docs/http-cookie.md",
-    "https://docs.cj.com/docs/pub-onloadtracking.md",
-    "https://docs.cj.com/docs/pub-onclicktracking.md",
     "https://docs.cj.com/docs/woocommerce-plugin.md",
     "https://www.mczbf.com/tags/11111/tag.js",
     "https://plugins.svn.wordpress.org/cj-affiliate-network-integration/trunk/cjapi_tracking.php",
@@ -102,7 +105,10 @@
     "https://wordpress.org/plugins/cj-affiliate-network-integration/",
     "https://wordpress.org/plugins/code-for-cj-affiliate-network/",
     "https://plugins.svn.wordpress.org/code-for-cj-affiliate-network/trunk/cj-tracking.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://docs.cj.com/docs/on-load-tracking.md",
+    "https://docs.cj.com/docs/on-click-tracking.md",
+    "https://plugins.svn.wordpress.org/code-for-cj-affiliate-network/trunk/gravity-forms/gravity-forms-old.php"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

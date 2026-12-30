@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "gohighlevel",
-  "version": 3,
+  "version": 4,
   "name": "HighLevel",
   "provider": "HighLevel LLC",
   "category": "marketing",
@@ -25,11 +25,32 @@
       "name": "lc_session_*",
       "lifetime": "1 day",
       "purpose": "Keeps the visit session."
+    },
+    {
+      "name": "v2_contact_session_*",
+      "lifetime": "Up to 1 year",
+      "purpose": "Keeps the contact session identifier."
+    },
+    {
+      "name": "v2_user_session_event_*",
+      "lifetime": "Session",
+      "purpose": "Stores the session fingerprint."
+    },
+    {
+      "name": "v3_first_session_event_*",
+      "lifetime": "30 minutes",
+      "purpose": "Stores first-touch visit attribution."
     }
   ],
   "storage": [
     "lc_session_*",
-    "v2_contact_session_*"
+    "v2_contact_session_*",
+    "_ud",
+    "v2_history",
+    "v2_history_*",
+    "v2_session_history_*",
+    "v2_user_session_event_*",
+    "v3_first_session_event_*"
   ],
   "consentMode": {
     "google": false,
@@ -61,5 +82,5 @@
     "https://plugins.svn.wordpress.org/leadconnector/trunk/config.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-12"
+  "checked": "2026-12-30"
 }

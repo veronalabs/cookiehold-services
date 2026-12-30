@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "bazaarvoice",
-  "version": 1,
+  "version": 2,
   "name": "Bazaarvoice",
   "provider": "Bazaarvoice, Inc.",
   "category": "media",
@@ -53,7 +53,7 @@
     },
     {
       "name": "BVBRANDSID",
-      "lifetime": "30 minutes",
+      "lifetime": "Session",
       "purpose": "Measures interactions during a browsing session."
     }
   ],
@@ -65,9 +65,12 @@
   "placeholder": "generic",
   "wordpress": {
     "plugins": [
-      "integration-for-baazarvoice/wp-baazarvoice.php"
+      "integration-for-baazarvoice/wp-baazarvoice.php",
+      "codex-bvwp/codex-bvwp.php"
     ],
-    "handles": []
+    "handles": [
+      "bv-ratings"
+    ]
   },
   "sources": [
     "https://www.bazaarvoice.com/legal/privacy-policy/",
@@ -83,7 +86,9 @@
     "https://wordpress.org/plugins/codex-bvwp/",
     "https://plugins.svn.wordpress.org/codex-bvwp/trunk/",
     "https://plugins.svn.wordpress.org/codex-bvwp/trunk/codex-bvwp.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/integration-for-baazarvoice/trunk/inc/js/reviews.js",
+    "https://plugins.svn.wordpress.org/codex-bvwp/trunk/public/class-codex-bvwp-public.php"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

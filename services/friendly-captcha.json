@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "friendly-captcha",
-  "version": 1,
+  "version": 2,
   "name": "Friendly Captcha",
   "provider": "Friendly Captcha GmbH",
   "category": "essential",
@@ -13,7 +13,9 @@
     "hosts": [
       "frcapi.com",
       "cdn.jsdelivr.net/npm/@friendlycaptcha/sdk",
-      "cdn.jsdelivr.net/npm/friendly-challenge"
+      "cdn.jsdelivr.net/npm/friendly-challenge",
+      "api.friendlycaptcha.com",
+      "eu-api.friendlycaptcha.eu"
     ],
     "inline": [
       "new friendlyChallenge.WidgetInstance(",
@@ -49,7 +51,9 @@
     "https://wordpress.org/plugins/friendly-captcha/",
     "https://plugins.svn.wordpress.org/friendly-captcha/trunk/",
     "https://plugins.svn.wordpress.org/friendly-captcha/trunk/friendly-captcha.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://developer.friendlycaptcha.com/docs/v1/guides/eu-endpoint",
+    "https://plugins.svn.wordpress.org/friendly-captcha/trunk/public/widgets.php"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

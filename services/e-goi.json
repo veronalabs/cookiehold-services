@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "e-goi",
-  "version": 1,
+  "version": 2,
   "name": "E-goi",
   "provider": "E-goi, Lda",
   "category": "marketing",
@@ -46,6 +46,21 @@
       "name": "key_egoi_client",
       "lifetime": "30 days",
       "purpose": "Remembers the E-goi account used for tracking."
+    },
+    {
+      "name": "_pk_Subscriber.*",
+      "lifetime": "13 months",
+      "purpose": "Identifies the subscribed contact."
+    },
+    {
+      "name": "_pk_CampaignId.*",
+      "lifetime": "6 months",
+      "purpose": "Remembers the marketing campaign that referred the visitor."
+    },
+    {
+      "name": "_pk_ListId.*",
+      "lifetime": "13 months",
+      "purpose": "Remembers the E-goi contact list associated with the visitor."
     }
   ],
   "storage": [
@@ -78,5 +93,5 @@
     "https://plugins.svn.wordpress.org/smart-marketing-for-wp/trunk/public/includes/TrackingEngageSDK.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

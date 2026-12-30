@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "adcell",
-  "version": 2,
+  "version": 3,
   "name": "ADCELL",
   "provider": "Firstlead GmbH",
   "category": "marketing",
@@ -38,11 +38,33 @@
       "name": "adcell_loyalty",
       "lifetime": "30 days",
       "purpose": "Remembers a loyalty affiliate referral."
+    },
+    {
+      "name": "adcell",
+      "lifetime": "90 days",
+      "purpose": "Remembers the affiliate click to credit a sale."
+    },
+    {
+      "name": "adcell_bid",
+      "lifetime": "90 days",
+      "purpose": "Identifies the visitor to credit affiliate sales.",
+      "httpOnly": true
+    },
+    {
+      "name": "adcell_vc",
+      "lifetime": "1 day",
+      "purpose": "Remembers an ad view to credit a sale."
+    },
+    {
+      "name": "ADCELLjh*",
+      "lifetime": "Depends on affiliate program",
+      "purpose": "Records the publisher journey across ad clicks and views."
     }
   ],
   "storage": [
     "adcell",
-    "adcell_loyalty"
+    "adcell_loyalty",
+    "adcellBid"
   ],
   "consentMode": {
     "google": false,
@@ -69,7 +91,10 @@
     "https://plugins.svn.wordpress.org/adcell-tracking-und-remarketing/trunk/roleWcAdcellTrackingRenderTracking.php",
     "https://plugins.svn.wordpress.org/adcell-tracking-und-remarketing/trunk/roleWcAdcellTrackingRenderRetargeting.php",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/adcell-tracking-und-remarketing/trunk/includes/class-adcell-bid-store.php",
+    "https://plugins.svn.wordpress.org/adcell-tracking-und-remarketing/trunk/assets/adcell-bid.js",
+    "https://www.adcell.de/agb"
   ],
-  "checked": "2026-12-23"
+  "checked": "2026-12-30"
 }

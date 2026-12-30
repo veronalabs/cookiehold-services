@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "avis-verifies",
-  "version": 1,
+  "version": 2,
   "name": "Avis Vérifiés by Skeepers",
   "provider": "Skeepers SAS",
   "category": "media",
@@ -19,7 +19,13 @@
       "SkeepersBrandWidget.generate("
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "netreviews_helpful",
+      "lifetime": "1 year",
+      "purpose": "Stores the visitor's helpfulness votes on product reviews."
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -48,7 +54,10 @@
     "https://plugins.svn.wordpress.org/netreviews/trunk/",
     "https://plugins.svn.wordpress.org/netreviews/trunk/netreviews.php",
     "https://www.dataprivacyframework.gov/list",
-    "https://www.fevad.com/les-avis-clients-pour-booster-votre-visibilite-e-commerce/"
+    "https://www.fevad.com/les-avis-clients-pour-booster-votre-visibilite-e-commerce/",
+    "https://plugins.svn.wordpress.org/netreviews/trunk/includes/js/netreviewsHelpful.js",
+    "https://plugins.svn.wordpress.org/netreviews/trunk/includes/templates/templateV1.php",
+    "https://plugins.svn.wordpress.org/netreviews/trunk/includes/templates/templateV2.php"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

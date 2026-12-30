@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "disqus",
-  "version": 2,
+  "version": 3,
   "name": "Disqus",
   "provider": "",
   "category": "media",
@@ -19,7 +19,18 @@
       "disqus_shortname"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "disqus_unique",
+      "lifetime": "1 year",
+      "purpose": "Measures anonymous visitors for internal statistics."
+    },
+    {
+      "name": "__jid",
+      "lifetime": "30 minutes",
+      "purpose": "Stores an impression identifier for the current session."
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -30,12 +41,20 @@
     "plugins": [
       "disqus-comment-system/disqus.php"
     ],
-    "handles": []
+    "handles": [
+      "disqus_count",
+      "disqus_embed"
+    ]
   },
   "sources": [
     "https://help.disqus.com/en/articles/1717103-disqus-privacy-policy",
     "https://help.disqus.com/en/articles/1717155-use-of-cookies",
-    "https://wordpress.org/plugins/disqus-comment-system/"
+    "https://wordpress.org/plugins/disqus-comment-system/",
+    "https://c.disquscdn.com/next/embed/lounge.bundle.6ef281c28388501791d06d7bf7bea025.js",
+    "https://plugins.svn.wordpress.org/disqus-comment-system/trunk/public/class-disqus-public.php",
+    "https://plugins.svn.wordpress.org/disqus-comment-system/trunk/includes/class-disqus.php",
+    "https://plugins.svn.wordpress.org/disqus-comment-system/trunk/public/js/comment_count.js",
+    "https://plugins.svn.wordpress.org/disqus-comment-system/trunk/public/js/comment_embed.js"
   ],
-  "checked": "2026-10-27"
+  "checked": "2026-12-30"
 }

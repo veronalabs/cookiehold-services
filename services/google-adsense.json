@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "google-adsense",
-  "version": 4,
+  "version": 5,
   "name": "Google AdSense",
   "provider": "Google Ireland Limited",
   "category": "marketing",
@@ -31,6 +31,21 @@
       "name": "__gpi",
       "lifetime": "13 months",
       "purpose": "Ad delivery and measurement."
+    },
+    {
+      "name": "__eoi",
+      "lifetime": "6 months",
+      "purpose": "Protects against fraud and abuse."
+    },
+    {
+      "name": "TESTCOOKIESENABLED",
+      "lifetime": "60 seconds",
+      "purpose": "Checks whether the browser supports cookies."
+    },
+    {
+      "name": "FCNEC",
+      "lifetime": "365 days",
+      "purpose": "Measures consent message engagement."
     }
   ],
   "storage": [],
@@ -54,7 +69,7 @@
     "https://www.dataprivacyframework.gov/list",
     "https://plugins.svn.wordpress.org/ad-inserter/trunk/ad-inserter.php",
     "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
-    "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611100101/show_ads_impl.js"
+    "https://business.safety.google/static/assets/csv/adcookies.csv"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

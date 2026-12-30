@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "admitad",
-  "version": 1,
+  "version": 2,
   "name": "Admitad",
   "provider": "",
   "category": "marketing",
@@ -44,6 +44,11 @@
       "name": "tt_deduplication_cookie",
       "lifetime": "90 days",
       "purpose": "Remembers the last paid traffic source."
+    },
+    {
+      "name": "_tagtag_gclid",
+      "lifetime": "90 days",
+      "purpose": "Links an advertising click to an affiliate sale."
     }
   ],
   "storage": [
@@ -64,7 +69,6 @@
   },
   "sources": [
     "https://www.admitad.com/privacy/",
-    "https://www.admitad.com/imprint/",
     "https://support.mitgo.com/hc/en-us/articles/33312506659218-Integration-via-tracking-code",
     "https://support.mitgo.com/hc/en-us/articles/33312486924434-Integration-through-an-XML-file",
     "https://www.artfut.com/static/tagtag.min.js",
@@ -75,7 +79,9 @@
     "https://plugins.svn.wordpress.org/admitad-tracking/trunk/",
     "https://plugins.svn.wordpress.org/admitad-tracking/trunk/admitadtracking.php",
     "https://plugins.svn.wordpress.org/admitad-tracking/trunk/admitadtracking.class.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/admitad-tracking/trunk/src/Admitad/AdmitadManager.php",
+    "https://plugins.svn.wordpress.org/admitad-tracking/trunk/src/Admitad/AdmitadParameterStrategy.php"
   ],
-  "checked": "2026-11-14"
+  "checked": "2026-12-30"
 }

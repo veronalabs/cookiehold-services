@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "beamer",
-  "version": 1,
+  "version": 2,
   "name": "Beamer",
   "provider": "Joincube, Inc.",
   "category": "functional",
@@ -62,6 +62,16 @@
       "name": "_BEAMER_SOUND_PLAYED_*",
       "lifetime": "7 days",
       "purpose": "Remembers whether the notification sound was played."
+    },
+    {
+      "name": "_BEAMER_FILTER_BY_URL_*",
+      "lifetime": "19 minutes",
+      "purpose": "Remembers whether to filter feed posts by page URL."
+    },
+    {
+      "name": "_BEAMER_NPS_LAST_SHOWN_*",
+      "lifetime": "300 days",
+      "purpose": "Records when the feedback survey was last shown."
     }
   ],
   "storage": [
@@ -83,7 +93,8 @@
     "https://www.getbeamer.com/terms-of-service",
     "https://app.getbeamer.com/js/beamer-embed.js",
     "https://wordpress.org/plugins/beamer/",
-    "https://plugins.svn.wordpress.org/beamer/trunk/index.php"
+    "https://plugins.svn.wordpress.org/beamer/trunk/index.php",
+    "https://app.getbeamer.com/js/beamer-nps-embed.js"
   ],
-  "checked": "2026-12-23"
+  "checked": "2026-12-30"
 }

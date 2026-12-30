@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "freshchat",
-  "version": 3,
+  "version": 4,
   "name": "Freshchat",
   "provider": "Freshworks Inc.",
   "category": "functional",
@@ -18,7 +18,9 @@
     ]
   },
   "cookies": [],
-  "storage": [],
+  "storage": [
+    "lsds_*"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -36,7 +38,8 @@
     "https://developers.freshchat.com/web-sdk/",
     "https://wordpress.org/plugins/freshchat/",
     "https://www.dataprivacyframework.gov/list",
-    "https://www.freshworks.com/privacy/sub-processor/"
+    "https://www.freshworks.com/privacy/sub-processor/",
+    "https://wchat.freshchat.com/js/widget.js"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }
