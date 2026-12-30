@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "vwo",
-  "version": 3,
+  "version": 4,
   "name": "VWO",
   "provider": "Wingify Software Pvt. Ltd.",
   "category": "statistics",
@@ -11,11 +11,13 @@
   "legalBasis": "consent",
   "match": {
     "hosts": [
-      "visualwebsiteoptimizer.com"
+      "visualwebsiteoptimizer.com",
+      "edge.wingify.net"
     ],
     "inline": [
       "_vwo_code",
-      "_vwo_settings_timer"
+      "_vwo_settings_timer",
+      "_wingify_code"
     ]
   },
   "cookies": [
@@ -78,6 +80,46 @@
       "name": "_wingify_exp_*",
       "lifetime": "Varies by cookie",
       "purpose": "Remembers the test version shown."
+    },
+    {
+      "name": "_vwo",
+      "lifetime": "365 days",
+      "purpose": "Stores Wingify cookies in Safari."
+    },
+    {
+      "name": "_wingify",
+      "lifetime": "365 days",
+      "purpose": "Stores Wingify cookies in Safari."
+    },
+    {
+      "name": "_vis_opt_test_cookie",
+      "lifetime": "Session",
+      "purpose": "Checks whether cookies are enabled."
+    },
+    {
+      "name": "_wingify_test_cookie",
+      "lifetime": "Session",
+      "purpose": "Checks whether cookies are enabled."
+    },
+    {
+      "name": "_vwo_referrer",
+      "lifetime": "15 seconds",
+      "purpose": "Stores the referrer for Split URL tests."
+    },
+    {
+      "name": "_wingify_referrer",
+      "lifetime": "15 seconds",
+      "purpose": "Stores the referrer for Split URL tests."
+    },
+    {
+      "name": "_vwo_uuid_cd",
+      "lifetime": "365 days",
+      "purpose": "Tells visitors apart across domains."
+    },
+    {
+      "name": "_wingify_uuid_cd",
+      "lifetime": "365 days",
+      "purpose": "Tells visitors apart across domains."
     }
   ],
   "storage": [
@@ -87,7 +129,23 @@
     "_vwo_visProps",
     "_wingify_nlsCache",
     "wingifySn",
-    "_wingify_eventHist"
+    "_wingify_eventHist",
+    "_vwo_cD",
+    "_wingify_cD",
+    "vwo_w_*",
+    "wingify_w_*",
+    "_vwo_nls_q_*",
+    "_wingify_nls_q_*",
+    "vwo_apm_sent",
+    "wingify_apm_sent",
+    "_vis_opt_ls*",
+    "_wingify_ls*",
+    "_vwo_eventHistSession",
+    "_vwo_eventHistLastSession",
+    "_vwo_syE",
+    "_wingify_syE",
+    "_vwo_syV",
+    "_wingify_syV"
   ],
   "consentMode": {
     "google": false,
@@ -102,7 +160,9 @@
     "https://help.wingify.com/hc/en-us/articles/58793798517785-Cookies-Stored-by-Wingify",
     "https://help.wingify.com/hc/en-us/articles/58762181710361-Wingify-Local-Storage-Keys",
     "https://wingify.com/privacy-policy/",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://wingify.com/",
+    "https://edge.wingify.net/tag/1271785.js"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

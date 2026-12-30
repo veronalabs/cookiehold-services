@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "meta-pixel",
-  "version": 9,
+  "version": 10,
   "name": "Meta Pixel",
   "provider": "Meta Platforms Ireland Limited",
   "category": "marketing",
@@ -13,7 +13,9 @@
     "hosts": [
       "connect.facebook.net",
       "facebook.com/tr",
-      "capi-automation.s3.us-east-2.amazonaws.com/public/client_js/capiParamBuilder/clientParamBuilder.bundle.js"
+      "capi-automation.s3.us-east-2.amazonaws.com/public/client_js/capiParamBuilder/clientParamBuilder.bundle.js",
+      "cdn.jsdelivr.net/npm/meta-capi-param-builder-clientjs",
+      "unpkg.com/meta-capi-param-builder-clientjs"
     ],
     "inline": [
       "fbq('init'",
@@ -39,6 +41,26 @@
       "lifetime": "90 days",
       "purpose": "Ad delivery.",
       "httpOnly": true
+    },
+    {
+      "name": "pixelcat_id",
+      "lifetime": "1 year",
+      "purpose": "Tells visitors apart."
+    },
+    {
+      "name": "fca_pc_advanced_matching",
+      "lifetime": "Session",
+      "purpose": "Stores customer match data for conversion tracking."
+    },
+    {
+      "name": "fca_pc_woo_add_to_cart",
+      "lifetime": "Session",
+      "purpose": "Tracks add-to-cart events."
+    },
+    {
+      "name": "fca_pc_edd_purchase",
+      "lifetime": "Session",
+      "purpose": "Tracks purchase conversion events."
     }
   ],
   "storage": [],
@@ -74,7 +96,11 @@
     "https://plugins.svn.wordpress.org/pixelyoursite/trunk/facebook-pixel-master.php",
     "https://wordpress.org/plugins/facebook-conversion-pixel/",
     "https://plugins.svn.wordpress.org/facebook-conversion-pixel/trunk/facebook-conversion-pixel.php",
-    "https://plugins.svn.wordpress.org/official-facebook-pixel/trunk/js/facebook_signal.js"
+    "https://plugins.svn.wordpress.org/official-facebook-pixel/trunk/js/facebook_signal.js",
+    "https://plugins.svn.wordpress.org/facebook-for-woocommerce/trunk/facebook-commerce-events-tracker.php",
+    "https://plugins.svn.wordpress.org/facebook-conversion-pixel/trunk/pixel-cat.js",
+    "https://plugins.svn.wordpress.org/facebook-conversion-pixel/trunk/includes/integrations/woo-events.php",
+    "https://plugins.svn.wordpress.org/facebook-conversion-pixel/trunk/includes/integrations/edd-events.php"
   ],
-  "checked": "2026-12-12"
+  "checked": "2026-12-30"
 }

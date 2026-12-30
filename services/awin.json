@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "awin",
-  "version": 2,
+  "version": 3,
   "name": "Awin",
   "provider": "",
   "category": "marketing",
@@ -76,10 +76,27 @@
       "name": "awpv*",
       "lifetime": "Usually 24 hours",
       "purpose": "Records that an ad was seen."
+    },
+    {
+      "name": "bId",
+      "lifetime": "1 year",
+      "purpose": "Identifies the browser across affiliate link clicks."
+    },
+    {
+      "name": "_aw_xid",
+      "lifetime": "1 year",
+      "purpose": "Stores the affiliate ID from the link."
+    },
+    {
+      "name": "_aw_atp",
+      "lifetime": "1 year",
+      "purpose": "Stores the click attribution type parameter."
     }
   ],
   "storage": [
-    "xd_hash"
+    "xd_hash",
+    "awc_store",
+    "sn_store"
   ],
   "consentMode": {
     "google": false,
@@ -108,8 +125,9 @@
     "https://wordpress.org/plugins/awin-advertiser-tracking/",
     "https://plugins.svn.wordpress.org/awin-advertiser-tracking/trunk/",
     "https://www.dataprivacyframework.gov/list",
-    "https://success.awin.com/articles/en_US/Knowledge/how-do-i-install-the-publisher-mastertag",
-    "https://success.awin.com/articles/en_US/Knowledge/How-do-I-install-convert-a-link"
+    "https://success.awin.com/articles/en_US/Knowledge/How-do-I-install-convert-a-link",
+    "https://help.awin.com/docs/understanding-awin-mastertag",
+    "https://help.awin.com/docs/mastertag-tracking"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "pixelyoursite",
-  "version": 2,
+  "version": 3,
   "name": "PixelYourSite",
   "provider": "This website",
   "category": "marketing",
@@ -30,6 +30,11 @@
       "name": "last_pys*",
       "lifetime": "7 days",
       "purpose": "Source and campaign of your last visit."
+    },
+    {
+      "name": "pysAddToCartFragmentId",
+      "lifetime": "90 days",
+      "purpose": "Prevents duplicate add-to-cart tracking on cached fragments."
     }
   ],
   "storage": [
@@ -50,7 +55,8 @@
   "sources": [
     "https://www.pixelyoursite.com/privacy-policy",
     "https://wordpress.org/plugins/pixelyoursite/",
-    "https://plugins.svn.wordpress.org/pixelyoursite/tags/11.4.4/dist/scripts/public.js"
+    "https://plugins.svn.wordpress.org/pixelyoursite/tags/11.4.4/dist/scripts/public.js",
+    "https://plugins.svn.wordpress.org/pixelyoursite/trunk/includes/class-events-manager-ajax_hook.php"
   ],
-  "checked": "2026-11-07"
+  "checked": "2026-12-30"
 }

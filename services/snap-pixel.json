@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "snap-pixel",
-  "version": 4,
+  "version": 5,
   "name": "Snap Pixel",
   "provider": "Snap Inc.",
   "category": "marketing",
@@ -27,6 +27,21 @@
     },
     {
       "name": "_scid_r",
+      "lifetime": "Up to 13 months",
+      "purpose": "Ad measurement."
+    },
+    {
+      "name": "ScCid",
+      "lifetime": "Session",
+      "purpose": "Stores the ad click."
+    },
+    {
+      "name": "_scsrid",
+      "lifetime": "Up to 13 months",
+      "purpose": "Stores the ad click."
+    },
+    {
+      "name": "_scida",
       "lifetime": "Up to 13 months",
       "purpose": "Ad measurement."
     }
@@ -62,7 +77,10 @@
     "https://wordpress.org/plugins/snapchat-for-woocommerce/",
     "https://plugins.svn.wordpress.org/snapchat-for-woocommerce/trunk/snapchat-for-woocommerce.php",
     "https://plugins.svn.wordpress.org/snapchat-for-woocommerce/tags/1.0.8/includes/Assets.php",
-    "https://plugins.svn.wordpress.org/snapchat-for-woocommerce/tags/1.0.8/js/build/tracking.js"
+    "https://plugins.svn.wordpress.org/snapchat-for-woocommerce/tags/1.0.8/js/build/tracking.js",
+    "https://plugins.svn.wordpress.org/snapchat-for-woocommerce/trunk/js/build/tracking.js",
+    "https://plugins.svn.wordpress.org/snapchat-for-woocommerce/trunk/includes/Assets.php",
+    "https://plugins.svn.wordpress.org/snapchat-for-woocommerce/trunk/includes/Utils/UserIdentifier.php"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

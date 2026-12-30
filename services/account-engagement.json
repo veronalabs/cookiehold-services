@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "account-engagement",
-  "version": 1,
+  "version": 2,
   "name": "Marketing Cloud Account Engagement",
   "provider": "Salesforce, Inc.",
   "category": "marketing",
@@ -13,12 +13,18 @@
     "hosts": [
       "pi.pardot.com",
       "cdn.pardot.com/pd.js",
-      "go.pardot.com"
+      "go.pardot.com",
+      "cdn.pardot.com/pdt.js"
     ],
     "inline": [
       "piHostname",
       ".pardot.com/pd.js",
-      "piAId ="
+      "piAId =",
+      "/pdt.js",
+      "pdt('create'",
+      "pdt(\"create\"",
+      "pdt('sendPageView'",
+      "pdt(\"sendPageView\""
     ]
   },
   "cookies": [
@@ -31,6 +37,16 @@
       "name": "pardot",
       "lifetime": "Session",
       "purpose": "Maintains the active session."
+    },
+    {
+      "name": "visitor_id*",
+      "lifetime": "1 year",
+      "purpose": "Tells visitors apart."
+    },
+    {
+      "name": "lpv*",
+      "lifetime": "30 minutes",
+      "purpose": "Prevents duplicate page view tracking."
     }
   ],
   "storage": [],
@@ -43,7 +59,9 @@
     "plugins": [
       "pardot/pardot.php"
     ],
-    "handles": []
+    "handles": [
+      "pddc"
+    ]
   },
   "sources": [
     "https://help.salesforce.com/s/articleView?id=000312312&language=en_US&type=1",
@@ -57,7 +75,12 @@
     "https://pi.pardot.com/pd.js",
     "https://wordpress.org/plugins/pardot/",
     "https://plugins.svn.wordpress.org/pardot/trunk/pardot.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://pi.pardot.com/pdt.js",
+    "https://cdn.pardot.com/pdt.js",
+    "https://plugins.svn.wordpress.org/pardot/trunk/includes/pardot-template-tags.php",
+    "https://plugins.svn.wordpress.org/pardot/trunk/includes/pardot-plugin-class.php",
+    "https://plugins.svn.wordpress.org/pardot/trunk/js/asyncdc.min.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

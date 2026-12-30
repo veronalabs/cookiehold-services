@@ -1,0 +1,55 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "pretty-links",
+  "version": 1,
+  "name": "Pretty Links",
+  "provider": "This website",
+  "category": "statistics",
+  "purpose": "Tracks clicks on shortened links.",
+  "privacyUrl": "",
+  "dataCountry": "Stays on this website",
+  "legalBasis": "consent",
+  "match": {},
+  "cookies": [
+    {
+      "name": "prli_visitor",
+      "lifetime": "1 year",
+      "purpose": "Identifies a returning visitor across link clicks.",
+      "httpOnly": true
+    },
+    {
+      "name": "prli_click_*",
+      "lifetime": "30 days",
+      "purpose": "Records whether the visitor already clicked a link.",
+      "httpOnly": true
+    },
+    {
+      "name": "prli_dedup_*",
+      "lifetime": "10 seconds",
+      "purpose": "Prevents duplicate click counts within 10 seconds.",
+      "httpOnly": true
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "pretty-link/pretty-link.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://prettylinks.com/docs/cookies-explained/",
+    "https://prettylinks.com/privacy-policy/",
+    "https://wordpress.org/plugins/pretty-link/",
+    "https://plugins.svn.wordpress.org/pretty-link/trunk/pretty-link.php",
+    "https://plugins.svn.wordpress.org/pretty-link/trunk/src/Redirect/Engine.php",
+    "https://plugins.svn.wordpress.org/pretty-link/trunk/src/Redirect/ClickWriter.php",
+    "https://plugins.svn.wordpress.org/pretty-link/trunk/src/Integrations/CookieYes.php"
+  ],
+  "checked": "2026-12-30"
+}
