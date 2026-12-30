@@ -2547,9 +2547,9 @@
       "_ga_*": "Behält den Sitzungsstatus bei.",
       "_gid": "Unterscheidet Besucher.",
       "_gat*": "Begrenzt die Anfragerate.",
-      "_gac_*": "Speichert Daten zu Werbekampagnen.",
       "fca_pc_edd_purchase_ga": "Gibt Kaufdaten an Google Analytics weiter.",
-      "fca_pc_woo_add_to_cart_ga": "Gibt Daten zum Hinzufügen in den Warenkorb an Google Analytics weiter."
+      "fca_pc_woo_add_to_cart_ga": "Gibt Daten zum Hinzufügen in den Warenkorb an Google Analytics weiter.",
+      "_gac_UA-*": "Speichert Daten zu Werbekampagnen."
     },
     "machine": true
   },

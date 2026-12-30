@@ -47,7 +47,7 @@
       "purpose": "Limits the request rate."
     },
     {
-      "name": "_gac_*",
+      "name": "_gac_UA-*",
       "lifetime": "90 days",
       "purpose": "Stores ad campaign data."
     },

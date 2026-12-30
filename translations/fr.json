@@ -2547,9 +2547,9 @@
       "_ga_*": "Conserve l’état de la session.",
       "_gid": "Distingue les visiteurs.",
       "_gat*": "Limite le débit des requêtes.",
-      "_gac_*": "Mémorise les données de campagne publicitaire.",
       "fca_pc_edd_purchase_ga": "Transmet les données d’achat à Google Analytics.",
-      "fca_pc_woo_add_to_cart_ga": "Transmet les données d’ajout au panier à Google Analytics."
+      "fca_pc_woo_add_to_cart_ga": "Transmet les données d’ajout au panier à Google Analytics.",
+      "_gac_UA-*": "Mémorise les données de campagne publicitaire."
     },
     "machine": true
   },
