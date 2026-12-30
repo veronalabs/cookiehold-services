@@ -2,6 +2,15 @@
 
 Every release, newest first. Sites pick up a release within a week.
 
+## 1.24.0 (2026-12-30)
+
+- Fix catalog metadata, broken URLs, lifetimes, and housekeeping (#368)
+- Update non-WordPress service recipes (#367)
+- Update WordPress-backed service recipes (batch B) (#366)
+- Update WordPress-backed service recipes (batch A) (#365)
+- Fix matchers, regional hosts, essential checkout services, and retirements (#364)
+- Update schema storage/cookie regex and fix common catalog services (#363)
+
 ## 1.23.0 (2026-12-29)
 
 - Add 92 service logos (Wave 4: DOM, press/docs, Wikimedia, open packs) (#111)
