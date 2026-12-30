@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "etracker",
-  "version": 1,
+  "version": 2,
   "name": "etracker Analytics",
   "provider": "JustRelate Deutschland GmbH",
   "category": "statistics",
@@ -23,18 +23,8 @@
   "cookies": [
     {
       "name": "_et_coid",
-      "lifetime": "24 months",
+      "lifetime": "720 days (configurable)",
       "purpose": "Tells visitors apart."
-    },
-    {
-      "name": "et_allow_cookies",
-      "lifetime": "180 days",
-      "purpose": "Stores whether etracker may set cookies."
-    },
-    {
-      "name": "et_oi_v2",
-      "lifetime": "180 days",
-      "purpose": "Stores the visitor's tracking opt-out."
     },
     {
       "name": "isSdEnabled",
@@ -44,8 +34,6 @@
   ],
   "storage": [
     "_et_coid",
-    "et_allow_cookies",
-    "et_oi_v2",
     "et_scroll_depth",
     "et_cssSelectors",
     "et_tagManagerEntries",
@@ -73,7 +61,8 @@
     "https://www.etracker.com/en/data-protection-by-etracker/",
     "https://www.etracker.com/en/imprint/",
     "https://wordpress.org/plugins/etracker/",
-    "https://plugins.svn.wordpress.org/etracker/trunk/"
+    "https://plugins.svn.wordpress.org/etracker/trunk/",
+    "https://code.etracker.com/t.js"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }

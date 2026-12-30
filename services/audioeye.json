@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "audioeye",
-  "version": 1,
+  "version": 2,
   "name": "AudioEye",
   "provider": "AudioEye, Inc.",
   "category": "functional",
@@ -13,14 +13,20 @@
     "hosts": [
       "wsv3cdn.audioeye-services.com",
       "wsmcdn.audioeye.com",
-      "wsv3cdn.audioeye.com"
+      "wsv3cdn.audioeye.com",
+      "analytics.audioeye.com/v1/send"
     ],
     "inline": [
       "__AudioEyeSiteHash"
     ]
   },
   "cookies": [],
-  "storage": [],
+  "storage": [
+    "audioeye_at_start_message",
+    "audioeye_reader_settings",
+    "audioeye_module_activation",
+    "audioeye_product_launched"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -45,7 +51,9 @@
     "https://plugins.svn.wordpress.org/accessibility-by-audioeye/trunk/audioeye.php",
     "https://plugins.svn.wordpress.org/accessibility-by-audioeye/trunk/public/class-audioeye-public.php",
     "https://plugins.svn.wordpress.org/accessibility-by-audioeye/trunk/includes/audioeye-functions.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://wsv3cdn.audioeye.com/static-scripts/v2/2026-12-15/loader.bundle.js",
+    "https://wsv3cdn.audioeye.com/static-scripts/v2/2026-12-15/toolbar.bundle.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

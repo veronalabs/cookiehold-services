@@ -388,7 +388,12 @@
     "country": "Stati Uniti (EU-US Data Privacy Framework)",
     "cookies": {
       "ad-id": "Distribuzione degli annunci.",
-      "ad-privacy": "Memorizza la rinuncia agli annunci."
+      "amznAref": "Misura le visite provenienti dagli annunci.",
+      "aatSession": "Raggruppa gli eventi degli annunci per sessione.",
+      "aatToken": "Associa gli eventi degli annunci a un visitatore."
+    },
+    "lifetimes": {
+      "aatToken": "Definita dal servizio"
     },
     "machine": true
   },
@@ -2138,9 +2143,10 @@
     "country": "UE (Germania)",
     "cookies": {
       "_et_coid": "Distingue i visitatori.",
-      "et_allow_cookies": "Memorizza se etracker può impostare cookie.",
-      "et_oi_v2": "Memorizza la rinuncia al tracciamento del visitatore.",
       "isSdEnabled": "Indica se viene misurata la profondità di scorrimento."
+    },
+    "lifetimes": {
+      "_et_coid": "720 giorni (configurabile)"
     },
     "machine": true
   },
@@ -6642,6 +6648,7 @@
   },
   "tap-payments": {
     "purpose": "Elabora i pagamenti online.",
+    "country": "Arabia Saudita per i pagamenti sauditi, con possibili trasferimenti internazionali",
     "machine": true
   },
   "tapfiliate": {
@@ -6794,6 +6801,10 @@
   "toast": {
     "purpose": "Consente di ordinare cibo e buoni regalo o prenotare tavoli.",
     "country": "Stati Uniti, Irlanda, Regno Unito, Canada e altri paesi",
+    "cookies": {
+      "toast-sites-experiment-id": "Mantiene la stessa versione durante un test.",
+      "toast-sites-auth-tooltip-closed*": "Ricorda che il suggerimento di accesso è stato chiuso."
+    },
     "machine": true
   },
   "tock": {
@@ -7379,6 +7390,10 @@
   },
   "wikiloc": {
     "purpose": "Mostra mappe di percorsi incorporate.",
+    "country": "Possibili trasferimenti al di fuori del SEE",
+    "cookies": {
+      "wikiloc_ga4_session_id": "Raggruppa le visite in una sessione di Google Analytics."
+    },
     "machine": true
   },
   "wikimedia-commons": {
