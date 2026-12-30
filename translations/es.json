@@ -5865,10 +5865,7 @@
   "sequra": {
     "purpose": "Ofrece pagos a plazos al realizar el pago.",
     "country": "UE (España) y EE. UU.",
-    "machine": true,
-    "cookies": {
-      "__sequra_afm": "Guarda el ID de clic de afiliado para el seguimiento de comisiones."
-    }
+    "machine": true
   },
   "setmore": {
     "purpose": "Permite reservar citas.",

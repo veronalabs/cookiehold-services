@@ -18,14 +18,7 @@
       "SequraConfiguration"
     ]
   },
-  "cookies": [
-    {
-      "name": "__sequra_afm",
-      "lifetime": "7 days",
-      "purpose": "Stores the affiliate click ID for commission tracking.",
-      "httpOnly": true
-    }
-  ],
+  "cookies": [],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -54,8 +47,7 @@
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://www.dataprivacyframework.gov/list",
     "https://documents.sequra.com/politica-privacidad-comercios",
-    "https://plugins.svn.wordpress.org/sequra/trunk/src/class-plugin.php",
-    "https://plugins.svn.wordpress.org/sequra/trunk/src/Services/Affiliate/class-affiliate-service.php"
+    "https://plugins.svn.wordpress.org/sequra/trunk/src/class-plugin.php"
   ],
   "checked": "2026-12-30"
 }
