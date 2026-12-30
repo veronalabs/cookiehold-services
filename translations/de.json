@@ -97,7 +97,9 @@
     "country": "USA (EU-US Data Privacy Framework) und weitere Länder",
     "cookies": {
       "pi_opt_in*": "Merkt sich die Tracking-Auswahl des Besuchers.",
-      "pardot": "Behält die aktuelle Sitzung bei."
+      "pardot": "Behält die aktuelle Sitzung bei.",
+      "lpv*": "Verhindert doppeltes Tracking von Seitenaufrufen.",
+      "visitor_id*": "Unterscheidet Besucher."
     },
     "machine": true
   },
@@ -581,7 +583,10 @@
       "AwinChannelCookie": "Merkt sich, über welchen Kanal der Besucher kam.",
       "ServerAwinChannelCookie": "Merkt sich, über welchen Kanal der Besucher kam.",
       "AWSESS": "Verhindert, dass dieselbe Anzeige erneut erscheint.",
-      "awpv*": "Erfasst, dass eine Anzeige gesehen wurde."
+      "awpv*": "Erfasst, dass eine Anzeige gesehen wurde.",
+      "_aw_atp": "Speichert den Parameter für die Art der Klick-Zuordnung.",
+      "_aw_xid": "Speichert die Partner-ID aus dem Link.",
+      "bId": "Identifiziert den Browser über Klicks auf Partnerlinks hinweg."
     },
     "lifetimes": {
       "awpv*": "In der Regel 24 Stunden"
@@ -2514,7 +2519,11 @@
     "cookies": {
       "_gcl_au": "Verknüpft Klicks auf Werbung mit Conversions.",
       "_gcl_aw": "Speichert den Klick auf Werbung.",
-      "IDE": "Auslieferung und Messung von Werbung."
+      "IDE": "Auslieferung und Messung von Werbung.",
+      "_gac_gb_*": "Verknüpft Klicks auf Werbung mit Conversions.",
+      "_gcl_ag": "Messung von Werbung.",
+      "_gcl_gb": "Speichert den Klick auf Werbung.",
+      "_gcl_gs": "Speichert den Klick auf Werbung."
     },
     "lifetimes": {
       "IDE": "13–24 Monate (je nach Region)"
@@ -2537,7 +2546,10 @@
       "_ga": "Unterscheidet Besucher.",
       "_ga_*": "Behält den Sitzungsstatus bei.",
       "_gid": "Unterscheidet Besucher.",
-      "_gat*": "Begrenzt die Anfragerate."
+      "_gat*": "Begrenzt die Anfragerate.",
+      "_gac_*": "Speichert Daten zu Werbekampagnen.",
+      "fca_pc_edd_purchase_ga": "Gibt Kaufdaten an Google Analytics weiter.",
+      "fca_pc_woo_add_to_cart_ga": "Gibt Daten zum Hinzufügen in den Warenkorb an Google Analytics weiter."
     },
     "machine": true
   },
@@ -2735,7 +2747,11 @@
     "country": "EU oder USA (gewählte Region); weitere Länder für den Support",
     "cookies": {
       "_hp2_id.*": "Unterscheidet Besucher.",
-      "_hp2_ses_props.*": "Behält die aktuelle Sitzung bei."
+      "_hp2_ses_props.*": "Behält die aktuelle Sitzung bei.",
+      "_hp2_props.*": "Speichert Ereigniseigenschaften.",
+      "_hp5_event_props.*": "Speichert Ereigniseigenschaften.",
+      "_hp5_let.*": "Speichert den Zeitpunkt des letzten Ereignisses.",
+      "_hp5_meta.*": "Unterscheidet Besucher und behält die Sitzung bei."
     },
     "machine": true
   },
@@ -3626,7 +3642,9 @@
       "mailchimp.cart.current_email": "Hält die E-Mail-Adresse des Kunden für den aktuellen Warenkorb fest.",
       "mailchimp_campaign_id": "Merkt sich die E-Mail-Kampagne, über die der Kunde kam.",
       "mailchimp_email_id": "Merkt sich, welche E-Mail der Kunde angeklickt hat.",
-      "mailchimp_landing_site": "Merkt sich die Seite, auf der der Kunde zuerst gelandet ist."
+      "mailchimp_landing_site": "Merkt sich die Seite, auf der der Kunde zuerst gelandet ist.",
+      "mailchimp_cart_token": "Identifiziert den Warenkorb des Kunden für Erinnerungs-E-Mails.",
+      "mailchimp_user_previous_email": "Merkt sich die vorherige E-Mail-Adresse des Kunden für das Warenkorb-Tracking."
     },
     "machine": true
   },
@@ -3674,6 +3692,17 @@
     },
     "lifetimes": {
       "mailmunch_shown_*": "Von der Website festgelegt"
+    },
+    "machine": true
+  },
+  "mailpoet": {
+    "purpose": "Erfasst Besuche von Abonnenten und Verkäufe über E-Mails.",
+    "provider": "Diese Website",
+    "country": "Hosting-Standort der Website; USA bei Nutzung des MailPoet Sending Service",
+    "cookies": {
+      "mailpoet_page_view": "Speichert, wann der Abonnent zuletzt eine Seite aufgerufen hat.",
+      "mailpoet_revenue_tracking": "Verknüpft einen Kauf im Shop mit einem Klick in einer E-Mail.",
+      "mailpoet_subscriber": "Erkennt einen wiederkehrenden E-Mail-Abonnenten."
     },
     "machine": true
   },
@@ -3874,7 +3903,11 @@
     "cookies": {
       "_fbp": "Messung von Werbung.",
       "_fbc": "Speichert den Klick auf Werbung.",
-      "fr": "Auslieferung von Werbung."
+      "fr": "Auslieferung von Werbung.",
+      "fca_pc_advanced_matching": "Speichert Kundendaten zum Abgleich beim Conversion-Tracking.",
+      "fca_pc_edd_purchase": "Erfasst Kauf-Conversion-Ereignisse.",
+      "fca_pc_woo_add_to_cart": "Erfasst Ereignisse beim Hinzufügen in den Warenkorb.",
+      "pixelcat_id": "Unterscheidet Besucher."
     },
     "machine": true
   },
@@ -3917,7 +3950,8 @@
       "_uetsid": "Messung von Werbung.",
       "_uetvid": "Messung von Werbung.",
       "MUID": "Unterscheidet Browser.",
-      "_uetmsclkid": "Speichert den Klick auf Microsoft-Werbung."
+      "_uetmsclkid": "Speichert den Klick auf Microsoft-Werbung.",
+      "_uetclxid": "Speichert den Klick auf Werbung."
     },
     "machine": true
   },
@@ -3936,7 +3970,8 @@
       "MUID": "Unterscheidet Browser.",
       "SM": "Synchronisiert die Microsoft-Browser-ID.",
       "MR": "Meldet, wenn die Microsoft-Browser-ID aktualisiert wird.",
-      "ANONCHK": "Prüft, ob die Microsoft-ID für Werbung genutzt wird."
+      "ANONCHK": "Prüft, ob die Microsoft-ID für Werbung genutzt wird.",
+      "brandagent_attrs": "Speichert Warenkorb-Sitzungsdaten des Shop-Assistenten."
     },
     "machine": true
   },
@@ -4823,7 +4858,8 @@
       "pbid": "Besucher-ID, die mit Werbeereignissen gesendet wird.",
       "pysTrafficSource": "Woher der Besuch kam.",
       "pys_*": "Startseite, Kampagne und Besuchsdetails.",
-      "last_pys*": "Quelle und Kampagne des letzten Besuchs."
+      "last_pys*": "Quelle und Kampagne des letzten Besuchs.",
+      "pysAddToCartFragmentId": "Verhindert doppeltes Warenkorb-Tracking bei zwischengespeicherten Fragmenten."
     },
     "machine": true
   },
@@ -4945,6 +4981,17 @@
       "__Host-pretix_session": "Behält die Ticketshop-Sitzung und den Warenkorb des Besuchers beim Seitenwechsel bei.",
       "pretix_language": "Merkt sich die vom Besucher gewählte Sprache im Ticketshop.",
       "__proxy_session": "Steuert die Kapazität des Ticketshops bei hoher Auslastung auf pretix Hosted."
+    },
+    "machine": true
+  },
+  "pretty-links": {
+    "purpose": "Erfasst Klicks auf gekürzte Links.",
+    "provider": "Diese Website",
+    "country": "Bleibt auf dieser Website",
+    "cookies": {
+      "prli_click_*": "Speichert, ob der Besucher bereits auf einen Link geklickt hat.",
+      "prli_dedup_*": "Verhindert doppelte Klickzählungen innerhalb von 10 Sekunden.",
+      "prli_visitor": "Erkennt einen wiederkehrenden Besucher über Link-Klicks hinweg."
     },
     "machine": true
   },
@@ -5194,7 +5241,11 @@
     "purpose": "Misst Reddit-Werbung.",
     "country": "USA und weitere Länder",
     "cookies": {
-      "_rdt_uuid": "Messung von Werbung."
+      "_rdt_uuid": "Messung von Werbung.",
+      "_rdt_cid": "Speichert die Reddit-Werbeklick-ID zur Zuordnung von Conversions.",
+      "_rdt_em": "Speichert gehashte E-Mail-Daten für den erweiterten Werbeabgleich.",
+      "_rdt_pn": "Speichert gehashte Telefonnummern für den erweiterten Werbeabgleich.",
+      "rdtCid": "Speichert die Reddit-Werbeklick-ID aus der Ziel-URL."
     },
     "machine": true
   },
@@ -5780,7 +5831,10 @@
     "country": "USA und weitere Länder",
     "cookies": {
       "_scid": "Unterscheidet Besucher.",
-      "_scid_r": "Messung von Werbung."
+      "_scid_r": "Messung von Werbung.",
+      "ScCid": "Speichert den Klick auf Werbung.",
+      "_scida": "Messung von Werbung.",
+      "_scsrid": "Speichert den Klick auf Werbung."
     },
     "machine": true
   },
@@ -6320,7 +6374,8 @@
     "cookies": {
       "_ttp": "Messung von Werbung.",
       "ttcsid*": "Messung von Werbung.",
-      "ttclid": "Messung von Werbung."
+      "ttclid": "Messung von Werbung.",
+      "tiktok_ttclid": "Speichert die TikTok-Werbeklick-ID aus der Ziel-URL."
     },
     "machine": true
   },
@@ -6762,7 +6817,15 @@
       "_wingify_ds": "Speichert Besucherdaten für Verhaltensberichte.",
       "_wingify_sn": "Behält die aktuelle Sitzung bei.",
       "_wingify_s": "Zählt die Browser-Sitzungen des Besuchers.",
-      "_wingify_exp_*": "Merkt sich die angezeigte Testvariante."
+      "_wingify_exp_*": "Merkt sich die angezeigte Testvariante.",
+      "_vis_opt_test_cookie": "Prüft, ob Cookies aktiviert sind.",
+      "_vwo": "Speichert Wingify-Cookies in Safari.",
+      "_vwo_referrer": "Speichert den Referrer für Split-URL-Tests.",
+      "_vwo_uuid_cd": "Unterscheidet Besucher domainübergreifend.",
+      "_wingify": "Speichert Wingify-Cookies in Safari.",
+      "_wingify_referrer": "Speichert den Referrer für Split-URL-Tests.",
+      "_wingify_test_cookie": "Prüft, ob Cookies aktiviert sind.",
+      "_wingify_uuid_cd": "Unterscheidet Besucher domainübergreifend."
     },
     "lifetimes": {
       "_vwo_ds": "Über das Konto der Website festgelegt",
@@ -7101,7 +7164,10 @@
     "cookies": {
       "muc_ads": "Messung von Werbung.",
       "guest_id_ads": "Auslieferung von Werbung.",
-      "personalization_id": "Auslieferung von Werbung."
+      "personalization_id": "Auslieferung von Werbung.",
+      "_twclid": "Speichert den Klick auf Werbung.",
+      "_twpid": "Unterscheidet Besucher.",
+      "_twsid": "Erfasst Besuchersitzungen."
     },
     "machine": true
   },
@@ -7177,7 +7243,10 @@
     "cookies": {
       "YSC": "Prüft, dass Anfragen vom Besucher stammen.",
       "VISITOR_INFO1_LIVE": "Videoempfehlungen und Statistiken.",
-      "__Secure-YNID": "Videoeinstellungen und Statistiken."
+      "__Secure-YNID": "Videoeinstellungen und Statistiken.",
+      "PREF": "Speichert Einstellungen für Seitenlayout und Wiedergabe.",
+      "__Secure-ROLLOUT_TOKEN": "Verteilt neue Funktionen schrittweise und misst die Wirkung.",
+      "__Secure-YENID": "Erkennt Spam und Missbrauch und misst die Nutzung."
     },
     "machine": true
   },

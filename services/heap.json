@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "heap",
-  "version": 3,
+  "version": 4,
   "name": "Heap",
   "provider": "Heap Inc.",
   "category": "statistics",
@@ -28,6 +28,26 @@
       "name": "_hp2_ses_props.*",
       "lifetime": "30 minutes",
       "purpose": "Keeps the current session."
+    },
+    {
+      "name": "_hp5_meta.*",
+      "lifetime": "13 months",
+      "purpose": "Tells visitors apart and keeps the session."
+    },
+    {
+      "name": "_hp5_event_props.*",
+      "lifetime": "13 months",
+      "purpose": "Stores event properties."
+    },
+    {
+      "name": "_hp5_let.*",
+      "lifetime": "13 months",
+      "purpose": "Records the last event time."
+    },
+    {
+      "name": "_hp2_props.*",
+      "lifetime": "13 months",
+      "purpose": "Stores event properties."
     }
   ],
   "storage": [],
@@ -46,7 +66,10 @@
     "https://contentsquare.com/privacy-center/services-privacy-policy/",
     "https://contentsquare.com/privacy-center/dpf-certification/",
     "https://www.dataprivacyframework.gov/list",
-    "https://contentsquare.com/privacy-center/subprocessors/"
+    "https://contentsquare.com/privacy-center/subprocessors/",
+    "https://developers.heap.io/docs/frequently-asked-questions.md",
+    "https://developers.heap.io/docs/heapjs-5-changelog.md",
+    "https://cdn.us.heap-api.com/v5/heapjs-static/5.3.20/core/heap.js"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

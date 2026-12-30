@@ -93,9 +93,9 @@
         "properties": {
           "name": {
             "type": "string",
-            "pattern": "^[A-Za-z0-9_.\\-/]+\\*?$",
+            "pattern": "^[A-Za-z0-9_.\\-/%$]+\\*?$",
             "maxLength": 60,
-            "description": "A trailing * matches any suffix. A / is allowed: some services name cookies like paths. Never translated."
+            "description": "A trailing * matches any suffix. /, % and $ are allowed: some services name cookies like paths, URL-encoded keys, or $-prefixed keys. Never translated."
           },
           "lifetime": { "type": "string", "minLength": 1, "maxLength": 30, "description": "For example \"Session\", \"30 minutes\", \"1 year\"." },
           "purpose": { "type": "string", "minLength": 1, "maxLength": 100, "description": "A few plain words, ending with a full stop." },
@@ -105,7 +105,7 @@
     },
     "storage": {
       "type": "array",
-      "items": { "type": "string", "pattern": "^[A-Za-z0-9_.\\-:/]+\\*?$", "maxLength": 60 },
+      "items": { "type": "string", "pattern": "^[A-Za-z0-9_.\\-:/@$]+\\*?$", "maxLength": 60 },
       "uniqueItems": true,
       "description": "localStorage and sessionStorage keys; a trailing * matches any suffix."
     },

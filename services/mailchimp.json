@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "mailchimp",
-  "version": 7,
+  "version": 8,
   "name": "Mailchimp",
   "provider": "The Rocket Science Group LLC",
   "category": "marketing",
@@ -52,6 +52,17 @@
       "name": "mailchimp_landing_site",
       "lifetime": "28 days",
       "purpose": "Remembers the page the shopper first landed on."
+    },
+    {
+      "name": "mailchimp_user_previous_email",
+      "lifetime": "28 days",
+      "purpose": "Remembers the shopper's previous email for cart tracking."
+    },
+    {
+      "name": "mailchimp_cart_token",
+      "lifetime": "28 days",
+      "purpose": "Identifies the shopper's cart for recovery emails.",
+      "httpOnly": true
     }
   ],
   "storage": [],
@@ -84,7 +95,9 @@
     "https://mailchimp.com/help/determine-webpage-signup-location/",
     "https://downloads.mailchimp.com/js/mc-validate.js",
     "https://s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js",
-    "https://github.com/mailchimp/mc-woocommerce/blob/master/includes/class-mailchimp-woocommerce-service.php"
+    "https://github.com/mailchimp/mc-woocommerce/blob/master/includes/class-mailchimp-woocommerce-service.php",
+    "https://plugins.svn.wordpress.org/mailchimp-for-woocommerce/tags/6.4/includes/class-mailchimp-woocommerce-service.php",
+    "https://plugins.svn.wordpress.org/mailchimp-for-woocommerce/tags/6.4/bootstrap.php"
   ],
-  "checked": "2026-12-12"
+  "checked": "2026-12-30"
 }

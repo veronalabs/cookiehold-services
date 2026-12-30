@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "youtube",
-  "version": 6,
+  "version": 7,
   "name": "YouTube",
   "provider": "Google Ireland Limited",
   "category": "media",
@@ -24,17 +24,37 @@
     {
       "name": "YSC",
       "lifetime": "Session",
-      "purpose": "Checks that requests come from the visitor."
+      "purpose": "Checks that requests come from the visitor.",
+      "httpOnly": true
     },
     {
       "name": "VISITOR_INFO1_LIVE",
       "lifetime": "6 months",
-      "purpose": "Video recommendations and statistics."
+      "purpose": "Video recommendations and statistics.",
+      "httpOnly": true
     },
     {
       "name": "__Secure-YNID",
       "lifetime": "6 months",
-      "purpose": "Video preferences and statistics."
+      "purpose": "Video preferences and statistics.",
+      "httpOnly": true
+    },
+    {
+      "name": "__Secure-ROLLOUT_TOKEN",
+      "lifetime": "6 months",
+      "purpose": "Rolls out new features and measures impact.",
+      "httpOnly": true
+    },
+    {
+      "name": "PREF",
+      "lifetime": "8 months",
+      "purpose": "Stores page layout and playback preferences."
+    },
+    {
+      "name": "__Secure-YENID",
+      "lifetime": "13 months",
+      "purpose": "Detects spam and abuse, and measures usage.",
+      "httpOnly": true
     }
   ],
   "storage": [],
@@ -72,5 +92,5 @@
     "https://wordpress.org/plugins/wp-youtube-lyte/",
     "https://plugins.svn.wordpress.org/wp-youtube-lyte/trunk/wp-youtube-lyte.php"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

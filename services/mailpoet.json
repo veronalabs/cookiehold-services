@@ -1,0 +1,54 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
+  "id": "mailpoet",
+  "version": 1,
+  "name": "MailPoet",
+  "provider": "This website",
+  "category": "marketing",
+  "purpose": "Tracks subscriber visits and email sales.",
+  "privacyUrl": "https://automattic.com/privacy/",
+  "dataCountry": "Website hosting location; USA when MailPoet Sending Service is used",
+  "legalBasis": "consent",
+  "match": {},
+  "cookies": [
+    {
+      "name": "mailpoet_subscriber",
+      "lifetime": "10 years",
+      "purpose": "Identifies a returning email subscriber."
+    },
+    {
+      "name": "mailpoet_page_view",
+      "lifetime": "10 years",
+      "purpose": "Records when the subscriber last viewed a page."
+    },
+    {
+      "name": "mailpoet_revenue_tracking",
+      "lifetime": "14 days",
+      "purpose": "Links a store purchase to an email click."
+    }
+  ],
+  "storage": [],
+  "consentMode": {
+    "google": false,
+    "advanced": false
+  },
+  "placeholder": null,
+  "wordpress": {
+    "plugins": [
+      "mailpoet/mailpoet.php"
+    ],
+    "handles": []
+  },
+  "sources": [
+    "https://automattic.com/privacy/",
+    "https://wordpress.org/plugins/mailpoet/",
+    "https://plugins.svn.wordpress.org/mailpoet/trunk/mailpoet.php",
+    "https://plugins.svn.wordpress.org/mailpoet/trunk/lib/Config/PrivacyPolicy.php",
+    "https://plugins.svn.wordpress.org/mailpoet/trunk/lib/Settings/TrackingConfig.php",
+    "https://plugins.svn.wordpress.org/mailpoet/trunk/lib/Statistics/Track/SubscriberCookie.php",
+    "https://plugins.svn.wordpress.org/mailpoet/trunk/lib/Statistics/Track/PageViewCookie.php",
+    "https://plugins.svn.wordpress.org/mailpoet/trunk/lib/Statistics/Track/Clicks.php",
+    "https://plugins.svn.wordpress.org/mailpoet/trunk/lib/Util/Cookies.php"
+  ],
+  "checked": "2026-12-30"
+}

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "microsoft-clarity",
-  "version": 3,
+  "version": 4,
   "name": "Microsoft Clarity",
   "provider": "Microsoft Ireland Operations Limited",
   "category": "statistics",
@@ -54,6 +54,11 @@
       "name": "ANONCHK",
       "lifetime": "10 minutes",
       "purpose": "Checks if the Microsoft ID is used for ads."
+    },
+    {
+      "name": "brandagent_attrs",
+      "lifetime": "2 hours",
+      "purpose": "Stores storefront assistant cart session details."
     }
   ],
   "storage": [
@@ -81,7 +86,9 @@
     "https://raw.githubusercontent.com/microsoft/clarity/master/packages/clarity-js/types/data.d.ts",
     "https://raw.githubusercontent.com/microsoft/clarity/master/packages/clarity-js/src/data/metadata.ts",
     "https://raw.githubusercontent.com/microsoft/clarity/master/packages/clarity-js/src/data/cookie.ts",
-    "https://plugins.svn.wordpress.org/microsoft-clarity/trunk/clarity.php"
+    "https://plugins.svn.wordpress.org/microsoft-clarity/trunk/clarity.php",
+    "https://plugins.svn.wordpress.org/microsoft-clarity/trunk/includes/brandagent-config.php",
+    "https://plugins.svn.wordpress.org/microsoft-clarity/trunk/includes/brandagent-rest-api.php"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

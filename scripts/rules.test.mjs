@@ -35,6 +35,26 @@ test('a valid service passes', () => {
   assert.deepEqual(checkServices(files(service())), []);
 });
 
+test('storage keys allow @ and $ and cookie names allow % and $ while rejecting invalid characters', () => {
+  const valid = service({
+    cookies: [
+      { name: 'crisp-client%2Fsession%2F*', lifetime: '6 months', purpose: 'Stores the chat session.' },
+      { name: '$ice-conf', lifetime: 'Session', purpose: 'Stores widget settings.' },
+    ],
+    storage: ['@vlibras-widget', '@tripetto/runner-*', '$__or__*'],
+  });
+  assert.deepEqual(checkServices(files(valid)), []);
+
+  for (const badCookie of ['bad name', 'a;b', 'a=b', 'a,b']) {
+    const problems = checkServices(files(service({ cookies: [{ name: badCookie, lifetime: 'Session', purpose: 'Test.' }] })));
+    assert.equal(only(problems, '/cookies/0/name').length, 1, badCookie);
+  }
+  for (const badStorage of ['bad key', 'a;b', 'a=b', '<script>']) {
+    const problems = checkServices(files(service({ storage: [badStorage] })));
+    assert.equal(only(problems, '/storage/0').length, 1, badStorage);
+  }
+});
+
 test('WordPress plugin names can use capitals in the main file only', () => {
   const check = (path) => checkServices(files(service({ wordpress: { plugins: [path], handles: [] } })));
   assert.deepEqual(check('zoho-forms/zohoForms.php'), []);

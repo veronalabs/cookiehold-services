@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "google-analytics",
-  "version": 6,
+  "version": 7,
   "name": "Google Analytics",
   "provider": "Google Ireland Limited",
   "category": "statistics",
@@ -45,6 +45,21 @@
       "name": "_gat*",
       "lifetime": "1 minute",
       "purpose": "Limits the request rate."
+    },
+    {
+      "name": "_gac_*",
+      "lifetime": "90 days",
+      "purpose": "Stores ad campaign data."
+    },
+    {
+      "name": "fca_pc_woo_add_to_cart_ga",
+      "lifetime": "Session",
+      "purpose": "Passes add-to-cart data to Google Analytics."
+    },
+    {
+      "name": "fca_pc_edd_purchase_ga",
+      "lifetime": "Session",
+      "purpose": "Passes purchase data to Google Analytics."
     }
   ],
   "storage": [],
@@ -119,7 +134,10 @@
     "https://wordpress.org/plugins/host-analyticsjs-local/",
     "https://plugins.svn.wordpress.org/host-analyticsjs-local/trunk/host-analyticsjs-local.php",
     "https://wordpress.org/plugins/analytics-insights/",
-    "https://plugins.svn.wordpress.org/analytics-insights/trunk/analytics-insights.php"
+    "https://plugins.svn.wordpress.org/analytics-insights/trunk/analytics-insights.php",
+    "https://plugins.svn.wordpress.org/facebook-conversion-pixel/trunk/includes/integrations/woo-events-ga.php",
+    "https://plugins.svn.wordpress.org/facebook-conversion-pixel/trunk/includes/integrations/edd-events-ga.php",
+    "https://plugins.svn.wordpress.org/facebook-conversion-pixel/trunk/pixel-cat.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

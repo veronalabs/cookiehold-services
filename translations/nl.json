@@ -97,7 +97,9 @@
     "country": "VS (EU-VS Data Privacy Framework) en andere landen",
     "cookies": {
       "pi_opt_in*": "Onthoudt de trackingkeuze van de bezoeker.",
-      "pardot": "Houdt de huidige sessie bij."
+      "pardot": "Houdt de huidige sessie bij.",
+      "lpv*": "Voorkomt dubbele tracking van paginaweergaven.",
+      "visitor_id*": "Onderscheidt bezoekers van elkaar."
     },
     "machine": true
   },
@@ -581,7 +583,10 @@
       "AwinChannelCookie": "Onthoudt via welk kanaal de bezoeker kwam.",
       "ServerAwinChannelCookie": "Onthoudt via welk kanaal de bezoeker kwam.",
       "AWSESS": "Voorkomt dat dezelfde advertentie opnieuw wordt getoond.",
-      "awpv*": "Registreert dat een advertentie is gezien."
+      "awpv*": "Registreert dat een advertentie is gezien.",
+      "_aw_atp": "Slaat de parameter voor het type kliktoewijzing op.",
+      "_aw_xid": "Slaat de affiliate-ID uit de link op.",
+      "bId": "Identificeert de browser bij klikken op affiliatelinks."
     },
     "lifetimes": {
       "awpv*": "Meestal 24 uur"
@@ -2514,7 +2519,11 @@
     "cookies": {
       "_gcl_au": "Koppelt advertentieklikken aan conversies.",
       "_gcl_aw": "Bewaart de advertentieklik.",
-      "IDE": "Weergave en meting van advertenties."
+      "IDE": "Weergave en meting van advertenties.",
+      "_gac_gb_*": "Koppelt advertentieklikken aan conversies.",
+      "_gcl_ag": "Meting van advertenties.",
+      "_gcl_gb": "Bewaart de advertentieklik.",
+      "_gcl_gs": "Bewaart de advertentieklik."
     },
     "lifetimes": {
       "IDE": "13–24 maanden (per regio)"
@@ -2537,7 +2546,10 @@
       "_ga": "Onderscheidt bezoekers van elkaar.",
       "_ga_*": "Houdt de sessiestatus bij.",
       "_gid": "Onderscheidt bezoekers van elkaar.",
-      "_gat*": "Beperkt het aantal verzoeken."
+      "_gat*": "Beperkt het aantal verzoeken.",
+      "_gac_*": "Slaat gegevens van advertentiecampagnes op.",
+      "fca_pc_edd_purchase_ga": "Geeft aankoopgegevens door aan Google Analytics.",
+      "fca_pc_woo_add_to_cart_ga": "Geeft gegevens over toevoegen aan winkelwagen door aan Google Analytics."
     },
     "machine": true
   },
@@ -2735,7 +2747,11 @@
     "country": "EU of VS (gekozen regio); andere landen voor ondersteuning",
     "cookies": {
       "_hp2_id.*": "Onderscheidt bezoekers van elkaar.",
-      "_hp2_ses_props.*": "Houdt de huidige sessie bij."
+      "_hp2_ses_props.*": "Houdt de huidige sessie bij.",
+      "_hp2_props.*": "Slaat gebeurteniseigenschappen op.",
+      "_hp5_event_props.*": "Slaat gebeurteniseigenschappen op.",
+      "_hp5_let.*": "Registreert het tijdstip van de laatste gebeurtenis.",
+      "_hp5_meta.*": "Onderscheidt bezoekers van elkaar en behoudt de sessie."
     },
     "machine": true
   },
@@ -3626,7 +3642,9 @@
       "mailchimp.cart.current_email": "Bewaart het e-mailadres van de klant voor de huidige winkelwagen.",
       "mailchimp_campaign_id": "Onthoudt via welke e-mailcampagne de klant kwam.",
       "mailchimp_email_id": "Onthoudt op welke e-mail de klant heeft geklikt.",
-      "mailchimp_landing_site": "Onthoudt de eerste landingspagina van de klant."
+      "mailchimp_landing_site": "Onthoudt de eerste landingspagina van de klant.",
+      "mailchimp_cart_token": "Identificeert de winkelwagen van de klant voor herstel-e-mails.",
+      "mailchimp_user_previous_email": "Onthoudt het vorige e-mailadres van de klant voor winkelwagentracking."
     },
     "machine": true
   },
@@ -3674,6 +3692,17 @@
     },
     "lifetimes": {
       "mailmunch_shown_*": "Bepaald door de site"
+    },
+    "machine": true
+  },
+  "mailpoet": {
+    "purpose": "Volgt bezoeken van abonnees en verkopen via e-mail.",
+    "provider": "Deze website",
+    "country": "Hostinglocatie van de website; de VS bij gebruik van MailPoet Sending Service",
+    "cookies": {
+      "mailpoet_page_view": "Registreert wanneer de abonnee voor het laatst een pagina heeft bekeken.",
+      "mailpoet_revenue_tracking": "Koppelt een winkelaankoop aan een klik in een e-mail.",
+      "mailpoet_subscriber": "Identificeert een terugkerende e-mailabonnee."
     },
     "machine": true
   },
@@ -3874,7 +3903,11 @@
     "cookies": {
       "_fbp": "Meting van advertenties.",
       "_fbc": "Bewaart de advertentieklik.",
-      "fr": "Weergave van advertenties."
+      "fr": "Weergave van advertenties.",
+      "fca_pc_advanced_matching": "Slaat klantkoppelingsgegevens op voor conversietracking.",
+      "fca_pc_edd_purchase": "Volgt gebeurtenissen voor aankoopconversies.",
+      "fca_pc_woo_add_to_cart": "Volgt gebeurtenissen voor toevoegen aan winkelwagen.",
+      "pixelcat_id": "Onderscheidt bezoekers van elkaar."
     },
     "machine": true
   },
@@ -3917,7 +3950,8 @@
       "_uetsid": "Meting van advertenties.",
       "_uetvid": "Meting van advertenties.",
       "MUID": "Onderscheidt browsers van elkaar.",
-      "_uetmsclkid": "Bewaart de klik op de Microsoft-advertentie."
+      "_uetmsclkid": "Bewaart de klik op de Microsoft-advertentie.",
+      "_uetclxid": "Bewaart de advertentieklik."
     },
     "machine": true
   },
@@ -3936,7 +3970,8 @@
       "MUID": "Onderscheidt browsers van elkaar.",
       "SM": "Synchroniseert de Microsoft-browser-ID.",
       "MR": "Markeert wanneer de Microsoft-browser-ID wordt vernieuwd.",
-      "ANONCHK": "Controleert of de Microsoft-ID voor advertenties wordt gebruikt."
+      "ANONCHK": "Controleert of de Microsoft-ID voor advertenties wordt gebruikt.",
+      "brandagent_attrs": "Slaat sessiegegevens van de winkelwagen voor de webwinkelassistent op."
     },
     "machine": true
   },
@@ -4823,7 +4858,8 @@
       "pbid": "Bezoekers-ID die met advertentiegebeurtenissen wordt verzonden.",
       "pysTrafficSource": "Waar het bezoek vandaan kwam.",
       "pys_*": "Landingspagina, campagne en bezoekgegevens.",
-      "last_pys*": "Bron en campagne van het laatste bezoek."
+      "last_pys*": "Bron en campagne van het laatste bezoek.",
+      "pysAddToCartFragmentId": "Voorkomt dubbele tracking van toevoegen aan winkelwagen op gecachete fragmenten."
     },
     "machine": true
   },
@@ -4945,6 +4981,17 @@
       "__Host-pretix_session": "Behoudt de ticketshopsessie en winkelwagen van de bezoeker tussen paginaladingen.",
       "pretix_language": "Onthoudt de gekozen taal van de bezoeker in de ticketshop.",
       "__proxy_session": "Beheert de capaciteit van de ticketshop bij hoge belasting op pretix Hosted."
+    },
+    "machine": true
+  },
+  "pretty-links": {
+    "purpose": "Volgt klikken op verkorte links.",
+    "provider": "Deze website",
+    "country": "Blijft op deze website",
+    "cookies": {
+      "prli_click_*": "Registreert of de bezoeker al op een link heeft geklikt.",
+      "prli_dedup_*": "Voorkomt dubbele kliktellingen binnen 10 seconden.",
+      "prli_visitor": "Identificeert een terugkerende bezoeker bij klikken op links."
     },
     "machine": true
   },
@@ -5194,7 +5241,11 @@
     "purpose": "Meet Reddit-advertenties.",
     "country": "VS en andere landen",
     "cookies": {
-      "_rdt_uuid": "Meting van advertenties."
+      "_rdt_uuid": "Meting van advertenties.",
+      "_rdt_cid": "Bewaart de Reddit-advertentieklik-ID voor conversietoewijzing.",
+      "_rdt_em": "Bewaart gehashte e-mailgegevens voor geavanceerde advertentiekoppeling.",
+      "_rdt_pn": "Bewaart gehashte telefoonnummergegevens voor geavanceerde advertentiekoppeling.",
+      "rdtCid": "Bewaart de Reddit-advertentieklik-ID uit de landings-URL."
     },
     "machine": true
   },
@@ -5780,7 +5831,10 @@
     "country": "VS en andere landen",
     "cookies": {
       "_scid": "Onderscheidt bezoekers van elkaar.",
-      "_scid_r": "Meting van advertenties."
+      "_scid_r": "Meting van advertenties.",
+      "ScCid": "Bewaart de advertentieklik.",
+      "_scida": "Meting van advertenties.",
+      "_scsrid": "Bewaart de advertentieklik."
     },
     "machine": true
   },
@@ -6320,7 +6374,8 @@
     "cookies": {
       "_ttp": "Meting van advertenties.",
       "ttcsid*": "Meting van advertenties.",
-      "ttclid": "Meting van advertenties."
+      "ttclid": "Meting van advertenties.",
+      "tiktok_ttclid": "Bewaart de TikTok-advertentieklik-ID uit de landings-URL."
     },
     "machine": true
   },
@@ -6762,7 +6817,15 @@
       "_wingify_ds": "Bewaart bezoekersgegevens voor gedragsrapporten.",
       "_wingify_sn": "Houdt de huidige sessie bij.",
       "_wingify_s": "Telt de browsersessies van de bezoeker.",
-      "_wingify_exp_*": "Onthoudt de getoonde testversie."
+      "_wingify_exp_*": "Onthoudt de getoonde testversie.",
+      "_vis_opt_test_cookie": "Controleert of cookies zijn ingeschakeld.",
+      "_vwo": "Bewaart Wingify-cookies in Safari.",
+      "_vwo_referrer": "Bewaart de verwijzer voor Split URL-tests.",
+      "_vwo_uuid_cd": "Onderscheidt bezoekers van elkaar over domeinen heen.",
+      "_wingify": "Bewaart Wingify-cookies in Safari.",
+      "_wingify_referrer": "Bewaart de verwijzer voor Split URL-tests.",
+      "_wingify_test_cookie": "Controleert of cookies zijn ingeschakeld.",
+      "_wingify_uuid_cd": "Onderscheidt bezoekers van elkaar over domeinen heen."
     },
     "lifetimes": {
       "_vwo_ds": "Bepaald door het account van de site",
@@ -7101,7 +7164,10 @@
     "cookies": {
       "muc_ads": "Meting van advertenties.",
       "guest_id_ads": "Weergave van advertenties.",
-      "personalization_id": "Weergave van advertenties."
+      "personalization_id": "Weergave van advertenties.",
+      "_twclid": "Bewaart de advertentieklik.",
+      "_twpid": "Onderscheidt bezoekers van elkaar.",
+      "_twsid": "Volgt bezoekerssessies."
     },
     "machine": true
   },
@@ -7177,7 +7243,10 @@
     "cookies": {
       "YSC": "Controleert of verzoeken van de bezoeker komen.",
       "VISITOR_INFO1_LIVE": "Videoaanbevelingen en statistieken.",
-      "__Secure-YNID": "Videovoorkeuren en statistieken."
+      "__Secure-YNID": "Videovoorkeuren en statistieken.",
+      "PREF": "Bewaart voorkeuren voor pagina-indeling en afspelen.",
+      "__Secure-ROLLOUT_TOKEN": "Rolt nieuwe functies uit en meet het effect.",
+      "__Secure-YENID": "Detecteert spam en misbruik en meet het gebruik."
     },
     "machine": true
   },
