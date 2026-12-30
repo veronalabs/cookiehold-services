@@ -1,12 +1,12 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "hotjar",
-  "version": 3,
+  "version": 4,
   "name": "Hotjar",
   "provider": "Hotjar Ltd.",
   "category": "statistics",
   "purpose": "Heatmaps and session recordings.",
-  "privacyUrl": "https://www.hotjar.com/legal/policies/privacy/",
+  "privacyUrl": "https://trust.contentsquare.com/?itemUid=fa7a4923-3f51-431c-9eb6-3f88989ea858&source=title",
   "dataCountry": "EU (Ireland)",
   "legalBasis": "consent",
   "match": {
@@ -85,5 +85,5 @@
     "https://help.hotjar.com/hc/en-us/articles/36819973371409-Cookies-Set-by-the-Hotjar-Tracking-Code",
     "https://plugins.svn.wordpress.org/hotjar/trunk/hotjar.php"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

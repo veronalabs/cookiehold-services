@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "ahrefs-analytics",
-  "version": 1,
+  "version": 2,
   "name": "Ahrefs Web Analytics",
   "provider": "Ahrefs Pte Ltd",
   "category": "statistics",
   "purpose": "Measures visits and website interactions.",
   "privacyUrl": "https://ahrefs.com/legal/privacy-policy",
-  "dataCountry": "USA",
+  "dataCountry": "Singapore, USA, EU, UK, Canada and global edge network",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -35,7 +35,9 @@
     "https://help.ahrefs.com/en/articles/10247870-about-ahrefs-web-analytics",
     "https://help.ahrefs.com/en/articles/10631520-troubleshooting-ahrefs-web-analytics-snippet-isn-t-found-on-your-website",
     "https://analytics.ahrefs.com/analytics.js",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://ahrefs.com/legal/subprocessors-list",
+    "https://docs.ahrefs.com/en/web-analytics/docs/introduction"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

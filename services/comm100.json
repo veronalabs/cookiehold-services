@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "comm100",
-  "version": 1,
+  "version": 2,
   "name": "Comm100 Live Chat",
   "provider": "Comm100 Network Corporation",
   "category": "functional",
@@ -48,16 +48,16 @@
     "https://help.comm100.com/how-to-install-live-chat-code-onto-my-website",
     "https://developer.comm100.com/visitor-side-api-get-started",
     "https://vue.comm100.com/livechat.ashx?siteId=100",
-    "https://vue.comm100.com/visitorside/js/common.f10102df.js",
-    "https://vue.comm100.com/visitorside/js/vendor.eaf28315.js",
-    "https://vue.comm100.com/visitorside/js/bundle.c40afae0.js",
     "https://wordpress.org/plugins/comm100-live-chat/",
     "https://plugins.svn.wordpress.org/comm100-live-chat/trunk/",
     "https://plugins.svn.wordpress.org/comm100-live-chat/trunk/comm100livechat.php",
     "https://plugins.svn.wordpress.org/comm100-live-chat/trunk/plugin_files/",
     "https://plugins.svn.wordpress.org/comm100-live-chat/trunk/readme.txt",
     "https://www.dataprivacyframework.gov/list",
-    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://vue.comm100.com/visitorside/js/common.68e931a4.js",
+    "https://vue.comm100.com/visitorside/js/vendor.7f18b845.js",
+    "https://vue.comm100.com/visitorside/js/bundle.709ab022.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

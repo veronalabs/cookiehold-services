@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "linkedin-embed",
-  "version": 2,
+  "version": 3,
   "name": "LinkedIn embeds",
   "provider": "LinkedIn Ireland Unlimited Company",
   "category": "media",
@@ -53,11 +53,10 @@
     "https://www.linkedin.com/help/linkedin/answer/a517984",
     "https://learn.microsoft.com/en-us/linkedin/consumer/integrations/self-serve/plugins/share-plugin",
     "https://learn.microsoft.com/en-us/linkedin/consumer/integrations/self-serve/plugins/follow-company-plugin",
-    "https://platform.linkedin.com/badges/js/profile.js",
     "https://platform.linkedin.com/in.js",
     "https://www.linkedin.com/legal/l/cookie-table",
     "https://www.linkedin.com/legal/privacy-policy",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

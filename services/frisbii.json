@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "frisbii",
-  "version": 1,
+  "version": 2,
   "name": "Frisbii Pay",
   "provider": "",
   "category": "essential",
@@ -28,7 +28,13 @@
       "new Reepay."
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "billwerk_pll_current_language",
+      "lifetime": "1 hour",
+      "purpose": "Remembers the selected language during checkout."
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -66,7 +72,8 @@
     "https://plugins.svn.wordpress.org/reepay-checkout-gateway/trunk/",
     "https://plugins.svn.wordpress.org/reepay-checkout-gateway/trunk/reepay-woocommerce-payment.php",
     "https://downloads.wordpress.org/plugin/reepay-checkout-gateway.1.8.24.zip",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/reepay-checkout-gateway/trunk/includes/Integrations/PolylangIntegration.php"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "givebutter",
-  "version": 1,
+  "version": 2,
   "name": "Givebutter",
   "provider": "Givebutter, Inc.",
   "category": "essential",
@@ -42,12 +42,10 @@
     "https://help.givebutter.com/en/articles/7198277-how-to-use-givebutter-widgets-on-a-squarespace-website",
     "https://help.givebutter.com/en/articles/8688409-how-to-switch-from-givebutter-elements-to-givebutter-widgets",
     "https://widgets.givebutter.com/latest.umd.cjs",
-    "https://givebutter.com/elements/api/v2/elements/signup-form-demo",
-    "https://givebutter.com/elements/api/v2/elements/xLWmpB",
     "https://wordpress.org/plugins/givebutter/",
     "https://plugins.svn.wordpress.org/givebutter/trunk/",
     "https://plugins.svn.wordpress.org/givebutter/trunk/givebutter-widget.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

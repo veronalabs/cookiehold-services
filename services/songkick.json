@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "songkick",
-  "version": 1,
+  "version": 2,
   "name": "Songkick",
-  "provider": "",
+  "provider": "Suno Inc.",
   "category": "media",
   "purpose": "Shows embedded tour dates and events.",
   "privacyUrl": "https://www.songkick.com/info/privacy",
-  "dataCountry": "",
+  "dataCountry": "USA and other countries",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -38,5 +38,5 @@
     "https://plugins.svn.wordpress.org/cvw-songkick-widget/trunk/cvw-songkick-widget.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-23"
+  "checked": "2026-12-30"
 }

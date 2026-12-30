@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "paymob",
-  "version": 2,
+  "version": 3,
   "name": "Paymob",
   "provider": "",
   "category": "essential",
@@ -50,7 +50,6 @@
     "https://developers.paymob.com/paymob-docs/developers/checkout-experiences/affordability-widget",
     "https://cdn.jsdelivr.net/npm/paymob-pixel@latest/main.js",
     "https://eg.checkout.paymob.com/iframe-card-v2/?type=card&v=2&integration_type=directPayment",
-    "https://eg.checkout.paymob.com/main.52d1dead7539e67c.js",
     "https://wordpress.org/plugins/paymob-for-woocommerce/",
     "https://plugins.svn.wordpress.org/paymob-for-woocommerce/trunk/",
     "https://plugins.svn.wordpress.org/paymob-for-woocommerce/trunk/init-paymob.php",
@@ -64,5 +63,5 @@
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-16"
+  "checked": "2026-12-30"
 }

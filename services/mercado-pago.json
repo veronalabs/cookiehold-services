@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "mercado-pago",
-  "version": 1,
+  "version": 2,
   "name": "Mercado Pago",
   "provider": "",
   "category": "essential",
@@ -35,6 +35,11 @@
       "name": "mp_st_variant",
       "lifetime": "30 days",
       "purpose": "Remembers which checkout version is shown."
+    },
+    {
+      "name": "mp_st_variant_round",
+      "lifetime": "30 days",
+      "purpose": "Remembers which checkout experiment round was assigned."
     }
   ],
   "storage": [
@@ -80,7 +85,8 @@
     "https://plugins.svn.wordpress.org/woocommerce-mercadopago/trunk/assets/js/melidata/melidata-client.min.js",
     "https://downloads.wordpress.org/plugin/woocommerce-mercadopago.zip",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://http2.mlstatic.com/storage/v1/mercadopago/woocommerce/scripts/config/cho-pro-fast-payments.js"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

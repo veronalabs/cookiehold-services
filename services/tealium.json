@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "tealium",
-  "version": 1,
+  "version": 2,
   "name": "Tealium iQ Tag Management",
-  "provider": "",
+  "provider": "Tealium Inc.",
   "category": "statistics",
   "purpose": "Loads and manages website tags.",
   "privacyUrl": "https://tealium.com/privacy-notice/",
-  "dataCountry": "",
+  "dataCountry": "USA (EU-US Data Privacy Framework)",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -89,5 +89,5 @@
     "https://plugins.svn.wordpress.org/tealium/trunk/tealium.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

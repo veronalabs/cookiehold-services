@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "amwalpay",
-  "version": 1,
+  "version": 2,
   "name": "AmwalPay",
-  "provider": "",
+  "provider": "AMWAL ALRAQAMIA LLC",
   "category": "essential",
   "purpose": "Processes online payments.",
   "privacyUrl": "https://amwalpay.om/privacy-policy/",
-  "dataCountry": "",
+  "dataCountry": "Oman and other countries",
   "legalBasis": "contract",
   "match": {
     "hosts": [
@@ -52,5 +52,5 @@
     "https://plugins.svn.wordpress.org/amwalpay-for-woocommerce/trunk/includes/gateway/class-amwalpay-gateway.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-15"
+  "checked": "2026-12-30"
 }

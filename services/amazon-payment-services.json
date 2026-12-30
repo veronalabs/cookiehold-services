@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "amazon-payment-services",
-  "version": 1,
+  "version": 2,
   "name": "Amazon Payment Services",
-  "provider": "",
+  "provider": "Payfort International FZ LLC",
   "category": "essential",
   "purpose": "Processes online payments.",
   "privacyUrl": "https://paymentservices.amazon.com/privacy",
-  "dataCountry": "",
+  "dataCountry": "UAE, USA and other countries",
   "legalBasis": "contract",
   "match": {
     "hosts": [
@@ -39,5 +39,5 @@
     "https://wordpress.org/plugins/amazon-payment-services/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-14"
+  "checked": "2026-12-30"
 }

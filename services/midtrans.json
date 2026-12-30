@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "midtrans",
-  "version": 1,
+  "version": 2,
   "name": "Midtrans",
   "provider": "PT Midtrans",
   "category": "essential",
@@ -26,7 +26,13 @@
       "snap.embed("
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "wc_midtrans_last_order_finish_url",
+      "lifetime": "Session",
+      "purpose": "Restricts the order finish URL to the transacting customer."
+    }
+  ],
   "storage": [
     "snap_customer_details_*"
   ],
@@ -65,5 +71,5 @@
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-15"
+  "checked": "2026-12-30"
 }

@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "bandsintown",
-  "version": 1,
+  "version": 2,
   "name": "Bandsintown",
   "provider": "Bandsintown, LLC",
   "category": "media",
   "purpose": "Shows embedded tour dates and events.",
   "privacyUrl": "https://corp.bandsintown.com/privacy",
-  "dataCountry": "",
+  "dataCountry": "EU and USA",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -44,7 +44,8 @@
     "https://plugins.svn.wordpress.org/bandsintown/trunk/bandsintown.php",
     "https://wordpress.org/plugins/better-bandsintown/",
     "https://plugins.svn.wordpress.org/better-bandsintown/trunk/index.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.dataprivacyframework.gov/participant/7662"
   ],
-  "checked": "2026-12-23"
+  "checked": "2026-12-30"
 }

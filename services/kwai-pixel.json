@@ -1,9 +1,9 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "kwai-pixel",
-  "version": 1,
+  "version": 2,
   "name": "Kwai Pixel",
-  "provider": "",
+  "provider": "Joyo Technology Pte. Ltd",
   "category": "marketing",
   "purpose": "Measures Kwai ads and conversions.",
   "privacyUrl": "https://www.kwai.com/business/legal/privacy-policy",
@@ -62,9 +62,10 @@
     "https://s1.kwai.net/kos/s101/nlav11187/pixel/custom/core-noery.js",
     "https://s16-11187.ap4r.com/kos/s101/nlav11187/pixel/custom/core-noery.js",
     "https://www.kwai.com/business/legal/privacy-policy",
-    "https://www.kwai.com/business/pt-BR/legal/2",
     "https://www.kwai.com/legal/cookie-and-similar-technologies-policy",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://s15-ad.ap4r.com/kos/s101/nlav11187/new_website/public/assets/index-CglUsx9a.js",
+    "https://www.kwai.com/business/legal/terms-of-service"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

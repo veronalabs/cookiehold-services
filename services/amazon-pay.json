@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "amazon-pay",
-  "version": 1,
+  "version": 2,
   "name": "Amazon Pay",
   "provider": "Amazon Payments Europe s.c.a.",
   "category": "essential",
@@ -29,6 +29,11 @@
       "name": "upstream-apay-session-set",
       "lifetime": "1 year",
       "purpose": "Keeps the Amazon Pay session across pages."
+    },
+    {
+      "name": "amazon_Login_accessToken",
+      "lifetime": "Session",
+      "purpose": "Stores the Amazon Login access token."
     }
   ],
   "storage": [],
@@ -53,7 +58,9 @@
     "https://plugins.svn.wordpress.org/woocommerce-gateway-amazon-payments-advanced/trunk/",
     "https://plugins.svn.wordpress.org/woocommerce-gateway-amazon-payments-advanced/trunk/woocommerce-gateway-amazon-payments-advanced.php",
     "https://plugins.svn.wordpress.org/woocommerce-gateway-amazon-payments-advanced/trunk/amazon-payments-advanced.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/woocommerce-gateway-amazon-payments-advanced/trunk/includes/legacy/class-wc-gateway-amazon-payments-advanced-legacy.php",
+    "https://plugins.svn.wordpress.org/woocommerce-gateway-amazon-payments-advanced/trunk/build/js/non-block/legacy/amazon-app-widgets.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

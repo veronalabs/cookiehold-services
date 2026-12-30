@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "geidea",
-  "version": 1,
+  "version": 2,
   "name": "Geidea",
   "provider": "",
   "category": "essential",
@@ -44,7 +44,6 @@
     "https://www.merchant.geidea.net/hpp/geideaCheckout.min.js",
     "https://www.ksamerchant.geidea.net/hpp/geideaCheckout.min.js",
     "https://payments.geidea.ae/hpp/geideaCheckout.min.js",
-    "https://www.geidea.net/ksa/en/cookie-policy",
     "https://wordpress.org/plugins/geidea-online-payments/",
     "https://plugins.svn.wordpress.org/geidea-online-payments/trunk/",
     "https://plugins.svn.wordpress.org/geidea-online-payments/trunk/wc-geidea.php",
@@ -53,5 +52,5 @@
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-14"
+  "checked": "2026-12-30"
 }

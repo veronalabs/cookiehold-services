@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "sequra",
-  "version": 1,
+  "version": 2,
   "name": "seQura",
   "provider": "SEQURA WORLDWIDE, S.A.",
   "category": "essential",
   "purpose": "Offers instalment payments at checkout.",
   "privacyUrl": "https://documents.sequra.com/politica-privacidad",
-  "dataCountry": "Netherlands, Iceland and USA",
+  "dataCountry": "EU (Spain) and USA",
   "legalBasis": "contract",
   "match": {
     "hosts": [
@@ -18,7 +18,14 @@
       "SequraConfiguration"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "__sequra_afm",
+      "lifetime": "7 days",
+      "purpose": "Stores the affiliate click ID for commission tracking.",
+      "httpOnly": true
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -45,7 +52,10 @@
     "https://plugins.svn.wordpress.org/sequra/trunk/sequra.php",
     "https://github.com/jkwakman/Open-Cookie-Database",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://documents.sequra.com/politica-privacidad-comercios",
+    "https://plugins.svn.wordpress.org/sequra/trunk/src/class-plugin.php",
+    "https://plugins.svn.wordpress.org/sequra/trunk/src/Services/Affiliate/class-affiliate-service.php"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

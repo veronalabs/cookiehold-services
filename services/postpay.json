@@ -1,9 +1,9 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "postpay",
-  "version": 2,
+  "version": 3,
   "name": "Postpay",
-  "provider": "",
+  "provider": "Postpay Technology Limited",
   "category": "essential",
   "purpose": "Shows buy now, pay later payment options.",
   "privacyUrl": "",
@@ -38,14 +38,13 @@
     "https://raw.githubusercontent.com/postpayio/postpay-ui/master/docs/quickstart.rst",
     "https://raw.githubusercontent.com/postpayio/postpay-ui/master/docs/widgets.rst",
     "https://raw.githubusercontent.com/postpayio/postpay-ui/master/docs/checkout.rst",
-    "https://ui.postpay.io/widgets",
-    "https://www.postpay.io/privacy-policy",
-    "https://cdn.postpay.io/v1/js/postpay.js",
     "https://wordpress.org/plugins/postpay/",
     "https://plugins.svn.wordpress.org/postpay/trunk/",
     "https://plugins.svn.wordpress.org/postpay/trunk/postpay.php",
     "https://plugins.svn.wordpress.org/postpay/trunk/readme.txt",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://raw.githubusercontent.com/postpayio/postpay-ui/master/LICENSE",
+    "https://raw.githubusercontent.com/postpayio/postpay-php/master/LICENSE"
   ],
   "checked": "2026-12-30",
   "retired": true

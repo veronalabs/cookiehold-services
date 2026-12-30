@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "google-customer-reviews",
-  "version": 1,
+  "version": 2,
   "name": "Google Customer Reviews",
   "provider": "Google Ireland Limited",
   "category": "marketing",
   "purpose": "Shows store reviews and asks buyers for one.",
   "privacyUrl": "https://policies.google.com/privacy",
-  "dataCountry": "",
+  "dataCountry": "Worldwide",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -41,7 +41,8 @@
     "https://policies.google.com/privacy",
     "https://plugins.svn.wordpress.org/google-listings-and-ads/tags/3.10.0/src/Google/BadgeWidget.php",
     "https://plugins.svn.wordpress.org/google-listings-and-ads/tags/3.10.0/src/Google/ReviewsOptIn.php",
-    "https://plugins.svn.wordpress.org/google-listings-and-ads/tags/3.10.0/src/Google/ConsentGatedScriptTrait.php"
+    "https://plugins.svn.wordpress.org/google-listings-and-ads/tags/3.10.0/src/Google/ConsentGatedScriptTrait.php",
+    "https://policies.google.com/privacy/frameworks"
   ],
-  "checked": "2026-11-12"
+  "checked": "2026-12-30"
 }

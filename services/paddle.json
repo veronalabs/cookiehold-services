@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "paddle",
-  "version": 1,
+  "version": 2,
   "name": "Paddle",
   "provider": "Paddle.com Market Limited",
   "category": "essential",
@@ -24,7 +24,8 @@
   },
   "cookies": [],
   "storage": [
-    "paddlejs_popup"
+    "paddlejs_popup",
+    "paddlejs_campaign_referrer"
   ],
   "consentMode": {
     "google": false,
@@ -49,5 +50,5 @@
     "https://www.paddle.com/legal/data-sharing-addendum",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }

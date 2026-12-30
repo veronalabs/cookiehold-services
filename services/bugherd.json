@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "bugherd",
-  "version": 1,
+  "version": 2,
   "name": "BugHerd",
   "provider": "Splitrock Studio Pty Ltd",
   "category": "functional",
@@ -45,7 +45,6 @@
     "https://support.bugherd.com/en/articles/11425578-install-the-bugherd-wordpress-plugin",
     "https://www.bugherd.com/sidebarv2.js",
     "https://sidebar.bugherd.com/embed.js",
-    "https://sidebar.bugherd.com/clients/sidebar/public.1796959672068.js",
     "https://bugherd.com/",
     "https://wordpress.org/plugins/bugherd/",
     "https://plugins.svn.wordpress.org/bugherd/trunk/",
@@ -53,5 +52,5 @@
     "https://www.dataprivacyframework.gov/list",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

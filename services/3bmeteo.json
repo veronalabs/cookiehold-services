@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "3bmeteo",
-  "version": 1,
+  "version": 2,
   "name": "3BMeteo",
   "provider": "3BMeteo S.r.l.",
   "category": "media",
   "purpose": "Shows embedded weather forecasts.",
   "privacyUrl": "https://www.3bmeteo.com/privacy-policy/it",
-  "dataCountry": "USA",
+  "dataCountry": "EU (Italy) and USA",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -52,5 +52,5 @@
     "https://downloads.wordpress.org/plugin/3b-meteo.zip",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

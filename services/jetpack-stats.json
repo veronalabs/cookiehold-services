@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "jetpack-stats",
-  "version": 4,
+  "version": 5,
   "name": "Jetpack Stats",
   "provider": "Aut O'Mattic A8C Ireland Ltd.",
   "category": "statistics",
   "purpose": "Counts visits.",
   "privacyUrl": "https://automattic.com/privacy-notice/",
-  "dataCountry": "USA (EU-US Data Privacy Framework)",
+  "dataCountry": "USA and other countries",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -37,10 +37,10 @@
     "https://jetpack.com/support/cookies/",
     "https://jetpack.com/support/jetpack-stats/",
     "https://wordpress.org/plugins/jetpack/",
-    "https://www.dataprivacyframework.gov/list",
     "https://automattic.com/privacy-notice/",
     "https://plugins.svn.wordpress.org/jetpack/trunk/jetpack.php",
-    "https://plugins.svn.wordpress.org/jetpack/trunk/jetpack_vendor/automattic/jetpack-stats/src/class-tracking-pixel.php"
+    "https://plugins.svn.wordpress.org/jetpack/trunk/jetpack_vendor/automattic/jetpack-stats/src/class-tracking-pixel.php",
+    "https://wpvip.com/privacy-framework/"
   ],
-  "checked": "2026-12-12"
+  "checked": "2026-12-30"
 }

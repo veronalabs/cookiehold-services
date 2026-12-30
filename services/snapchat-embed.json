@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "snapchat-embed",
-  "version": 1,
+  "version": 2,
   "name": "Snapchat embeds",
   "provider": "Snap Inc.",
   "category": "media",
@@ -17,7 +17,7 @@
   "cookies": [
     {
       "name": "sc-wcid",
-      "lifetime": "1 year",
+      "lifetime": "1 day",
       "purpose": "Measures how the embed performs."
     },
     {
@@ -48,5 +48,5 @@
     "https://dpfapi.azurewebsites.net/api/participants",
     "https://www.snapchat.com/spotlight/W7_EDlXWTBiXAEEniNoMPwAAYanpldnJ4eWh1AYdnmdz2AYdnmcohAAAAAQ/embed"
   ],
-  "checked": "2026-11-14"
+  "checked": "2026-12-30"
 }

@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "kameleoon",
-  "version": 1,
+  "version": 2,
   "name": "Kameleoon",
   "provider": "Kameleoon SAS",
   "category": "statistics",
   "purpose": "Tests page versions and measures their results.",
   "privacyUrl": "https://www.kameleoon.com/privacy-policy",
-  "dataCountry": "",
+  "dataCountry": "EU (Germany, Finland) for EU clients, USA for US clients; global CDN",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -87,5 +87,5 @@
     "https://security.kameleoon.com/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

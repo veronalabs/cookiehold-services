@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "optimonk",
-  "version": 1,
+  "version": 2,
   "name": "OptiMonk",
   "provider": "OptiMonk International Zrt.",
   "category": "marketing",
@@ -93,13 +93,11 @@
     "https://support.optimonk.com/en/articles/what-kind-of-cdn-system-do-you-use",
     "https://onsite.optimonk.com/script.js?account=272963",
     "https://front.optimonk.com/script.js?account=272963",
-    "https://cdn-asset.optimonk.com/script.esm/embedded.8575db66.js",
-    "https://cdn-asset.optimonk.com/script.esm/popup-ce44a352.js",
     "https://plugins.svn.wordpress.org/exit-intent-popups-by-optimonk/trunk/optimonk.php",
     "https://plugins.svn.wordpress.org/exit-intent-popups-by-optimonk/trunk/optimonk-front.php",
     "https://plugins.svn.wordpress.org/exit-intent-popups-by-optimonk/trunk/template/insert-code.js",
     "https://wordpress.org/plugins/exit-intent-popups-by-optimonk/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

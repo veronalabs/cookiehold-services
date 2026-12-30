@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "checkout-com",
-  "version": 1,
+  "version": 2,
   "name": "Checkout.com",
   "provider": "Checkout SAS",
   "category": "essential",
@@ -23,9 +23,18 @@
       "Frames.init("
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "cko_flow_save_card_preference",
+      "lifetime": "1 hour",
+      "purpose": "Remembers whether to save the card during checkout."
+    }
+  ],
   "storage": [
-    "cko-risk-js-device-data-fingerprint"
+    "cko-risk-js-device-data-fingerprint",
+    "cko_flow_order_id",
+    "cko_flow_order_key",
+    "cko_flow_save_card"
   ],
   "consentMode": {
     "google": false,
@@ -42,11 +51,8 @@
     "https://www.checkout.com/legal/privacy-notice",
     "https://www.checkout.com/legal/country-terms",
     "https://www.checkout.com/legal/certificates",
-    "https://www.checkout.com/legal/cookie-policy",
     "https://www.checkout.com/docs/get-started",
     "https://www.checkout.com/docs/developer-resources/sdks/risk-sdks/risk-js-sdk",
-    "https://checkoutdocs.readme.io/docs/frames",
-    "https://checkoutdocs.readme.io/docs/frames-migration-guide",
     "https://support.checkout.com/hc/en-us/articles/28862975071634-When-will-Frames-be-deprecated",
     "https://support.checkout.com/hc/en-us/articles/29397041704978-How-do-Checkout-com-s-Risk-SDKs-enhance-fraud-detection",
     "https://cdn.checkout.com/js/framesv2.min.js",
@@ -57,7 +63,13 @@
     "https://wordpress.org/plugins/checkout-com-unified-payments-api/",
     "https://plugins.svn.wordpress.org/checkout-com-unified-payments-api/trunk/",
     "https://plugins.svn.wordpress.org/checkout-com-unified-payments-api/trunk/woocommerce-gateway-checkout-com.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.checkout.com/legal/cookie-policy-list",
+    "https://www.checkout.com/docs/payments/accept-payments/accept-a-payment-on-your-website/get-started-with-flow",
+    "https://www.checkout.com/docs/payments/accept-payments/payments-solution-comparison/front-end-solution",
+    "https://plugins.svn.wordpress.org/checkout-com-unified-payments-api/trunk/flow-integration/class-wc-gateway-checkout-com-flow.php",
+    "https://plugins.svn.wordpress.org/checkout-com-unified-payments-api/trunk/flow-integration/assets/js/payment-session.js",
+    "https://plugins.svn.wordpress.org/checkout-com-unified-payments-api/trunk/flow-integration/assets/js/modules/flow-session-storage.js"
   ],
-  "checked": "2026-11-14"
+  "checked": "2026-12-30"
 }

@@ -1,9 +1,9 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "speedvitals",
-  "version": 1,
+  "version": 2,
   "name": "SpeedVitals RUM",
-  "provider": "",
+  "provider": "SpeedVitals Private Limited",
   "category": "statistics",
   "purpose": "Measures website speed for real visitors.",
   "privacyUrl": "https://speedvitals.com/privacy-policy",
@@ -45,5 +45,5 @@
     "https://plugins.svn.wordpress.org/speedvitals-rum/trunk/README.txt",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

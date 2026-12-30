@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "reamaze",
-  "version": 1,
+  "version": 2,
   "name": "Re:amaze",
   "provider": "Lantirn, Inc.",
   "category": "functional",
@@ -38,12 +38,11 @@
     "https://www.reamaze.com/developer/widget",
     "https://www.reamaze.com/privacy",
     "https://www.reamaze.com/dpa",
-    "https://www.reamaze.com/cookies",
     "https://cdn.reamaze.com/assets/reamaze.js",
     "https://cdn.reamaze.com/assets/reamaze-loader.js",
     "https://wordpress.org/plugins/reamaze/",
     "https://plugins.svn.wordpress.org/reamaze/trunk/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }

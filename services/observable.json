@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "observable",
-  "version": 1,
+  "version": 2,
   "name": "Observable",
   "provider": "Observable, Inc.",
   "category": "media",
@@ -33,13 +33,12 @@
     "https://observablehq.com/privacy-policy",
     "https://observablehq.com/terms-of-service",
     "https://observablehq.com/documentation/embeds/",
-    "https://observablehq.com/documentation/embeds/iframes",
-    "https://observablehq.com/documentation/embeds/javascript",
     "https://api.observablehq.com/@d3/bar-chart/2.js?v=3",
     "https://github.com/observablehq/examples/tree/main/standalone",
     "https://github.com/observablehq/runtime",
     "https://oembed.com/providers.json",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://observablehq.github.io/documentation/embeds/"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

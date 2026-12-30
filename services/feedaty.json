@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "feedaty",
-  "version": 1,
+  "version": 2,
   "name": "Feedaty",
   "provider": "Feedaty S.r.l.",
   "category": "media",
   "purpose": "Shows customer reviews and ratings.",
   "privacyUrl": "https://www.feedaty.com/privacy/",
-  "dataCountry": "",
+  "dataCountry": "EEA",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -48,5 +48,5 @@
     "https://www.dataprivacyframework.gov/list",
     "https://2026.netcommforum.it/ITA/Sponsor/feedaty.aspx"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "paytabs",
-  "version": 1,
+  "version": 2,
   "name": "PayTabs",
   "provider": "PAYTABS PAYMENT SERVICES PROVIDER L.L.C",
   "category": "essential",
@@ -47,11 +47,8 @@
     "https://raw.githubusercontent.com/paytabscom/paytabs-woocommerce/main/paytabs-woocommerce.php",
     "https://support.clickpay.com.sa/en/support/solutions/articles/73000593570-managed-form",
     "https://ai.paytabs.com/en/newsroom/",
-    "https://wordpress.org/plugins/paytabs-woocommerce/",
-    "https://wordpress.org/plugins/search/paytabs-woocommerce/",
-    "https://plugins.svn.wordpress.org/paytabs-woocommerce/trunk/",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-14"
+  "checked": "2026-12-30"
 }

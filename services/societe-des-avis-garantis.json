@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "societe-des-avis-garantis",
-  "version": 2,
+  "version": 3,
   "name": "Société des Avis Garantis",
   "provider": "Société des Avis Garantis",
   "category": "media",
@@ -47,7 +47,6 @@
     "https://www.societe-des-avis-garantis.fr/",
     "https://www.societe-des-avis-garantis.fr/plugin-avis-client-woocommerce-wordpress/",
     "https://www.societe-des-avis-garantis.fr/configuration/api-publique/",
-    "https://www.societe-des-avis-garantis.fr/configuration/integration-widgets/",
     "https://www.societe-des-avis-garantis.fr/wp-content/plugins/ag-core/widgets/JsWidget.js",
     "https://www.societe-des-avis-garantis.fr/wp-content/plugins/ag-core/widgets/iframe/2/h/?id=32",
     "https://www.societe-des-avis-garantis.fr/wp-content/plugins/ag-core/widgets/iframe/2/h/js/compiled.min.js",

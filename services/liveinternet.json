@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "liveinternet",
-  "version": 1,
+  "version": 2,
   "name": "LiveInternet",
   "provider": "",
   "category": "statistics",
@@ -38,12 +38,11 @@
     "https://www.liveinternet.ru/corp/contacts.html",
     "https://www.liveinternet.ru/",
     "https://www.liveinternet.ru/add",
-    "https://www.liveinternet.ru/page/confidential.html",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://wordpress.org/plugins/search/liveinternet/",
     "https://wordpress.org/plugins/get-liveinternet-statistics/",
     "https://plugins.svn.wordpress.org/get-liveinternet-statistics/trunk/getlicounterparams.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

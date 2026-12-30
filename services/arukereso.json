@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "arukereso",
-  "version": 1,
+  "version": 2,
   "name": "Árukereső",
   "provider": "Online Comparison Shopping Kft.",
   "category": "marketing",
@@ -36,7 +36,8 @@
   "placeholder": null,
   "wordpress": {
     "plugins": [
-      "arukereso-megbizhato-bolt-integracio/wc-arukereso-megbizthato-bolt.php"
+      "arukereso-megbizhato-bolt-integracio/wc-arukereso-megbizthato-bolt.php",
+      "arukereso-for-woocommerce/woo-arukereso.php"
     ],
     "handles": []
   },
@@ -54,7 +55,9 @@
     "https://plugins.svn.wordpress.org/arukereso-megbizhato-bolt-integracio/trunk/wc-arukereso-megbizthato-bolt.php",
     "https://wordpress.org/plugins/arukereso-for-woocommerce/",
     "https://plugins.svn.wordpress.org/arukereso-for-woocommerce/trunk/",
-    "https://plugins.svn.wordpress.org/arukereso-for-woocommerce/trunk/woo-arukereso.php"
+    "https://plugins.svn.wordpress.org/arukereso-for-woocommerce/trunk/woo-arukereso.php",
+    "https://plugins.svn.wordpress.org/arukereso-for-woocommerce/trunk/includes/class-waruk_trustedShop.php",
+    "https://plugins.svn.wordpress.org/arukereso-for-woocommerce/trunk/lib/TrustedShop.php"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

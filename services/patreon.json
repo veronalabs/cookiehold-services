@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "patreon",
-  "version": 1,
+  "version": 2,
   "name": "Patreon",
-  "provider": "",
+  "provider": "Patreon Ireland Limited",
   "category": "functional",
   "purpose": "Shows a Patreon membership button.",
   "privacyUrl": "https://privacy.patreon.com/",
-  "dataCountry": "",
+  "dataCountry": "USA (EU-US Data Privacy Framework)",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -52,5 +52,5 @@
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

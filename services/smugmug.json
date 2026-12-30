@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "smugmug",
-  "version": 1,
+  "version": 2,
   "name": "SmugMug",
   "provider": "Awes.me, Inc. d/b/a Awesome",
   "category": "media",
@@ -35,13 +35,11 @@
     "https://cmac.smugmug.com/SmugMug",
     "https://cdn.smugmug.com/include/js/smugpage/core-top-f37ec30d346e530e8b834b822c6cf338.js",
     "https://cdn.smugmug.com/include/js/smugpage/core-config-8360fd0fe27786662fb5e05b1cf4ccae.js",
-    "https://cdn.smugmug.com/include/js/bundles/nodepagewithwidgets-3KQCJHGK.js",
-    "https://cdn.smugmug.com/include/js/bundles/chunks/chunk-XU4KHG7W.js",
-    "https://cdn.smugmug.com/include/js/bundles/chunks/chunk-WZSK57DG.js",
     "https://www.dataprivacyframework.gov/list",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://raw.githubusercontent.com/WordPress/WordPress/master/wp-includes/class-wp-oembed.php",
-    "https://wordpress.org/plugins/smugmug-embed/"
+    "https://wordpress.org/plugins/smugmug-embed/",
+    "https://cdn.smugmug.com/include/js/bundles/nodepagewithwidgets-KW64JFQZ.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

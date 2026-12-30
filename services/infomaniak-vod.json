@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "infomaniak-vod",
-  "version": 1,
+  "version": 2,
   "name": "Infomaniak VOD / AOD",
   "provider": "Infomaniak Network SA",
   "category": "media",
@@ -37,14 +37,14 @@
     "https://www.infomaniak.com/en/support/faq/2525/vod-aod-embed-a-media-file-on-a-web-page-using-the-integration-code",
     "https://www.infomaniak.com/en/support/faq/1366/vod-service-restrict-video-access-with-a-temporary-token-via-iframe-integration",
     "https://player.vod2.infomaniak.com/embed/1jijk03u6euvp",
-    "https://player.vod2.infomaniak.com/static/js/main.e5b81022.js",
     "https://player.vod2.infomaniak.com/env.js",
     "https://plugins.svn.wordpress.org/vod-infomaniak/trunk/",
     "https://plugins.svn.wordpress.org/vod-infomaniak/trunk/vod.php",
     "https://plugins.svn.wordpress.org/vod-infomaniak/trunk/vod.class.php",
     "https://plugins.svn.wordpress.org/vod-infomaniak/trunk/vod.api.php",
     "https://plugins.svn.wordpress.org/vod-infomaniak/trunk/vod.template.php",
-    "https://wordpress.org/plugins/vod-infomaniak/"
+    "https://wordpress.org/plugins/vod-infomaniak/",
+    "https://player.vod2.infomaniak.com/static/js/main.83c54fc2.js"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

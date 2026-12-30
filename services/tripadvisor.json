@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "tripadvisor",
-  "version": 2,
+  "version": 3,
   "name": "Tripadvisor Widgets",
   "provider": "Tripadvisor LLC",
   "category": "media",
@@ -22,7 +22,8 @@
     {
       "name": "TADCID",
       "lifetime": "10 years",
-      "purpose": "Tracks visitors and referral commissions."
+      "purpose": "Tracks visitors and referral commissions.",
+      "httpOnly": true
     }
   ],
   "storage": [],
@@ -52,5 +53,5 @@
     "https://plugins.svn.wordpress.org/review-widgets-for-tripadvisor/trunk/",
     "https://plugins.svn.wordpress.org/review-widgets-for-tripadvisor/trunk/review-widgets-for-tripadvisor.php"
   ],
-  "checked": "2026-12-12"
+  "checked": "2026-12-30"
 }

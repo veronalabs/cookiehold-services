@@ -1,9 +1,9 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "hand-talk",
-  "version": 1,
+  "version": 2,
   "name": "Hand Talk Plugin",
-  "provider": "",
+  "provider": "Hand Talk Tecnologia LTDA",
   "category": "functional",
   "purpose": "Adds sign language and accessibility tools.",
   "privacyUrl": "https://suporte.handtalk.me/hc/pt-br/articles/51820168459540-Pol%C3%ADtica-de-Privacidade-do-site-da-Hand-Talk",
@@ -89,5 +89,5 @@
     "https://plugins.svn.wordpress.org/handtalk/trunk/wpht.class.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

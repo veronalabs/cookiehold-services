@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "threads",
-  "version": 1,
+  "version": 2,
   "name": "Threads",
-  "provider": "",
+  "provider": "Meta Platforms Ireland Limited",
   "category": "media",
   "purpose": "Shows embedded posts.",
   "privacyUrl": "https://www.facebook.com/privacy/policy/",
-  "dataCountry": "",
+  "dataCountry": "USA (EU-US Data Privacy Framework)",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -23,7 +23,9 @@
   },
   "placeholder": "social",
   "wordpress": {
-    "plugins": [],
+    "plugins": [
+      "meta-embeds/meta-embeds.php"
+    ],
     "handles": []
   },
   "sources": [
@@ -37,7 +39,10 @@
     "https://help.instagram.com/515230437301944",
     "https://privacycenter.instagram.com/policy/",
     "https://www.facebook.com/privacy/policies/cookies/",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.facebook.com/privacy/policies/data_privacy_framework/",
+    "https://wordpress.org/plugins/meta-embeds/",
+    "https://plugins.svn.wordpress.org/meta-embeds/trunk/meta-embeds.php"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

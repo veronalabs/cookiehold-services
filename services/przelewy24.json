@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "przelewy24",
-  "version": 1,
+  "version": 2,
   "name": "Przelewy24",
   "provider": "PayPro S.A.",
   "category": "essential",
   "purpose": "Processes online payments.",
   "privacyUrl": "https://www.przelewy24.pl/en/information-obligation-gdpr-payer",
-  "dataCountry": "",
+  "dataCountry": "EU (Poland); no transfers outside the EEA",
   "legalBasis": "contract",
   "match": {
     "hosts": [
@@ -58,10 +58,7 @@
     "https://www.przelewy24.pl/do-pobrania/woocommerce",
     "https://www.przelewy24.pl/do-pobrania/woocommerce-pobierz",
     "https://www.przelewy24.pl/storage/app/media/do-pobrania/gotowe-wtyczki/woocommerce/woocommerce-przelewy24-v2.0.1.zip",
-    "https://wordpress.org/plugins/woo-przelewy24/",
-    "https://plugins.svn.wordpress.org/woo-przelewy24/trunk/",
-    "https://plugins.svn.wordpress.org/przelewy24/trunk/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "clickpay",
-  "version": 1,
+  "version": 2,
   "name": "ClickPay",
-  "provider": "",
+  "provider": "Saudi Financial Technology Company (SFTC)",
   "category": "essential",
   "purpose": "Processes online payments.",
   "privacyUrl": "",
-  "dataCountry": "",
+  "dataCountry": "Saudi Arabia",
   "legalBasis": "contract",
   "match": {
     "hosts": [
@@ -38,8 +38,9 @@
     "https://raw.githubusercontent.com/clickpaysa/clickpay-woocommerce/main/includes/clickpay_core.php",
     "https://raw.githubusercontent.com/clickpaysa/clickpay-woocommerce/main/includes/_managed_form.php",
     "https://raw.githubusercontent.com/paytabscom/paytabs-woocommerce/main/includes/_managed_form.php",
-    "https://plugins.svn.wordpress.org/clickpay-woocommerce/trunk/",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://support.clickpay.com.sa/en/support/home",
+    "https://support.clickpay.com.sa/en/support/solutions/articles/73000593035-clickpay-profile"
   ],
-  "checked": "2026-11-14"
+  "checked": "2026-12-30"
 }

@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "captivate",
-  "version": 1,
+  "version": 2,
   "name": "Captivate",
   "provider": "Captivate Audio Ltd",
   "category": "media",
   "purpose": "Plays embedded podcasts.",
   "privacyUrl": "https://www.captivate.fm/privacy",
-  "dataCountry": "USA",
+  "dataCountry": "UK, USA and other countries",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -49,5 +49,5 @@
     "https://downloads.wordpress.org/plugin/captivatesync-trade.latest-stable.zip",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

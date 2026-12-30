@@ -21,7 +21,7 @@
   },
   "3bmeteo": {
     "purpose": "Mostra previsões meteorológicas incorporadas.",
-    "country": "EUA",
+    "country": "UE (Itália) e EUA",
     "machine": true
   },
   "3cx-live-chat": {
@@ -289,7 +289,7 @@
   },
   "ahrefs-analytics": {
     "purpose": "Mede visitas e interações com o site.",
-    "country": "EUA",
+    "country": "Singapura, EUA, UE, Reino Unido, Canadá e rede edge global",
     "machine": true
   },
   "airbrake": {
@@ -406,13 +406,15 @@
     "purpose": "Processa pagamentos com a sua conta Amazon.",
     "cookies": {
       "apay-session-set": "Mantém a sessão do Amazon Pay no navegador.",
-      "upstream-apay-session-set": "Mantém a sessão do Amazon Pay entre páginas."
+      "upstream-apay-session-set": "Mantém a sessão do Amazon Pay entre páginas.",
+      "amazon_Login_accessToken": "Guarda o token de acesso do Amazon Login."
     },
     "machine": true
   },
   "amazon-payment-services": {
     "purpose": "Processa pagamentos online.",
-    "machine": true
+    "machine": true,
+    "country": "EAU, EUA e outros países"
   },
   "amplitude": {
     "purpose": "Mede como os visitantes usam o site.",
@@ -425,7 +427,8 @@
   },
   "amwalpay": {
     "purpose": "Processa pagamentos online.",
-    "machine": true
+    "machine": true,
+    "country": "Omã e outros países"
   },
   "anghami": {
     "purpose": "Reproduz áudio incorporado.",
@@ -673,7 +676,8 @@
   },
   "bandsintown": {
     "purpose": "Mostra datas de concertos e eventos incorporados.",
-    "machine": true
+    "machine": true,
+    "country": "UE e EUA"
   },
   "barion-pixel": {
     "purpose": "Personaliza anúncios com base na atividade de navegação.",
@@ -836,7 +840,8 @@
     "purpose": "Processa pagamentos e previne fraudes.",
     "country": "Reino Unido e EUA (Quadro de Privacidade de Dados UE-EUA)",
     "cookies": {
-      "clientside-cookie": "Identifica o dispositivo para prevenir fraudes em pagamentos."
+      "clientside-cookie": "Identifica o dispositivo para prevenir fraudes em pagamentos.",
+      "wc_bluesnap_currency": "Lembra a moeda selecionada pelo visitante."
     },
     "machine": true
   },
@@ -856,7 +861,8 @@
     "purpose": "Processa compras num clique e pagamentos.",
     "country": "EUA",
     "cookies": {
-      "client_device_id_*": "Identifica o navegador para o checkout e verificações de fraude."
+      "client_device_id_*": "Identifica o navegador para o checkout e verificações de fraude.",
+      "bolt_customer_id": "Mantém consistentes as configurações de lançamento de funcionalidades durante a visita."
     },
     "machine": true
   },
@@ -1079,7 +1085,7 @@
   },
   "captivate": {
     "purpose": "Reproduz podcasts incorporados.",
-    "country": "EUA",
+    "country": "Reino Unido, EUA e outros países",
     "machine": true
   },
   "carto": {
@@ -1201,7 +1207,10 @@
   },
   "checkout-com": {
     "purpose": "Processa pagamentos com cartão e previne fraudes.",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "cko_flow_save_card_preference": "Lembra se deve guardar o cartão durante o checkout."
+    }
   },
   "chili-piper": {
     "purpose": "Encaminha leads de formulários e mostra calendário.",
@@ -1259,7 +1268,14 @@
       "ct_screen_info": "Dados do navegador para a verificação de spam.",
       "ct_sfw_ip_wl": "Lembra a verificação da firewall antispam.",
       "ct_sfw_pass_key": "Lembra a verificação da firewall antispam.",
-      "ct_timezone": "Dados do navegador para a verificação de spam."
+      "ct_timezone": "Dados do navegador para a verificação de spam.",
+      "apbct_bot_detector_exist": "Verifica se o script de deteção de bots foi carregado.",
+      "apbct_email_encoder_passed": "Lembra que a descodificação de contactos passou.",
+      "apbct_visible_fields": "Guarda os campos visíveis do formulário para verificações de spam.",
+      "apbct_visible_fields_*": "Guarda os campos visíveis do formulário para verificações de spam.",
+      "ct_bot_detector_event_token": "Token do detetor de bots para a verificação de spam.",
+      "ct_checked_emails_exist": "Guarda em cache verificações da existência de e-mails contra spam.",
+      "ct_gathering_loaded": "Guarda que a recolha de dados do visitante foi carregada."
     },
     "machine": true
   },
@@ -1319,7 +1335,8 @@
   },
   "clickpay": {
     "purpose": "Processa pagamentos online.",
-    "machine": true
+    "machine": true,
+    "country": "Arábia Saudita"
   },
   "clicky": {
     "purpose": "Mede visitas e conversões.",
@@ -1404,7 +1421,11 @@
   },
   "cloudup": {
     "purpose": "Mostra ficheiros e conteúdos multimédia incorporados.",
-    "machine": true
+    "machine": true,
+    "country": "EUA (Quadro de Privacidade de Dados UE-EUA) e outros países",
+    "cookies": {
+      "cldpsid": "Mantém a sessão do conteúdo incorporado."
+    }
   },
   "clutch": {
     "purpose": "Mostra avaliações e opiniões sobre empresas no Clutch.",
@@ -1918,7 +1939,7 @@
   },
   "drip": {
     "purpose": "Acompanha visitas para automatizar e-mails.",
-    "country": "EUA e outros países (Quadro de Privacidade de Dados UE-EUA)",
+    "country": "EUA e outros países",
     "cookies": {
       "_drip_client_*": "Lembra o visitante e acompanha a atividade no site.",
       "_dripSegment*": "Lembra os formulários de subscrição que o visitante pode ver."
@@ -2078,7 +2099,8 @@
   },
   "embedsocial": {
     "purpose": "Mostra feeds de redes sociais e opiniões de clientes.",
-    "machine": true
+    "machine": true,
+    "country": "UE (Irlanda) e EUA"
   },
   "encharge": {
     "purpose": "Acompanha as visitas e mostra formulários de subscrição.",
@@ -2162,7 +2184,11 @@
   "fabrick-ecommerce": {
     "purpose": "Processa pagamentos online.",
     "country": "Índia; Israel (prevenção de fraudes opcional)",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "GestPayEncString": "Guarda a sequência de pagamento cifrada.",
+      "TransKey": "Guarda a chave de transação 3D Secure."
+    }
   },
   "facebook-embed": {
     "purpose": "Mostra publicações, vídeos e caixas de página incorporados.",
@@ -2221,7 +2247,8 @@
   },
   "feedaty": {
     "purpose": "Mostra opiniões e classificações de clientes.",
-    "machine": true
+    "machine": true,
+    "country": "EEE"
   },
   "feedback-company": {
     "purpose": "Mostra opiniões e classificações de clientes.",
@@ -2236,7 +2263,8 @@
     "cookies": {
       "feefo_session": "Mantém a sessão do widget de opiniões."
     },
-    "machine": true
+    "machine": true,
+    "country": "Reino Unido e outros países"
   },
   "fera": {
     "purpose": "Mostra opiniões, fotografias e vídeos de clientes.",
@@ -2270,7 +2298,10 @@
   "fingerprint": {
     "purpose": "Identifica dispositivos para detetar bots e fraudes.",
     "country": "EUA, UE (Alemanha) ou Índia, conforme a região",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "_vid_t": "Guarda o token do visitante para detetar bots e fraudes."
+    }
   },
   "firstpromoter": {
     "purpose": "Acompanha inscrições e vendas feitas através de links de afiliados.",
@@ -2421,7 +2452,10 @@
   "frisbii": {
     "purpose": "Processa pagamentos.",
     "country": "UE",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "billwerk_pll_current_language": "Lembra o idioma selecionado durante o checkout."
+    }
   },
   "front": {
     "purpose": "Widget de chat ao vivo e suporte ao cliente.",
@@ -2709,12 +2743,16 @@
   },
   "google-customer-reviews": {
     "purpose": "Mostra avaliações da loja e pede uma aos compradores.",
-    "machine": true
+    "machine": true,
+    "country": "Todo o mundo"
   },
   "google-docs": {
     "purpose": "Mostra documentos, folhas e diapositivos incorporados.",
     "country": "Todo o mundo, incluindo EUA (Quadro de Privacidade de Dados UE-EUA)",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "NID": "Lembra as preferências."
+    }
   },
   "google-drive": {
     "purpose": "Mostra ficheiros e vídeos incorporados.",
@@ -2966,7 +3004,10 @@
   "hipay": {
     "purpose": "Processa pagamentos e previne fraudes.",
     "country": "UE; possíveis transferências fora da UE/EEE",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "io.token": "Cria a impressão digital do dispositivo para ajudar a prevenir fraudes em transações."
+    }
   },
   "hitpay": {
     "purpose": "Processa pagamentos online.",
@@ -3196,7 +3237,8 @@
   },
   "inpost": {
     "purpose": "Permite finalizar a compra e escolher um ponto de recolha.",
-    "machine": true
+    "machine": true,
+    "country": "UE/EEE e Reino Unido; possíveis transferências fora do EEE/Reino Unido"
   },
   "insider": {
     "purpose": "Personaliza o conteúdo e as campanhas de marketing.",
@@ -3365,7 +3407,7 @@
   },
   "jetpack-stats": {
     "purpose": "Conta visitas.",
-    "country": "EUA (Quadro de Privacidade de Dados UE-EUA)",
+    "country": "EUA e outros países",
     "machine": true
   },
   "jitsi": {
@@ -3444,7 +3486,8 @@
       "KameleoonProducts_session_code": "Identifica uma sessão de recomendações de produtos.",
       "KameleoonProducts_session_last_act": "Regista a última atividade de recomendação de produtos."
     },
-    "machine": true
+    "machine": true,
+    "country": "UE (Alemanha, Finlândia) para clientes da UE, EUA para clientes dos EUA; CDN global"
   },
   "kg-inicis": {
     "purpose": "Processa pagamentos online.",
@@ -3458,7 +3501,8 @@
   },
   "kickstarter": {
     "purpose": "Mostra cartões de projetos incorporados.",
-    "machine": true
+    "machine": true,
+    "country": "EUA"
   },
   "kit": {
     "purpose": "Mostra formulários de subscrição de uma newsletter por e-mail.",
@@ -3585,7 +3629,8 @@
   },
   "kvikk": {
     "purpose": "Permite escolher um ponto de recolha de encomendas.",
-    "machine": true
+    "machine": true,
+    "country": "UE (Hungria, Chipre, Irlanda), Reino Unido, Austrália e EUA"
   },
   "kwai-pixel": {
     "purpose": "Mede anúncios e conversões do Kwai.",
@@ -4117,7 +4162,8 @@
   "mercado-pago": {
     "purpose": "Processa pagamentos e previne fraudes.",
     "cookies": {
-      "mp_st_variant": "Lembra a versão apresentada para finalizar a compra."
+      "mp_st_variant": "Lembra a versão apresentada para finalizar a compra.",
+      "mp_st_variant_round": "Lembra a ronda da experiência atribuída no checkout."
     },
     "machine": true
   },
@@ -4242,7 +4288,10 @@
   "midtrans": {
     "purpose": "Processa pagamentos online.",
     "country": "Indonésia e outros países",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "wc_midtrans_last_order_finish_url": "Restringe o URL de conclusão do pedido ao cliente da transação."
+    }
   },
   "mindbody": {
     "purpose": "Permite reservar aulas e marcações.",
@@ -4474,7 +4523,9 @@
       "nitroCachedPage": "Guarda se a página foi otimizada.",
       "nitroCache": "Evita repetir solicitações de páginas em cache.",
       "np_cache_variation": "Lembra a variante da página em cache apresentada.",
-      "nitroImpactGroup": "Mantém o visitante num grupo de teste de desempenho."
+      "nitroImpactGroup": "Mantém o visitante num grupo de teste de desempenho.",
+      "np_wc_currency": "Guarda a moeda da loja selecionada para páginas em cache.",
+      "np_wc_currency_language": "Guarda o idioma da moeda para páginas em cache."
     },
     "machine": true
   },
@@ -4855,17 +4906,25 @@
   },
   "patreon": {
     "purpose": "Mostra um botão de adesão ao Patreon.",
-    "machine": true
+    "machine": true,
+    "country": "EUA (Quadro de Privacidade de Dados UE-EUA)"
   },
   "pay-nl": {
     "purpose": "Processa pagamentos online.",
     "country": "Europa (centros de dados nos Países Baixos)",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "paynl_instore_terminal_id": "Lembra o terminal de pagamento na loja selecionado."
+    }
   },
   "paydock": {
     "purpose": "Processa pagamentos online.",
     "country": "Reino Unido, UE/EEE, Austrália, EUA e outros países",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "paydock_selected_shipping": "Lembra o método de envio selecionado durante o checkout.",
+      "paydock_cart_total": "Guarda o total do carrinho durante o checkout."
+    }
   },
   "payfast": {
     "purpose": "Processa pagamentos online.",
@@ -4903,7 +4962,8 @@
       "ts_c": "Prevenção de fraudes.",
       "tsrce": "Processamento de pagamentos.",
       "x-pp-s": "Processamento de pagamentos.",
-      "nsid": "Prevenção de fraudes."
+      "nsid": "Prevenção de fraudes.",
+      "ppcp_wp_locale": "Guarda o idioma e a região selecionados para o checkout."
     },
     "machine": true
   },
@@ -4992,7 +5052,10 @@
   "phonepe": {
     "purpose": "Processa pagamentos online.",
     "country": "Índia e outros países",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "browserFingerprint": "Identifica o navegador para prevenir fraudes em pagamentos."
+    }
   },
   "phorest": {
     "purpose": "Permite aos visitantes fazer marcações no salão online.",
@@ -5271,7 +5334,8 @@
   },
   "productreview": {
     "purpose": "Mostra opiniões e classificações de clientes.",
-    "machine": true
+    "machine": true,
+    "country": "Austrália, EUA, Reino Unido, UE (Irlanda) e outros países"
   },
   "provenexpert": {
     "purpose": "Mostra avaliações de clientes e um selo de classificação.",
@@ -5280,7 +5344,8 @@
   },
   "przelewy24": {
     "purpose": "Processa pagamentos online.",
-    "machine": true
+    "machine": true,
+    "country": "UE (Polónia); sem transferências fora do EEE"
   },
   "pure-chat": {
     "purpose": "Chat ao vivo e mensagens de suporte.",
@@ -5609,7 +5674,8 @@
   },
   "robokassa": {
     "purpose": "Processa pagamentos online.",
-    "machine": true
+    "machine": true,
+    "country": "Rússia e Cazaquistão"
   },
   "roistat": {
     "purpose": "Mede visitas e conversões de publicidade.",
@@ -5744,7 +5810,8 @@
     "cookies": {
       "_scor_uid": "Distingue os visitantes para medir a audiência."
     },
-    "machine": true
+    "machine": true,
+    "country": "EUA (Quadro de Privacidade de Dados UE-EUA) e outros países"
   },
   "scribd": {
     "purpose": "Mostra documentos incorporados.",
@@ -5797,8 +5864,11 @@
   },
   "sequra": {
     "purpose": "Oferece pagamentos em prestações ao finalizar a compra.",
-    "country": "Países Baixos, Islândia e EUA",
-    "machine": true
+    "country": "UE (Espanha) e EUA",
+    "machine": true,
+    "cookies": {
+      "__sequra_afm": "Guarda o ID do clique de afiliado para rastreio de comissões."
+    }
   },
   "setmore": {
     "purpose": "Permite fazer marcações.",
@@ -6191,7 +6261,8 @@
   },
   "songkick": {
     "purpose": "Mostra datas de concertos e eventos incorporados.",
-    "machine": true
+    "machine": true,
+    "country": "EUA e outros países"
   },
   "soundcloud": {
     "purpose": "Reproduz áudio incorporado.",
@@ -6612,7 +6683,8 @@
       "utag_main_ses_id": "Regista quando a visita começou.",
       "utag_main_v_id": "Distingue os visitantes."
     },
-    "machine": true
+    "machine": true,
+    "country": "EUA (Quadro de Privacidade de Dados UE-EUA)"
   },
   "teamtailor": {
     "purpose": "Mostra ofertas de emprego incorporadas.",
@@ -6670,7 +6742,8 @@
   },
   "threads": {
     "purpose": "Mostra publicações incorporadas.",
-    "machine": true
+    "machine": true,
+    "country": "EUA (Quadro de Privacidade de Dados UE-EUA)"
   },
   "ticket-tailor": {
     "purpose": "Permite comprar bilhetes para eventos.",
@@ -6684,7 +6757,7 @@
   },
   "tidio": {
     "purpose": "Chat ao vivo.",
-    "country": "EEE, EUA e outros países",
+    "country": "EEE, EUA (Quadro de Privacidade de Dados UE-EUA) e outros países",
     "machine": true
   },
   "tidycal": {
@@ -6816,7 +6889,7 @@
   "tripadvisor": {
     "purpose": "Mostra opiniões e classificações do Tripadvisor.",
     "cookies": {
-      "TADCID": "Acompanha visitantes e comissões por indicações."
+      "TADCID": "Rastreia visitantes e comissões por indicações."
     },
     "machine": true
   },
@@ -6930,7 +7003,7 @@
   },
   "unbounce": {
     "purpose": "Mostra pop-ups e barras fixas.",
-    "country": "EUA e outros países",
+    "country": "Canadá, UE (Alemanha e Irlanda), EUA, Singapura e outros países",
     "machine": true
   },
   "unpkg": {
@@ -6945,7 +7018,10 @@
   "unzer": {
     "purpose": "Processa pagamentos online.",
     "country": "EUA (possível processamento por prestadores de serviços)",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "unzer_temp_user_id": "Identifica clientes convidados durante o checkout."
+    }
   },
   "uploadcare": {
     "purpose": "Gere envios de ficheiros e acelera os conteúdos.",
@@ -7187,7 +7263,10 @@
   "wallee": {
     "purpose": "Processa pagamentos online.",
     "country": "Suíça e outros países",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "wc_wallee_device_id": "Identifica o dispositivo para prevenir fraudes em pagamentos."
+    }
   },
   "walley": {
     "purpose": "Processa pagamentos online.",
@@ -7543,7 +7622,10 @@
   "xing": {
     "purpose": "Mostra botões para partilhar páginas no XING.",
     "country": "UE e outros países através de fornecedores terceiros",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "c_": "Mantém a sessão do widget de partilha do XING."
+    }
   },
   "yahoo-japan-ads": {
     "purpose": "Mede anúncios e cria públicos para publicidade.",

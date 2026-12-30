@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "ekomi",
-  "version": 1,
+  "version": 2,
   "name": "eKomi",
   "provider": "eKomi Holding GmbH",
   "category": "media",
@@ -43,10 +43,7 @@
     "https://sw-assets.ekomiapps.de/static_resources/widget.js",
     "https://sw-assets.ekomiapps.de/static_resources/f-widget.js",
     "https://sw-assets.ekomiapps.de/static_resources/x-widget.js",
-    "https://all-widgets.ekomiapps.de/",
-    "https://wordpress.org/plugins/ekomi-integration/",
-    "https://plugins.svn.wordpress.org/ekomi-integration/trunk/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

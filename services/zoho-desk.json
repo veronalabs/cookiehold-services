@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "zoho-desk",
-  "version": 1,
+  "version": 2,
   "name": "Zoho Desk",
   "provider": "Zoho Corporation B.V. or Zoho Corporation GmbH (depends on customer country)",
   "category": "functional",
@@ -43,8 +43,6 @@
   "sources": [
     "https://www.zoho.com/desk/asap.html",
     "https://www.zoho.com/desk/gdpr.html",
-    "https://help.zoho.com/portal/en/kb/desk/for-administrators/self-service-asap/articles/setting-up-asap-web-add-on",
-    "https://help.zoho.com/portal/en/kb/desk/for-administrators/self-service-asap/articles/working-with-the-asap-web-add-on",
     "https://desk.zoho.com/DeskAPIDocument",
     "https://www.zoho.com/privacy.html",
     "https://www.zoho.com/privacy/cookie-policy.html",
@@ -52,7 +50,9 @@
     "https://www.zoho.com/privacy/zoho-group.html",
     "https://www.zoho.com/legal/zoho-contracting-entities.html",
     "https://www.zoho.com/know-your-datacenter.html",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://help.zoho.com/portal/en/kb/desk/self-service/asap/articles/setting-up-the-asap-help-widget-on-the-web",
+    "https://help.zoho.com/portal/en/kb/desk/self-service/asap/articles/how-to-install-an-asap-help-widget"
   ],
-  "checked": "2026-12-23"
+  "checked": "2026-12-30"
 }

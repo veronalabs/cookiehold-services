@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "epayco",
-  "version": 1,
+  "version": 2,
   "name": "Davipay",
   "provider": "EPAYCO.COM S.A.S",
   "category": "essential",
@@ -28,7 +28,9 @@
     ]
   },
   "cookies": [],
-  "storage": [],
+  "storage": [
+    "keySessionPay"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -55,5 +57,5 @@
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

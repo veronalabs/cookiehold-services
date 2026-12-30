@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "peach-payments",
-  "version": 1,
+  "version": 2,
   "name": "Peach Payments",
   "provider": "",
   "category": "essential",
@@ -52,8 +52,6 @@
     "https://developer.peachpayments.com/llms.txt",
     "https://playground.peachpayments.com/integrate/sdk",
     "https://playground.peachpayments.com/sdk-web",
-    "https://playground.peachpayments.com/_next/static/chunks/2d6e48d119d99cc2.js",
-    "https://playground.peachpayments.com/_next/static/chunks/83258bc02d332001.js",
     "https://sdk.next.peachpayments.com/prod/web/0.2.2/v1/HyperLoader.js",
     "https://sdk.sandbox-next.peachpayments.com/sandbox/web/0.2.2/v1/HyperLoader.js",
     "https://secure.peachpayments.com/.well-known/csp-config.json",
@@ -70,5 +68,5 @@
     "https://downloads.wordpress.org/plugin/wc-peach-payments-gateway.latest-stable.zip",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

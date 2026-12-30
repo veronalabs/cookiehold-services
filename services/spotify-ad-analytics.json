@@ -1,12 +1,12 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "spotify-ad-analytics",
-  "version": 1,
+  "version": 2,
   "name": "Spotify Ad Analytics",
   "provider": "Spotify AB",
   "category": "marketing",
   "purpose": "Measures visits and sales from audio ads.",
-  "privacyUrl": "https://www.spotify.com/legal/ad-analytics-privacy-policy/",
+  "privacyUrl": "https://www.spotify.com/us/legal/ad-analytics-privacy-policy/",
   "dataCountry": "Worldwide",
   "legalBasis": "consent",
   "match": {
@@ -65,13 +65,13 @@
     "handles": []
   },
   "sources": [
-    "https://www.spotify.com/legal/ad-analytics-privacy-policy/",
-    "https://www.spotify.com/legal/ad-analytics-terms/",
     "https://help.adanalytics.spotify.com/about-the-spotify-pixel",
     "https://help.adanalytics.spotify.com/claim-and-generate-the-spotify-pixel",
     "https://pixel.byspotify.com/ping.min.js",
     "https://cdn.pdst.fm/ping.min.js",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.spotify.com/us/legal/ad-analytics-privacy-policy/",
+    "https://www.spotify.com/us/legal/ad-analytics-terms/"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "chaport",
-  "version": 2,
+  "version": 3,
   "name": "Chaport",
   "provider": "Chaport Inc.",
   "category": "functional",
@@ -57,12 +57,12 @@
     "https://app.chaport.com/info/widget-assets?jsonpCallback=true&id=56e9162264e94eb633a095fb",
     "https://assets.chaport.com/assets/insert-main-44130e3574b7e1b9a766249043f659de.js",
     "https://app.chaport.com/widget/show.html?appid=56e9162264e94eb633a095fb",
-    "https://assets.chaport.com/assets/widget-4554f653ecf79fc9a0f75c95aed72667.js",
     "https://wordpress.org/plugins/chaport/",
     "https://plugins.svn.wordpress.org/chaport/trunk/chaport.php",
     "https://plugins.svn.wordpress.org/chaport/trunk/includes/renderers/chaport_app_id_renderer.php",
     "https://plugins.svn.wordpress.org/chaport/trunk/includes/snippets/chaport_app_id_code_snippet.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://assets.chaport.com/assets/widget-6247dc0103b5791950792ba2c299bf8b.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

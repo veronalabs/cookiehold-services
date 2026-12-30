@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "paydock",
-  "version": 1,
+  "version": 2,
   "name": "Paydock",
   "provider": "Paydock Ltd",
   "category": "essential",
@@ -24,7 +24,18 @@
       "new Paydock.HtmlWidget("
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "paydock_selected_shipping",
+      "lifetime": "1 hour",
+      "purpose": "Remembers the selected shipping method during checkout."
+    },
+    {
+      "name": "paydock_cart_total",
+      "lifetime": "1 hour",
+      "purpose": "Stores the cart total during checkout."
+    }
+  ],
   "storage": [
     "paydock_checkout_token"
   ],
@@ -48,7 +59,8 @@
     "https://wordpress.org/plugins/paydock-for-woocommerce/",
     "https://plugins.svn.wordpress.org/paydock-for-woocommerce/trunk/plugin.php",
     "https://plugins.svn.wordpress.org/paydock-for-woocommerce/trunk/includes/Util/MasterWidgetBlock.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/paydock-for-woocommerce/trunk/includes/Services/ActionsService.php"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

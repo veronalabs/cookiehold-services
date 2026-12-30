@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "nexi-xpay",
-  "version": 1,
+  "version": 2,
   "name": "Nexi XPay",
   "provider": "Nexi Payments S.p.A.",
   "category": "essential",
@@ -21,7 +21,9 @@
     ]
   },
   "cookies": [],
-  "storage": [],
+  "storage": [
+    "lastSelectedInstallments"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -52,7 +54,8 @@
     "https://api.wordpress.org/plugins/info/1.2/?action=plugin_information&request%5Bslug%5D=cartasi-x-pay",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://www.dataprivacyframework.gov/list",
-    "https://2026.netcommforum.it/ITA/Sponsor/nexi.aspx"
+    "https://2026.netcommforum.it/ITA/Sponsor/nexi.aspx",
+    "https://plugins.svn.wordpress.org/cartasi-x-pay/trunk/assets/js/xpay.js"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

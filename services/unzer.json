@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "unzer",
-  "version": 1,
+  "version": 2,
   "name": "Unzer",
   "provider": "Unzer E-Com GmbH",
   "category": "essential",
@@ -22,7 +22,13 @@
       "customElements.whenDefined('unzer-payment')"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "unzer_temp_user_id",
+      "lifetime": "1 hour",
+      "purpose": "Identifies guest shoppers during checkout."
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -52,7 +58,9 @@
     "https://plugins.svn.wordpress.org/unzer-payments/trunk/unzer-payments.php",
     "https://plugins.svn.wordpress.org/unzer-payments/trunk/includes/Gateways/AbstractGateway.php",
     "https://plugins.svn.wordpress.org/unzer-payments/trunk/includes/Gateways/Blocks/AbstractBlock.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/unzer-payments/trunk/includes/Services/CustomerService.php",
+    "https://plugins.svn.wordpress.org/unzer-payments/trunk/includes/Controllers/CheckoutController.php"
   ],
-  "checked": "2026-12-15"
+  "checked": "2026-12-30"
 }

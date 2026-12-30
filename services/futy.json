@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "futy",
-  "version": 1,
+  "version": 2,
   "name": "Futy",
   "provider": "Futy B.V.",
   "category": "functional",
@@ -36,7 +36,6 @@
     "handles": []
   },
   "sources": [
-    "https://www.futy.io/",
     "https://www.futy.io/privacy-policy/",
     "https://www.futy.io/terms-and-conditions/",
     "https://www.futy.io/blog/wordpress-installatie-whatsapp/",
@@ -45,7 +44,8 @@
     "https://plugins.svn.wordpress.org/futy-widget/trunk/futy-widget.php",
     "https://plugins.svn.wordpress.org/futy-widget/trunk/assets/js/futy-io.js",
     "https://plugins.svn.wordpress.org/futy-widget/trunk/assets/js/futy-widget.js",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.futy.io/product/"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

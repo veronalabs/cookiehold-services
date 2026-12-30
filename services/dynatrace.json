@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "dynatrace",
-  "version": 2,
+  "version": 3,
   "name": "Dynatrace",
   "provider": "Dynatrace, LLC",
   "category": "statistics",
@@ -115,9 +115,8 @@
     "https://www.dynatrace.com/company/trust-center/customers/subprocessors-dynatrace-services/",
     "https://www.dynatrace.com/",
     "https://js-cdn.dynatrace.com/jstag/145e12d594f/bf25977vwq/7f8d596bca766857_complete.js",
-    "https://js-cdn.dynatrace.com/jstag/145e12d594f/cg36988wxq/477g8ec68708x5c1_complete.js",
     "https://www.dataprivacyframework.gov/list",
     "https://wordpress.org/plugins/search/dynatrace/"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

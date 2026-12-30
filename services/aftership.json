@@ -1,12 +1,12 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "aftership",
-  "version": 1,
+  "version": 2,
   "name": "AfterShip",
   "provider": "Automizely Pte. Ltd.",
   "category": "functional",
   "purpose": "Embeds order tracking and shipping protection.",
-  "privacyUrl": "https://www.aftership.com/privacy",
+  "privacyUrl": "https://www.aftership.com/legal/privacy",
   "dataCountry": "Singapore, USA and other countries",
   "legalBasis": "consent",
   "match": {
@@ -45,8 +45,6 @@
   },
   "sources": [
     "https://www.aftership.com/privacy",
-    "https://www.aftership.com/cookie-policy",
-    "https://www.aftership.com/legal",
     "https://www.dataprivacyframework.gov/list",
     "https://button.aftership.com/all.js",
     "https://button.aftership.com/track-button.html",
@@ -61,7 +59,10 @@
     "https://plugins.svn.wordpress.org/aftership-woocommerce-tracking/trunk/aftership-woocommerce-tracking.php",
     "https://plugins.svn.wordpress.org/aftership-woocommerce-tracking/trunk/templates/myaccount/view-order.php",
     "https://plugins.svn.wordpress.org/aftership-woocommerce-tracking/trunk/includes/class-aftership-protection.php",
-    "https://plugins.svn.wordpress.org/aftership-woocommerce-tracking/trunk/includes/api/class-aftership-api-script-tags.php"
+    "https://plugins.svn.wordpress.org/aftership-woocommerce-tracking/trunk/includes/api/class-aftership-api-script-tags.php",
+    "https://www.aftership.com/legal/cookies",
+    "https://www.aftership.com/legal/privacy",
+    "https://www.aftership.com/legal/"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

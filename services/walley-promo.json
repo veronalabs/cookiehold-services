@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "walley-promo",
-  "version": 1,
+  "version": 2,
   "name": "Walley pay-later offers",
   "provider": "Norion Bank AB",
   "category": "marketing",
@@ -41,22 +41,16 @@
     "https://api.uat.walleydev.com/walley-checkout-loader.js",
     "https://checkout.walleypay.com/widget/part-payment/",
     "https://checkout.uat.walleydev.com/widget/part-payment/",
-    "https://checkout.walleypay.com/widget/part-payment/assets/index-YVbWgoV0.js",
-    "https://checkout.walleypay.com/widget/part-payment/assets/package-domain-i9DDilds.js",
-    "https://checkout.walleypay.com/widget/part-payment/assets/package-interaction-BTIKu5nB.js",
     "https://checkout.walleypay.com/widget/part-payment/assets/package-language-BLyzpsS-.js",
-    "https://checkout.walleypay.com/widget/part-payment/assets/package-react-LI3tDOiI.js",
-    "https://checkout.walleypay.com/widget/part-payment/assets/package-widget-part-payment-zrWaFjI6.js",
     "https://checkout.walleypay.com/widget/part-payment/assets/preload-helper-DUTjbZNf.js",
     "https://checkout.walleypay.com/widget/part-payment/assets/rolldown-runtime-B0lUwjiP.js",
     "https://checkout.walleypay.com/widget/part-payment/assets/strings-base-vSWkqSfW.js",
     "https://checkout.walleypay.com/widget/part-payment/assets/strings-countries-DkJCyZKC.js",
-    "https://checkout.walleypay.com/widget/part-payment/assets/vendor-D5i27HuG.js",
     "https://wordpress.org/plugins/collector-checkout-for-woocommerce/",
     "https://plugins.svn.wordpress.org/collector-checkout-for-woocommerce/trunk/collector-checkout-for-woocommerce.php",
     "https://plugins.svn.wordpress.org/collector-checkout-for-woocommerce/trunk/classes/class-walley-part-payment-widget.php",
     "https://plugins.svn.wordpress.org/collector-checkout-for-woocommerce/trunk/assets/js/walley-part-payment-widget.js",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-16"
+  "checked": "2026-12-30"
 }

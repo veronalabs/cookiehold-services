@@ -1,9 +1,9 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "lead-forensics",
-  "version": 1,
+  "version": 2,
   "name": "Lead Forensics",
-  "provider": "",
+  "provider": "Lead Forensics Limited",
   "category": "marketing",
   "purpose": "Identifies businesses visiting this website.",
   "privacyUrl": "https://www.leadforensics.com/compliance/privacy-policy/",
@@ -52,7 +52,8 @@
     "https://wordpress.org/plugins/lead-forensics-roi/",
     "https://plugins.svn.wordpress.org/lead-forensics-roi/trunk/lead-forensics-roi.php",
     "https://plugins.svn.wordpress.org/lead-forensics-roi/tags/3.3.11/lead-forensics.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://find-and-update.company-information.service.gov.uk/company/07158006"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

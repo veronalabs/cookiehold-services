@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "speaker-deck",
-  "version": 1,
+  "version": 2,
   "name": "Speaker Deck",
   "provider": "Speaker Deck LLC",
   "category": "media",
@@ -41,11 +41,11 @@
     "https://speakerdeck.com/oembed.json?url=https://speakerdeck.com/jnunemaker/atom",
     "https://speakerdeck.com/assets/embed.js",
     "https://speakerdeck.com/player/31f86a9069ae0132dede22511952b5a3",
-    "https://d1eu30co0ohy4w.cloudfront.net/assets/js/player-458b819004f658d0d8fa.js",
-    "https://d1eu30co0ohy4w.cloudfront.net/assets/js/stats-066544ee5ddf3e5e4a9c.js",
     "https://wordpress.org/documentation/article/speaker-deck-embed/",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://d1eu30co0ohy4w.cloudfront.net/assets/player-de4ecdd02ab6673f6be6eb6d740571c725976207a19ad4954df4b0bdb0417b42.js",
+    "https://d1eu30co0ohy4w.cloudfront.net/assets/stats-d66b77771b8f362936d42a829f1fce22974587e362d585e06522b44cba6ed1f0.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }
