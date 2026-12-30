@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "reddit-embed",
-  "version": 2,
+  "version": 3,
   "name": "Reddit embeds",
   "provider": "Reddit Netherlands B.V.",
   "category": "media",
@@ -14,7 +14,8 @@
       "embed.reddit.com",
       "reddit.com/embed",
       "embed.redditmedia.com",
-      "www.redditmedia.com/r/"
+      "www.redditmedia.com/r/",
+      "redditstatic.com/comment-embed.js"
     ]
   },
   "cookies": [],
@@ -38,7 +39,8 @@
     "https://web.archive.org/web/20261009142438/https://www.reddit.com/policies/cookies",
     "https://www.dataprivacyframework.gov/list",
     "https://core.svn.wordpress.org/trunk/wp-includes/class-wp-oembed.php",
-    "https://github.com/jkwakman/Open-Cookie-Database"
+    "https://github.com/jkwakman/Open-Cookie-Database",
+    "https://www.redditstatic.com/comment-embed.js"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

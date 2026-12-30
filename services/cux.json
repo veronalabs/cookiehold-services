@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "cux",
-  "version": 1,
+  "version": 2,
   "name": "CUX",
   "provider": "CUX Research Sp. z o. o.",
   "category": "statistics",
@@ -62,6 +62,11 @@
       "name": "_cux_pr",
       "lifetime": "Session",
       "purpose": "Helps measure page refreshes."
+    },
+    {
+      "name": "_cux_lifetime",
+      "lifetime": "Set by the site",
+      "purpose": "Remembers when tracking cookies expire."
     }
   ],
   "storage": [
@@ -89,5 +94,5 @@
     "https://www.dataprivacyframework.gov/list",
     "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=cux&request%5Bper_page%5D=20"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

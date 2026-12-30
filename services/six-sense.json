@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "six-sense",
-  "version": 1,
+  "version": 2,
   "name": "6sense",
   "provider": "6Sense Insights, Inc.",
   "category": "marketing",
@@ -43,6 +43,11 @@
       "name": "_6si_cid",
       "lifetime": "4 hours",
       "purpose": "Links visits to a 6sense ad campaign."
+    },
+    {
+      "name": "_an_uid",
+      "lifetime": "7 days",
+      "purpose": "Identifies visitors for 6sense ad retargeting."
     }
   ],
   "storage": [
@@ -71,5 +76,5 @@
     "https://support.6sense.com/docs/visitor-retargeting-prerequisites",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

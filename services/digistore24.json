@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "digistore24",
-  "version": 2,
+  "version": 3,
   "name": "Digistore24",
-  "provider": "Digistore24 GmbH",
+  "provider": "Digistore24 MSLW Limited",
   "category": "marketing",
   "purpose": "Tracks sales from affiliate links.",
   "privacyUrl": "https://www.digistore24.com/page/privacy",
-  "dataCountry": "",
+  "dataCountry": "EU (Ireland), Canada, USA and other countries",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -22,6 +22,46 @@
       "name": "ds24c.v1",
       "lifetime": "Up to 7 days",
       "purpose": "Remembers affiliate and campaign details."
+    },
+    {
+      "name": "ds24_uvt",
+      "lifetime": "1 day",
+      "purpose": "Identifies the visitor for ad attribution."
+    },
+    {
+      "name": "ds24_aff",
+      "lifetime": "Session",
+      "purpose": "Remembers the referring affiliate."
+    },
+    {
+      "name": "ds24_cam",
+      "lifetime": "Session",
+      "purpose": "Remembers the affiliate campaign key."
+    },
+    {
+      "name": "digistore_upsell_session_id",
+      "lifetime": "Session",
+      "purpose": "Links upsell pages to the order session."
+    },
+    {
+      "name": "digistore_first_name",
+      "lifetime": "Session",
+      "purpose": "Remembers the buyer's first name for upsells."
+    },
+    {
+      "name": "digistore_last_name",
+      "lifetime": "Session",
+      "purpose": "Remembers the buyer's last name for upsells."
+    },
+    {
+      "name": "digistore_email",
+      "lifetime": "Session",
+      "purpose": "Remembers the buyer's email address for upsells."
+    },
+    {
+      "name": "digistore_initial_product_id",
+      "lifetime": "Session",
+      "purpose": "Remembers the initial product for upsells."
     }
   ],
   "storage": [
@@ -34,8 +74,13 @@
   },
   "placeholder": null,
   "wordpress": {
-    "plugins": [],
-    "handles": []
+    "plugins": [
+      "digistore/digistore.php"
+    ],
+    "handles": [
+      "digistore",
+      "digistore-wp"
+    ]
   },
   "sources": [
     "https://www.digistore24.com/page/privacy",
@@ -48,8 +93,9 @@
     "https://www.digistore24-scripts.com/service/js/digistore-cart.chunk.js",
     "https://help.digistore24.com/hc/en-us/articles/23658731150737-Install-the-Digistore24-WordPress-plugin",
     "https://www.digistore24.com/download/package/wordpress_plugin",
-    "https://plugins.svn.wordpress.org/digistore/trunk/",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.digistore24.com/page/imprint",
+    "https://www.digistore24.com/extern/cms/page/frontend/reseller/cookie_policy/4/en"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

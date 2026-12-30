@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "commission-factory",
-  "version": 1,
+  "version": 2,
   "name": "Commission Factory",
   "provider": "Commission Factory Pty Ltd",
   "category": "marketing",
@@ -24,6 +24,32 @@
       "name": "cfjump-tag-gclid",
       "lifetime": "90 days",
       "purpose": "Links an advertising click to a sale."
+    },
+    {
+      "name": "cfjump-ctd-visitor",
+      "lifetime": "90 days",
+      "purpose": "Identifies the visitor for affiliate tracking.",
+      "httpOnly": true
+    },
+    {
+      "name": "cfjump-tag-visitor",
+      "lifetime": "90 days",
+      "purpose": "Identifies the visitor for affiliate tracking."
+    },
+    {
+      "name": "cfjump-visitor",
+      "lifetime": "90 days",
+      "purpose": "Identifies the visitor for affiliate tracking."
+    },
+    {
+      "name": "cfjump-click",
+      "lifetime": "90 days",
+      "purpose": "Remembers the affiliate click to credit a sale."
+    },
+    {
+      "name": "cfjump-gclid",
+      "lifetime": "90 days",
+      "purpose": "Links an advertising click to a sale."
     }
   ],
   "storage": [],
@@ -44,7 +70,8 @@
     "https://help.commissionfactory.com/custom-domain-tracking",
     "https://legal.commissionfactory.com/tracking-policy",
     "https://t.cfjump.com/tag/12917",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://cfjump.wildearth.com.au/track?client=browser&merchant=12917"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

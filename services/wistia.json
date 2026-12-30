@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "wistia",
-  "version": 3,
+  "version": 4,
   "name": "Wistia",
   "provider": "Wistia, Inc.",
   "category": "media",
@@ -32,7 +32,12 @@
       "purpose": "Needed for the video player to work."
     }
   ],
-  "storage": [],
+  "storage": [
+    "wistia",
+    "wistia-video-progress-*",
+    "wistia-viewer-preferences",
+    "wistia:live:*"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -47,7 +52,10 @@
     "https://github.com/jkwakman/Open-Cookie-Database",
     "https://www.dataprivacyframework.gov/list",
     "https://docs.wistia.com/docs/player-privacy-mode",
-    "https://docs.wistia.com/docs/construct-a-wistia-embed-code"
+    "https://docs.wistia.com/docs/construct-a-wistia-embed-code",
+    "https://support.wistia.com/en/articles/8264955-privacy-and-data-protection",
+    "https://fast.wistia.com/assets/external/E-v1.js",
+    "https://fast.wistia.com/player.js"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

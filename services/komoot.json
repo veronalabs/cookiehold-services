@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "komoot",
-  "version": 2,
+  "version": 3,
   "name": "komoot",
   "provider": "komoot GmbH",
   "category": "media",
@@ -15,8 +15,24 @@
       "komoot.de"
     ]
   },
-  "cookies": [],
-  "storage": [],
+  "cookies": [
+    {
+      "name": "kmt_sess",
+      "lifetime": "Session",
+      "purpose": "Stores session language and unit preferences.",
+      "httpOnly": true
+    },
+    {
+      "name": "kmt_sess.sig",
+      "lifetime": "Session",
+      "purpose": "Verifies the integrity of the session cookie.",
+      "httpOnly": true
+    }
+  ],
+  "storage": [
+    "pico-session-id",
+    "PICOX_PING"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -30,7 +46,9 @@
     "https://www.komoot.com/b2b/embed",
     "https://www.komoot.com/privacy",
     "https://www.komoot.com/imprint",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.komoot.com/tour/1/embed",
+    "https://www.komoot.com/assets/main.d4a04b992cefd746.js"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "jameda",
-  "version": 1,
+  "version": 2,
   "name": "jameda",
   "provider": "Jameda GmbH; Doctoralia Internet S.L.; ZnanyLekarz sp. z o.o.",
   "category": "media",
   "purpose": "Shows doctor reviews and appointment booking.",
   "privacyUrl": "https://www.jameda.de/patienten-datenschutz-erklaerung",
-  "dataCountry": "USA, UK and Australia",
+  "dataCountry": "EEA, USA, UK and Australia",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -18,8 +18,21 @@
       "www.jameda.de/ajax/marketing/facility/widget/"
     ]
   },
-  "cookies": [],
-  "storage": [],
+  "cookies": [
+    {
+      "name": "dpc_visit_from_widget",
+      "lifetime": "Session",
+      "purpose": "Identifies visits originating from an embedded widget."
+    },
+    {
+      "name": "dpc_widget_type*",
+      "lifetime": "Session",
+      "purpose": "Stores the embedded widget type and layout variant."
+    }
+  ],
+  "storage": [
+    "oops-widget-*"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -46,7 +59,9 @@
     "https://widgets.jameda.de/doctor/widget/certificate/stefan-quellmann",
     "https://platform.docplanner.com/widgets/app-e45ca672.js",
     "https://www.dataprivacyframework.gov/list",
-    "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=jameda&request%5Bper_page%5D=10"
+    "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=jameda&request%5Bper_page%5D=10",
+    "https://www.jameda.de/ajax/marketing/doctor/widget/big_with_calendar/stefan-quellmann",
+    "https://platform.docplanner.com/js/jade-app-rs-b1108ca2.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

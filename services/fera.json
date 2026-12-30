@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "fera",
-  "version": 1,
+  "version": 2,
   "name": "Fera",
   "provider": "Fera International Ltd.",
   "category": "media",
@@ -52,7 +52,8 @@
     "Fera.ClickEvent",
     "Fera.EventHistory",
     "Fera.Fera.EngagementRegistry.historicalEngagements",
-    "Fera.Widget.*"
+    "Fera.Widget.*",
+    "Fera.ContentSubmission_Customer"
   ],
   "consentMode": {
     "google": false,
@@ -76,5 +77,5 @@
     "https://developers.fera.ai/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

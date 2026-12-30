@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "sklik",
-  "version": 1,
+  "version": 2,
   "name": "Sklik and Seznam Nákupy (Zboží.cz)",
   "provider": "Seznam.cz, a.s.",
   "category": "marketing",
   "purpose": "Measures ad conversions and targets ads.",
   "privacyUrl": "https://o-seznam.cz/pravni-informace/ochrana-udaju/",
-  "dataCountry": "",
+  "dataCountry": "EU (Czech Republic); possible transfers outside the EU",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -22,7 +22,10 @@
       "window.rc.conversionHit(",
       "SEM('track',",
       "SEM('updateConsent',",
-      "SEM('updateUserData',"
+      "SEM('updateUserData',",
+      "SEM(\"track\",",
+      "SEM(\"updateConsent\",",
+      "SEM(\"updateUserData\","
     ]
   },
   "cookies": [
@@ -30,6 +33,11 @@
       "name": "sznaiid",
       "lifetime": "30 days",
       "purpose": "Links purchases to advertising clicks."
+    },
+    {
+      "name": "udid",
+      "lifetime": "30 days",
+      "purpose": "Identifies the visitor on this website."
     }
   ],
   "storage": [
@@ -65,5 +73,5 @@
     "https://plugins.svn.wordpress.org/wpify-woo/trunk/wpify-woo.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

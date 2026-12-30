@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "swym",
-  "version": 1,
+  "version": 2,
   "name": "Swym",
   "provider": "Swym Corporation",
   "category": "marketing",
@@ -65,6 +65,66 @@
       "name": "swym-nf_svd",
       "lifetime": "30 minutes",
       "purpose": "Tracks whether wishlist items were saved in the session."
+    },
+    {
+      "name": "swym-u_pref",
+      "lifetime": "1 year",
+      "purpose": "Caches the shopper's Swym user preferences."
+    },
+    {
+      "name": "swym-tpermts",
+      "lifetime": "1 year",
+      "purpose": "Tracks when to next prompt for wishlist alert permission."
+    },
+    {
+      "name": "swym-clctmap",
+      "lifetime": "1 year",
+      "purpose": "Tracks product collection listener counts."
+    },
+    {
+      "name": "swym-isCheckedForMisauth",
+      "lifetime": "1 year",
+      "purpose": "Marks whether cross-device authentication mismatch was checked."
+    },
+    {
+      "name": "swym-productCartAction",
+      "lifetime": "1 year",
+      "purpose": "Stores a pending add-to-cart action for wishlist tracking."
+    },
+    {
+      "name": "swym-validatedUserContactNo",
+      "lifetime": "1 year",
+      "purpose": "Caches validated SMS contact numbers for alerts."
+    },
+    {
+      "name": "swym-ol_ct",
+      "lifetime": "30 minutes",
+      "purpose": "Tracks the current cart token for wishlist sync."
+    },
+    {
+      "name": "swym-ol_ctc",
+      "lifetime": "30 minutes",
+      "purpose": "Tracks the cached cart token to detect cart changes."
+    },
+    {
+      "name": "swym-t_m",
+      "lifetime": "30 minutes",
+      "purpose": "Records whether a plan tier mismatch was reported."
+    },
+    {
+      "name": "swym-ignach",
+      "lifetime": "30 minutes",
+      "purpose": "Bypasses cached wishlist auth state after refresh."
+    },
+    {
+      "name": "swym-badrid",
+      "lifetime": "30 minutes",
+      "purpose": "Counts invalid registration ID errors in the session."
+    },
+    {
+      "name": "swym-pstlgnrd",
+      "lifetime": "30 minutes",
+      "purpose": "Stores the post-login redirect action for wishlists."
     }
   ],
   "storage": [
@@ -89,5 +149,5 @@
     "https://swymv3free-01.azureedge.net/code/swym-shopify.js",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

@@ -1,9 +1,9 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "zoominfo",
-  "version": 1,
+  "version": 2,
   "name": "ZoomInfo",
-  "provider": "ZoomInfo Technologies LLC",
+  "provider": "ZoomInfo Ireland Limited",
   "category": "marketing",
   "purpose": "Identifies companies visiting this website.",
   "privacyUrl": "https://www.zoominfo.com/legal/privacy-policy",
@@ -13,7 +13,10 @@
     "hosts": [
       "js.zi-scripts.com",
       "ws.zoominfo.com",
-      "wss.zoominfo.com/pixel/"
+      "wss.zoominfo.com/pixel/",
+      "ws-assets.zoominfo.com/formcomplete.js",
+      "ws-assets-staging.zoominfo.com/formcomplete.js",
+      "widget.insent.ai"
     ],
     "inline": [
       "window.ZIProjectKey",
@@ -25,6 +28,11 @@
       "name": "_zitok",
       "lifetime": "365 days",
       "purpose": "Tells visitors apart."
+    },
+    {
+      "name": "insent-user-id",
+      "lifetime": "730 days",
+      "purpose": "Maintains a unique visitor identifier for ZoomInfo Chat."
     }
   ],
   "storage": [
@@ -47,7 +55,9 @@
     "https://tech-docs-library.zoominfo.com/zoominfo-script-implementation-guide.pdf",
     "https://tech-docs-library.zoominfo.com/websights-implementation-guide.pdf",
     "https://js.zi-scripts.com/zi-tag.js",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://insent.widget.insent.ai/insent",
+    "https://ws-assets.zoominfo.com/formcomplete.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

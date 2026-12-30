@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "loom",
-  "version": 4,
+  "version": 5,
   "name": "Loom",
   "provider": "Atlassian Pty Ltd and Atlassian, Inc.",
   "category": "media",
@@ -20,7 +20,19 @@
       "useloom.com/embed"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "loom_anon_comment",
+      "lifetime": "1 year",
+      "purpose": "Stores anonymous comment state on embedded videos."
+    },
+    {
+      "name": "__Host-psifi.analyticsTrace*",
+      "lifetime": "6 hours",
+      "purpose": "Tracks analytics trace state for embedded videos.",
+      "httpOnly": true
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -43,7 +55,8 @@
     "https://www.loom.com/embed/e5b8c04bca094dd8a5507925ab887002",
     "https://support.atlassian.com/loom/docs/understand-loom-data-residency/",
     "https://www.atlassian.com/legal/data-transfer-impact-assessment",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://cdn.loom.com/assets/js/embed-video-b07cbc3c02ad14c7.js"
   ],
-  "checked": "2026-12-12"
+  "checked": "2026-12-30"
 }

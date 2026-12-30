@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "klook",
-  "version": 1,
+  "version": 2,
   "name": "Klook",
   "provider": "Klook Travel Technology Limited",
   "category": "marketing",
   "purpose": "Shows bookable tours and activities.",
   "privacyUrl": "https://www.klook.com/policy/",
-  "dataCountry": "",
+  "dataCountry": "Hong Kong and other countries",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -19,7 +19,13 @@
       "klook-affiliate-front/s/dist/desktop/auto_dynamic_widget"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "kepler_id",
+      "lifetime": "2 years",
+      "purpose": "Identifies the visitor device for affiliate tracking."
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -41,7 +47,9 @@
     "https://www.klook.com/cookiepolicy/",
     "https://www.klook.com/v1/usrcsrv/generic/19300?type=406",
     "https://www.dataprivacyframework.gov/list",
-    "https://github.com/jkwakman/Open-Cookie-Database"
+    "https://github.com/jkwakman/Open-Cookie-Database",
+    "https://affiliate.klook.com/v1/affnode/render?prod=auto_dynamic_widget&amount=1",
+    "https://cdn.klook.com/s/dist_web/common/galileo/1.14.0/galileo.umd.js"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }

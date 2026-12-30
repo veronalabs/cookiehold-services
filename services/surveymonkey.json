@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "surveymonkey",
-  "version": 2,
+  "version": 3,
   "name": "SurveyMonkey",
   "provider": "SurveyMonkey Europe UC",
   "category": "functional",
@@ -38,6 +38,21 @@
       "lifetime": "Up to 14 days",
       "purpose": "Maintains authentication state for secured surveys.",
       "httpOnly": true
+    },
+    {
+      "name": "RP_*",
+      "lifetime": "90 days",
+      "purpose": "Enforces the one-response-per-computer setting."
+    },
+    {
+      "name": "CX_*",
+      "lifetime": "1 year",
+      "purpose": "Prevents pop-up surveys from showing again after completion."
+    },
+    {
+      "name": "RZ",
+      "lifetime": "10 seconds",
+      "purpose": "Protects active survey sessions during design edits."
     }
   ],
   "storage": [],
@@ -54,12 +69,11 @@
     "https://help.surveymonkey.com/en/surveymonkey/send/website-collector/",
     "https://www.surveymonkey.com/curiosity/3-easy-ways-survey-website-visitors/",
     "https://prod.smassets.net/assets/content/sm/surveymonkey-survey-code-1.png",
-    "https://widget.surveymonkey.com/collect/website/js/tRaiETqnLgj758hTBazgd6APemm2sOAolx7z6u_2FSoZBNE2wvzbqZPibSxcnUZgEh.js",
     "https://www.surveymonkey.com/mp/legal/privacy/",
     "https://www.surveymonkey.com/mp/legal/survey-page-cookies/",
     "https://www.surveymonkey.com/mp/legal/international-data-center-overview/",
     "https://www.surveymonkey.com/learn/customer-feedback/wordpress-surveys-how-to-embed-into-posts/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

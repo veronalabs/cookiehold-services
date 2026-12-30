@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "recite-me",
-  "version": 1,
+  "version": 2,
   "name": "Recite Me Assistive Toolbar",
   "provider": "Recite Me Limited",
   "category": "functional",
@@ -44,7 +44,9 @@
   "storage": [
     "Recite.Preferences",
     "reciteLauncher.directTranslation",
-    "reciteLauncher.directTranslation.probe"
+    "reciteLauncher.directTranslation.probe",
+    "Recite.SmartSuggest",
+    "recite.persist"
   ],
   "consentMode": {
     "google": false,
@@ -69,5 +71,5 @@
     "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=recite%20me&request%5Bper_page%5D=20",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

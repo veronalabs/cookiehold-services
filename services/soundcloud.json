@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "soundcloud",
-  "version": 1,
+  "version": 2,
   "name": "SoundCloud",
   "provider": "SoundCloud Global Limited & Co. KG",
   "category": "media",
@@ -14,7 +14,13 @@
       "w.soundcloud.com"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "sc_anonymous_id",
+      "lifetime": "10 years",
+      "purpose": "Identifies anonymous visitors for player analytics."
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -28,7 +34,10 @@
   "sources": [
     "https://soundcloud.com/pages/privacy",
     "https://developers.soundcloud.com/docs/api/html5-widget",
-    "https://developers.soundcloud.com/docs/api/cookies"
+    "https://developers.soundcloud.com/docs/api/cookies",
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/293",
+    "https://widget.sndcdn.com/widget-9-9cb61d128942.js",
+    "https://soundcloud.com/pages/cookies"
   ],
-  "checked": "2026-10-27"
+  "checked": "2026-12-30"
 }

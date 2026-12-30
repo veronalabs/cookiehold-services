@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "contentsquare",
-  "version": 2,
+  "version": 3,
   "name": "Contentsquare",
   "provider": "Content Square SAS",
   "category": "statistics",
@@ -73,10 +73,51 @@
       "name": "_cs_rl_*",
       "lifetime": "365 days",
       "purpose": "Stores a session replay link for an integration."
+    },
+    {
+      "name": "_hjClosedSurveyInvites",
+      "lifetime": "365 days",
+      "purpose": "Stops a closed survey invitation showing again."
+    },
+    {
+      "name": "_hjDonePolls",
+      "lifetime": "365 days",
+      "purpose": "Stops a completed survey showing again."
+    },
+    {
+      "name": "_hjMinimizedPolls",
+      "lifetime": "365 days",
+      "purpose": "Keeps a minimized survey minimized."
+    },
+    {
+      "name": "_hjHasCachedUserAttributes",
+      "lifetime": "Session",
+      "purpose": "Shows whether stored user attributes are current."
+    },
+    {
+      "name": "_hjUserAttributesHash",
+      "lifetime": "2 minutes",
+      "purpose": "Flags a change in user attributes."
+    },
+    {
+      "name": "_hp5_event_props.*",
+      "lifetime": "13 months",
+      "purpose": "Stores event properties."
+    },
+    {
+      "name": "_hp5_let.*",
+      "lifetime": "13 months",
+      "purpose": "Records the last event time."
+    },
+    {
+      "name": "_hp5_meta.*",
+      "lifetime": "13 months",
+      "purpose": "Tells visitors apart and keeps the session."
     }
   ],
   "storage": [
-    "_cs_*"
+    "_cs_*",
+    "_hjUserAttributes"
   ],
   "consentMode": {
     "google": false,
@@ -102,5 +143,5 @@
     "https://www.dataprivacyframework.gov/list",
     "https://wordpress.org/plugins/search/contentsquare/"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

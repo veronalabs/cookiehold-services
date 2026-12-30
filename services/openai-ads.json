@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "openai-ads",
-  "version": 2,
+  "version": 3,
   "name": "ChatGPT Ads",
   "provider": "OpenAI Ireland Limited",
   "category": "marketing",
@@ -34,6 +34,11 @@
       "name": "__oaiq_consent",
       "lifetime": "30 days",
       "purpose": "Stores the measurement consent choice."
+    },
+    {
+      "name": "__oppcref",
+      "lifetime": "30 days",
+      "purpose": "Links a visit to a ChatGPT shopping referral."
     }
   ],
   "storage": [
@@ -58,5 +63,5 @@
     "https://www.dataprivacyframework.gov/list",
     "https://openai.com/policies/ad-tools-dpa/"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

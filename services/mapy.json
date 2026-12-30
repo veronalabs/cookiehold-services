@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "mapy",
-  "version": 1,
+  "version": 2,
   "name": "Mapy.com",
   "provider": "Seznam.cz, a.s.",
   "category": "media",
@@ -36,7 +36,9 @@
   "placeholder": "map",
   "wordpress": {
     "plugins": [],
-    "handles": []
+    "handles": [
+      "wpify-mapy-cz"
+    ]
   },
   "sources": [
     "https://o-seznam.cz/pravni-informace/ochrana-udaju/mapy-com/",
@@ -51,7 +53,9 @@
     "https://o-seznam.cz/pravni-informace/ochrana-udaju/",
     "https://www.dataprivacyframework.gov/list",
     "https://wordpress.org/plugins/wpify-mapy-cz/",
-    "https://plugins.svn.wordpress.org/wpify-mapy-cz/trunk/wpify-mapy-cz.php"
+    "https://plugins.svn.wordpress.org/wpify-mapy-cz/trunk/wpify-mapy-cz.php",
+    "https://plugins.svn.wordpress.org/wpify-mapy-cz/trunk/src/Frontend.php",
+    "https://plugins.svn.wordpress.org/wpify-mapy-cz/trunk/build/plugin.js"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

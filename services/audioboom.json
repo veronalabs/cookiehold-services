@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "audioboom",
-  "version": 1,
+  "version": 2,
   "name": "Audioboom",
   "provider": "Audioboom Limited",
   "category": "media",
   "purpose": "Plays embedded podcast episodes.",
   "privacyUrl": "https://audioboom.com/about/privacy",
-  "dataCountry": "",
+  "dataCountry": "UK and other countries",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -20,6 +20,11 @@
       "name": "_audioboo_session2",
       "lifetime": "Session",
       "purpose": "Keeps the visit and sign-in together."
+    },
+    {
+      "name": "_ab_user",
+      "lifetime": "Persistent",
+      "purpose": "Measures embed player usage and audience size."
     }
   ],
   "storage": [],
@@ -43,5 +48,5 @@
     "https://audioboom.com/about/cookies",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }

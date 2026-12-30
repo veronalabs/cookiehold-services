@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "mux",
-  "version": 2,
+  "version": 3,
   "name": "Mux",
   "provider": "Mux, Inc.",
   "category": "media",
   "purpose": "Shows embedded videos.",
   "privacyUrl": "https://www.mux.com/privacy",
-  "dataCountry": "USA and other countries; optional EU (Germany) ingestion",
+  "dataCountry": "USA (EU-US Data Privacy Framework), other countries; optional EU (Germany)",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -29,7 +29,11 @@
       "purpose": "Tells viewers and viewing sessions apart."
     }
   ],
-  "storage": [],
+  "storage": [
+    "media-chrome-pref-muted",
+    "media-chrome-pref-volume",
+    "media-chrome-pref-subtitles-lang"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -57,5 +61,5 @@
     "https://player.mux.com/EcHgOK9coz5K4rjSwOkoE7Y7O01201YMIC200RI6lNxnhs",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

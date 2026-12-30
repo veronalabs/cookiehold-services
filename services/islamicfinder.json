@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "islamicfinder",
-  "version": 1,
+  "version": 2,
   "name": "IslamicFinder",
   "provider": "IslamicFinder Organization",
   "category": "media",
@@ -11,10 +11,87 @@
   "legalBasis": "consent",
   "match": {
     "frames": [
-      "www.islamicfinder.org/prayer-widget/"
+      "www.islamicfinder.org/prayer-widget/",
+      "www.islamicfinder.org/islamic-calendar/widgetGregorian",
+      "www.islamicfinder.org/dateconvertor-widget",
+      "www.islamicfinder.org/prayertimesforlocations",
+      "www.islamicfinder.org/specialislamicdays"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "detectedLocation",
+      "lifetime": "10 years",
+      "purpose": "Stores the detected city ID for prayer times.",
+      "httpOnly": true
+    },
+    {
+      "name": "lastUpdatedLocation",
+      "lifetime": "10 years",
+      "purpose": "Stores the last selected location for prayer times.",
+      "httpOnly": true
+    },
+    {
+      "name": "recentLocations",
+      "lifetime": "10 years",
+      "purpose": "Remembers recently viewed locations.",
+      "httpOnly": true
+    },
+    {
+      "name": "calculationMethod",
+      "lifetime": "Session",
+      "purpose": "Stores the prayer time calculation method.",
+      "httpOnly": true
+    },
+    {
+      "name": "hijriDateAdjustment",
+      "lifetime": "Session",
+      "purpose": "Stores the Hijri calendar date adjustment.",
+      "httpOnly": true
+    },
+    {
+      "name": "juristicMethod",
+      "lifetime": "Session",
+      "purpose": "Stores the juristic method for prayer times.",
+      "httpOnly": true
+    },
+    {
+      "name": "fajarAngle",
+      "lifetime": "Session",
+      "purpose": "Stores the Fajr twilight angle setting.",
+      "httpOnly": true
+    },
+    {
+      "name": "ishaAngle",
+      "lifetime": "Session",
+      "purpose": "Stores the Isha twilight angle setting.",
+      "httpOnly": true
+    },
+    {
+      "name": "timeZoneDifference",
+      "lifetime": "Session",
+      "purpose": "Stores the time zone offset for prayer times.",
+      "httpOnly": true
+    },
+    {
+      "name": "ishaTimeAdjustment",
+      "lifetime": "Session",
+      "purpose": "Stores the Isha prayer time adjustment.",
+      "httpOnly": true
+    },
+    {
+      "name": "dhuharTimeAfterZawal",
+      "lifetime": "Session",
+      "purpose": "Stores the Dhuhr time offset after Zawal.",
+      "httpOnly": true
+    },
+    {
+      "name": "maghribTimeAfterSunset",
+      "lifetime": "Session",
+      "purpose": "Stores the Maghrib time offset after sunset.",
+      "httpOnly": true
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -30,7 +107,11 @@
     "https://www.islamicfinder.org/prayer-widget/",
     "https://www.islamicfinder.org/prayer-widget/4180439/shafi/5/0/15.0/15.0/",
     "https://www.islamicfinder.org/privacypolicy/",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.islamicfinder.org/islamic-calendar/widgetGregorian/?type=Gregorian",
+    "https://www.islamicfinder.org/dateconvertor-widget/",
+    "https://www.islamicfinder.org/prayertimesforlocations/",
+    "https://www.islamicfinder.org/specialislamicdays/"
   ],
-  "checked": "2026-11-14"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "digiaccess",
-  "version": 1,
+  "version": 2,
   "name": "digi·access",
   "provider": "digi·access GmbH",
   "category": "functional",
@@ -89,8 +89,12 @@
   },
   "placeholder": null,
   "wordpress": {
-    "plugins": [],
-    "handles": []
+    "plugins": [
+      "digiaccess-digital-accessibility/digiaccess-digital-accessibility.php"
+    ],
+    "handles": [
+      "digiaccess-digital-accessibility"
+    ]
   },
   "sources": [
     "https://www.digiaccess.org/",
@@ -103,7 +107,9 @@
     "https://download.digiaccess.org/digiaccess/tool?lang=de",
     "https://www.digiaccess.org/datenschutzerklaerung/",
     "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=digiaccess&request%5Bper_page%5D=10",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://api.wordpress.org/plugins/info/1.2/?action=plugin_information&slug=digiaccess-digital-accessibility",
+    "https://plugins.svn.wordpress.org/digiaccess-digital-accessibility/trunk/digiaccess-digital-accessibility.php"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }
