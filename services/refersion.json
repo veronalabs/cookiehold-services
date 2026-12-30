@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "refersion",
-  "version": 1,
+  "version": 2,
   "name": "Refersion",
   "provider": "Refersion, Inc.",
   "category": "marketing",
@@ -58,7 +58,6 @@
   },
   "sources": [
     "https://www.refersion.com/privacy",
-    "https://www.refersion.com/sub-processors",
     "https://refersion.dev/docs/order-tracking/javascript-v4-tracking/",
     "https://refersion.dev/docs/order-tracking/javascript-v3-tracking/",
     "https://refersion.dev/docs/order-tracking/cross-domain-tracking/",
@@ -72,5 +71,5 @@
     "https://plugins.svn.wordpress.org/refersion-for-woocommerce/trunk/rfsn_post_purchase.js",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

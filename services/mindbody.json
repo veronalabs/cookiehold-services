@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "mindbody",
-  "version": 1,
+  "version": 2,
   "name": "Mindbody",
   "provider": "MINDBODY, Inc.",
   "category": "functional",
@@ -35,7 +35,6 @@
     "https://www.mindbodyonline.com/company/legal/privacy-policy",
     "https://www.mindbodyonline.com/company/legal/cookies-and-similar-technologies-policy",
     "https://support.mindbodyonline.com/s/article/Intro-to-branded-web-tools?language=en_US",
-    "https://support.mindbodyonline.com/s/article/How-to-add-widgets-to-your-website-branded-web-widgets?language=en_US",
     "https://widgets.mindbodyonline.com/javascripts/healcode.js",
     "https://wordpress.org/plugins/healcode-mindbody-widget/",
     "https://plugins.svn.wordpress.org/healcode-mindbody-widget/trunk/healcode-mb-widget.php",
@@ -45,5 +44,5 @@
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

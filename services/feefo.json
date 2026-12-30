@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "feefo",
-  "version": 1,
+  "version": 2,
   "name": "Feefo",
   "provider": "Feefo Holdings Limited",
   "category": "media",
   "purpose": "Shows customer reviews and ratings.",
   "privacyUrl": "https://business.feefo.com/privacy-policy",
-  "dataCountry": "",
+  "dataCountry": "UK and other countries",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -56,5 +56,5 @@
     "https://plugins.svn.wordpress.org/feefo-ratings-reviews-for-woocommerce/trunk/feefo-ratings-and-reviews.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

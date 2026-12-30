@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "walley",
-  "version": 1,
+  "version": 2,
   "name": "Walley Checkout",
   "provider": "Norion Bank AB",
   "category": "essential",
@@ -55,19 +55,12 @@
     "https://api.uat.walleydev.com/walley-checkout-loader.js",
     "https://checkout.walleypay.com/b2c/",
     "https://checkout.uat.walleydev.com/b2c/",
-    "https://checkout.walleypay.com/assets/index-LlUdpH_n.js",
-    "https://checkout.walleypay.com/assets/package-checkout-v2-Cl-e7Jzq.js",
-    "https://checkout.walleypay.com/assets/package-domain-RGXKsaBo.js",
-    "https://checkout.walleypay.com/assets/package-interaction-D8RhBlzk.js",
     "https://checkout.walleypay.com/assets/package-language-BjyNLE2k.js",
-    "https://checkout.walleypay.com/assets/package-react-15qLvD79.js",
-    "https://checkout.uat.walleydev.com/assets/package-react-15qLvD79.js",
     "https://checkout.walleypay.com/assets/rolldown-runtime-BLXQ4ufn.js",
-    "https://checkout.walleypay.com/assets/vendor-DRsvhqxq.js",
     "https://wordpress.org/plugins/collector-checkout-for-woocommerce/",
     "https://plugins.svn.wordpress.org/collector-checkout-for-woocommerce/trunk/collector-checkout-for-woocommerce.php",
     "https://plugins.svn.wordpress.org/collector-checkout-for-woocommerce/trunk/includes/collector-checkout-for-woocommerce-functions.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-15"
+  "checked": "2026-12-30"
 }

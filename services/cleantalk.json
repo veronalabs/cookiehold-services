@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "cleantalk",
-  "version": 2,
+  "version": 3,
   "name": "CleanTalk Anti-Spam",
   "provider": "CleanTalk Inc.",
   "category": "essential",
@@ -121,6 +121,41 @@
       "name": "ct_timezone",
       "lifetime": "Session",
       "purpose": "Browser details for the spam check."
+    },
+    {
+      "name": "apbct_bot_detector_exist",
+      "lifetime": "Session",
+      "purpose": "Checks whether the bot detector script loaded."
+    },
+    {
+      "name": "apbct_email_encoder_passed",
+      "lifetime": "Session",
+      "purpose": "Remembers that contact decoding passed."
+    },
+    {
+      "name": "apbct_visible_fields",
+      "lifetime": "Session",
+      "purpose": "Records visible form fields for spam checks."
+    },
+    {
+      "name": "apbct_visible_fields_*",
+      "lifetime": "Session",
+      "purpose": "Records visible form fields for spam checks."
+    },
+    {
+      "name": "ct_bot_detector_event_token",
+      "lifetime": "Session",
+      "purpose": "Bot detector token for the spam check."
+    },
+    {
+      "name": "ct_checked_emails_exist",
+      "lifetime": "Session",
+      "purpose": "Caches email existence checks for spam prevention."
+    },
+    {
+      "name": "ct_gathering_loaded",
+      "lifetime": "Session",
+      "purpose": "Records that visitor data gathering loaded."
     }
   ],
   "storage": [
@@ -132,7 +167,8 @@
     "ct_pointer_data",
     "ct_ps_timestamp",
     "ct_screen_info",
-    "ct_timezone"
+    "ct_timezone",
+    "ct_js_errors"
   ],
   "consentMode": {
     "google": false,
@@ -168,7 +204,8 @@
     "https://wordpress.org/support/topic/cookies-and-personal-data/",
     "https://www.dataprivacyframework.gov/list",
     "https://plugins.svn.wordpress.org/cleantalk-spam-protect/trunk/lib/Cleantalk/ApbctWP/ApbctJsBundleResolver.php",
-    "https://plugins.svn.wordpress.org/cleantalk-spam-protect/trunk/lib/Cleantalk/ApbctWP/BotDetectorService.php"
+    "https://plugins.svn.wordpress.org/cleantalk-spam-protect/trunk/lib/Cleantalk/ApbctWP/BotDetectorService.php",
+    "https://plugins.svn.wordpress.org/cleantalk-spam-protect/trunk/js/apbct-public-bundle.min.js"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

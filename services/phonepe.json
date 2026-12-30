@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "phonepe",
-  "version": 1,
+  "version": 2,
   "name": "PhonePe",
   "provider": "PhonePe Limited",
   "category": "essential",
@@ -19,7 +19,13 @@
       "window.PhonePeCheckout.transact("
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "browserFingerprint",
+      "lifetime": "Session",
+      "purpose": "Identifies the browser for payment fraud prevention."
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -51,5 +57,5 @@
     "https://downloads.wordpress.org/plugin/phonepe-payment-solutions.latest-stable.zip",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

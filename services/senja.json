@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "senja",
-  "version": 1,
+  "version": 2,
   "name": "Senja",
   "provider": "Senja Proof Ltd",
   "category": "media",
@@ -38,15 +38,15 @@
   "sources": [
     "https://senja.io/legal/privacy-policy",
     "https://support.senja.io/how-to-share-or-embed-my-widget-in1cl",
-    "https://support.senja.io/add-senja-testimonials-to-your-app-byv55",
-    "https://support.senja.io/how-to-add-testimonials-to-svelte-j5ayi",
     "https://senja.io",
     "https://static.senja.io/dist/platform.js",
     "https://widget.senja.io/widget/0e1c647a-368d-493d-9348-0cd91738e068/platform.js",
     "https://widget.senja.io/api/widget-config/0e1c647a-368d-493d-9348-0cd91738e068",
     "https://wordpress.org/plugins/senja/",
     "https://plugins.svn.wordpress.org/senja/trunk/",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://support.senja.io/how-to-add-testimonials-to-your-app-with-code-react-nextjs-vue-svelte-angular-react-native-52iuq",
+    "https://support.senja.io/add-senja-widget-testimonials-to-your-app-byv55"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }

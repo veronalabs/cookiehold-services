@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "iyzico",
-  "version": 1,
+  "version": 2,
   "name": "iyzico",
   "provider": "iyzi Ödeme ve Elektronik Para Hizmetleri A.Ş.",
   "category": "essential",
@@ -47,8 +47,6 @@
     "https://docs.iyzico.com/odeme-metotlari/odeme-formu/cf-entegrasyonu/cf-ornek-entegrasyon",
     "https://docs.iyzico.com/en/getting-started/preliminaries/api-reference-beta/payment-methods/checkoutform",
     "https://static.iyzipay.com/checkoutform/v2/bundle.js",
-    "https://static.iyzipay.com/checkoutform/v2/10.chunk.cb360.js",
-    "https://cdn.iyzipay.com/checkoutform/v2/4.chunk.27b76.js",
     "https://cdn.iyzipay.com/checkoutform/v2/bundle.js",
     "https://sandbox-static.iyzipay.com/checkoutform/v2/bundle.js",
     "https://cdnsandbox.iyzipay.com/checkoutform/v2/bundle.js",
@@ -60,7 +58,9 @@
     "https://plugins.svn.wordpress.org/iyzico-woocommerce/trunk/includes/Common/Hooks/PublicHooks.php",
     "https://downloads.wordpress.org/plugin/iyzico-woocommerce.zip",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://static.iyzipay.com/checkoutform/v2/35.chunk.b4cca.js",
+    "https://cdn.iyzipay.com/checkoutform/v2/35.chunk.b4cca.js"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

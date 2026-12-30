@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "productreview",
-  "version": 1,
+  "version": 2,
   "name": "ProductReview.com.au",
   "provider": "ProductReview.com.au Pty Limited",
   "category": "media",
   "purpose": "Shows customer reviews and ratings.",
   "privacyUrl": "https://www.productreview.com.au/i/privacy-policy",
-  "dataCountry": "",
+  "dataCountry": "Australia, USA, UK, EU (Ireland) and other countries",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -44,5 +44,5 @@
     "https://github.com/jkwakman/Open-Cookie-Database",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

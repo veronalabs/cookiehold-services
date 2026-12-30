@@ -1,9 +1,9 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "atome",
-  "version": 1,
+  "version": 2,
   "name": "Atome",
-  "provider": "",
+  "provider": "Apaylater Financials Pte. Ltd.",
   "category": "marketing",
   "purpose": "Shows pay-later offers.",
   "privacyUrl": "https://www.atome.sg/privacy-policy",
@@ -39,10 +39,8 @@
     "https://d3adhqenoxpdg2.cloudfront.net/merchant-plugins/staging/static/price_divider/main.js",
     "https://gateway.apaylater.com/plugins/intro/index.js",
     "https://gateway.apaylater.com/plugins/wc/price-divider.js",
-    "https://api.wordpress.org/plugins/info/1.2/?action=plugin_information&request%5Bslug%5D=atome.sg",
     "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=Atome&request%5Bper_page%5D=100",
-    "https://plugins.svn.wordpress.org/atome.sg/trunk/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-15"
+  "checked": "2026-12-30"
 }

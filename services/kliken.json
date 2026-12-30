@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "kliken",
-  "version": 2,
+  "version": 3,
   "name": "Kliken",
   "provider": "Sitewit Corp",
   "category": "marketing",
@@ -55,7 +55,6 @@
     "https://www.kliken.com/subprocessors.html",
     "https://www.kliken.com/cookies.html",
     "https://legal.kliken.com/",
-    "https://help.kliken.com/en/articles/2958534-do-i-really-need-to-install-a-tracking-code",
     "https://analytics.sitewit.com/v3/1/sw.js",
     "https://wordpress.org/plugins/kliken-marketing-for-google/",
     "https://plugins.svn.wordpress.org/kliken-marketing-for-google/trunk/",
@@ -63,5 +62,5 @@
     "https://plugins.svn.wordpress.org/kliken-ads-pixel-for-meta/trunk/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

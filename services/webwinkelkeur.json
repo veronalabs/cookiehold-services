@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "webwinkelkeur",
-  "version": 1,
+  "version": 2,
   "name": "WebwinkelKeur",
   "provider": "Stichting ValuedShops",
   "category": "media",
@@ -48,12 +48,11 @@
     "https://dashboard.webwinkelkeur.nl/edge/sidebar/CgH9Sw11rNHm207dVIoi.js",
     "https://www.webwinkelkeur.nl/js/sidebar.js",
     "https://dashboard.webwinkelkeur.nl/docs/processingagreement.pdf",
-    "https://www.webwinkelkeur.nl/subverwerkers/",
     "https://wordpress.org/plugins/webwinkelkeur/",
     "https://plugins.svn.wordpress.org/webwinkelkeur/trunk/webwinkelkeur.php",
     "https://plugins.svn.wordpress.org/webwinkelkeur/trunk/src/Plugin.php",
     "https://plugins.svn.wordpress.org/webwinkelkeur/trunk/common/templates/sidebar.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "audioboom",
-  "version": 2,
+  "version": 3,
   "name": "Audioboom",
   "provider": "Audioboom Limited",
   "category": "media",
@@ -19,7 +19,8 @@
     {
       "name": "_audioboo_session2",
       "lifetime": "Session",
-      "purpose": "Keeps the visit and sign-in together."
+      "purpose": "Keeps the visit and sign-in together.",
+      "httpOnly": true
     },
     {
       "name": "_ab_user",
@@ -46,7 +47,8 @@
     "https://audioboom.com/publishing/oembed.json?url=https://audioboom.com/posts/4304807",
     "https://audioboom.com/about/privacy",
     "https://audioboom.com/about/cookies",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://embeds.audioboom.com/posts/4304807/embed?v=202301"
   ],
   "checked": "2026-12-30"
 }

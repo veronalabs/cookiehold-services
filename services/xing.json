@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "xing",
-  "version": 2,
+  "version": 3,
   "name": "XING",
   "provider": "XING SE & Co. KG",
   "category": "marketing",
@@ -19,7 +19,14 @@
       "xing-share.com/plugins/share.js"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "c_",
+      "lifetime": "1 day",
+      "purpose": "Maintains the XING share widget session.",
+      "httpOnly": true
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -31,14 +38,11 @@
     "handles": []
   },
   "sources": [
-    "https://dev.xing.com/plugins",
-    "https://dev.xing.com/plugins/share_button",
-    "https://dev.xing.com/plugins/share_button/docs",
     "https://www.xing-share.com/plugins/share.js",
-    "https://dev.xing.com/plugins/login_with",
     "https://privacy.xing.com/en/privacy-policy",
     "https://privacy.xing.com/en/privacy-policy/printable-version",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.xing-share.com/spi/message_proxy"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

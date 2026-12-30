@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "multisafepay",
-  "version": 1,
+  "version": 2,
   "name": "MultiSafepay",
   "provider": "MultiSafepay B.V.",
   "category": "essential",
@@ -19,7 +19,9 @@
     ]
   },
   "cookies": [],
-  "storage": [],
+  "storage": [
+    "applePaySessionActive"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -40,9 +42,7 @@
     "https://www.multisafepay.com/cookie-policy",
     "https://pay.multisafepay.com/sdk/components/v2/components.js",
     "https://testpay.multisafepay.com/sdk/components/v2/components.js",
-    "https://pay.multisafepay.com/sdk/components/v2/components-caaf05a48e6e18786423.js",
     "https://pay.multisafepay.com/sdk/components/v2/components-852987306b429791121d.js",
-    "https://pay.multisafepay.com/sdk/components/v2/components-0acab0e174b36d52af5d.js",
     "https://pay.multisafepay.com/sdk/components/v2/components-6f8ec2446739cc61df97.js",
     "https://pay.multisafepay.com/sdk/components/v2/assets/msp-crypt.min.js",
     "https://wordpress.org/plugins/multisafepay/",
@@ -54,5 +54,5 @@
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

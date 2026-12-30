@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "hipay",
-  "version": 1,
+  "version": 2,
   "name": "HiPay",
   "provider": "HiPay SAS",
   "category": "essential",
@@ -31,7 +31,13 @@
       "hipay.create("
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "io.token",
+      "lifetime": "13 months",
+      "purpose": "Fingerprints the device to help prevent transaction fraud."
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -57,5 +63,5 @@
     "https://raw.githubusercontent.com/hipay/hipay-enterprise-sdk-woocommerce/develop/src/woocommerce_hipayenterprise/wc-hipayenterprise.php",
     "https://raw.githubusercontent.com/hipay/hipay-enterprise-sdk-woocommerce/develop/src/woocommerce_hipayenterprise/assets/js/frontend/hosted-fields.js"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

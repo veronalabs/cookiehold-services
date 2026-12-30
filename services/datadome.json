@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "datadome",
-  "version": 1,
+  "version": 2,
   "name": "DataDome",
   "provider": "DataDome SAS",
   "category": "essential",
@@ -44,15 +44,12 @@
   },
   "placeholder": null,
   "wordpress": {
-    "plugins": [
-      "datadome/datadome.php"
-    ],
+    "plugins": [],
     "handles": []
   },
   "sources": [
     "https://datadome.co/privacy-policy/",
     "https://datadome.co/cookies-policy/",
-    "https://datadome.co/trust-center/subprocessors/",
     "https://docs.datadome.co/docs/javascript-tag",
     "https://docs.datadome.co/docs/how-to-configure-the-javascript-tag",
     "https://docs.datadome.co/docs/cookie-session-storage",
@@ -60,8 +57,7 @@
     "https://docs.datadome.co/docs/api-server",
     "https://js.datadome.co/tags.js",
     "https://www.dataprivacyframework.gov/list",
-    "https://wordpress.org/plugins/datadome/",
-    "https://plugins.svn.wordpress.org/datadome/trunk/datadome.php"
+    "https://trust.datadome.co/subprocessors"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

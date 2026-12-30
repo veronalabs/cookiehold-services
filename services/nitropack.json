@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "nitropack",
-  "version": 1,
+  "version": 2,
   "name": "NitroPack",
   "provider": "WPEngine, Inc.",
   "category": "essential",
@@ -34,6 +34,16 @@
       "name": "nitroImpactGroup",
       "lifetime": "1 day",
       "purpose": "Keeps the visitor in a performance test group."
+    },
+    {
+      "name": "np_wc_currency",
+      "lifetime": "7 days",
+      "purpose": "Stores the selected store currency for cached pages."
+    },
+    {
+      "name": "np_wc_currency_language",
+      "lifetime": "7 days",
+      "purpose": "Stores the currency language for cached pages."
     }
   ],
   "storage": [
@@ -71,7 +81,10 @@
     "https://plugins.svn.wordpress.org/nitropack/trunk/nitropack-sdk/NitroPack/SDK/NitroPack.php",
     "https://downloads.wordpress.org/plugin/nitropack.latest-stable.zip",
     "https://wordpress.org/plugins/nitropack/",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/nitropack/trunk/classes/Integration/Plugin/AeliaCurrencySwitcher.php",
+    "https://plugins.svn.wordpress.org/nitropack/trunk/classes/Integration/Plugin/WCML.php",
+    "https://plugins.svn.wordpress.org/nitropack/trunk/classes/Integration/Plugin/CURCY_MultiCurrency.php"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "tailwind-cdn",
-  "version": 1,
+  "version": 2,
   "name": "Tailwind CSS Play CDN",
   "provider": "",
   "category": "essential",
@@ -32,13 +32,7 @@
     "https://tailwindcss.com/docs/installation/play-cdn",
     "https://v2.tailwindcss.com/docs/installation",
     "https://tailwindcss.com/blog/tailwind-is-joining-shopify",
-    "https://tailwindcss.com/privacy-policy",
-    "https://tailwindcss.com/plus/privacy-policy",
-    "https://tailwindui.com/privacy-policy",
-    "https://tailwindcss.com/plus/login",
-    "https://wordpress.org/plugins/taily/",
-    "https://plugins.svn.wordpress.org/taily/trunk/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

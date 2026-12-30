@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "fingerprint",
-  "version": 1,
+  "version": 2,
   "name": "Fingerprint",
   "provider": "FingerprintJS Inc.",
   "category": "essential",
@@ -23,8 +23,16 @@
       "openfpcdn.io/fingerprintjs"
     ]
   },
-  "cookies": [],
-  "storage": [],
+  "cookies": [
+    {
+      "name": "_vid_t",
+      "lifetime": "1 year",
+      "purpose": "Stores the visitor token to detect bots and fraud."
+    }
+  ],
+  "storage": [
+    "_vid_t"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -44,7 +52,9 @@
     "https://docs.fingerprint.com/reference/js-agent",
     "https://docs.fingerprint.com/reference/migrating-from-v3-to-v4",
     "https://openfpcdn.io/fingerprintjs/v4",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://docs.fingerprint.com/reference/js-agent-start-function",
+    "https://cdn.jsdelivr.net/npm/@fingerprint/agent"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

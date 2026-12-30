@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "bolt-checkout",
-  "version": 1,
+  "version": 2,
   "name": "Bolt",
   "provider": "Bolt Financial, Inc.",
   "category": "essential",
@@ -32,6 +32,11 @@
       "name": "client_device_id_*",
       "lifetime": "1 year",
       "purpose": "Identifies the browser for checkout and fraud checks."
+    },
+    {
+      "name": "bolt_customer_id",
+      "lifetime": "Session",
+      "purpose": "Keeps feature rollout settings consistent during the visit."
     }
   ],
   "storage": [
@@ -63,7 +68,8 @@
     "https://plugins.svn.wordpress.org/bolt-checkout-woocommerce/trunk/bolt-checkout-woocommerce.php",
     "https://plugins.svn.wordpress.org/bolt-checkout-woocommerce/trunk/includes/public/class-bolt-payment-gateway-public.php",
     "https://plugins.svn.wordpress.org/bolt-checkout-woocommerce/trunk/includes/classes/class-bolt-settings.php",
-    "https://plugins.svn.wordpress.org/bolt-checkout-woocommerce/trunk/includes/view/bolt_cart.js.php"
+    "https://plugins.svn.wordpress.org/bolt-checkout-woocommerce/trunk/includes/view/bolt_cart.js.php",
+    "https://plugins.svn.wordpress.org/bolt-checkout-woocommerce/trunk/includes/classes/class-bolt-feature-switch.php"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

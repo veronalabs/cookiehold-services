@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "calltrackingmetrics",
-  "version": 1,
+  "version": 2,
   "name": "CTM",
   "provider": "Call Tracking Metrics LLC",
   "category": "marketing",
@@ -57,7 +57,6 @@
     "https://calltrackingmetrics.zendesk.com/hc/en-us/articles/6280423583757-Installing-the-CTM-Tracking-Code-on-Your-Site",
     "https://calltrackingmetrics.zendesk.com/hc/en-us/articles/6340641606413-Tracking-Code-Cookies",
     "https://161383.tctm.co/t.js",
-    "https://cdn.tctm.co/t.js",
     "https://my.ctm.com/hubfs/White%20Papers/2026%20CTM%20Security-Privacy.pdf",
     "https://www.ctm.com/",
     "https://plugins.svn.wordpress.org/call-tracking-metrics/trunk/",
@@ -65,5 +64,5 @@
     "https://wordpress.org/plugins/call-tracking-metrics/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

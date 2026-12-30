@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "timify",
-  "version": 1,
+  "version": 2,
   "name": "TIMIFY",
   "provider": "TerminApp GmbH",
   "category": "functional",
@@ -43,8 +43,7 @@
     "https://cdn.timify.com/legal/TerminApp-GmbH-AV-DE.pdf",
     "https://cdn.timify.com/uploads/widgets/TIMIFY_Wordpress_Plugin_EN-20170803094306-203.pdf",
     "https://raw.githubusercontent.com/timify/wordpress-plugin/master/timify-widget.php",
-    "https://plugins.svn.wordpress.org/timify/trunk/timify.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

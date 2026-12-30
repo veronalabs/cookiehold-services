@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "fabrick-ecommerce",
-  "version": 1,
+  "version": 2,
   "name": "Fabrick Payment Gateway (Ecommerce)",
   "provider": "Fabrick S.p.A.",
   "category": "essential",
@@ -22,7 +22,19 @@
       "gestpayReadyObject"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "GestPayEncString",
+      "lifetime": "20 minutes",
+      "purpose": "Stores the encrypted payment string.",
+      "httpOnly": true
+    },
+    {
+      "name": "TransKey",
+      "lifetime": "20 minutes",
+      "purpose": "Stores the 3D Secure transaction key."
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -42,7 +54,6 @@
     "https://ecomm.sella.it/pagam/JavaScript/js_GestPay.js",
     "https://sandbox.gestpay.net/Pagam/JavaScript/js_GestPay.js",
     "https://ecomm.sella.it/pagam/javascript/axerve.js",
-    "https://www.gestpay.it/checkbrowser/checkBrowser.js",
     "https://api.paymentorchestra.fabrick.com/privacy-cookie.pdf",
     "https://wordpress.org/plugins/gestpay-for-woocommerce/",
     "https://plugins.svn.wordpress.org/gestpay-for-woocommerce/trunk/gestpay-for-woocommerce.php",
@@ -50,5 +61,5 @@
     "https://plugins.svn.wordpress.org/gestpay-for-woocommerce/trunk/assets/js/iFrameReady.js",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

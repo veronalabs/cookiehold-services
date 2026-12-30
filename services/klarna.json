@@ -1,12 +1,12 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "klarna",
-  "version": 1,
+  "version": 2,
   "name": "Klarna",
   "provider": "Klarna Bank AB (publ)",
   "category": "essential",
   "purpose": "Processes Klarna payments and prevents fraud.",
-  "privacyUrl": "https://cdn.klarna.com/1.0/shared/content/legal/terms/0/en_ie/privacy",
+  "privacyUrl": "https://www.klarna.com/international/privacy-policy/",
   "dataCountry": "EU and other countries, including USA",
   "legalBasis": "contract",
   "match": {
@@ -47,12 +47,12 @@
     "https://docs.klarna.com/acquirer/klarna/sign-in-with-klarna/integrate-sign-in-with-klarna/web-sdk-integration.md",
     "https://docs.klarna.com/acquirer/jpm/payments/klarna-api-integration/klarna-websdk.md",
     "https://docs.klarna.com/acquirer/klarna/resources/legal-and-compliance/more-solutions-guidelines/terms-and-conditions.md",
-    "https://cdn.klarna.com/1.0/shared/content/legal/terms/0/en_ie/privacy",
     "https://x.klarnacdn.net/kp/lib/v1/api.js",
     "https://js.klarna.com/web-sdk/v1/klarna.js",
     "https://js.klarna.com/web-sdk/v2/klarna.mjs",
     "https://www.dataprivacyframework.gov/list",
-    "https://plugins.svn.wordpress.org/klarna-payments-for-woocommerce/trunk/"
+    "https://plugins.svn.wordpress.org/klarna-payments-for-woocommerce/trunk/",
+    "https://www.klarna.com/international/privacy-policy/"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }

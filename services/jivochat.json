@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "jivochat",
-  "version": 1,
+  "version": 2,
   "name": "JivoChat",
   "provider": "LLC TECNOLOGY DISTRIBUTION LTDA",
   "category": "functional",
@@ -20,7 +20,7 @@
   "cookies": [
     {
       "name": "jv_store_*",
-      "lifetime": "12 hours",
+      "lifetime": "5 days",
       "purpose": "Keeps the chat visitor and session details."
     }
   ],
@@ -44,7 +44,6 @@
     "https://www.jivochat.com/help/functions/cookies.html",
     "https://www.jivochat.com/cookies/",
     "https://www.jivochat.com/help/installation/how-to-install-on-wordpress.html",
-    "https://www.jivochat.com/_next/static/chunks/96150-bf122b005805efa3.js",
     "https://code.jivosite.com/widget/AozbxraWZ7",
     "https://code.jivosite.com/script/widget/config/AozbxraWZ7",
     "https://code-jvs1.jivosite.com/js/bundle.js?rand=1794224040",
@@ -54,5 +53,5 @@
     "https://www.dataprivacyframework.gov/list",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

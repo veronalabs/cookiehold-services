@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "drip",
-  "version": 1,
+  "version": 2,
   "name": "Drip",
-  "provider": "Drip Global, Inc.",
+  "provider": "Drip Software LLC",
   "category": "marketing",
   "purpose": "Tracks visits for email automation.",
   "privacyUrl": "https://www.drip.com/privacy",
-  "dataCountry": "USA and other countries (EU-US Data Privacy Framework)",
+  "dataCountry": "USA and other countries",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -58,5 +58,5 @@
     "https://wordpress.org/plugins/drip-gravity-forms/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

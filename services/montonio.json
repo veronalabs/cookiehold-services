@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "montonio",
-  "version": 1,
+  "version": 2,
   "name": "Montonio",
   "provider": "Montonio Finance UAB; Montonio Finance OÜ",
   "category": "essential",
@@ -31,7 +31,7 @@
   "cookies": [
     {
       "name": "montonio_tz",
-      "lifetime": "30 days",
+      "lifetime": "1 day",
       "purpose": "Stores the time zone to offer available payments."
     }
   ],
@@ -80,5 +80,5 @@
     "https://downloads.wordpress.org/plugin/montonio-for-woocommerce.latest-stable.zip",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

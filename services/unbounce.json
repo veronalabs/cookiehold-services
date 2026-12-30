@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "unbounce",
-  "version": 1,
+  "version": 2,
   "name": "Unbounce",
   "provider": "Unbounce Marketing Solutions Inc.",
   "category": "marketing",
   "purpose": "Shows pop-ups and sticky bars.",
   "privacyUrl": "https://unbounce.com/privacy/",
-  "dataCountry": "USA and other countries",
+  "dataCountry": "Canada, EU (Germany and Ireland), USA, Singapore and other countries",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -41,5 +41,5 @@
     "https://plugins.svn.wordpress.org/unbounce/trunk/Unbounce-Page.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

@@ -1,9 +1,9 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "kuula",
-  "version": 4,
+  "version": 5,
   "name": "Kuula",
-  "provider": "Kuula Inc.",
+  "provider": "Kuula Enterprises Corporation",
   "category": "media",
   "purpose": "Shows embedded 360° virtual tours.",
   "privacyUrl": "https://kuula.co/legal/privacy",
@@ -47,5 +47,5 @@
     "https://blog.kuula.co/add-virtual-tour-wordpress",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-12"
+  "checked": "2026-12-30"
 }

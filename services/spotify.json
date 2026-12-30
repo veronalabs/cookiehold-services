@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "spotify",
-  "version": 3,
+  "version": 4,
   "name": "Spotify",
   "provider": "Spotify AB",
   "category": "media",
@@ -18,13 +18,14 @@
   "cookies": [
     {
       "name": "sp_t",
-      "lifetime": "2 months",
+      "lifetime": "1 year",
       "purpose": "Needed for the Spotify embed to work."
     },
     {
       "name": "sp_landing",
       "lifetime": "1 day",
-      "purpose": "Needed for the Spotify embed to work."
+      "purpose": "Needed for the Spotify embed to work.",
+      "httpOnly": true
     }
   ],
   "storage": [],
@@ -43,7 +44,8 @@
     "https://developer.spotify.com/documentation/embeds/tutorials/using-the-iframe-api",
     "https://github.com/jkwakman/Open-Cookie-Database",
     "https://www.spotify.com/uk/legal/privacy-policy/",
-    "https://developer.spotify.com/documentation/embeds/tutorials/troubleshooting"
+    "https://developer.spotify.com/documentation/embeds/tutorials/troubleshooting",
+    "https://open.spotify.com/embed/episode/7makk4oTQel546B0PZlDM5"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

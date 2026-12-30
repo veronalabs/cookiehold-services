@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "leadfeeder",
-  "version": 1,
+  "version": 2,
   "name": "Leadfeeder",
   "provider": "Dealfront Group GmbH",
   "category": "marketing",
@@ -27,7 +27,7 @@
     },
     {
       "name": "_lfa_consent",
-      "lifetime": "2 years",
+      "lifetime": "1 year",
       "purpose": "Stores the visitor's consent status."
     },
     {
@@ -81,5 +81,5 @@
     "https://www.pipedrive.com/en/subprocessors",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }

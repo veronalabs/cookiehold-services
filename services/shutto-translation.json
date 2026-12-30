@@ -1,9 +1,9 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "shutto-translation",
-  "version": 1,
+  "version": 2,
   "name": "shutto翻訳",
-  "provider": "",
+  "provider": "e-365 Co., Ltd.",
   "category": "functional",
   "purpose": "Translates website content.",
   "privacyUrl": "https://www.e-365.co.jp/privacy",
@@ -46,5 +46,5 @@
     "https://www.dataprivacyframework.gov/list",
     "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=shutto&request%5Bper_page%5D=20"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

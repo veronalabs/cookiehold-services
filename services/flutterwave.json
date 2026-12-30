@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "flutterwave",
-  "version": 1,
+  "version": 2,
   "name": "Flutterwave",
   "provider": "Flutterwave, UAB",
   "category": "essential",
@@ -20,7 +20,9 @@
     ]
   },
   "cookies": [],
-  "storage": [],
+  "storage": [
+    "fp_visitor_data"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -42,7 +44,6 @@
     "https://checkout.flutterwave.com/",
     "https://checkout-v3.flutterwave.com/",
     "https://checkout.flutterwave.com/assets/js/scripts.min.js",
-    "https://checkout-v3.flutterwave.com/js/app.c023548c.js",
     "https://checkout-v3.flutterwave.com/js/checkout.js",
     "https://wordpress.org/plugins/rave-woocommerce-payment-gateway/",
     "https://plugins.svn.wordpress.org/rave-woocommerce-payment-gateway/trunk/",
@@ -55,5 +56,5 @@
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

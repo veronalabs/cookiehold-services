@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "font-awesome",
-  "version": 2,
+  "version": 3,
   "name": "Font Awesome",
   "provider": "Fonticons, Inc.",
   "category": "functional",
@@ -34,7 +34,6 @@
   },
   "sources": [
     "https://docs.fontawesome.com/web/setup/use-kit",
-    "https://docs.fontawesome.com/web/setup/host-yourself",
     "https://kit.fontawesome.com/d35adf6ebf.js",
     "https://kit.fontawesome.com/d0514f1901.js",
     "https://docs.fontawesome.com/web/use-with/wordpress/advanced-setup",
@@ -42,7 +41,9 @@
     "https://plugins.svn.wordpress.org/font-awesome/trunk/",
     "https://wordpress.org/plugins/font-awesome/",
     "https://www.dataprivacyframework.gov/list",
-    "https://raw.githubusercontent.com/FortAwesome/Security-Docs-and-Attestation/main/Font_Awesome_Cookie_Info.md"
+    "https://raw.githubusercontent.com/FortAwesome/Security-Docs-and-Attestation/main/Font_Awesome_Cookie_Info.md",
+    "https://docs.fontawesome.com/web/setup/host-yourself/webfonts",
+    "https://docs.fontawesome.com/web/setup/host-yourself/svg-js"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "foxentry",
-  "version": 1,
+  "version": 2,
   "name": "Foxentry",
   "provider": "AVANTRO s.r.o.",
   "category": "functional",
@@ -55,12 +55,12 @@
     "https://cdn.foxentry.com/js/loader/latest/foxentry.js",
     "https://cdn.foxentry.cz/js/foxentry-v1.min.js",
     "https://cdn.foxentry.com/js/lib/latest/lib.js",
-    "https://api.foxentry.cz/user",
     "https://cdn.foxentry.cz/lib",
     "https://github.com/Foxentry/Javascript-API",
     "https://raw.githubusercontent.com/Foxentry/Javascript-API/master/v2/README_EN.md",
     "https://raw.githubusercontent.com/Foxentry/Javascript-API/master/v1/README.md",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://developers.foxentry.com/"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

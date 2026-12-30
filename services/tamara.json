@@ -1,12 +1,12 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "tamara",
-  "version": 1,
+  "version": 2,
   "name": "Tamara",
   "provider": "",
   "category": "essential",
   "purpose": "Enables buy now, pay later payments.",
-  "privacyUrl": "https://tamara.co/en-sa/privacy-policy",
+  "privacyUrl": "https://tamara.co/en-sa/legal/privacy-policy",
   "dataCountry": "",
   "legalBasis": "contract",
   "match": {
@@ -34,8 +34,6 @@
     "handles": []
   },
   "sources": [
-    "https://tamara.co/en-sa/privacy-policy",
-    "https://tamara.co/en-ae/privacy-policy",
     "https://docs.tamara.co/docs/direct-widgets",
     "https://docs.tamara.co/docs/shopify-widgets",
     "https://cdn.tamara.co/widget-v2/tamara-widget.js",
@@ -97,7 +95,9 @@
     "https://plugins.svn.wordpress.org/tamara-checkout/trunk/assets/dist/js/main.js",
     "https://www.dataprivacyframework.gov/list",
     "https://github.com/jkwakman/Open-Cookie-Database",
-    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://tamara.co/en-sa/legal/privacy-policy",
+    "https://tamara.co/en-ae/legal/privacy-policy"
   ],
-  "checked": "2026-11-14"
+  "checked": "2026-12-30"
 }

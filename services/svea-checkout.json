@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "svea-checkout",
-  "version": 1,
+  "version": 2,
   "name": "Svea Checkout",
   "provider": "Svea Bank AB (publ.)",
   "category": "essential",
@@ -132,7 +132,6 @@
     "https://checkoutapistage.svea.com/merchantscript/index.js",
     "https://checkoutapi.svea.com/b/index.html",
     "https://checkoutapistage.svea.com/b/index.html",
-    "https://checkoutapi.svea.com/b/assets/index-8g6DGQhY.js",
     "https://checkoutapistage.svea.com/b/assets/index-8g6DGQhY.js",
     "https://checkoutapi.svea.com/b/assets/index-CDrHgH9P.css",
     "https://checkoutapistage.svea.com/b/assets/index-CDrHgH9P.css",
@@ -140,7 +139,8 @@
     "https://plugins.svn.wordpress.org/svea-checkout-for-woocommerce/trunk/inc/Template_Handler.php",
     "https://plugins.svn.wordpress.org/svea-checkout-for-woocommerce/trunk/inc/Scripts.php",
     "https://plugins.svn.wordpress.org/svea-checkout-for-woocommerce/trunk/inc/WC_Gateway_Svea_Checkout.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://checkoutapi.svea.com/b/assets/index-DSctch75.js"
   ],
-  "checked": "2026-12-15"
+  "checked": "2026-12-30"
 }

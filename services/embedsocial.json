@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "embedsocial",
-  "version": 1,
+  "version": 2,
   "name": "EmbedSocial",
   "provider": "EmbedSocial PLTD",
   "category": "media",
   "purpose": "Shows social media feeds and reviews.",
   "privacyUrl": "https://embedsocial.com/privacy-policy/",
-  "dataCountry": "",
+  "dataCountry": "EU (Ireland) and USA",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -72,5 +72,5 @@
     "https://embedsocial.com/embedscript/stp.js",
     "https://embedsocial.com/js/iframe.js"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

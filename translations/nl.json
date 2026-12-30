@@ -21,7 +21,7 @@
   },
   "3bmeteo": {
     "purpose": "Toont ingesloten weersverwachtingen.",
-    "country": "VS",
+    "country": "EU (Italië) en VS",
     "machine": true
   },
   "3cx-live-chat": {
@@ -289,7 +289,7 @@
   },
   "ahrefs-analytics": {
     "purpose": "Meet bezoeken en interacties op de website.",
-    "country": "VS",
+    "country": "Singapore, VS, EU, Verenigd Koninkrijk, Canada en wereldwijd edge-netwerk",
     "machine": true
   },
   "airbrake": {
@@ -406,13 +406,15 @@
     "purpose": "Verwerkt betalingen via uw Amazon-account.",
     "cookies": {
       "apay-session-set": "Bewaart de Amazon Pay-sessie in de browser.",
-      "upstream-apay-session-set": "Bewaart de Amazon Pay-sessie op verschillende pagina's."
+      "upstream-apay-session-set": "Bewaart de Amazon Pay-sessie op verschillende pagina's.",
+      "amazon_Login_accessToken": "Slaat het toegangstoken van Amazon Login op."
     },
     "machine": true
   },
   "amazon-payment-services": {
     "purpose": "Verwerkt online betalingen.",
-    "machine": true
+    "machine": true,
+    "country": "VAE, VS en andere landen"
   },
   "amplitude": {
     "purpose": "Meet hoe bezoekers de site gebruiken.",
@@ -425,7 +427,8 @@
   },
   "amwalpay": {
     "purpose": "Verwerkt online betalingen.",
-    "machine": true
+    "machine": true,
+    "country": "Oman en andere landen"
   },
   "anghami": {
     "purpose": "Speelt ingesloten audio af.",
@@ -673,7 +676,8 @@
   },
   "bandsintown": {
     "purpose": "Toont ingesloten tourdata en evenementen.",
-    "machine": true
+    "machine": true,
+    "country": "EU en VS"
   },
   "barion-pixel": {
     "purpose": "Personaliseert advertenties op basis van browsegedrag.",
@@ -836,7 +840,8 @@
     "purpose": "Verwerkt betalingen en voorkomt fraude.",
     "country": "Verenigd Koninkrijk en VS (EU-VS Data Privacy Framework)",
     "cookies": {
-      "clientside-cookie": "Identificeert het apparaat om betalingsfraude te voorkomen."
+      "clientside-cookie": "Identificeert het apparaat om betalingsfraude te voorkomen.",
+      "wc_bluesnap_currency": "Onthoudt de gekozen valuta van de bezoeker."
     },
     "machine": true
   },
@@ -856,7 +861,8 @@
     "purpose": "Verwerkt afrekenen met één klik en betalingen.",
     "country": "VS",
     "cookies": {
-      "client_device_id_*": "Identificeert de browser voor afrekenen en fraudecontroles."
+      "client_device_id_*": "Identificeert de browser voor afrekenen en fraudecontroles.",
+      "bolt_customer_id": "Houdt instellingen voor functie-uitrol consistent tijdens het bezoek."
     },
     "machine": true
   },
@@ -1079,7 +1085,7 @@
   },
   "captivate": {
     "purpose": "Speelt ingesloten podcasts af.",
-    "country": "VS",
+    "country": "Verenigd Koninkrijk, VS en andere landen",
     "machine": true
   },
   "carto": {
@@ -1201,7 +1207,10 @@
   },
   "checkout-com": {
     "purpose": "Verwerkt kaartbetalingen en voorkomt fraude.",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "cko_flow_save_card_preference": "Onthoudt of de betaalkaart tijdens het afrekenen wordt opgeslagen."
+    }
   },
   "chili-piper": {
     "purpose": "Verwerkt formulierleads en toont een boekingskalender.",
@@ -1259,7 +1268,14 @@
       "ct_screen_info": "Browsergegevens voor de spamcontrole.",
       "ct_sfw_ip_wl": "Onthoudt de controle door de spamfirewall.",
       "ct_sfw_pass_key": "Onthoudt de controle door de spamfirewall.",
-      "ct_timezone": "Browsergegevens voor de spamcontrole."
+      "ct_timezone": "Browsergegevens voor de spamcontrole.",
+      "apbct_bot_detector_exist": "Controleert of het botdetectiescript is geladen.",
+      "apbct_email_encoder_passed": "Onthoudt dat het decoderen van contactgegevens is geslaagd.",
+      "apbct_visible_fields": "Registreert zichtbare formuliervelden voor spamcontroles.",
+      "apbct_visible_fields_*": "Registreert zichtbare formuliervelden voor spamcontroles.",
+      "ct_bot_detector_event_token": "Botdetectietoken voor de spamcontrole.",
+      "ct_checked_emails_exist": "Cachet controles of e-mailadressen bestaan voor spampreventie.",
+      "ct_gathering_loaded": "Registreert dat het verzamelen van bezoekersgegevens is geladen."
     },
     "machine": true
   },
@@ -1319,7 +1335,8 @@
   },
   "clickpay": {
     "purpose": "Verwerkt online betalingen.",
-    "machine": true
+    "machine": true,
+    "country": "Saoedi-Arabië"
   },
   "clicky": {
     "purpose": "Meet bezoeken en conversies.",
@@ -1404,7 +1421,11 @@
   },
   "cloudup": {
     "purpose": "Toont ingesloten bestanden en media.",
-    "machine": true
+    "machine": true,
+    "country": "VS (EU-VS Data Privacy Framework) en andere landen",
+    "cookies": {
+      "cldpsid": "Behoudt de sessie van de ingesloten inhoud."
+    }
   },
   "clutch": {
     "purpose": "Toont bedrijfsscores en beoordelingen van Clutch.",
@@ -1918,7 +1939,7 @@
   },
   "drip": {
     "purpose": "Volgt bezoeken voor geautomatiseerde e-mails.",
-    "country": "VS en andere landen (EU-VS Data Privacy Framework)",
+    "country": "VS en andere landen",
     "cookies": {
       "_drip_client_*": "Onthoudt de bezoeker en volgt activiteit op de website.",
       "_dripSegment*": "Onthoudt welke aanmeldformulieren de bezoeker kan zien."
@@ -2078,7 +2099,8 @@
   },
   "embedsocial": {
     "purpose": "Toont feeds van sociale media en beoordelingen.",
-    "machine": true
+    "machine": true,
+    "country": "EU (Ierland) en VS"
   },
   "encharge": {
     "purpose": "Volgt bezoeken en toont aanmeldformulieren.",
@@ -2162,7 +2184,11 @@
   "fabrick-ecommerce": {
     "purpose": "Verwerkt online betalingen.",
     "country": "India; Israël (optionele fraudepreventie)",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "GestPayEncString": "Slaat de versleutelde betalingsreeks op.",
+      "TransKey": "Slaat de 3D Secure-transactiesleutel op."
+    }
   },
   "facebook-embed": {
     "purpose": "Toont ingesloten berichten, video's en paginablokken.",
@@ -2221,7 +2247,8 @@
   },
   "feedaty": {
     "purpose": "Toont klantbeoordelingen en scores.",
-    "machine": true
+    "machine": true,
+    "country": "EER"
   },
   "feedback-company": {
     "purpose": "Toont klantbeoordelingen en scores.",
@@ -2236,7 +2263,8 @@
     "cookies": {
       "feefo_session": "Bewaart de sessie van de beoordelingswidget."
     },
-    "machine": true
+    "machine": true,
+    "country": "Verenigd Koninkrijk en andere landen"
   },
   "fera": {
     "purpose": "Toont klantbeoordelingen, foto’s en video’s.",
@@ -2270,7 +2298,10 @@
   "fingerprint": {
     "purpose": "Identificeert apparaten om bots en fraude te detecteren.",
     "country": "VS, EU (Duitsland) of India, afhankelijk van de regio",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "_vid_t": "Slaat het bezoekerstoken op om bots en fraude te detecteren."
+    }
   },
   "firstpromoter": {
     "purpose": "Volgt aanmeldingen en verkopen via affiliatelinks.",
@@ -2421,7 +2452,10 @@
   "frisbii": {
     "purpose": "Verwerkt betalingen.",
     "country": "EU",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "billwerk_pll_current_language": "Onthoudt de gekozen taal tijdens het afrekenen."
+    }
   },
   "front": {
     "purpose": "Livechat- en klantenservicewidget.",
@@ -2709,12 +2743,16 @@
   },
   "google-customer-reviews": {
     "purpose": "Toont winkelbeoordelingen en vraagt kopers om een beoordeling.",
-    "machine": true
+    "machine": true,
+    "country": "Wereldwijd"
   },
   "google-docs": {
     "purpose": "Toont ingesloten documenten, werkbladen en dia's.",
     "country": "Wereldwijd, waaronder de VS (EU-VS Data Privacy Framework)",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "NID": "Onthoudt voorkeuren."
+    }
   },
   "google-drive": {
     "purpose": "Toont ingesloten bestanden en video's.",
@@ -2966,7 +3004,10 @@
   "hipay": {
     "purpose": "Verwerkt betalingen en voorkomt fraude.",
     "country": "EU; mogelijke doorgifte buiten de EU/EER",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "io.token": "Maakt een digitale vingerafdruk van het apparaat om transactiefraude te helpen voorkomen."
+    }
   },
   "hitpay": {
     "purpose": "Verwerkt online betalingen.",
@@ -3196,7 +3237,8 @@
   },
   "inpost": {
     "purpose": "Maakt afrekenen en het kiezen van een afhaalpunt mogelijk.",
-    "machine": true
+    "machine": true,
+    "country": "EU/EER en Verenigd Koninkrijk; mogelijke doorgifte buiten de EER en het Verenigd Koninkrijk"
   },
   "insider": {
     "purpose": "Personaliseert inhoud en marketingcampagnes.",
@@ -3365,7 +3407,7 @@
   },
   "jetpack-stats": {
     "purpose": "Telt bezoeken.",
-    "country": "VS (EU-VS Data Privacy Framework)",
+    "country": "VS en andere landen",
     "machine": true
   },
   "jitsi": {
@@ -3444,7 +3486,8 @@
       "KameleoonProducts_session_code": "Identificeert een sessie met productaanbevelingen.",
       "KameleoonProducts_session_last_act": "Registreert de laatste activiteit bij productaanbevelingen."
     },
-    "machine": true
+    "machine": true,
+    "country": "EU (Duitsland, Finland) voor EU-klanten, VS voor Amerikaanse klanten; wereldwijd CDN"
   },
   "kg-inicis": {
     "purpose": "Verwerkt online betalingen.",
@@ -3458,7 +3501,8 @@
   },
   "kickstarter": {
     "purpose": "Toont ingesloten projectkaarten.",
-    "machine": true
+    "machine": true,
+    "country": "VS"
   },
   "kit": {
     "purpose": "Toont aanmeldformulieren voor een e-mailnieuwsbrief.",
@@ -3585,7 +3629,8 @@
   },
   "kvikk": {
     "purpose": "Maakt het kiezen van een pakketafhaalpunt mogelijk.",
-    "machine": true
+    "machine": true,
+    "country": "EU (Hongarije, Cyprus, Ierland), Verenigd Koninkrijk, Australië en VS"
   },
   "kwai-pixel": {
     "purpose": "Meet Kwai-advertenties en conversies.",
@@ -4117,7 +4162,8 @@
   "mercado-pago": {
     "purpose": "Verwerkt betalingen en voorkomt fraude.",
     "cookies": {
-      "mp_st_variant": "Onthoudt welke versie van het afrekenen wordt getoond."
+      "mp_st_variant": "Onthoudt welke versie van het afrekenen wordt getoond.",
+      "mp_st_variant_round": "Onthoudt welke experimentronde bij het afrekenen is toegewezen."
     },
     "machine": true
   },
@@ -4242,7 +4288,10 @@
   "midtrans": {
     "purpose": "Verwerkt online betalingen.",
     "country": "Indonesië en andere landen",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "wc_midtrans_last_order_finish_url": "Beperkt de URL voor het voltooien van de bestelling tot de betalende klant."
+    }
   },
   "mindbody": {
     "purpose": "Maakt het boeken van lessen en afspraken mogelijk.",
@@ -4474,7 +4523,9 @@
       "nitroCachedPage": "Registreert of de pagina is geoptimaliseerd.",
       "nitroCache": "Voorkomt herhaalde verzoeken voor pagina’s in de cache.",
       "np_cache_variation": "Onthoudt welke paginavariant uit de cache is geleverd.",
-      "nitroImpactGroup": "Houdt de bezoeker in dezelfde groep voor een prestatietest."
+      "nitroImpactGroup": "Houdt de bezoeker in dezelfde groep voor een prestatietest.",
+      "np_wc_currency": "Slaat de gekozen winkelvaluta op voor gecachete pagina's.",
+      "np_wc_currency_language": "Slaat de valutataal op voor gecachete pagina's."
     },
     "machine": true
   },
@@ -4855,17 +4906,25 @@
   },
   "patreon": {
     "purpose": "Toont een knop voor een Patreon-lidmaatschap.",
-    "machine": true
+    "machine": true,
+    "country": "VS (EU-VS Data Privacy Framework)"
   },
   "pay-nl": {
     "purpose": "Verwerkt online betalingen.",
     "country": "Europa (datacenters in Nederland)",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "paynl_instore_terminal_id": "Onthoudt de gekozen betaalterminal in de winkel."
+    }
   },
   "paydock": {
     "purpose": "Verwerkt online betalingen.",
     "country": "Verenigd Koninkrijk, EU/EER, Australië, VS en andere landen",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "paydock_selected_shipping": "Onthoudt de gekozen verzendmethode tijdens het afrekenen.",
+      "paydock_cart_total": "Slaat het totaalbedrag van de winkelwagen op tijdens het afrekenen."
+    }
   },
   "payfast": {
     "purpose": "Verwerkt online betalingen.",
@@ -4903,7 +4962,8 @@
       "ts_c": "Fraudepreventie.",
       "tsrce": "Betalingsverwerking.",
       "x-pp-s": "Betalingsverwerking.",
-      "nsid": "Fraudepreventie."
+      "nsid": "Fraudepreventie.",
+      "ppcp_wp_locale": "Slaat de gekozen taalregio voor het afrekenen op."
     },
     "machine": true
   },
@@ -4992,7 +5052,10 @@
   "phonepe": {
     "purpose": "Verwerkt online betalingen.",
     "country": "India en andere landen",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "browserFingerprint": "Identificeert de browser om betalingsfraude te voorkomen."
+    }
   },
   "phorest": {
     "purpose": "Laat bezoekers online salonafspraken boeken.",
@@ -5271,7 +5334,8 @@
   },
   "productreview": {
     "purpose": "Toont klantbeoordelingen en scores.",
-    "machine": true
+    "machine": true,
+    "country": "Australië, VS, Verenigd Koninkrijk, EU (Ierland) en andere landen"
   },
   "provenexpert": {
     "purpose": "Toont klantbeoordelingen en een beoordelingszegel.",
@@ -5280,7 +5344,8 @@
   },
   "przelewy24": {
     "purpose": "Verwerkt online betalingen.",
-    "machine": true
+    "machine": true,
+    "country": "EU (Polen); geen doorgifte buiten de EER"
   },
   "pure-chat": {
     "purpose": "Livechat en supportberichten.",
@@ -5609,7 +5674,8 @@
   },
   "robokassa": {
     "purpose": "Verwerkt online betalingen.",
-    "machine": true
+    "machine": true,
+    "country": "Rusland en Kazachstan"
   },
   "roistat": {
     "purpose": "Meet bezoeken en advertentieconversies.",
@@ -5744,7 +5810,8 @@
     "cookies": {
       "_scor_uid": "Onderscheidt bezoekers voor het meten van bereik."
     },
-    "machine": true
+    "machine": true,
+    "country": "VS (EU-VS Data Privacy Framework) en andere landen"
   },
   "scribd": {
     "purpose": "Toont ingesloten documenten.",
@@ -5797,7 +5864,7 @@
   },
   "sequra": {
     "purpose": "Biedt betaling in termijnen bij het afrekenen.",
-    "country": "Nederland, IJsland en VS",
+    "country": "EU (Spanje) en VS",
     "machine": true
   },
   "setmore": {
@@ -6191,7 +6258,8 @@
   },
   "songkick": {
     "purpose": "Toont ingesloten tourdata en evenementen.",
-    "machine": true
+    "machine": true,
+    "country": "VS en andere landen"
   },
   "soundcloud": {
     "purpose": "Speelt ingesloten audio af.",
@@ -6612,7 +6680,8 @@
       "utag_main_ses_id": "Registreert wanneer het bezoek begon.",
       "utag_main_v_id": "Onderscheidt bezoekers van elkaar."
     },
-    "machine": true
+    "machine": true,
+    "country": "VS (EU-VS Data Privacy Framework)"
   },
   "teamtailor": {
     "purpose": "Toont ingesloten vacatures.",
@@ -6670,7 +6739,8 @@
   },
   "threads": {
     "purpose": "Toont ingesloten berichten.",
-    "machine": true
+    "machine": true,
+    "country": "VS (EU-VS Data Privacy Framework)"
   },
   "ticket-tailor": {
     "purpose": "Laat bezoekers tickets voor evenementen kopen.",
@@ -6684,7 +6754,7 @@
   },
   "tidio": {
     "purpose": "Livechat.",
-    "country": "EER, VS en andere landen",
+    "country": "EER, VS (EU-VS Data Privacy Framework) en andere landen",
     "machine": true
   },
   "tidycal": {
@@ -6930,7 +7000,7 @@
   },
   "unbounce": {
     "purpose": "Toont pop-ups en vastgezette balken.",
-    "country": "VS en andere landen",
+    "country": "Canada, EU (Duitsland en Ierland), VS, Singapore en andere landen",
     "machine": true
   },
   "unpkg": {
@@ -6945,7 +7015,10 @@
   "unzer": {
     "purpose": "Verwerkt online betalingen.",
     "country": "VS (mogelijke verwerking door dienstverleners)",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "unzer_temp_user_id": "Identificeert gastkopers tijdens het afrekenen."
+    }
   },
   "uploadcare": {
     "purpose": "Regelt bestandsuploads en levert media sneller.",
@@ -7187,7 +7260,10 @@
   "wallee": {
     "purpose": "Verwerkt online betalingen.",
     "country": "Zwitserland en andere landen",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "wc_wallee_device_id": "Identificeert het apparaat om betalingsfraude te voorkomen."
+    }
   },
   "walley": {
     "purpose": "Verwerkt online betalingen.",
@@ -7543,7 +7619,10 @@
   "xing": {
     "purpose": "Toont knoppen om pagina's op XING te delen.",
     "country": "EU en andere landen via externe aanbieders",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "c_": "Behoudt de sessie van de deelwidget van XING."
+    }
   },
   "yahoo-japan-ads": {
     "purpose": "Meet advertenties en bouwt advertentiedoelgroepen op.",

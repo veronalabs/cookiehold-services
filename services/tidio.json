@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "tidio",
-  "version": 4,
+  "version": 5,
   "name": "Tidio",
   "provider": "Tidio LLC and Tidio Poland Sp. z o.o.",
   "category": "functional",
   "purpose": "Live chat.",
   "privacyUrl": "https://www.tidio.com/privacy-policy/",
-  "dataCountry": "EEA, USA and other countries",
+  "dataCountry": "EEA, USA (EU-US Data Privacy Framework) and other countries",
   "legalBasis": "consent",
   "match": {
     "hosts": [

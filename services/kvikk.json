@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "kvikk",
-  "version": 1,
+  "version": 2,
   "name": "Kvikk Map",
   "provider": "Kvikk.hu Kft.",
   "category": "essential",
   "purpose": "Lets you choose a parcel pickup point.",
   "privacyUrl": "https://support.kvikk.hu/adatvedelmi-nyilatkozat/",
-  "dataCountry": "",
+  "dataCountry": "EU (Hungary, Cyprus, Ireland), UK, Australia and USA",
   "legalBasis": "contract",
   "match": {
     "hosts": [
@@ -20,14 +20,18 @@
     ]
   },
   "cookies": [],
-  "storage": [],
+  "storage": [
+    "lastSelectedPoint"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
   },
   "placeholder": null,
   "wordpress": {
-    "plugins": [],
+    "plugins": [
+      "hungarian-pickup-points-for-woocommerce/index.php"
+    ],
     "handles": []
   },
   "sources": [
@@ -44,7 +48,8 @@
     "https://plugins.svn.wordpress.org/hungarian-pickup-points-for-woocommerce/trunk/index.php",
     "https://plugins.svn.wordpress.org/hungarian-pickup-points-for-woocommerce/trunk/includes/block/pont-picker-block.php",
     "https://downloads.wordpress.org/plugin/hungarian-pickup-points-for-woocommerce.latest-stable.zip",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/hungarian-pickup-points-for-woocommerce/trunk/assets/js/frontend.js"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

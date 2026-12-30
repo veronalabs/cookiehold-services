@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "scorecard-research",
-  "version": 1,
+  "version": 2,
   "name": "ScorecardResearch",
   "provider": "Comscore B.V.",
   "category": "marketing",
   "purpose": "Measures website audiences.",
   "privacyUrl": "https://www.scorecardresearch.com/privacy.aspx",
-  "dataCountry": "",
+  "dataCountry": "USA (EU-US Data Privacy Framework) and other countries",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -40,13 +40,13 @@
   "sources": [
     "https://www.scorecardresearch.com/home.aspx",
     "https://www.scorecardresearch.com/privacy.aspx",
-    "https://www.comscore.com/About/Privacy",
     "https://mymetrix-support.comscore.com/hc/en-us/article_attachments/31260194916891",
     "https://sb.scorecardresearch.com/beacon.js",
-    "https://www.comscore.com/About-comScore/Privacy-Policy",
     "https://www.dataprivacyframework.gov/list",
     "https://wordpress.org/plugins/comscore-tag/",
-    "https://plugins.svn.wordpress.org/comscore-tag/trunk/comscore-tag.php"
+    "https://plugins.svn.wordpress.org/comscore-tag/trunk/comscore-tag.php",
+    "https://www.comscore.com/about/privacy",
+    "https://www.comscore.com/privacy-policy"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

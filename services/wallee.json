@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "wallee",
-  "version": 1,
+  "version": 2,
   "name": "wallee",
   "provider": "Wallee Group AG",
   "category": "essential",
@@ -18,7 +18,13 @@
       "LightboxCheckoutHandler.startPayment("
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "wc_wallee_device_id",
+      "lifetime": "1 year",
+      "purpose": "Identifies the device for payment fraud prevention."
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -42,5 +48,5 @@
     "https://plugins.svn.wordpress.org/woo-wallee/trunk/assets/js/frontend/checkout.js",
     "https://plugins.svn.wordpress.org/woo-wallee/trunk/wallee-sdk/lib/ApiClient.php"
   ],
-  "checked": "2026-12-23"
+  "checked": "2026-12-30"
 }
