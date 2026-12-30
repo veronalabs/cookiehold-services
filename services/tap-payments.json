@@ -1,24 +1,30 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "tap-payments",
-  "version": 1,
+  "version": 2,
   "name": "Tap Payments",
-  "provider": "",
+  "provider": "Tap Financial JSC (Saudi Arabia), Tap Payment Services LLC (UAE) or the local Tap entity",
   "category": "essential",
   "purpose": "Processes online payments.",
   "privacyUrl": "https://www.tap.company/en/privacy",
-  "dataCountry": "",
+  "dataCountry": "Saudi Arabia for Saudi payments, with possible cross-border transfers",
   "legalBasis": "contract",
   "match": {
     "hosts": [
       "tap-sdks.b-cdn.net",
       "goselljslib.b-cdn.net",
-      "secure.gosell.io"
+      "secure.gosell.io",
+      "tap-assets.b-cdn.net/gif/",
+      "checkout.payments.tap.company/api"
     ],
     "inline": [
       "renderTapCard(",
       "goSell.config(",
       "goSell.goSellElements("
+    ],
+    "frames": [
+      "sdk.tap.company/v2/card/index.html",
+      "checkout.payments.tap.company"
     ]
   },
   "cookies": [],
@@ -48,7 +54,10 @@
     "https://goselljslib.b-cdn.net/v2.0.4/js/gosell.js",
     "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=tap%20payments&request%5Bper_page%5D=20",
     "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=gosell&request%5Bper_page%5D=20",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.tap.company/en-sa/privacy",
+    "https://www.tap.company/en-ae/terms-and-conditions",
+    "https://checkout.payments.tap.company/"
   ],
-  "checked": "2026-11-14"
+  "checked": "2026-12-30"
 }

@@ -388,7 +388,12 @@
     "country": "USA (EU-US Data Privacy Framework)",
     "cookies": {
       "ad-id": "Auslieferung von Werbung.",
-      "ad-privacy": "Speichert den Werbe-Opt-out."
+      "amznAref": "Misst Zugriffe über Anzeigen.",
+      "aatSession": "Gruppiert Anzeigenereignisse nach Sitzung.",
+      "aatToken": "Ordnet Anzeigenereignisse einem Besucher zu."
+    },
+    "lifetimes": {
+      "aatToken": "Vom Dienst festgelegt"
     },
     "machine": true
   },
@@ -2138,9 +2143,10 @@
     "country": "EU (Deutschland)",
     "cookies": {
       "_et_coid": "Unterscheidet Besucher.",
-      "et_allow_cookies": "Speichert, ob etracker Cookies setzen darf.",
-      "et_oi_v2": "Speichert den Tracking-Widerspruch des Besuchers.",
       "isSdEnabled": "Kennzeichnet, ob die Scrolltiefe gemessen wird."
+    },
+    "lifetimes": {
+      "_et_coid": "720 Tage (konfigurierbar)"
     },
     "machine": true
   },
@@ -6642,6 +6648,7 @@
   },
   "tap-payments": {
     "purpose": "Verarbeitet Online-Zahlungen.",
+    "country": "Saudi-Arabien für saudische Zahlungen, grenzüberschreitende Übermittlungen möglich",
     "machine": true
   },
   "tapfiliate": {
@@ -6794,6 +6801,10 @@
   "toast": {
     "purpose": "Ermöglicht Essensbestellungen, Gutscheine und Tischreservierungen.",
     "country": "USA, Irland, Vereinigtes Königreich, Kanada und weitere Länder",
+    "cookies": {
+      "toast-sites-experiment-id": "Zeigt während eines Tests dieselbe Version an.",
+      "toast-sites-auth-tooltip-closed*": "Merkt sich, dass der Anmeldehinweis geschlossen wurde."
+    },
     "machine": true
   },
   "tock": {
@@ -7379,6 +7390,7 @@
   },
   "wikiloc": {
     "purpose": "Zeigt eingebettete Wander- und Routenkarten an.",
+    "country": "Übermittlungen außerhalb des EWR möglich",
     "machine": true
   },
   "wikimedia-commons": {

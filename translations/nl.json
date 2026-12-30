@@ -388,7 +388,12 @@
     "country": "VS (EU-VS Data Privacy Framework)",
     "cookies": {
       "ad-id": "Weergave van advertenties.",
-      "ad-privacy": "Bewaart de afmelding voor advertenties."
+      "amznAref": "Meet bezoeken via advertenties.",
+      "aatSession": "Groepeert advertentiegebeurtenissen per sessie.",
+      "aatToken": "Koppelt advertentiegebeurtenissen aan een bezoeker."
+    },
+    "lifetimes": {
+      "aatToken": "Bepaald door de dienst"
     },
     "machine": true
   },
@@ -2138,9 +2143,10 @@
     "country": "EU (Duitsland)",
     "cookies": {
       "_et_coid": "Onderscheidt bezoekers van elkaar.",
-      "et_allow_cookies": "Bewaart of etracker cookies mag plaatsen.",
-      "et_oi_v2": "Bewaart de afmelding voor tracking van de bezoeker.",
       "isSdEnabled": "Geeft aan of de scrolldiepte wordt gemeten."
+    },
+    "lifetimes": {
+      "_et_coid": "720 dagen (instelbaar)"
     },
     "machine": true
   },
@@ -6642,6 +6648,7 @@
   },
   "tap-payments": {
     "purpose": "Verwerkt online betalingen.",
+    "country": "Saoedi-Arabië voor Saoedische betalingen, met mogelijke doorgifte naar andere landen",
     "machine": true
   },
   "tapfiliate": {
@@ -6794,6 +6801,10 @@
   "toast": {
     "purpose": "Laat bezoekers eten en cadeaubonnen bestellen en tafels reserveren.",
     "country": "VS, Ierland, Verenigd Koninkrijk, Canada en andere landen",
+    "cookies": {
+      "toast-sites-experiment-id": "Toont tijdens een test dezelfde versie.",
+      "toast-sites-auth-tooltip-closed*": "Onthoudt dat de inlogtip is gesloten."
+    },
     "machine": true
   },
   "tock": {
@@ -7379,6 +7390,7 @@
   },
   "wikiloc": {
     "purpose": "Toont ingesloten routekaarten.",
+    "country": "Mogelijke doorgifte buiten de EER",
     "machine": true
   },
   "wikimedia-commons": {

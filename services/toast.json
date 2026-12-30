@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "toast",
-  "version": 1,
+  "version": 2,
   "name": "Toast",
   "provider": "Toasttab Ireland Limited and Toast, Inc.",
   "category": "functional",
@@ -16,8 +16,21 @@
       "www.toasttab.com"
     ]
   },
-  "cookies": [],
-  "storage": [],
+  "cookies": [
+    {
+      "name": "toast-sites-experiment-id",
+      "lifetime": "1 year",
+      "purpose": "Keeps the same version during a test."
+    },
+    {
+      "name": "toast-sites-auth-tooltip-closed*",
+      "lifetime": "1 day",
+      "purpose": "Remembers a dismissed sign-in tip."
+    }
+  ],
+  "storage": [
+    "toast-rx-location"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -32,7 +45,11 @@
     "https://pos.toasttab.com/cookie-policy",
     "https://pos.toasttab.com/sub-processor-list",
     "https://pos.toasttab.com/products/toast-tables",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://support.toasttab.com/en/article/Toast-Tables-How-can-I-add-Toast-Tables-to-my-website",
+    "https://order.toasttab.com/online/lokl-cafe-morristown",
+    "https://tables.toasttab.com/restaurants/4498b5e4-6862-4d93-817d-e1b3f4be7fe0/findTime",
+    "https://www.toasttab.com/centerpoint-brewing-company/giftcards"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

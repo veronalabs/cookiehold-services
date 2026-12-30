@@ -388,7 +388,12 @@
     "country": "USA (Ramy ochrony danych UE-USA)",
     "cookies": {
       "ad-id": "Dostarczanie reklam.",
-      "ad-privacy": "Zapisuje rezygnację z reklam."
+      "amznAref": "Mierzy wizyty z reklam.",
+      "aatSession": "Grupuje zdarzenia reklamowe w ramach sesji.",
+      "aatToken": "Łączy zdarzenia reklamowe z odwiedzającym."
+    },
+    "lifetimes": {
+      "aatToken": "Określane przez usługę"
     },
     "machine": true
   },
@@ -2138,9 +2143,10 @@
     "country": "UE (Niemcy)",
     "cookies": {
       "_et_coid": "Odróżnia odwiedzających.",
-      "et_allow_cookies": "Zapisuje, czy etracker może ustawiać ciasteczka.",
-      "et_oi_v2": "Zapisuje rezygnację odwiedzającego ze śledzenia.",
       "isSdEnabled": "Oznacza, czy mierzona jest głębokość przewijania."
+    },
+    "lifetimes": {
+      "_et_coid": "720 dni (z możliwością konfiguracji)"
     },
     "machine": true
   },
@@ -6642,6 +6648,7 @@
   },
   "tap-payments": {
     "purpose": "Przetwarza płatności online.",
+    "country": "Arabia Saudyjska w przypadku płatności saudyjskich, z możliwością przekazania danych za granicę",
     "machine": true
   },
   "tapfiliate": {
@@ -6794,6 +6801,10 @@
   "toast": {
     "purpose": "Umożliwia zamawianie jedzenia, kart podarunkowych i stolików.",
     "country": "USA, Irlandia, Wielka Brytania, Kanada i inne kraje",
+    "cookies": {
+      "toast-sites-experiment-id": "Wyświetla tę samą wersję podczas testu.",
+      "toast-sites-auth-tooltip-closed*": "Zapamiętuje zamknięcie wskazówki dotyczącej logowania."
+    },
     "machine": true
   },
   "tock": {
@@ -7379,6 +7390,7 @@
   },
   "wikiloc": {
     "purpose": "Wyświetla osadzone mapy szlaków.",
+    "country": "Możliwe przekazywanie danych poza EOG",
     "machine": true
   },
   "wikimedia-commons": {

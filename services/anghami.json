@@ -1,9 +1,9 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "anghami",
-  "version": 1,
+  "version": 2,
   "name": "Anghami",
-  "provider": "",
+  "provider": "Anghami Inc.",
   "category": "media",
   "purpose": "Plays embedded audio.",
   "privacyUrl": "https://www.anghami.com/legal",
@@ -33,7 +33,9 @@
     "https://widget.anghami.com/playlist/5890887",
     "https://www.dataprivacyframework.gov/list",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
-    "https://developer.wordpress.org/reference/classes/wp_oembed/__construct/"
+    "https://developer.wordpress.org/reference/classes/wp_oembed/__construct/",
+    "https://www.anghami.com/investors",
+    "https://talks.anghami.com/you-played-you-decided-anghami-unveils-the-artists-songs-and-albums-that-defined-2026/"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }
