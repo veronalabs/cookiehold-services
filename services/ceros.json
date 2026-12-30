@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "ceros",
-  "version": 1,
+  "version": 2,
   "name": "Ceros",
   "provider": "Ceros, Inc.",
   "category": "media",
@@ -17,7 +17,9 @@
       "media.ceros.com",
       "api.ceros.com/a",
       "assets.ceros.site/js/",
-      "assets.cdn.ceros.site"
+      "assets.cdn.ceros.site",
+      "media.cdn.ceros.site",
+      "secure.cdn.ceros.site"
     ],
     "frames": [
       "view.ceros.com",
@@ -56,5 +58,5 @@
     "https://assets.ceros.site/js/flex-ssr.js",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

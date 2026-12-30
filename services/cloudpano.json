@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "cloudpano",
-  "version": 2,
+  "version": 3,
   "name": "CloudPano",
   "provider": "",
   "category": "media",
@@ -16,7 +16,13 @@
   },
   "cookies": [],
   "storage": [
-    "cp_lang"
+    "cp_lang",
+    "cp_tv_vid",
+    "cloudpano:tourSearch:recent",
+    "cp_pending_guest_pano",
+    "cp.liveNotify.claim.*",
+    "cp_chunk_reload_attempted",
+    "cp_eager_chunk_reload"
   ],
   "consentMode": {
     "google": false,
@@ -37,7 +43,9 @@
     "https://docs.google.com/document/u/1/d/e/2PACX-1vQsA_vntjttu1c8A0k3vZ4VQEtm6gMGuCuqhtcPvMa2xDzWB8q1yUtM4HRAyQnNaAR2AgOi6oiM2L3t/pub",
     "https://docs.google.com/document/u/1/d/e/2PACX-1vSEASdG1Rm8xFM7DqA-UKS6XAXn_K4s4NGUp5aFOtIGOmYGBHFBc_4fELmP8IlsLwGfbW5JZ9dXBnpm/pub",
     "https://posthog.com/docs/libraries/js/persistence",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://storage.googleapis.com/bigdatahomes/frontend-static/%5BTourViewer%5D.41dc0c96a6c8849d.js",
+    "https://storage.googleapis.com/bigdatahomes/frontend-static/main.187f6aa01cedadca.js"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

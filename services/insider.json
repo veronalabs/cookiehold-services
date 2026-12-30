@@ -1,9 +1,9 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "insider",
-  "version": 1,
+  "version": 2,
   "name": "Insider One",
-  "provider": "",
+  "provider": "Sosyo Plus Bilgi Bilişim Tekn. Dan. Hiz. Tic. A.Ş.",
   "category": "marketing",
   "purpose": "Personalizes content and marketing campaigns.",
   "privacyUrl": "https://insiderone.com/product-privacy-notice/",
@@ -36,7 +36,16 @@
     "insiderVersusData",
     "insUserInfoHash",
     "insBMStorageData",
-    "ins_sr_out"
+    "ins_sr_out",
+    "first-permission-impression",
+    "predictiveData",
+    "prodCats",
+    "sp-noteTimer",
+    "unification-remigrate-key",
+    "customDataSet-*",
+    "last-c-event",
+    "first-c-event",
+    "page-based-time"
   ],
   "consentMode": {
     "google": false,
@@ -58,5 +67,5 @@
     "https://useinsidercom.api.useinsider.com/ins.js",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-14"
+  "checked": "2026-12-30"
 }

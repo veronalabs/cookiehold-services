@@ -118,7 +118,9 @@
     "cookies": {
       "client_username": "Merkt sich den Benutzernamen eines angemeldeten Kunden.",
       "clientUser": "Hält einen Kunden in seinem Konto angemeldet.",
-      "remember_client": "Merkt sich die Anmeldedaten eines Kunden."
+      "remember_client": "Merkt sich die Anmeldedaten eines Kunden.",
+      "_acloggedin": "Unterstützt die Anmeldung für ein Kundenkonto.",
+      "_client_acloggedin": "Unterstützt die Anmeldung für ein Kundenkonto."
     },
     "machine": true
   },
@@ -138,7 +140,10 @@
   "ada": {
     "purpose": "Stellt ein KI-Support-Chat-Widget bereit.",
     "country": "USA, EU oder Kanada je nach Region; Modellverarbeitung in den USA",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "__Host-ada-session-*": "Authentifiziert die Chat-Sitzung des Besuchers."
+    }
   },
   "adcell": {
     "purpose": "Erfasst Verkäufe über Partnerlinks.",
@@ -454,7 +459,14 @@
   "apple-music": {
     "purpose": "Spielt eingebettete Songs, Alben und Playlists ab.",
     "country": "USA und weitere Länder",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "media-user-token": "Speichert das Musik-Benutzertoken des angemeldeten Besuchers.",
+      "itua": "Speichert den Ländercode des Storefronts für den Besucher.",
+      "itre": "Speichert, ob Inhaltsbeschränkungen aktiviert sind.",
+      "pldfltcid": "Speichert die Client-Kennung des Musik-Storefronts für den Besucher.",
+      "pltvcid": "Speichert die Client-Kennung des TV-Storefronts für den Besucher."
+    }
   },
   "apple-pay": {
     "purpose": "Ermöglicht Zahlungen mit Apple Pay.",
@@ -530,9 +542,14 @@
   "audioboom": {
     "purpose": "Spielt eingebettete Podcast-Folgen ab.",
     "cookies": {
-      "_audioboo_session2": "Hält Besuch und Anmeldung zusammen."
+      "_audioboo_session2": "Hält Besuch und Anmeldung zusammen.",
+      "_ab_user": "Misst die Nutzung des eingebetteten Players und die Reichweite."
     },
-    "machine": true
+    "machine": true,
+    "country": "Vereinigtes Königreich und weitere Länder",
+    "lifetimes": {
+      "_ab_user": "Dauerhaft"
+    }
   },
   "audioeye": {
     "purpose": "Fügt der Website Funktionen für Barrierefreiheit hinzu.",
@@ -856,7 +873,8 @@
     "purpose": "Zeigt ein Buchungs-Widget für Touren und Aktivitäten an.",
     "country": "EU und weitere Länder, einschließlich USA",
     "cookies": {
-      "BkOpSession": "Behält die Buchungssitzung und den Warenkorb."
+      "BkOpSession": "Behält die Buchungssitzung und den Warenkorb.",
+      "ph_phc_NSnjmGWMtdLxWtOl8C2Z8fkwWlgI5z3dSdzUrILFtbt_posthog": "Identifiziert Besucher für die Analyse des Buchungs-Widgets."
     },
     "machine": true
   },
@@ -1454,7 +1472,10 @@
       "TCREDIRECT": "Verhindert doppelte Klickzählungen bei Weiterleitungen.",
       "TCLANDINGURL": "Speichert die URL der Einstiegsseite für Kampagnenkennzahlen.",
       "TCAUDIENCE": "Speichert Zielgruppensegmente für die Besucheransprache.",
-      "_TCCookieSync": "Speichert das Datum der letzten Cookie-Synchronisierung mit Partnern."
+      "_TCCookieSync": "Speichert das Datum der letzten Cookie-Synchronisierung mit Partnern.",
+      "tc_caids": "Sichert Cookies von Commanders Act vor der ITP-Löschung.",
+      "tc_cj_ss": "Sichert das Cookie tc_cj_v2 vor der ITP-Löschung.",
+      "tc_ss*": "Sichert benutzerdefinierte Cookies vor der ITP-Löschung."
     },
     "machine": true
   },
@@ -1462,7 +1483,12 @@
     "purpose": "Erfasst Verkäufe über Partnerlinks.",
     "cookies": {
       "cfjump-tag-click": "Merkt sich den Klick auf einen Partnerlink, um den Verkauf zuzuordnen.",
-      "cfjump-tag-gclid": "Verknüpft einen Klick auf Werbung mit einem Verkauf."
+      "cfjump-tag-gclid": "Verknüpft einen Klick auf Werbung mit einem Verkauf.",
+      "cfjump-ctd-visitor": "Identifiziert den Besucher für das Partnerlink-Tracking.",
+      "cfjump-tag-visitor": "Identifiziert den Besucher für das Partnerlink-Tracking.",
+      "cfjump-visitor": "Identifiziert den Besucher für das Partnerlink-Tracking.",
+      "cfjump-click": "Merkt sich den Klick auf einen Partnerlink, um den Verkauf zuzuordnen.",
+      "cfjump-gclid": "Verknüpft einen Klick auf Werbung mit einem Verkauf."
     },
     "machine": true
   },
@@ -1508,7 +1534,15 @@
       "_cs_ex": "Schließt den Besucher vom Tracking aus.",
       "_cs_optout": "Merkt sich, dass der Besucher widersprochen hat.",
       "_cs_mk_*": "Sendet Daten nur einmal an ein Analysetool.",
-      "_cs_rl_*": "Speichert einen Link zur Sitzungswiedergabe für eine Integration."
+      "_cs_rl_*": "Speichert einen Link zur Sitzungswiedergabe für eine Integration.",
+      "_hjClosedSurveyInvites": "Verhindert, dass eine geschlossene Befragungseinladung erneut erscheint.",
+      "_hjDonePolls": "Verhindert, dass eine abgeschlossene Befragung erneut erscheint.",
+      "_hjMinimizedPolls": "Hält eine minimierte Befragung minimiert.",
+      "_hjHasCachedUserAttributes": "Zeigt, ob gespeicherte Benutzerattribute aktuell sind.",
+      "_hjUserAttributesHash": "Meldet eine Änderung der Benutzerattribute.",
+      "_hp5_event_props.*": "Speichert Ereigniseigenschaften.",
+      "_hp5_let.*": "Speichert den Zeitpunkt des letzten Ereignisses.",
+      "_hp5_meta.*": "Unterscheidet Besucher und behält die Sitzung bei."
     },
     "machine": true
   },
@@ -1659,14 +1693,16 @@
       "_cux_e*": "Merkt sich von der Analyse ausgeschlossene Besuche und ihre Zeitpunkte.",
       "_cux_lrid": "Verknüpft einen Besuch mit Google Analytics.",
       "_cux_n*": "Identifiziert CUX-Verbindungen und ihre Zeitpunkte.",
-      "_cux_pr": "Hilft, das Neuladen von Seiten zu messen."
+      "_cux_pr": "Hilft, das Neuladen von Seiten zu messen.",
+      "_cux_lifetime": "Merkt sich, wann Tracking-Cookies ablaufen."
     },
     "lifetimes": {
       "_cux_u": "Bis zur Löschung",
       "_cux_v*": "Bis zur Löschung",
       "_cux_e*": "Bis zur Löschung",
       "_cux_lrid": "Bis zur Löschung",
-      "_cux_n*": "Bis zur Löschung"
+      "_cux_n*": "Bis zur Löschung",
+      "_cux_lifetime": "Von der Website festgelegt"
     },
     "machine": true
   },
@@ -1693,7 +1729,11 @@
       "v1st": "Identifiziert den Besucher für Betrugsprüfungen.",
       "ts": "Verteilt Updates für den Player schrittweise.",
       "client_token": "Sorgt für flüssige Videowiedergabe.",
-      "dmvk": "Verhindert, dass ein Video unterbrochen wird."
+      "dmvk": "Verhindert, dass ein Video unterbrochen wird.",
+      "uid_dm": "Identifiziert den Besucher für Werbung.",
+      "dmxid": "Identifiziert den Besucher für Werbung.",
+      "damd": "Identifiziert den Besucher für Werbung.",
+      "nol_fpid": "Misst die Reichweite von Videos."
     },
     "machine": true
   },
@@ -1783,9 +1823,18 @@
   "digistore24": {
     "purpose": "Erfasst Verkäufe über Partnerlinks.",
     "cookies": {
-      "ds24c.v1": "Merkt sich Angaben zum Partner und zur Kampagne."
+      "ds24c.v1": "Merkt sich Angaben zum Partner und zur Kampagne.",
+      "ds24_uvt": "Identifiziert den Besucher für die Werbezuordnung.",
+      "ds24_aff": "Merkt sich den vermittelnden Partner.",
+      "ds24_cam": "Merkt sich den Kampagnenschlüssel des Partners.",
+      "digistore_upsell_session_id": "Verknüpft Upsell-Seiten mit der Bestellsitzung.",
+      "digistore_first_name": "Merkt sich den Vornamen des Käufers für Upsells.",
+      "digistore_last_name": "Merkt sich den Nachnamen des Käufers für Upsells.",
+      "digistore_email": "Merkt sich die E-Mail-Adresse des Käufers für Upsells.",
+      "digistore_initial_product_id": "Merkt sich das ursprüngliche Produkt für Upsells."
     },
-    "machine": true
+    "machine": true,
+    "country": "EU (Irland), Kanada, USA und weitere Länder"
   },
   "dintero": {
     "purpose": "Verarbeitet Online-Zahlungen.",
@@ -2334,7 +2383,8 @@
   },
   "found-ee": {
     "purpose": "Bildet Werbezielgruppen aus den Besuchern der Website.",
-    "machine": true
+    "machine": true,
+    "country": "USA und weitere Länder"
   },
   "foxentry": {
     "purpose": "Prüft und vervollständigt Kontaktdaten.",
@@ -3225,7 +3275,21 @@
   },
   "islamicfinder": {
     "purpose": "Zeigt Gebetszeiten an.",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "detectedLocation": "Speichert die erkannte Stadt-ID für Gebetszeiten.",
+      "lastUpdatedLocation": "Speichert den zuletzt gewählten Standort für Gebetszeiten.",
+      "recentLocations": "Merkt sich kürzlich angesehene Standorte.",
+      "calculationMethod": "Speichert die Berechnungsmethode für Gebetszeiten.",
+      "hijriDateAdjustment": "Speichert die Datumsanpassung für den Hijri-Kalender.",
+      "juristicMethod": "Speichert die juristische Methode für Gebetszeiten.",
+      "fajarAngle": "Speichert die Einstellung für den Fajr-Dämmerungswinkel.",
+      "ishaAngle": "Speichert die Einstellung für den Isha-Dämmerungswinkel.",
+      "timeZoneDifference": "Speichert die Zeitzonenabweichung für Gebetszeiten.",
+      "ishaTimeAdjustment": "Speichert die Zeitanpassung für das Isha-Gebet.",
+      "dhuharTimeAfterZawal": "Speichert den Zeitversatz für Dhuhr nach Zawal.",
+      "maghribTimeAfterSunset": "Speichert den Zeitversatz für Maghrib nach Sonnenuntergang."
+    }
   },
   "issuu": {
     "purpose": "Zeigt eingebettete digitale Publikationen an.",
@@ -3256,8 +3320,12 @@
   },
   "jameda": {
     "purpose": "Zeigt Arztbewertungen und ermöglicht Terminbuchungen.",
-    "country": "USA, Vereinigtes Königreich und Australien",
-    "machine": true
+    "country": "EWR, USA, Vereinigtes Königreich und Australien",
+    "machine": true,
+    "cookies": {
+      "dpc_visit_from_widget": "Identifiziert Besuche, die von einem eingebetteten Widget stammen.",
+      "dpc_widget_type*": "Speichert den Typ und die Layoutvariante des eingebetteten Widgets."
+    }
   },
   "jane-app": {
     "purpose": "Ermöglicht die Online-Buchung von Praxisterminen.",
@@ -3360,7 +3428,8 @@
     "cookies": {
       "_kclid": "Speichert den Klick auf Werbung zur Messung von Conversions."
     },
-    "machine": true
+    "machine": true,
+    "country": "Südkorea und weitere Länder"
   },
   "kaltura": {
     "purpose": "Zeigt eingebettete Videos an.",
@@ -3444,7 +3513,11 @@
   },
   "klook": {
     "purpose": "Zeigt buchbare Touren und Aktivitäten an.",
-    "machine": true
+    "machine": true,
+    "country": "Hongkong und weitere Länder",
+    "cookies": {
+      "kepler_id": "Identifiziert das Gerät des Besuchers für das Partnerlink-Tracking."
+    }
   },
   "ko-fi": {
     "purpose": "Zeigt ein Trinkgeld-Widget an.",
@@ -3475,7 +3548,11 @@
   "komoot": {
     "purpose": "Zeigt eingebettete Tourenkarten an.",
     "country": "EWR und weitere Länder",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "kmt_sess": "Speichert Sprach- und Einheiteneinstellungen für die Sitzung.",
+      "kmt_sess.sig": "Überprüft die Integrität des Sitzungs-Cookies."
+    }
   },
   "kueski": {
     "purpose": "Zeigt Zahlungsoptionen für den Kauf mit späterer Zahlung an.",
@@ -3705,7 +3782,11 @@
   "loom": {
     "purpose": "Zeigt eingebettete Bildschirmaufnahmen an.",
     "country": "USA oder Deutschland je nach Arbeitsbereich; weitere Länder",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "loom_anon_comment": "Speichert den Status anonymer Kommentare bei eingebetteten Videos.",
+      "__Host-psifi.analyticsTrace*": "Erfasst den Analyse-Trace-Status für eingebettete Videos."
+    }
   },
   "loqate": {
     "purpose": "Schlägt während der Eingabe Adressen vor.",
@@ -3804,7 +3885,9 @@
     "cookies": {
       "_mktr_*": "Merkt sich Ereignisse auf der Website für E-Mail-Marketing.",
       "TRK_*": "Verknüpft Besuche und Conversions mit E-Mail-Kampagnen.",
-      "MKT_*": "Identifiziert Besucher, die über E-Mail-Kampagnen kommen."
+      "MKT_*": "Identifiziert Besucher, die über E-Mail-Kampagnen kommen.",
+      "mk_*": "Merkt sich Besuche und das Schließen von Anmeldeformularen.",
+      "_mk_*": "Merkt sich Besuche und das Schließen von Anmeldeformularen."
     },
     "lifetimes": {
       "_mktr_*": "Von der Website festgelegt"
@@ -3955,9 +4038,16 @@
     "cookies": {
       "_pk_id.*": "Unterscheidet Besucher.",
       "_pk_ses.*": "Behält den aktuellen Besuch bei.",
-      "_pk_ref.*": "Speichert, woher der Besucher gekommen ist."
+      "_pk_ref.*": "Speichert, woher der Besucher gekommen ist.",
+      "_pk_cvar.*": "Speichert eigene Angaben zu diesem Besuch.",
+      "_pk_testcookie*": "Prüft, ob Cookies funktionieren.",
+      "_pk_hsr*": "Ordnet Heatmap- und Aufzeichnungsdaten dem Besuch zu.",
+      "_pk_uid": "Erkennt den Besucher auf allen Domains der Website wieder."
     },
-    "machine": true
+    "machine": true,
+    "lifetimes": {
+      "_pk_testcookie*": "Nach Prüfung gelöscht"
+    }
   },
   "matomo-tag-manager": {
     "purpose": "Lädt die Tracking-Tags der Website.",
@@ -3985,7 +4075,13 @@
       "kampyle*": "Misst Besuche und wählt Einladungen zu Befragungen aus.",
       "Tld-kampyle*": "Misst Besuche und wählt Einladungen zu Befragungen aus.",
       "md_isSurveySubmittedInSession": "Merkt sich, ob eine Befragung abgesendet wurde.",
-      "Tld-md_isSurveySubmittedInSession": "Merkt sich, ob eine Befragung abgesendet wurde."
+      "Tld-md_isSurveySubmittedInSession": "Merkt sich, ob eine Befragung abgesendet wurde.",
+      "DECLINED_DATE": "Merkt sich, wann eine Befragungseinladung zuletzt abgelehnt wurde.",
+      "Tld-DECLINED_DATE": "Merkt sich, wann eine Befragungseinladung zuletzt abgelehnt wurde.",
+      "SUBMITTED_DATE": "Merkt sich, wann eine Befragung zuletzt abgesendet wurde.",
+      "Tld-SUBMITTED_DATE": "Merkt sich, wann eine Befragung zuletzt abgesendet wurde.",
+      "LAST_INVITATION_VIEW": "Merkt sich, wann eine Befragungseinladung zuletzt angezeigt wurde.",
+      "Tld-LAST_INVITATION_VIEW": "Merkt sich, wann eine Befragungseinladung zuletzt angezeigt wurde."
     },
     "machine": true
   },
@@ -4249,7 +4345,8 @@
   "moshimo": {
     "purpose": "Erfasst Verkäufe über Partnerlinks.",
     "cookies": {
-      "MDK_maf": "Merkt sich den Klick auf einen Partnerlink, um den Verkauf zuzuordnen."
+      "MDK_maf": "Merkt sich den Klick auf einen Partnerlink, um den Verkauf zuzuordnen.",
+      "mds_tracking": "Erfasst Partnerlink-Einblendungen und -Klicks."
     },
     "machine": true
   },
@@ -4299,7 +4396,7 @@
   },
   "mux": {
     "purpose": "Zeigt eingebettete Videos an.",
-    "country": "USA und weitere Länder; optionale Datenerfassung in der EU (Deutschland)",
+    "country": "USA (EU-US Data Privacy Framework), weitere Länder; optional EU (Deutschland)",
     "cookies": {
       "muxData": "Unterscheidet Zuschauer und Wiedergabesitzungen."
     },
@@ -4517,7 +4614,8 @@
     "cookies": {
       "__oppref": "Ordnet einen Besuch einem Klick auf eine ChatGPT-Anzeige zu.",
       "__obref": "Unterscheidet Besucher.",
-      "__oaiq_consent": "Speichert die Einwilligungsauswahl für die Messung."
+      "__oaiq_consent": "Speichert die Einwilligungsauswahl für die Messung.",
+      "__oppcref": "Verknüpft einen Besuch mit einer ChatGPT-Shopping-Empfehlung."
     },
     "machine": true
   },
@@ -4872,7 +4970,13 @@
       "_pendo_lastStepAdvanced.*": "Merkt sich den Fortschritt in Anleitungen.",
       "_pendo_latestDismissedAutoAt.*": "Merkt sich, wann eine Anleitung geschlossen wurde.",
       "_pendo_guides_blocked.*": "Vermeidet wiederholte Anfragen für blockierte Anleitungen.",
-      "_pendo_launcher-closed.*": "Merkt sich, dass der Starter für Anleitungen geschlossen wurde."
+      "_pendo_launcher-closed.*": "Merkt sich, dass der Starter für Anleitungen geschlossen wurde.",
+      "_pendo_latestSnoozedAutoAt.*": "Merkt sich, wann eine Anleitung zurückgestellt wurde.",
+      "_pendo_finalAdvancedAutoAt.*": "Merkt sich, wann eine automatische Anleitung abgeschlossen wurde.",
+      "_pendo_oldVisitorId.*": "Merkt sich die vorherige Besucher-ID.",
+      "_pendo___sg__.*": "Speichert historische Metadaten des Besuchers.",
+      "_pendo_sessionId.*": "Behält die aktuelle Browser-Sitzung bei.",
+      "_pendo_utm.*": "Speichert UTM-Parameter aus der Seiten-URL."
     },
     "machine": true
   },
@@ -5014,7 +5118,7 @@
   },
   "planity": {
     "purpose": "Ermöglicht Besuchern, Salontermine zu buchen.",
-    "country": "EU",
+    "country": "EU und weitere Länder, einschließlich USA",
     "machine": true
   },
   "plausible": {
@@ -5159,7 +5263,9 @@
     "purpose": "Zeigt Pop-ups und Anmeldeformulare an.",
     "country": "USA",
     "cookies": {
-      "_privy_*": "Merkt sich Besucher und ihre Interaktionen mit Anzeigen."
+      "_privy_*": "Merkt sich Besucher und ihre Interaktionen mit Anzeigen.",
+      "privy_suppress_*": "Unterdrückt die Anzeige einer Kampagne während ihrer Wartezeit.",
+      "privy_signedup_*": "Merkt sich, dass sich der Besucher für eine Kampagne angemeldet hat."
     },
     "machine": true
   },
@@ -5282,7 +5388,10 @@
   },
   "quora-pixel": {
     "purpose": "Misst Quora-Werbung.",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "quora_qclid": "Speichert die ID des Klicks auf Quora-Werbung."
+    }
   },
   "rakuten-advertising": {
     "purpose": "Erfasst Verkäufe über Partnerlinks.",
@@ -5531,7 +5640,10 @@
   },
   "rubeus": {
     "purpose": "Erfasst Besuche zur Gewinnung von Studierenden.",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "b_id": "Identifiziert den Browser über mehrere Besuche hinweg."
+    }
   },
   "rudderstack": {
     "purpose": "Erfasst Besuchsdaten für die anderen Tools der Website.",
@@ -5879,7 +5991,8 @@
       "_gd_visitor": "Unterscheidet Besucher auf dieser Website.",
       "_gd_session": "Fasst Aktivitäten zu einer Browsersitzung zusammen.",
       "_gd_svisitor": "Verknüpft Besuche mit einer Besucherkennung.",
-      "_6si_cid": "Verknüpft Besuche mit einer 6sense-Werbekampagne."
+      "_6si_cid": "Verknüpft Besuche mit einer 6sense-Werbekampagne.",
+      "_an_uid": "Identifiziert Besucher für 6sense-Werbe-Retargeting."
     },
     "machine": true
   },
@@ -5902,9 +6015,11 @@
   "sklik": {
     "purpose": "Misst Conversions aus Werbung und richtet Werbung gezielt aus.",
     "cookies": {
-      "sznaiid": "Verknüpft Einkäufe mit Klicks auf Werbung."
+      "sznaiid": "Verknüpft Einkäufe mit Klicks auf Werbung.",
+      "udid": "Identifiziert den Besucher auf dieser Website."
     },
-    "machine": true
+    "machine": true,
+    "country": "EU (Tschechien); mögliche Übermittlungen außerhalb der EU"
   },
   "skroutz": {
     "purpose": "Misst Besuche und Verkäufe über Skroutz.",
@@ -6081,7 +6196,10 @@
   "soundcloud": {
     "purpose": "Gibt eingebettetes Audio wieder.",
     "country": "EU (Deutschland) und USA",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "sc_anonymous_id": "Identifiziert anonyme Besucher für die Player-Analyse."
+    }
   },
   "speaker-deck": {
     "purpose": "Zeigt eingebettete Präsentationsfolien an.",
@@ -6188,7 +6306,9 @@
     "purpose": "Zeigt eingebettete Code-Sandboxes an.",
     "country": "USA und weitere Länder",
     "cookies": {
-      "_stackblitz_session": "Behält die StackBlitz-Sitzung bei."
+      "_stackblitz_session": "Behält die StackBlitz-Sitzung bei.",
+      "ahoy_visitor": "Unterscheidet Besucher in der StackBlitz-Analyse.",
+      "ahoy_visit": "Fasst Ereignisse zu einem einzelnen StackBlitz-Besuch zusammen."
     },
     "machine": true
   },
@@ -6293,7 +6413,8 @@
       "substack.oauth_interaction": "Steuert Schritte einer OAuth-Anmeldung.",
       "substack.oauth_session": "Hält OAuth-Anmeldungen aktiv.",
       "substack.oauth_resume": "Setzt den OAuth-Ablauf nach der Anmeldung fort.",
-      "ab_experiment_sampled": "Erfasst Teststichproben für Analysen."
+      "ab_experiment_sampled": "Erfasst Teststichproben für Analysen.",
+      "ab_testing_id": "Identifiziert den Besucher für die Analyse von Experimenten."
     },
     "machine": true
   },
@@ -6335,7 +6456,10 @@
       "ep201": "Hilft, Missbrauch zu verhindern und Probleme zu beheben.",
       "ep203": "Erkennt Geräte, um geteilte Konten zu erkennen.",
       "sm_ir": "Unterstützt die Seite mit Umfrageergebnissen.",
-      "sm_rec": "Behält den Anmeldestatus für geschützte Umfragen bei."
+      "sm_rec": "Behält den Anmeldestatus für geschützte Umfragen bei.",
+      "RP_*": "Setzt die Einstellung auf eine Antwort je Computer durch.",
+      "CX_*": "Verhindert, dass Pop-up-Befragungen nach Abschluss erneut erscheinen.",
+      "RZ": "Schützt aktive Befragungssitzungen bei Design-Änderungen."
     },
     "machine": true
   },
@@ -6370,7 +6494,19 @@
       "swym-weml": "Füllt die E-Mail-Adresse des Käufers in Verfügbarkeitsformularen vorab aus.",
       "swym-remoteAuth": "Erfasst den Authentifizierungsstatus der Wunschliste über Geräte hinweg.",
       "swym-o_s": "Speichert Sitzungskonfiguration und Marketingstatus.",
-      "swym-nf_svd": "Erfasst, ob während der Sitzung Artikel zur Wunschliste hinzugefügt wurden."
+      "swym-nf_svd": "Erfasst, ob während der Sitzung Artikel zur Wunschliste hinzugefügt wurden.",
+      "swym-u_pref": "Speichert die Swym-Benutzereinstellungen des Käufers zwischen.",
+      "swym-tpermts": "Speichert, wann erneut nach Wunschlisten-Hinweisen gefragt wird.",
+      "swym-clctmap": "Erfasst die Anzahl der Listener für Produktkollektionen.",
+      "swym-isCheckedForMisauth": "Markiert, ob eine geräteübergreifende Auth-Abweichung geprüft wurde.",
+      "swym-productCartAction": "Speichert eine ausstehende Warenkorb-Aktion für Wunschlisten.",
+      "swym-validatedUserContactNo": "Speichert geprüfte SMS-Kontaktnummern für Benachrichtigungen.",
+      "swym-ol_ct": "Erfasst das aktuelle Warenkorb-Token für den Wunschlisten-Abgleich.",
+      "swym-ol_ctc": "Erfasst das zwischengespeicherte Warenkorb-Token für Änderungen.",
+      "swym-t_m": "Erfasst, ob eine Abweichung der Tarifstufe gemeldet wurde.",
+      "swym-ignach": "Umgeht nach Aktualisierung den zwischengespeicherten Auth-Status.",
+      "swym-badrid": "Zählt Fehler wegen ungültiger Registrierungs-IDs in der Sitzung.",
+      "swym-pstlgnrd": "Speichert die Weiterleitung nach der Anmeldung für Wunschlisten."
     },
     "machine": true
   },
@@ -6893,7 +7029,8 @@
     "purpose": "Erfasst Verkäufe über Partnerlinks.",
     "cookies": {
       "_VC_PTB_": "Verknüpft Klicks auf Partnerlinks mit Verkäufen.",
-      "_vc_citi_*": "Verknüpft Klicks auf Partnerlinks mit Verkäufen."
+      "_vc_citi_*": "Verknüpft Klicks auf Partnerlinks mit Verkäufen.",
+      "_vc_cec_*": "Verknüpft Klicks auf Partnerlinks mit Verkäufen."
     },
     "lifetimes": {
       "_VC_PTB_": "Mehr als 10 Jahre",
@@ -7640,7 +7777,8 @@
     "purpose": "Erkennt Unternehmen, die diese Website besuchen.",
     "country": "USA (EU-US Data Privacy Framework) und weitere Länder",
     "cookies": {
-      "_zitok": "Unterscheidet Besucher."
+      "_zitok": "Unterscheidet Besucher.",
+      "insent-user-id": "Speichert eine eindeutige Besucherkennung für ZoomInfo Chat."
     },
     "machine": true
   }

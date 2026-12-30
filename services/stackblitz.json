@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "stackblitz",
-  "version": 1,
+  "version": 2,
   "name": "StackBlitz",
   "provider": "StackBlitz, Inc.",
   "category": "media",
@@ -27,6 +27,16 @@
       "lifetime": "7 days",
       "purpose": "Maintains the StackBlitz session.",
       "httpOnly": true
+    },
+    {
+      "name": "ahoy_visitor",
+      "lifetime": "2 years",
+      "purpose": "Distinguishes visitors in StackBlitz analytics."
+    },
+    {
+      "name": "ahoy_visit",
+      "lifetime": "4 hours",
+      "purpose": "Groups events into a single StackBlitz visit."
     }
   ],
   "storage": [
@@ -51,5 +61,5 @@
     "https://cdn.jsdelivr.net/npm/@stackblitz/sdk",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

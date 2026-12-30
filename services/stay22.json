@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "stay22",
-  "version": 1,
+  "version": 2,
   "name": "Stay22",
   "provider": "Stay22 Technologies Inc.",
   "category": "marketing",
@@ -22,14 +22,19 @@
     {
       "name": "session22",
       "lifetime": "3 days",
-      "purpose": "Identifies the visitor's session."
+      "purpose": "Identifies the visitor's session.",
+      "httpOnly": true
     }
   ],
   "storage": [
     "sid22",
     "hip22",
     "visitor_id_id22",
-    "scrollPort22"
+    "scrollPort22",
+    "cache_id22",
+    "conMeth",
+    "_tmjs_*",
+    "sparkGalleryWidget22:*"
   ],
   "consentMode": {
     "google": false,
@@ -53,11 +58,10 @@
     "https://www.stay22.com/faq",
     "https://scripts.stay22.com/letmeallez.js",
     "https://scripts.stay22.com/smaps.js",
-    "https://www.stay22.com/embed/gm",
     "https://www.stay22.com/privacy",
     "https://www.stay22.com/cookies",
-    "https://lando.stay22.com/cookie",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.stay22.com/embed/gm?aid=test&address=Paris"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }

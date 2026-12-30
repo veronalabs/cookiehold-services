@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "rubeus",
-  "version": 1,
+  "version": 2,
   "name": "Rubeus",
   "provider": "",
   "category": "marketing",
@@ -15,7 +15,13 @@
       "docs.rubeus.com.br/assets/images/baseline_clear_white_48dp.png"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "b_id",
+      "lifetime": "Up to 1 year",
+      "purpose": "Identifies the browser across visits."
+    }
+  ],
   "storage": [
     "rb_lgpd"
   ],
@@ -41,5 +47,5 @@
     "https://wordpress.org/plugins/search/rubeus/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "piano-analytics",
-  "version": 2,
+  "version": 3,
   "name": "Piano Analytics",
   "provider": "Applied Technologies Internet SAS",
   "category": "statistics",
@@ -20,7 +20,9 @@
       "pa.setConfiguration(",
       "pa.sendEvent(",
       "_paq.push([\"sendEvent\",",
-      "_paqueue.push("
+      "_paqueue.push(",
+      "new ATInternet.Tracker.Tag(",
+      "new window.ATInternet.Tracker.Tag("
     ]
   },
   "cookies": [
@@ -85,7 +87,9 @@
   },
   "placeholder": null,
   "wordpress": {
-    "plugins": [],
+    "plugins": [
+      "at-internet/atinternet-smarttag.php"
+    ],
     "handles": []
   },
   "sources": [
@@ -98,7 +102,6 @@
     "https://developers.piano.io/analytics/data-collection/how-to-send-events/consent/",
     "https://docs.piano.io/en/analytics/how-do-i-implement-the-piano-analytics-sdk",
     "https://tag.aticdn.net/piano-analytics.js",
-    "https://developers.atinternet-solutions.com/as2-tagging-en/javascript-en/getting-started-javascript-en/at-internet-cookies-javascript-en/index.html",
     "https://github.com/at-internet/smarttag-documentation-archive/wiki",
     "https://raw.githubusercontent.com/wiki/at-internet/smarttag-documentation-archive/AT-Internet-cookies.md",
     "https://wordpress.org/plugins/at-internet/",
@@ -106,9 +109,8 @@
     "https://plugins.svn.wordpress.org/at-internet/trunk/atinternet-smarttag.php",
     "https://plugins.svn.wordpress.org/at-internet/trunk/readme.txt",
     "https://www.dataprivacyframework.gov/list",
-    "https://developers.atinternet-solutions.com/general-en/craft-your-hit/index.html",
-    "https://developers.atinternet-solutions.com/as2-tagging-en/javascript-en/getting-started-javascript-en/tracker-initialisation-javascript-en/index.html",
-    "https://logs4.xiti.com/hit.xiti?s=1"
+    "https://logs4.xiti.com/hit.xiti?s=1",
+    "https://plugins.svn.wordpress.org/at-internet/trunk/includes/lib/class-atinternet-smarttag-tracking-js-builder.php"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

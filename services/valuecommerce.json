@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "valuecommerce",
-  "version": 1,
+  "version": 2,
   "name": "NAINS AFFILIATE",
   "provider": "ValueCommerce Co., Ltd.",
   "category": "marketing",
@@ -38,6 +38,11 @@
       "name": "_vc_citi_*",
       "lifetime": "Set by the site",
       "purpose": "Links affiliate clicks to sales."
+    },
+    {
+      "name": "_vc_cec_*",
+      "lifetime": "60 days",
+      "purpose": "Links affiliate clicks to sales."
     }
   ],
   "storage": [
@@ -69,7 +74,8 @@
     "https://trj.valuecommerce.com/vclp.js",
     "https://cv.valuecommerce.com/vccv.min.js",
     "https://www.valuecommerce.ne.jp/policy/tracking/",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://pub-docs.valuecommerce.ne.jp/docs/tag-support/150_Itrack2.0.html"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "ada",
-  "version": 1,
+  "version": 2,
   "name": "Ada",
   "provider": "Ada Support Inc.",
   "category": "functional",
@@ -21,12 +21,26 @@
       "loadAdaMessaging("
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "__Host-ada-session-*",
+      "lifetime": "Up to 7 days",
+      "purpose": "Authenticates the visitor's chat session.",
+      "httpOnly": true
+    }
+  ],
   "storage": [
     "ada-embed-*",
     "ada-embed_*",
     "ada-functional-storage",
-    "ada-messaging-sdk-rollout:*"
+    "ada-messaging-sdk-rollout:*",
+    "ada-rollout-*",
+    "ada_embed_*",
+    "ada_proactive_*",
+    "ada:*",
+    "ada-user-*",
+    "ada-zd-*",
+    "ada_outage_backoff"
   ],
   "consentMode": {
     "google": false,
@@ -53,7 +67,8 @@
     "https://static.ada.support/chat-manifest.json",
     "https://static.ada.support/messaging/sdk.js",
     "https://messaging-assets.ada.support/sdk.js",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://docs.ada.cx/messaging/web/browser-storage"
   ],
-  "checked": "2026-12-23"
+  "checked": "2026-12-30"
 }

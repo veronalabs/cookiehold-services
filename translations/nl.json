@@ -118,7 +118,9 @@
     "cookies": {
       "client_username": "Onthoudt de gebruikersnaam van een ingelogde klant.",
       "clientUser": "Houdt een klant ingelogd in zijn account.",
-      "remember_client": "Onthoudt de inloggegevens van een klant."
+      "remember_client": "Onthoudt de inloggegevens van een klant.",
+      "_acloggedin": "Ondersteunt het inloggen voor een klantaccount.",
+      "_client_acloggedin": "Ondersteunt het inloggen voor een klantaccount."
     },
     "machine": true
   },
@@ -138,7 +140,10 @@
   "ada": {
     "purpose": "Biedt een AI-chatwidget voor klantenservice.",
     "country": "VS, EU of Canada per regio; modelverwerking in de VS",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "__Host-ada-session-*": "Authenticeert de chatsessie van de bezoeker."
+    }
   },
   "adcell": {
     "purpose": "Volgt verkopen via affiliatelinks.",
@@ -454,7 +459,14 @@
   "apple-music": {
     "purpose": "Speelt ingesloten nummers, albums en afspeellijsten af.",
     "country": "VS en andere landen",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "media-user-token": "Bewaart het muziekgebruikerstoken van de ingelogde bezoeker.",
+      "itua": "Bewaart de landcode voor de winkel van de bezoeker.",
+      "itre": "Bewaart of inhoudsbeperkingen zijn ingeschakeld.",
+      "pldfltcid": "Bewaart de client-ID voor de muziekwinkel van de bezoeker.",
+      "pltvcid": "Bewaart de client-ID voor de TV-winkel van de bezoeker."
+    }
   },
   "apple-pay": {
     "purpose": "Maakt betalingen met Apple Pay mogelijk.",
@@ -530,9 +542,14 @@
   "audioboom": {
     "purpose": "Speelt ingesloten podcastafleveringen af.",
     "cookies": {
-      "_audioboo_session2": "Houdt het bezoek en de aanmelding bij elkaar."
+      "_audioboo_session2": "Houdt het bezoek en de aanmelding bij elkaar.",
+      "_ab_user": "Meet het gebruik van de ingesloten speler en de omvang van het publiek."
     },
-    "machine": true
+    "machine": true,
+    "country": "Verenigd Koninkrijk en andere landen",
+    "lifetimes": {
+      "_ab_user": "Permanent"
+    }
   },
   "audioeye": {
     "purpose": "Voegt toegankelijkheidsfuncties toe aan de site.",
@@ -856,7 +873,8 @@
     "purpose": "Toont een boekingswidget voor tours en activiteiten.",
     "country": "EU en andere landen, waaronder de VS",
     "cookies": {
-      "BkOpSession": "Bewaart de boekingssessie en de winkelwagen."
+      "BkOpSession": "Bewaart de boekingssessie en de winkelwagen.",
+      "ph_phc_NSnjmGWMtdLxWtOl8C2Z8fkwWlgI5z3dSdzUrILFtbt_posthog": "Identificeert bezoekers voor analyse van de boekingswidget."
     },
     "machine": true
   },
@@ -1454,7 +1472,10 @@
       "TCREDIRECT": "Voorkomt dat klikken bij omleidingen dubbel worden geteld.",
       "TCLANDINGURL": "Slaat de URL van de landingspagina op voor campagnemetingen.",
       "TCAUDIENCE": "Slaat doelgroepsegmenten op voor gerichte benadering van bezoekers.",
-      "_TCCookieSync": "Legt de datum van de laatste cookiesynchronisatie met partners vast."
+      "_TCCookieSync": "Legt de datum van de laatste cookiesynchronisatie met partners vast.",
+      "tc_caids": "Maakt een back-up van Commanders Act-cookies tegen verwijdering door ITP.",
+      "tc_cj_ss": "Maakt een back-up van de cookie tc_cj_v2 tegen verwijdering door ITP.",
+      "tc_ss*": "Maakt een back-up van aangepaste cookies tegen verwijdering door ITP."
     },
     "machine": true
   },
@@ -1462,7 +1483,12 @@
     "purpose": "Volgt verkopen via affiliatelinks.",
     "cookies": {
       "cfjump-tag-click": "Onthoudt de klik op een affiliatelink om de verkoop toe te wijzen.",
-      "cfjump-tag-gclid": "Koppelt een advertentieklik aan een verkoop."
+      "cfjump-tag-gclid": "Koppelt een advertentieklik aan een verkoop.",
+      "cfjump-ctd-visitor": "Identificeert de bezoeker voor affiliatetracking.",
+      "cfjump-tag-visitor": "Identificeert de bezoeker voor affiliatetracking.",
+      "cfjump-visitor": "Identificeert de bezoeker voor affiliatetracking.",
+      "cfjump-click": "Onthoudt de klik op een affiliatelink om een verkoop toe te wijzen.",
+      "cfjump-gclid": "Koppelt een advertentieklik aan een verkoop."
     },
     "machine": true
   },
@@ -1508,7 +1534,15 @@
       "_cs_ex": "Sluit de bezoeker uit van tracking.",
       "_cs_optout": "Onthoudt dat de bezoeker zich heeft afgemeld.",
       "_cs_mk_*": "Stuurt gegevens maar één keer naar een analysetool.",
-      "_cs_rl_*": "Bewaart een link naar de sessieherhaling voor een integratie."
+      "_cs_rl_*": "Bewaart een link naar de sessieherhaling voor een integratie.",
+      "_hjClosedSurveyInvites": "Voorkomt dat een gesloten enquête-uitnodiging opnieuw wordt getoond.",
+      "_hjDonePolls": "Voorkomt dat een ingevulde enquête opnieuw wordt getoond.",
+      "_hjMinimizedPolls": "Houdt een geminimaliseerde enquête geminimaliseerd.",
+      "_hjHasCachedUserAttributes": "Geeft aan of bewaarde gebruikerskenmerken actueel zijn.",
+      "_hjUserAttributesHash": "Signaleert een wijziging in gebruikerskenmerken.",
+      "_hp5_event_props.*": "Bewaart gebeurteniseigenschappen.",
+      "_hp5_let.*": "Legt het tijdstip van de laatste gebeurtenis vast.",
+      "_hp5_meta.*": "Onderscheidt bezoekers van elkaar en behoudt de sessie."
     },
     "machine": true
   },
@@ -1659,14 +1693,16 @@
       "_cux_e*": "Onthoudt bezoeken die van analyse zijn uitgesloten en hun tijdstippen.",
       "_cux_lrid": "Koppelt een bezoek aan Google Analytics.",
       "_cux_n*": "Identificeert CUX-verbindingen en hun tijdstippen.",
-      "_cux_pr": "Helpt het vernieuwen van pagina’s te meten."
+      "_cux_pr": "Helpt het vernieuwen van pagina’s te meten.",
+      "_cux_lifetime": "Onthoudt wanneer trackingcookies verlopen."
     },
     "lifetimes": {
       "_cux_u": "Tot verwijdering",
       "_cux_v*": "Tot verwijdering",
       "_cux_e*": "Tot verwijdering",
       "_cux_lrid": "Tot verwijdering",
-      "_cux_n*": "Tot verwijdering"
+      "_cux_n*": "Tot verwijdering",
+      "_cux_lifetime": "Bepaald door de site"
     },
     "machine": true
   },
@@ -1693,7 +1729,11 @@
       "v1st": "Identificeert de bezoeker voor fraudecontroles.",
       "ts": "Rolt updates van de speler uit.",
       "client_token": "Houdt het afspelen van video soepel.",
-      "dmvk": "Voorkomt dat een video wordt onderbroken."
+      "dmvk": "Voorkomt dat een video wordt onderbroken.",
+      "uid_dm": "Identificeert de bezoeker voor advertenties.",
+      "dmxid": "Identificeert de bezoeker voor advertenties.",
+      "damd": "Identificeert de bezoeker voor advertenties.",
+      "nol_fpid": "Meet het bereik van het videopubliek."
     },
     "machine": true
   },
@@ -1783,9 +1823,18 @@
   "digistore24": {
     "purpose": "Volgt verkopen via affiliatelinks.",
     "cookies": {
-      "ds24c.v1": "Onthoudt gegevens over de affiliate en de campagne."
+      "ds24c.v1": "Onthoudt gegevens over de affiliate en de campagne.",
+      "ds24_uvt": "Identificeert de bezoeker voor advertentietoewijzing.",
+      "ds24_aff": "Onthoudt de verwijzende affiliate.",
+      "ds24_cam": "Onthoudt de campagnesleutel van de affiliate.",
+      "digistore_upsell_session_id": "Koppelt upsellpagina's aan de bestelsessie.",
+      "digistore_first_name": "Onthoudt de voornaam van de koper voor upsells.",
+      "digistore_last_name": "Onthoudt de achternaam van de koper voor upsells.",
+      "digistore_email": "Onthoudt het e-mailadres van de koper voor upsells.",
+      "digistore_initial_product_id": "Onthoudt het oorspronkelijke product voor upsells."
     },
-    "machine": true
+    "machine": true,
+    "country": "EU (Ierland), Canada, VS en andere landen"
   },
   "dintero": {
     "purpose": "Verwerkt online betalingen.",
@@ -2334,7 +2383,8 @@
   },
   "found-ee": {
     "purpose": "Bouwt advertentiedoelgroepen uit bezoekers van de site.",
-    "machine": true
+    "machine": true,
+    "country": "VS en andere landen"
   },
   "foxentry": {
     "purpose": "Controleert contactgegevens en vult ze aan.",
@@ -3225,7 +3275,21 @@
   },
   "islamicfinder": {
     "purpose": "Toont gebedstijden.",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "detectedLocation": "Bewaart de gedetecteerde stads-ID voor gebedstijden.",
+      "lastUpdatedLocation": "Bewaart de laatst gekozen locatie voor gebedstijden.",
+      "recentLocations": "Onthoudt recent bekeken locaties.",
+      "calculationMethod": "Bewaart de berekeningsmethode voor gebedstijden.",
+      "hijriDateAdjustment": "Bewaart de datumaanpassing van de Hijri-kalender.",
+      "juristicMethod": "Bewaart de juridische methode voor gebedstijden.",
+      "fajarAngle": "Bewaart de instelling voor de Fajr-schemeringshoek.",
+      "ishaAngle": "Bewaart de instelling voor de Isha-schemeringshoek.",
+      "timeZoneDifference": "Bewaart het tijdzoneverschil voor gebedstijden.",
+      "ishaTimeAdjustment": "Bewaart de tijdaanpassing voor het Isha-gebed.",
+      "dhuharTimeAfterZawal": "Bewaart het tijdsverschil voor Dhuhr na Zawal.",
+      "maghribTimeAfterSunset": "Bewaart het tijdsverschil voor Maghrib na zonsondergang."
+    }
   },
   "issuu": {
     "purpose": "Toont ingesloten digitale publicaties.",
@@ -3256,8 +3320,12 @@
   },
   "jameda": {
     "purpose": "Toont beoordelingen van artsen en laat u afspraken maken.",
-    "country": "VS, Verenigd Koninkrijk en Australië",
-    "machine": true
+    "country": "EER, VS, Verenigd Koninkrijk en Australië",
+    "machine": true,
+    "cookies": {
+      "dpc_visit_from_widget": "Identificeert bezoeken afkomstig van een ingesloten widget.",
+      "dpc_widget_type*": "Bewaart het type en de lay-outvariant van de ingesloten widget."
+    }
   },
   "jane-app": {
     "purpose": "Laat bezoekers online praktijkafspraken boeken.",
@@ -3360,7 +3428,8 @@
     "cookies": {
       "_kclid": "Bewaart de advertentieklik voor het meten van conversies."
     },
-    "machine": true
+    "machine": true,
+    "country": "Zuid-Korea en andere landen"
   },
   "kaltura": {
     "purpose": "Toont ingesloten video's.",
@@ -3444,7 +3513,11 @@
   },
   "klook": {
     "purpose": "Toont boekbare tours en activiteiten.",
-    "machine": true
+    "machine": true,
+    "country": "Hongkong en andere landen",
+    "cookies": {
+      "kepler_id": "Identificeert het apparaat van de bezoeker voor affiliatetracking."
+    }
   },
   "ko-fi": {
     "purpose": "Toont een widget voor fooien.",
@@ -3475,7 +3548,11 @@
   "komoot": {
     "purpose": "Toont ingesloten routekaarten.",
     "country": "EER en andere landen",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "kmt_sess": "Bewaart taal- en eenheidsvoorkeuren voor de sessie.",
+      "kmt_sess.sig": "Controleert de integriteit van de sessiecookie."
+    }
   },
   "kueski": {
     "purpose": "Toont aanbiedingen om later te betalen.",
@@ -3705,7 +3782,11 @@
   "loom": {
     "purpose": "Toont ingesloten schermopnames.",
     "country": "VS of Duitsland per werkruimte; andere landen",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "loom_anon_comment": "Bewaart de anonieme reactiestatus bij ingesloten video's.",
+      "__Host-psifi.analyticsTrace*": "Houdt de analysetraceringsstatus bij voor ingesloten video's."
+    }
   },
   "loqate": {
     "purpose": "Stelt adressen voor tijdens het typen.",
@@ -3804,7 +3885,9 @@
     "cookies": {
       "_mktr_*": "Onthoudt gebeurtenissen op de website voor e-mailmarketing.",
       "TRK_*": "Koppelt bezoeken en conversies aan e-mailcampagnes.",
-      "MKT_*": "Identificeert bezoekers die via e-mailcampagnes komen."
+      "MKT_*": "Identificeert bezoekers die via e-mailcampagnes komen.",
+      "mk_*": "Onthoudt bezoeken aan en sluitingen van aanmeldformulieren.",
+      "_mk_*": "Onthoudt bezoeken aan en sluitingen van aanmeldformulieren."
     },
     "lifetimes": {
       "_mktr_*": "Bepaald door de site"
@@ -3955,9 +4038,16 @@
     "cookies": {
       "_pk_id.*": "Onderscheidt bezoekers van elkaar.",
       "_pk_ses.*": "Houdt het huidige bezoek bij.",
-      "_pk_ref.*": "Bewaart waar de bezoeker vandaan kwam."
+      "_pk_ref.*": "Bewaart waar de bezoeker vandaan kwam.",
+      "_pk_cvar.*": "Bewaart aangepaste gegevens voor dit bezoek.",
+      "_pk_testcookie*": "Controleert of cookies werken.",
+      "_pk_hsr*": "Koppelt heatmap- en opnamegegevens aan het bezoek.",
+      "_pk_uid": "Herkent de bezoeker op alle domeinen van de site."
     },
-    "machine": true
+    "machine": true,
+    "lifetimes": {
+      "_pk_testcookie*": "Verwijderd na controle"
+    }
   },
   "matomo-tag-manager": {
     "purpose": "Laadt de trackingtags van de site.",
@@ -3985,7 +4075,13 @@
       "kampyle*": "Meet bezoeken en selecteert uitnodigingen voor enquêtes.",
       "Tld-kampyle*": "Meet bezoeken en selecteert uitnodigingen voor enquêtes.",
       "md_isSurveySubmittedInSession": "Onthoudt of een enquête is verzonden.",
-      "Tld-md_isSurveySubmittedInSession": "Onthoudt of een enquête is verzonden."
+      "Tld-md_isSurveySubmittedInSession": "Onthoudt of een enquête is verzonden.",
+      "DECLINED_DATE": "Onthoudt wanneer een enquête-uitnodiging voor het laatst is afgewezen.",
+      "Tld-DECLINED_DATE": "Onthoudt wanneer een enquête-uitnodiging voor het laatst is afgewezen.",
+      "SUBMITTED_DATE": "Onthoudt wanneer een enquête voor het laatst is verzonden.",
+      "Tld-SUBMITTED_DATE": "Onthoudt wanneer een enquête voor het laatst is verzonden.",
+      "LAST_INVITATION_VIEW": "Onthoudt wanneer een enquête-uitnodiging voor het laatst is getoond.",
+      "Tld-LAST_INVITATION_VIEW": "Onthoudt wanneer een enquête-uitnodiging voor het laatst is getoond."
     },
     "machine": true
   },
@@ -4249,7 +4345,8 @@
   "moshimo": {
     "purpose": "Volgt verkopen via affiliatelinks.",
     "cookies": {
-      "MDK_maf": "Onthoudt de klik op een affiliatelink om de verkoop toe te wijzen."
+      "MDK_maf": "Onthoudt de klik op een affiliatelink om de verkoop toe te wijzen.",
+      "mds_tracking": "Houdt affiliateweergaven en -klikken bij."
     },
     "machine": true
   },
@@ -4299,7 +4396,7 @@
   },
   "mux": {
     "purpose": "Toont ingesloten video's.",
-    "country": "VS en andere landen; optionele gegevensopname in de EU (Duitsland)",
+    "country": "VS (EU-VS Data Privacy Framework), andere landen; optioneel EU (Duitsland)",
     "cookies": {
       "muxData": "Onderscheidt kijkers en kijksessies."
     },
@@ -4517,7 +4614,8 @@
     "cookies": {
       "__oppref": "Koppelt een bezoek aan een klik op een ChatGPT-advertentie.",
       "__obref": "Onderscheidt bezoekers van elkaar.",
-      "__oaiq_consent": "Bewaart de toestemmingskeuze voor metingen."
+      "__oaiq_consent": "Bewaart de toestemmingskeuze voor metingen.",
+      "__oppcref": "Koppelt een bezoek aan een winkelverwijzing vanuit ChatGPT."
     },
     "machine": true
   },
@@ -4872,7 +4970,13 @@
       "_pendo_lastStepAdvanced.*": "Onthoudt de voortgang in handleidingen.",
       "_pendo_latestDismissedAutoAt.*": "Onthoudt wanneer een handleiding is gesloten.",
       "_pendo_guides_blocked.*": "Voorkomt herhaalde verzoeken voor geblokkeerde handleidingen.",
-      "_pendo_launcher-closed.*": "Onthoudt dat de starter voor handleidingen is gesloten."
+      "_pendo_launcher-closed.*": "Onthoudt dat de starter voor handleidingen is gesloten.",
+      "_pendo_latestSnoozedAutoAt.*": "Onthoudt wanneer een handleiding is uitgesteld.",
+      "_pendo_finalAdvancedAutoAt.*": "Onthoudt wanneer een automatische handleiding is afgerond.",
+      "_pendo_oldVisitorId.*": "Onthoudt de vorige bezoekers-ID.",
+      "_pendo___sg__.*": "Bewaart historische metadata van bezoekers.",
+      "_pendo_sessionId.*": "Behoudt de huidige browsersessie.",
+      "_pendo_utm.*": "Bewaart UTM-parameters uit de pagina-URL."
     },
     "machine": true
   },
@@ -5014,7 +5118,7 @@
   },
   "planity": {
     "purpose": "Laat bezoekers salonafspraken boeken.",
-    "country": "EU",
+    "country": "EU en andere landen, waaronder de VS",
     "machine": true
   },
   "plausible": {
@@ -5159,7 +5263,9 @@
     "purpose": "Toont pop-ups en aanmeldformulieren.",
     "country": "VS",
     "cookies": {
-      "_privy_*": "Onthoudt bezoekers en interacties met getoonde elementen."
+      "_privy_*": "Onthoudt bezoekers en interacties met getoonde elementen.",
+      "privy_suppress_*": "Onderdrukt het tonen van een campagne tijdens de wachtperiode.",
+      "privy_signedup_*": "Onthoudt dat de bezoeker zich heeft aangemeld voor een campagne."
     },
     "machine": true
   },
@@ -5282,7 +5388,10 @@
   },
   "quora-pixel": {
     "purpose": "Meet Quora-advertenties.",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "quora_qclid": "Bewaart de Quora-advertentieklik-ID."
+    }
   },
   "rakuten-advertising": {
     "purpose": "Volgt verkopen via affiliatelinks.",
@@ -5531,7 +5640,10 @@
   },
   "rubeus": {
     "purpose": "Volgt bezoeken voor het werven van studenten.",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "b_id": "Identificeert de browser over bezoeken heen."
+    }
   },
   "rudderstack": {
     "purpose": "Verzamelt bezoekgegevens voor de andere tools van de site.",
@@ -5879,7 +5991,8 @@
       "_gd_visitor": "Onderscheidt bezoekers op deze site.",
       "_gd_session": "Groepeert activiteit in een browsersessie.",
       "_gd_svisitor": "Koppelt bezoeken aan een bezoekers-ID.",
-      "_6si_cid": "Koppelt bezoeken aan een advertentiecampagne van 6sense."
+      "_6si_cid": "Koppelt bezoeken aan een advertentiecampagne van 6sense.",
+      "_an_uid": "Identificeert bezoekers voor advertentie-retargeting van 6sense."
     },
     "machine": true
   },
@@ -5902,9 +6015,11 @@
   "sklik": {
     "purpose": "Meet advertentieconversies en stemt advertenties af.",
     "cookies": {
-      "sznaiid": "Koppelt aankopen aan advertentieklikken."
+      "sznaiid": "Koppelt aankopen aan advertentieklikken.",
+      "udid": "Identificeert de bezoeker op deze website."
     },
-    "machine": true
+    "machine": true,
+    "country": "EU (Tsjechië); mogelijke doorgifte buiten de EU"
   },
   "skroutz": {
     "purpose": "Meet bezoeken en verkopen via Skroutz.",
@@ -6081,7 +6196,10 @@
   "soundcloud": {
     "purpose": "Speelt ingesloten audio af.",
     "country": "EU (Duitsland) en VS",
-    "machine": true
+    "machine": true,
+    "cookies": {
+      "sc_anonymous_id": "Identificeert anonieme bezoekers voor analyse van de speler."
+    }
   },
   "speaker-deck": {
     "purpose": "Toont ingesloten presentatiedia's.",
@@ -6188,7 +6306,9 @@
     "purpose": "Toont ingesloten codesandboxen.",
     "country": "VS en andere landen",
     "cookies": {
-      "_stackblitz_session": "Houdt de StackBlitz-sessie bij."
+      "_stackblitz_session": "Houdt de StackBlitz-sessie bij.",
+      "ahoy_visitor": "Onderscheidt bezoekers in StackBlitz-analyse.",
+      "ahoy_visit": "Groepeert gebeurtenissen in één StackBlitz-bezoek."
     },
     "machine": true
   },
@@ -6293,7 +6413,8 @@
       "substack.oauth_interaction": "Beheert stappen tijdens een OAuth-aanmelding.",
       "substack.oauth_session": "Houdt OAuth-aanmeldingen actief.",
       "substack.oauth_resume": "Hervat een OAuth-proces na het inloggen.",
-      "ab_experiment_sampled": "Legt teststeekproeven vast voor analyse."
+      "ab_experiment_sampled": "Legt teststeekproeven vast voor analyse.",
+      "ab_testing_id": "Identificeert de bezoeker voor experimentanalyse."
     },
     "machine": true
   },
@@ -6335,7 +6456,10 @@
       "ep201": "Helpt misbruik voorkomen en problemen oplossen.",
       "ep203": "Herkent apparaten om gedeelde accounts op te sporen.",
       "sm_ir": "Ondersteunt de pagina met enquêteresultaten.",
-      "sm_rec": "Bewaart de aanmeldstatus voor beveiligde enquêtes."
+      "sm_rec": "Bewaart de aanmeldstatus voor beveiligde enquêtes.",
+      "RP_*": "Handhaaft de instelling voor één reactie per computer.",
+      "CX_*": "Voorkomt dat pop-upenquêtes na invullen opnieuw worden getoond.",
+      "RZ": "Beschermt actieve enquêtesessies tijdens ontwerpwijzigingen."
     },
     "machine": true
   },
@@ -6370,7 +6494,19 @@
       "swym-weml": "Vult het e-mailadres van de klant vooraf in op formulieren voor weer-op-voorraadmeldingen.",
       "swym-remoteAuth": "Volgt de authenticatiestatus van verlanglijsten over apparaten heen.",
       "swym-o_s": "Slaat sessieconfiguratie en marketingstatus op.",
-      "swym-nf_svd": "Houdt bij of er tijdens de sessie artikelen op een verlanglijst zijn opgeslagen."
+      "swym-nf_svd": "Houdt bij of er tijdens de sessie artikelen op een verlanglijst zijn opgeslagen.",
+      "swym-u_pref": "Bewaart de Swym-gebruikersvoorkeuren van de klant in de cache.",
+      "swym-tpermts": "Houdt bij wanneer opnieuw om toestemming voor verlanglijstmeldingen wordt gevraagd.",
+      "swym-clctmap": "Houdt het aantal listeners voor productcollecties bij.",
+      "swym-isCheckedForMisauth": "Geeft aan of een authenticatieconflict tussen apparaten is gecontroleerd.",
+      "swym-productCartAction": "Bewaart een wachtende winkelwagenactie voor verlanglijsttracking.",
+      "swym-validatedUserContactNo": "Bewaart gevalideerde sms-contactnummers voor meldingen in de cache.",
+      "swym-ol_ct": "Houdt het huidige winkelwagentoken bij voor verlanglijstsynchronisatie.",
+      "swym-ol_ctc": "Houdt het winkelwagentoken in de cache bij om wijzigingen te detecteren.",
+      "swym-t_m": "Legt vast of een afwijking in het abonnementsniveau is gemeld.",
+      "swym-ignach": "Omzeilt de gecachte authenticatiestatus van de verlanglijst na vernieuwen.",
+      "swym-badrid": "Telt fouten door ongeldige registratie-ID's in de sessie.",
+      "swym-pstlgnrd": "Bewaart de omleidingsactie na het inloggen voor verlanglijsten."
     },
     "machine": true
   },
@@ -6893,7 +7029,8 @@
     "purpose": "Volgt verkopen via affiliatelinks.",
     "cookies": {
       "_VC_PTB_": "Koppelt klikken op affiliatelinks aan verkopen.",
-      "_vc_citi_*": "Koppelt klikken op affiliatelinks aan verkopen."
+      "_vc_citi_*": "Koppelt klikken op affiliatelinks aan verkopen.",
+      "_vc_cec_*": "Koppelt klikken op affiliatelinks aan verkopen."
     },
     "lifetimes": {
       "_VC_PTB_": "Meer dan 10 jaar",
@@ -7640,7 +7777,8 @@
     "purpose": "Herkent bedrijven die deze site bezoeken.",
     "country": "VS (EU-VS Data Privacy Framework) en andere landen",
     "cookies": {
-      "_zitok": "Onderscheidt bezoekers van elkaar."
+      "_zitok": "Onderscheidt bezoekers van elkaar.",
+      "insent-user-id": "Behoudt een unieke bezoekers-ID voor ZoomInfo Chat."
     },
     "machine": true
   }

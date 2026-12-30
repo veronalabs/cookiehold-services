@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "commanders-act",
-  "version": 1,
+  "version": 2,
   "name": "Commanders Act",
   "provider": "Fjord Technologies SAS",
   "category": "statistics",
@@ -96,6 +96,21 @@
       "name": "_TCCookieSync",
       "lifetime": "1 year",
       "purpose": "Records the date of the last partner cookie sync."
+    },
+    {
+      "name": "tc_caids",
+      "lifetime": "396 days",
+      "purpose": "Backs up Commanders Act cookies against ITP deletion."
+    },
+    {
+      "name": "tc_cj_ss",
+      "lifetime": "396 days",
+      "purpose": "Backs up the tc_cj_v2 cookie against ITP deletion."
+    },
+    {
+      "name": "tc_ss*",
+      "lifetime": "396 days",
+      "purpose": "Backs up custom cookies against ITP deletion."
     }
   ],
   "storage": [
@@ -123,7 +138,8 @@
     "https://doc.commandersact.com/features/sources/sources-catalog/web/containers/user-guides-for-browser-side-platform/data-layer-and-data-types/data-storage",
     "https://doc.commandersact.com/features/consent-management/responsability-of-actors",
     "https://cdn.tagcommander.com/7261/tc_CANext_20.js",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://doc.commandersact.com/configure/cookies/first-domain-tracking-phoenix"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

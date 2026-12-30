@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "medallia",
-  "version": 1,
+  "version": 2,
   "name": "Medallia Digital Feedback",
   "provider": "Medallia, Inc.",
   "category": "statistics",
@@ -42,7 +42,8 @@
       "feedback.kampyle.com",
       "feedback-eu.kampyle.com",
       "feedback-au.kampyle.com",
-      "feedback-can.kampyle.com"
+      "feedback-can.kampyle.com",
+      "resources.digital-cloud-uk.medallia.com"
     ]
   },
   "cookies": [
@@ -65,6 +66,36 @@
       "name": "Tld-md_isSurveySubmittedInSession",
       "lifetime": "1 year",
       "purpose": "Remembers whether a survey was submitted."
+    },
+    {
+      "name": "DECLINED_DATE",
+      "lifetime": "1 year",
+      "purpose": "Remembers when a survey invitation was last declined."
+    },
+    {
+      "name": "Tld-DECLINED_DATE",
+      "lifetime": "1 year",
+      "purpose": "Remembers when a survey invitation was last declined."
+    },
+    {
+      "name": "SUBMITTED_DATE",
+      "lifetime": "1 year",
+      "purpose": "Remembers when a survey was last submitted."
+    },
+    {
+      "name": "Tld-SUBMITTED_DATE",
+      "lifetime": "1 year",
+      "purpose": "Remembers when a survey was last submitted."
+    },
+    {
+      "name": "LAST_INVITATION_VIEW",
+      "lifetime": "1 year",
+      "purpose": "Remembers when a survey invitation was last shown."
+    },
+    {
+      "name": "Tld-LAST_INVITATION_VIEW",
+      "lifetime": "1 year",
+      "purpose": "Remembers when a survey invitation was last shown."
     }
   ],
   "storage": [
@@ -75,7 +106,10 @@
     "kampylePageLoadedTimestamp",
     "kampyleUserPercentile",
     "kampyle_userid",
-    "md_isSurveySubmittedInSession"
+    "md_isSurveySubmittedInSession",
+    "DECLINED_DATE",
+    "SUBMITTED_DATE",
+    "LAST_INVITATION_VIEW"
   ],
   "consentMode": {
     "google": false,
@@ -100,5 +134,5 @@
     "https://www.dataprivacyframework.gov/list",
     "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=medallia&request%5Bper_page%5D=20"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

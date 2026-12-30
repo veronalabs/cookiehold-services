@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "pendo",
-  "version": 2,
+  "version": 3,
   "name": "Pendo",
   "provider": "Pendo.io, Inc.",
   "category": "statistics",
@@ -28,7 +28,9 @@
       "pendo-eu-static.storage.googleapis.com",
       "pendo-us1-static.storage.googleapis.com",
       "pendo-jp-prod-static.storage.googleapis.com",
-      "pendo-au-static.storage.googleapis.com"
+      "pendo-au-static.storage.googleapis.com",
+      "us1.cdn.pendo.io",
+      "us1.data.pendo.io"
     ],
     "inline": [
       "})(window,document,'script','pendo')",
@@ -70,6 +72,36 @@
       "name": "_pendo_launcher-closed.*",
       "lifetime": "10 days",
       "purpose": "Remembers that the guide launcher was closed."
+    },
+    {
+      "name": "_pendo_latestSnoozedAutoAt.*",
+      "lifetime": "10 seconds",
+      "purpose": "Remembers when a guide was snoozed."
+    },
+    {
+      "name": "_pendo_finalAdvancedAutoAt.*",
+      "lifetime": "10 seconds",
+      "purpose": "Remembers when an automatic guide was finished."
+    },
+    {
+      "name": "_pendo_oldVisitorId.*",
+      "lifetime": "100 days",
+      "purpose": "Remembers the previous visitor ID."
+    },
+    {
+      "name": "_pendo___sg__.*",
+      "lifetime": "100 days",
+      "purpose": "Stores historical visitor metadata."
+    },
+    {
+      "name": "_pendo_sessionId.*",
+      "lifetime": "100 days",
+      "purpose": "Keeps the current browser session."
+    },
+    {
+      "name": "_pendo_utm.*",
+      "lifetime": "100 days",
+      "purpose": "Stores UTM parameters from the page URL."
     }
   ],
   "storage": [
@@ -100,7 +132,8 @@
     "https://support.pendo.io/hc/en-us/articles/22832528657179-Global-data-hosting",
     "https://www.pendo.io/contract-center/customers/",
     "https://go.pendo.io/rs/185-LQW-370/images/Pendo-DPA_FAQ.pdf?version=1",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://web-sdk.pendo.io/cookies/"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

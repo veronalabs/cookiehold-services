@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "mailkit",
-  "version": 1,
+  "version": 2,
   "name": "Mailkit",
   "provider": "Mailkit s.r.o.",
   "category": "marketing",
@@ -12,7 +12,8 @@
   "match": {
     "hosts": [
       "u.mailkit.eu/js/",
-      "api.mailkit.eu/api/js_v1/"
+      "api.mailkit.eu/api/js_v1/",
+      "static.mailkit.eu"
     ],
     "inline": [
       "_mailkit.push("
@@ -33,6 +34,16 @@
       "name": "MKT_*",
       "lifetime": "3 months",
       "purpose": "Identifies visitors arriving from email campaigns."
+    },
+    {
+      "name": "mk_*",
+      "lifetime": "1 year",
+      "purpose": "Remembers subscribe form visits and dismissals."
+    },
+    {
+      "name": "_mk_*",
+      "lifetime": "1 year",
+      "purpose": "Remembers subscribe form visits and dismissals."
     }
   ],
   "storage": [],
@@ -57,7 +68,9 @@
     "https://eventapi.docs.mailkit.com/",
     "https://www.mailkit.com/cz/o-nas/media/tiskove-zpravy/mailkit-vyrazne-posiluje-infrastrukturu-technologie-i-spolehlivost-sluzeb",
     "https://wordpress.org/plugins/mergado-marketing-pack/",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.mailkit.com/resources/documentation/mailing-lists/subscriber-form-generator",
+    "https://static.mailkit.eu/_system/subform.js"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

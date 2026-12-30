@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "vega",
-  "version": 1,
+  "version": 2,
   "name": "VEGA",
   "provider": "PATHADVICE International GmbH",
   "category": "marketing",
@@ -41,7 +41,10 @@
     "lc-vega-cb",
     "vpid",
     "vpdt",
-    "__vega*"
+    "__vega*",
+    "pa-gpt-activity-v2:*",
+    "lc-gpt-*",
+    "lc-avatar-*"
   ],
   "consentMode": {
     "google": false,
@@ -69,5 +72,5 @@
     "https://pathadvice-app-next.web.app/embed.js",
     "https://www.letsconnect.at/data-privacy"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }

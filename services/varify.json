@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "varify",
-  "version": 1,
+  "version": 2,
   "name": "Varify",
   "provider": "Varify Software GmbH",
   "category": "statistics",
@@ -27,7 +27,8 @@
     "varify-has-been-tracked",
     "varify_anonymous_id",
     "varify_session_id",
-    "varify_unique_events"
+    "varify_unique_events",
+    "varify-attributes"
   ],
   "consentMode": {
     "google": false,
@@ -51,5 +52,5 @@
     "https://t.varify.io/latest/sdk.js",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

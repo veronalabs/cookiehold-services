@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "planity",
-  "version": 1,
+  "version": 2,
   "name": "Planity",
   "provider": "Planity SAS",
   "category": "functional",
   "purpose": "Lets visitors book salon appointments.",
   "privacyUrl": "https://www.planity.com/politique-de-confidentialite",
-  "dataCountry": "EU",
+  "dataCountry": "EU and other countries, including USA",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -18,7 +18,10 @@
     ]
   },
   "cookies": [],
-  "storage": [],
+  "storage": [
+    "planity_gift_voucher_popin_displayed",
+    "pl_nb_proches_tranche_*"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -42,5 +45,5 @@
     "https://docs.google.com/document/d/1LphcqKBfQMSsP6SZDEJcL0GG9kKO09oa/preview",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-10-31"
+  "checked": "2026-12-30"
 }

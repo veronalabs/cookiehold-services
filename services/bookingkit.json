@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "bookingkit",
-  "version": 3,
+  "version": 4,
   "name": "bookingkit",
   "provider": "bookingkit GmbH",
   "category": "functional",
@@ -14,7 +14,8 @@
       "widget.bookingkit.net",
       "widget.bookingkit.com",
       "eu5.bookingkit.de",
-      "app.bookingkit.de/bkscript.js.php"
+      "app.bookingkit.de/bkscript.js.php",
+      "insights.bookingkit.net"
     ]
   },
   "cookies": [
@@ -22,12 +23,18 @@
       "name": "BkOpSession",
       "lifetime": "1 day",
       "purpose": "Keeps the booking session and cart."
+    },
+    {
+      "name": "ph_phc_NSnjmGWMtdLxWtOl8C2Z8fkwWlgI5z3dSdzUrILFtbt_posthog",
+      "lifetime": "1 year",
+      "purpose": "Identifies visitors for booking widget analytics."
     }
   ],
   "storage": [
     "bkref",
     "bklink",
-    "bkEnrollments"
+    "bkEnrollments",
+    "ph_phc_NSnjmGWMtdLxWtOl8C2Z8fkwWlgI5z3dSdzUrILFtbt_*"
   ],
   "consentMode": {
     "google": false,
@@ -50,5 +57,5 @@
     "https://4706b1799db005bf104.widget.bookingkit.net/bkscript/6dfd2c67962b9442abd2a28759a7445e/",
     "https://bookingkit.com/privacy-statement/"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

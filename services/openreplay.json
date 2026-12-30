@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "openreplay",
-  "version": 1,
+  "version": 2,
   "name": "OpenReplay",
   "provider": "Asayer SAS",
   "category": "statistics",
@@ -27,7 +27,8 @@
     "__openreplay_*",
     "__or__watched_tags__",
     "__or_sdk_analytics_token",
-    "or_buffer_1"
+    "or_buffer_1",
+    "$__or__*"
   ],
   "consentMode": {
     "google": false,
@@ -50,5 +51,5 @@
     "https://static.openreplay.com/latest/openreplay.js",
     "https://static.openreplay.com/latest/openreplay-assist.js"
   ],
-  "checked": "2026-12-23"
+  "checked": "2026-12-30"
 }

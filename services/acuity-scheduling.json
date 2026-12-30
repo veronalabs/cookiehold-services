@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "acuity-scheduling",
-  "version": 2,
+  "version": 3,
   "name": "Acuity Scheduling",
   "provider": "Squarespace Ireland Limited",
   "category": "functional",
@@ -31,6 +31,16 @@
       "name": "remember_client",
       "lifetime": "1 year",
       "purpose": "Remembers a client's login details."
+    },
+    {
+      "name": "_acloggedin",
+      "lifetime": "1 year",
+      "purpose": "Supports login for a client account."
+    },
+    {
+      "name": "_client_acloggedin",
+      "lifetime": "1 year",
+      "purpose": "Supports login for a client account."
     }
   ],
   "storage": [
@@ -58,5 +68,5 @@
     "https://www.squarespace.com/privacy",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "quora-pixel",
-  "version": 3,
+  "version": 4,
   "name": "Quora Pixel",
   "provider": "",
   "category": "marketing",
@@ -19,7 +19,13 @@
       "qp(\"init\""
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "quora_qclid",
+      "lifetime": "90 days",
+      "purpose": "Stores the Quora ad click ID."
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -33,7 +39,8 @@
   "sources": [
     "https://business.quora.com/",
     "https://help.quora.com/hc/en-us/articles/360000839683-What-opt-out-choices-do-I-have",
-    "https://business.quora.com/marketing-advertising-resources/quora-pixel-conversion-tracking-setup"
+    "https://business.quora.com/marketing-advertising-resources/quora-pixel-conversion-tracking-setup",
+    "https://a.quora.com/qevents.js"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

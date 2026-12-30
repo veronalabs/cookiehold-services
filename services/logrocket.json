@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "logrocket",
-  "version": 1,
+  "version": 2,
   "name": "LogRocket",
   "provider": "LogRocket, Inc.",
   "category": "statistics",
@@ -62,7 +62,8 @@
     "_lr_dat_",
     "_lr_dat_sync_",
     "_lr_misc_*",
-    "__lr_navigation_history_v1"
+    "__lr_navigation_history_v1",
+    "_lr_net_"
   ],
   "consentMode": {
     "google": false,
@@ -87,5 +88,5 @@
     "https://www.dataprivacyframework.gov/list",
     "https://wordpress.org/plugins/error-tracker/"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "substack",
-  "version": 1,
+  "version": 2,
   "name": "Substack",
   "provider": "Substack Inc.",
   "category": "marketing",
@@ -49,6 +49,12 @@
       "lifetime": "1 year",
       "purpose": "Records experiment sampling for analytics.",
       "httpOnly": true
+    },
+    {
+      "name": "ab_testing_id",
+      "lifetime": "1 year",
+      "purpose": "Identifies the visitor for experiment analytics.",
+      "httpOnly": true
     }
   ],
   "storage": [],
@@ -67,5 +73,5 @@
     "https://on.substack.com/embed",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-23"
+  "checked": "2026-12-30"
 }

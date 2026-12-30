@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "vidalytics",
-  "version": 1,
+  "version": 2,
   "name": "Vidalytics",
   "provider": "Vidalytics, LLC",
   "category": "media",
@@ -42,7 +42,8 @@
     "vidalytics_trigger",
     "vidalytics_time_remaining_mode",
     "vidalytics_disable_cookie",
-    "vidalytics_embed_*"
+    "vidalytics_embed_*",
+    "vidalytics_experiment_*"
   ],
   "consentMode": {
     "google": false,
@@ -66,5 +67,5 @@
     "https://api-docs.vidalytics.com/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-23"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "ab-tasty",
-  "version": 2,
+  "version": 3,
   "name": "AB Tasty",
   "provider": "",
   "category": "statistics",
@@ -33,7 +33,11 @@
     "ABTastyWidgets",
     "ABTastyWidgetsTemporary",
     "ABTastyEngagementLevel",
-    "ABTIsDatalayerChecked"
+    "ABTIsDatalayerChecked",
+    "ABTastyAbandonedCart",
+    "ABTastyCustomSegments",
+    "ABTastyTealium",
+    "ABTastyWeborama"
   ],
   "consentMode": {
     "google": false,
@@ -48,7 +52,8 @@
     "https://docs.abtasty.com/client-side/tag/tag-cookies",
     "https://docs.abtasty.com/account/performance-and-security/consent-policy---cookies-storage-and-privacy",
     "https://wingify.com/privacy-policy/",
-    "https://github.com/jkwakman/Open-Cookie-Database"
+    "https://github.com/jkwakman/Open-Cookie-Database",
+    "https://docs.abtasty.com/client-side/tag/tag-audiences"
   ],
-  "checked": "2026-10-27"
+  "checked": "2026-12-30"
 }

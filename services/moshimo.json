@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "moshimo",
-  "version": 1,
+  "version": 2,
   "name": "もしもアフィリエイト",
   "provider": "株式会社もしも",
   "category": "marketing",
@@ -21,6 +21,11 @@
       "name": "MDK_maf",
       "lifetime": "365 days",
       "purpose": "Remembers the affiliate click to credit a sale."
+    },
+    {
+      "name": "mds_tracking",
+      "lifetime": "1 year",
+      "purpose": "Tracks affiliate impressions and clicks."
     }
   ],
   "storage": [
@@ -45,7 +50,8 @@
     "https://image.moshimo.com/static/img/af/www/guidebook/img-gb3-17.jpg",
     "https://r.moshimo.com/af/r/maftag.js",
     "https://af.moshimo.com/af/shop/service/easy-link-card",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://i.moshimo.com/af/i/impression?a_id=1&p_id=1&pc_id=1&pl_id=1"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

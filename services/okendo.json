@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "okendo",
-  "version": 1,
+  "version": 2,
   "name": "Okendo",
   "provider": "Okendo Pty Ltd",
   "category": "media",
@@ -36,7 +36,8 @@
     "okeReferrals-impressions",
     "okeQuizzes",
     "okeSurveys-*",
-    "okendo-cart-contents"
+    "okendo-cart-contents",
+    "okendo-cart-isShopifyCartAvailable"
   ],
   "consentMode": {
     "google": false,
@@ -66,5 +67,5 @@
     "https://surveys.okendo.io/js/okendo-connect.headless.js",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }
