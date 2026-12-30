@@ -15,7 +15,13 @@
       "wikiloc.com/wikiloc/spatialArtifacts.do"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "wikiloc_ga4_session_id",
+      "lifetime": "30 minutes",
+      "purpose": "Groups visits in a Google Analytics session."
+    }
+  ],
   "storage": [],
   "consentMode": {
     "google": false,
@@ -30,7 +36,8 @@
     "https://www.wikiloc.com/wikiloc/privacy.html",
     "https://www.wikiloc.com/wikiloc/terms_en.html",
     "https://help.wikiloc.com/",
-    "https://help.wikiloc.com/article/259-share-embed-iframe-insert-embed-trail-route-wikiloc-web-blog-digital-online-html"
+    "https://help.wikiloc.com/article/259-share-embed-iframe-insert-embed-trail-route-wikiloc-web-blog-digital-online-html",
+    "https://www.wikiloc.com/wikiloc/embedv2.do?id=196361728&measures=off&title=on&near=off&images=off&maptype=S"
   ],
   "checked": "2026-12-30"
 }

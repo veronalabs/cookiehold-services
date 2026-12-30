@@ -7391,6 +7391,9 @@
   "wikiloc": {
     "purpose": "Wyświetla osadzone mapy szlaków.",
     "country": "Możliwe przekazywanie danych poza EOG",
+    "cookies": {
+      "wikiloc_ga4_session_id": "Grupuje wizyty w ramach sesji Google Analytics."
+    },
     "machine": true
   },
   "wikimedia-commons": {
