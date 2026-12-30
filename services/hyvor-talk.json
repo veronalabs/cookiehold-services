@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "hyvor-talk",
-  "version": 1,
+  "version": 2,
   "name": "Hyvor Talk",
   "provider": "HYVOR EURL",
   "category": "functional",
@@ -35,9 +35,19 @@
     }
   ],
   "storage": [
-    "ht_*",
     "ht-guest-name",
-    "ht-guest-email"
+    "ht-guest-email",
+    "ht_drafts",
+    "ht_0*",
+    "ht_1*",
+    "ht_2*",
+    "ht_3*",
+    "ht_4*",
+    "ht_5*",
+    "ht_6*",
+    "ht_7*",
+    "ht_8*",
+    "ht_9*"
   ],
   "consentMode": {
     "google": false,
@@ -74,5 +84,5 @@
     "https://plugins.svn.wordpress.org/hyvor-talk/trunk/src/Embed/templates/comments.template.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

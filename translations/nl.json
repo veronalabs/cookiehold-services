@@ -1553,7 +1553,11 @@
     "purpose": "Livechat.",
     "country": "EU (Nederland, Duitsland); relaylogs in de VS, het Verenigd Koninkrijk en Singapore",
     "cookies": {
-      "crisp-client/*": "Bewaart de chatgeschiedenis over pagina's en bezoeken heen."
+      "crisp-client/*": "Bewaart de chatgeschiedenis over pagina's en bezoeken heen.",
+      "crisp-client%2Fsession%2F*": "Bewaart de chatsessie over pagina's en bezoeken heen.",
+      "crisp-client%2Fsocket%2F*": "Houdt de status van de chatsocket bij.",
+      "crisp-client-session-*": "Houdt de chatsessie van de bezoeker op de hele website bij.",
+      "crisp-client-*": "Beheert de status van de WebSocket-verbinding voor de chatwidget."
     },
     "lifetimes": {
       "crisp-client/*": "Standaard 6 maanden"
@@ -2359,7 +2363,13 @@
     "purpose": "Meet het bereik van de website.",
     "cookies": {
       "__gfp_64b": "Onderscheidt bezoekers voor het meten van bereik.",
-      "__gfp_s_64b": "Onderscheidt bezoekers voor het meten van bereik."
+      "__gfp_s_64b": "Onderscheidt bezoekers voor het meten van bereik.",
+      "__gfp_cap": "Slaat limietgegevens op voor het meten van bereik.",
+      "__gfp_s_cap": "Slaat limietgegevens op voor het meten van bereik.",
+      "__gfp_ruid": "Slaat een bezoekers-ID op voor het meten van bereik.",
+      "__gfp_s_ruid": "Slaat een bezoekers-ID op voor het meten van bereik.",
+      "__gfp_ruid_pub": "Slaat een bezoekers-ID van de uitgever op voor het meten van bereik.",
+      "__gfp_s_ruid_pub": "Slaat een bezoekers-ID van de uitgever op voor het meten van bereik."
     },
     "machine": true
   },
@@ -3603,9 +3613,9 @@
       "lo-opt-out": "Onthoudt dat een bezoeker tracking heeft geweigerd.",
       "_lo_uid": "Onderscheidt bezoekers van elkaar.",
       "_lo_v": "Telt bezoeken.",
-      "_lo_rid": "Voegt paginaweergaven samen tot één opname.",
       "__lotl": "Bewaart de eerste landingspagina.",
-      "__lotr": "Bewaart waar de bezoeker vandaan kwam."
+      "__lotr": "Bewaart waar de bezoeker vandaan kwam.",
+      "_lorid": "Voegt paginaweergaven samen tot één opname."
     },
     "machine": true
   },
@@ -3857,8 +3867,7 @@
     "purpose": "Toont advertenties op basis van de pagina-inhoud.",
     "country": "VS en andere landen",
     "cookies": {
-      "mnet_ad_pref_close": "Onthoudt welke advertentievakken zijn gesloten.",
-      "mnet_session_depth": "Registreert hoeveel pagina's zijn bekeken."
+      "mnet_ad_pref_close": "Onthoudt welke advertentievakken zijn gesloten."
     },
     "machine": true
   },
@@ -6260,11 +6269,12 @@
   },
   "tawk-to": {
     "purpose": "Livechat.",
-    "country": "VS en andere landen, waaronder Ierland en Nederland",
+    "country": "VS (EU-VS Data Privacy Framework) en andere landen",
     "cookies": {
-      "tawk_uuid_*": "Herkent terugkerende chatbezoekers.",
       "twk_idm_key": "Beperkt herhaalde verzoeken voor een chatverbinding.",
-      "TawkConnectionTime": "Beheert de chatverbinding over tabbladen heen."
+      "TawkConnectionTime": "Beheert de chatverbinding over tabbladen heen.",
+      "twk_uuid_*": "Herkent terugkerende chatbezoekers.",
+      "Tawk_*": "Slaat chatsessiegegevens op als lokale opslag is geblokkeerd."
     },
     "machine": true
   },
@@ -6577,7 +6587,8 @@
     "purpose": "Toont ingesloten formulieren en enquêtes.",
     "country": "VS of EU per account; andere landen",
     "cookies": {
-      "tf_respondent_cc": "Houdt het formulier werkend."
+      "tf_respondent_cc": "Houdt het formulier werkend.",
+      "tf-*": "Onthoudt dat een gesloten pop-upformulier gesloten moet blijven."
     },
     "machine": true
   },
@@ -7350,7 +7361,8 @@
       "zabUserId": "Onderscheidt nieuwe van terugkerende bezoekers.",
       "zsc*": "Identificeert het huidige bezoek.",
       "zft-sdc": "Bewaart hoe het bezoek is begonnen.",
-      "zps-tgr-dts": "Start acties zodra aan hun trigger is voldaan."
+      "zps-tgr-dts": "Start acties zodra aan hun trigger is voldaan.",
+      "zc_rid": "Slaat de marketingcampagne-ID op."
     },
     "machine": true
   },

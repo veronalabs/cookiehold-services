@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "eversports",
-  "version": 2,
+  "version": 3,
   "name": "Eversports",
   "provider": "Eversport GmbH",
   "category": "functional",
@@ -12,10 +12,27 @@
   "match": {
     "hosts": [
       "widget-static.eversports.io",
+      "graphql-widget-master.production.eversports.cloud/api/graphql"
+    ],
+    "frames": [
       "eversports.com/widget",
       "eversports.com/org/widget",
       "eversports.at/widget",
-      "eversports.at/org/widget"
+      "eversports.at/org/widget",
+      "eversports.de/widget",
+      "eversports.de/org/widget",
+      "eversports.ch/widget",
+      "eversports.ch/org/widget",
+      "eversports.be/widget",
+      "eversports.be/org/widget",
+      "eversports.nl/widget",
+      "eversports.nl/org/widget",
+      "eversports.fr/widget",
+      "eversports.fr/org/widget",
+      "eversports.es/widget",
+      "eversports.es/org/widget",
+      "eversports.it/widget",
+      "eversports.it/org/widget"
     ]
   },
   "cookies": [
@@ -44,7 +61,10 @@
     "https://www.eversports.at/h/privacy",
     "https://www.eversports.be/h/technical-notes",
     "https://www.eversportsmanager.com/data-processors",
-    "https://wordpress.org/plugins/"
+    "https://wordpress.org/plugins/",
+    "https://widget-static.eversports.io/chunks/chunk-QITG6BBR.js",
+    "https://helpcenter.eversportsmanager.com/nl/wat-is-een-widget",
+    "https://helpcenter.eversportsmanager.com/fr/int%C3%A9gration-du-widget"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

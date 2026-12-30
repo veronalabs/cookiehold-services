@@ -1553,7 +1553,11 @@
     "purpose": "Chat en vivo.",
     "country": "UE (Países Bajos, Alemania); registros de retransmisión en EE. UU., Reino Unido y Singapur",
     "cookies": {
-      "crisp-client/*": "Conserva el historial del chat entre páginas y visitas."
+      "crisp-client/*": "Conserva el historial del chat entre páginas y visitas.",
+      "crisp-client%2Fsession%2F*": "Mantiene la sesión de chat entre páginas y visitas.",
+      "crisp-client%2Fsocket%2F*": "Registra el estado del socket del chat.",
+      "crisp-client-session-*": "Mantiene la sesión de chat del visitante en todo el sitio web.",
+      "crisp-client-*": "Gestiona el estado de la conexión WebSocket del widget de chat."
     },
     "lifetimes": {
       "crisp-client/*": "6 meses por defecto"
@@ -2359,7 +2363,13 @@
     "purpose": "Mide la audiencia del sitio.",
     "cookies": {
       "__gfp_64b": "Distingue a los visitantes para medir la audiencia.",
-      "__gfp_s_64b": "Distingue a los visitantes para medir la audiencia."
+      "__gfp_s_64b": "Distingue a los visitantes para medir la audiencia.",
+      "__gfp_cap": "Guarda datos de limitación para medir la audiencia.",
+      "__gfp_s_cap": "Guarda datos de limitación para medir la audiencia.",
+      "__gfp_ruid": "Guarda un ID de visitante para medir la audiencia.",
+      "__gfp_s_ruid": "Guarda un ID de visitante para medir la audiencia.",
+      "__gfp_ruid_pub": "Guarda un ID de visitante del editor para medir la audiencia.",
+      "__gfp_s_ruid_pub": "Guarda un ID de visitante del editor para medir la audiencia."
     },
     "machine": true
   },
@@ -3603,9 +3613,9 @@
       "lo-opt-out": "Recuerda que un visitante se excluyó del seguimiento.",
       "_lo_uid": "Distingue a los visitantes entre sí.",
       "_lo_v": "Cuenta las visitas.",
-      "_lo_rid": "Une las vistas de página en una sola grabación.",
       "__lotl": "Guarda la primera página de entrada.",
-      "__lotr": "Guarda de dónde llegó el visitante."
+      "__lotr": "Guarda de dónde llegó el visitante.",
+      "_lorid": "Une las vistas de página en una sola grabación."
     },
     "machine": true
   },
@@ -3857,8 +3867,7 @@
     "purpose": "Muestra anuncios según el contenido de la página.",
     "country": "EE. UU. y otros países",
     "cookies": {
-      "mnet_ad_pref_close": "Recuerda qué espacios publicitarios se cerraron.",
-      "mnet_session_depth": "Registra cuántas páginas se visitaron."
+      "mnet_ad_pref_close": "Recuerda qué espacios publicitarios se cerraron."
     },
     "machine": true
   },
@@ -6260,11 +6269,12 @@
   },
   "tawk-to": {
     "purpose": "Chat en vivo.",
-    "country": "EE. UU. y otros países, incluidos Irlanda y Países Bajos",
+    "country": "EE. UU. (Marco de Privacidad de Datos UE-EE. UU.) y otros países",
     "cookies": {
-      "tawk_uuid_*": "Reconoce a los visitantes recurrentes del chat.",
       "twk_idm_key": "Limita las solicitudes repetidas de conexión al chat.",
-      "TawkConnectionTime": "Gestiona la conexión del chat entre pestañas."
+      "TawkConnectionTime": "Gestiona la conexión del chat entre pestañas.",
+      "twk_uuid_*": "Reconoce a los visitantes recurrentes del chat.",
+      "Tawk_*": "Guarda los datos de la sesión de chat cuando el almacenamiento local está bloqueado."
     },
     "machine": true
   },
@@ -6577,7 +6587,8 @@
     "purpose": "Muestra formularios y encuestas incrustados.",
     "country": "EE. UU. o UE según la cuenta; otros países",
     "cookies": {
-      "tf_respondent_cc": "Mantiene el formulario en funcionamiento."
+      "tf_respondent_cc": "Mantiene el formulario en funcionamiento.",
+      "tf-*": "Recuerda que un formulario emergente cerrado debe permanecer cerrado."
     },
     "machine": true
   },
@@ -7350,7 +7361,8 @@
       "zabUserId": "Distingue a los visitantes nuevos de los recurrentes.",
       "zsc*": "Identifica la visita actual.",
       "zft-sdc": "Guarda cómo empezó la visita.",
-      "zps-tgr-dts": "Inicia acciones cuando se cumple su condición de activación."
+      "zps-tgr-dts": "Inicia acciones cuando se cumple su condición de activación.",
+      "zc_rid": "Guarda el ID de la campaña de marketing."
     },
     "machine": true
   },

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "zarinpal",
-  "version": 1,
+  "version": 2,
   "name": "ZarinPal",
   "provider": "شرکت همراه پرداز زرین",
   "category": "functional",
@@ -22,7 +22,7 @@
     "google": false,
     "advanced": false
   },
-  "placeholder": null,
+  "placeholder": "generic",
   "wordpress": {
     "plugins": [
       "zarinpal-woocommerce-payment-gateway/index.php"
@@ -49,5 +49,5 @@
     "https://plugins.svn.wordpress.org/zarinpal-woocommerce-payment-gateway/trunk/assets/js/index.js",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "societe-des-avis-garantis",
-  "version": 1,
+  "version": 2,
   "name": "Société des Avis Garantis",
   "provider": "Société des Avis Garantis",
   "category": "media",
@@ -14,7 +14,13 @@
       "www.societe-des-avis-garantis.fr/wp-content/plugins/ag-core/widgets/",
       "widgets.guaranteed-reviews.com",
       "api.guaranteed-reviews.com/public/v3/",
-      "www.guaranteed-reviews.com/wp-content/plugins/ag-core/widgets/"
+      "www.guaranteed-reviews.com/wp-content/plugins/ag-core/widgets/",
+      "www.societa-recensioni-garantite.it/wp-content/plugins/ag-core/widgets/",
+      "www.sociedad-de-opiniones-contrastadas.es/wp-content/plugins/ag-core/widgets/",
+      "www.g-g-b.de/wp-content/plugins/ag-core/widgets/",
+      "www.g-b-n.nl/wp-content/plugins/ag-core/widgets/",
+      "www.sdag.pt/wp-content/plugins/ag-core/widgets/",
+      "www.gwarantowane-opinie.pl/wp-content/plugins/ag-core/widgets/"
     ],
     "inline": [
       "window.GRCWidgetsConfig",
@@ -46,7 +52,6 @@
     "https://www.societe-des-avis-garantis.fr/wp-content/plugins/ag-core/widgets/iframe/2/h/?id=32",
     "https://www.societe-des-avis-garantis.fr/wp-content/plugins/ag-core/widgets/iframe/2/h/js/compiled.min.js",
     "https://widgets.guaranteed-reviews.com/static/widgets.min.js",
-    "https://www.societe-des-avis-garantis.fr/widgets/iframe/2/h/?id=32",
     "https://wordpress.org/plugins/woo-guaranteed-reviews-company/",
     "https://plugins.svn.wordpress.org/woo-guaranteed-reviews-company/trunk/",
     "https://plugins.svn.wordpress.org/woo-guaranteed-reviews-company/trunk/woocommerce-sag.php",
@@ -54,7 +59,13 @@
     "https://plugins.svn.wordpress.org/woo-guaranteed-reviews-company/trunk/inc/class-wc-sag-settings.php",
     "https://plugins.svn.wordpress.org/woo-guaranteed-reviews-company/trunk/inc/class-wc-sag-shortcode-iframe.php",
     "https://downloads.wordpress.org/plugin/woo-guaranteed-reviews-company.zip",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.societa-recensioni-garantite.it/wp-content/plugins/ag-core/widgets/JsWidget.js",
+    "https://www.sociedad-de-opiniones-contrastadas.es/wp-content/plugins/ag-core/widgets/JsWidget.js",
+    "https://www.g-g-b.de/wp-content/plugins/ag-core/widgets/JsWidget.js",
+    "https://www.g-b-n.nl/wp-content/plugins/ag-core/widgets/JsWidget.js",
+    "https://www.sdag.pt/wp-content/plugins/ag-core/widgets/JsWidget.js",
+    "https://www.gwarantowane-opinie.pl/wp-content/plugins/ag-core/widgets/JsWidget.js"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

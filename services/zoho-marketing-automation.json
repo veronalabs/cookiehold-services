@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "zoho-marketing-automation",
-  "version": 2,
+  "version": 3,
   "name": "Zoho Marketing Automation",
   "provider": "Zoho Corporation B.V. or Zoho Corporation GmbH (depends on customer country)",
   "category": "marketing",
@@ -97,6 +97,11 @@
       "name": "zps-tgr-dts",
       "lifetime": "12 months",
       "purpose": "Starts actions when their trigger is met."
+    },
+    {
+      "name": "zc_rid",
+      "lifetime": "Session",
+      "purpose": "Stores the marketing campaign ID."
     }
   ],
   "storage": [],
@@ -132,7 +137,8 @@
     "https://github.com/ornicar/worldchess-frontend/blob/master/src/index.html",
     "https://github.com/Coaktion/coaktion-website/blob/main/src/app/components/zoho-optin-form/index.tsx",
     "https://github.com/janeshkrish/resqnowfrontend/blob/main/index.html",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.zoho.com/commerce/cookie-policy.html"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

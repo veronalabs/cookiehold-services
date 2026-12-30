@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "klicktipp",
-  "version": 1,
+  "version": 2,
   "name": "KlickTipp",
   "provider": "Klick-Tipp Limited",
   "category": "marketing",
@@ -29,7 +29,9 @@
     "plugins": [
       "klicktipp/klicktipp-plugin.php"
     ],
-    "handles": []
+    "handles": [
+      "klicktipp-plugin-frontend"
+    ]
   },
   "sources": [
     "https://www.klicktipp.com/de/support/wissensdatenbank/anmeldeformular-erstellen/",
@@ -44,5 +46,5 @@
     "https://plugins.svn.wordpress.org/klicktipp/trunk/assets/js/klicktipp-frontend.js",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

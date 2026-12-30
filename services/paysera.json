@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "paysera",
-  "version": 1,
+  "version": 2,
   "name": "Paysera",
   "provider": "Paysera LT, UAB",
   "category": "essential",
@@ -12,6 +12,9 @@
   "match": {
     "inline": [
       "new PayseraCheckout.App("
+    ],
+    "hosts": [
+      "bank.paysera.com/js/compiled/quality-sign.js"
     ]
   },
   "cookies": [],
@@ -43,7 +46,8 @@
     "https://plugins.svn.wordpress.org/woo-payment-gateway-paysera/trunk/assets/build/paysera-shipping-block-frontend.js",
     "https://downloads.wordpress.org/plugin/woo-payment-gateway-paysera.latest-stable.zip",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/woo-payment-gateway-paysera/trunk/assets/js/payment/sign.js"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

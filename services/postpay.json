@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "postpay",
-  "version": 1,
+  "version": 2,
   "name": "Postpay",
   "provider": "",
   "category": "essential",
@@ -47,5 +47,6 @@
     "https://plugins.svn.wordpress.org/postpay/trunk/readme.txt",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-14"
+  "checked": "2026-12-30",
+  "retired": true
 }

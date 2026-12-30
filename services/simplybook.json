@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "simplybook",
-  "version": 1,
+  "version": 2,
   "name": "SimplyBook.me",
   "provider": "SimplyBook.me Ltd",
   "category": "functional",
@@ -52,7 +52,10 @@
     "plugins": [
       "simplybook/simplybook.php"
     ],
-    "handles": []
+    "handles": [
+      "simplybook_widget_loader",
+      "simplybook_widget_scripts"
+    ]
   },
   "sources": [
     "https://help.simplybook.me/wiki/Widgets_for_your_own_website",
@@ -66,7 +69,9 @@
     "https://plugins.svn.wordpress.org/simplybook/trunk/config/env.php",
     "https://plugins.svn.wordpress.org/simplybook/trunk/app/Support/Builders/WidgetScriptBuilder.php",
     "https://downloads.wordpress.org/plugin/simplybook.latest-stable.zip",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/simplybook/trunk/app/Controllers/WidgetController.php",
+    "https://plugins.svn.wordpress.org/simplybook/trunk/assets/js/widget/simplybook-widget.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

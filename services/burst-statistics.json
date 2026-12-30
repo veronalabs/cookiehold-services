@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "burst-statistics",
-  "version": 1,
+  "version": 2,
   "name": "Burst Statistics",
   "provider": "This website",
   "category": "statistics",
@@ -30,14 +30,14 @@
     "handles": [
       "burst",
       "burst-events",
-      "burst-events-bootstrap",
-      "burst-timeme"
+      "burst-events-bootstrap"
     ]
   },
   "sources": [
     "https://wordpress.org/plugins/burst-statistics/",
     "https://plugins.svn.wordpress.org/burst-statistics/trunk/includes/Frontend/class-frontend.php",
-    "https://plugins.svn.wordpress.org/burst-statistics/trunk/includes/Frontend/Tracking/class-tracking.php"
+    "https://plugins.svn.wordpress.org/burst-statistics/trunk/includes/Frontend/Tracking/class-tracking.php",
+    "https://plugins.svn.wordpress.org/burst-statistics/trunk/readme.txt"
   ],
-  "checked": "2026-11-07"
+  "checked": "2026-12-30"
 }

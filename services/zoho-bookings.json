@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "zoho-bookings",
-  "version": 2,
+  "version": 3,
   "name": "Zoho Bookings",
   "provider": "Zoho Corporation B.V. or Zoho Corporation GmbH (depends on customer country)",
   "category": "functional",
@@ -19,7 +19,9 @@
       "zohobookings.ca",
       "zohobookings.sa",
       "zohobookings.jp",
-      "zohobookings.com.cn"
+      "zohobookings.com.cn",
+      "zohobookings.uk",
+      "zohobookings.ae"
     ],
     "inline": [
       "Bookings.inlineEmbed(",
@@ -53,5 +55,5 @@
     "https://www.zoho.com/privacy/privacy-faq.html",
     "https://www.zoho.com/legal/zoho-contracting-entities.html"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

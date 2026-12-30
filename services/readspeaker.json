@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "readspeaker",
-  "version": 1,
+  "version": 2,
   "name": "ReadSpeaker webReader",
   "provider": "",
   "category": "functional",
@@ -12,7 +12,21 @@
   "match": {
     "hosts": [
       "cdn-eu.readspeaker.com",
-      "cdn1.readspeaker.com"
+      "cdn1.readspeaker.com",
+      "cdn-na.readspeaker.com",
+      "cdn-as.readspeaker.com",
+      "cdn-us.readspeaker.com",
+      "cdn-oc.readspeaker.com",
+      "f1-eu.readspeaker.com",
+      "f1-na.readspeaker.com",
+      "f1-as.readspeaker.com",
+      "f1-oc.readspeaker.com",
+      "app-eu.readspeaker.com",
+      "wrapi-eu.readspeaker.com",
+      "media-eu.readspeaker.com",
+      "rstts-eu.readspeaker.com",
+      "vttts-eu.readspeaker.com",
+      "vtdnntts-eu.readspeaker.com"
     ]
   },
   "cookies": [
@@ -52,7 +66,9 @@
     "https://docs.typo3.org/p/readspeaker/readspeaker-services/0.9/en-us/Index.html",
     "https://docs.typo3.org/p/readspeaker/readspeaker-services/0.9/en-us/Configuration/Index.html",
     "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins&request%5Bsearch%5D=readspeaker&request%5Bper_page%5D=20",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://cdn-na.readspeaker.com/script/5599/webReader/webReader.js",
+    "https://f1-eu.readspeaker.com/script/6335/webReader/webReader.js"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "buzzsprout",
-  "version": 1,
+  "version": 2,
   "name": "Buzzsprout",
   "provider": "Higher Pixels, Inc.",
   "category": "media",
@@ -12,7 +12,12 @@
   "match": {
     "hosts": [
       "www.buzzsprout.com/*/episodes/",
-      "www.buzzsprout.com/assets/"
+      "assets.buzzsprout.com/assets/",
+      "www.buzzsprout.com/*?container_id=",
+      "www.buzzsprout.com/*?player=large"
+    ],
+    "frames": [
+      "www.buzzsprout.com/*?client_source=large_player"
     ]
   },
   "cookies": [],
@@ -46,7 +51,12 @@
     "https://plugins.svn.wordpress.org/buzzsprout-podcasting/trunk/buzzsprout-podcasting.php",
     "https://plugins.svn.wordpress.org/buzzsprout-podcasting/trunk/includes/",
     "https://plugins.svn.wordpress.org/buzzsprout-podcasting/trunk/includes/class-buzzsprout-render.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://www.buzzsprout.com/231452.js?container_id=buzzsprout-large-player-231452&player=large",
+    "https://www.buzzsprout.com/231452.js?player=large",
+    "https://www.buzzsprout.com/231452?client_source=large_player&iframe=true",
+    "https://assets.buzzsprout.com/assets/iframe-8eb09f31704a9fd0a1ee697c39f86f3c62e8966137ae42b4bcf1a696746a4cc1.js",
+    "https://assets.buzzsprout.com/assets/players_main-98f0ed98d9a2debe1a2857419f1d0c618291f91d0767d9f877b70591afbc0c76.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "oncehub",
-  "version": 1,
+  "version": 2,
   "name": "OnceHub",
   "provider": "OnceHub Inc.",
   "category": "functional",
@@ -14,11 +14,13 @@
       "cdn.oncehub.com",
       "cdn3.onceplatform.com",
       "assets.oncehub.com",
-      "ccgw.oncehub.com"
+      "ccgw.oncehub.com",
+      "assets3.onceplatform.com"
     ],
     "frames": [
       "oncehub.com",
-      "scheduleonce.com"
+      "scheduleonce.com",
+      "page3.onceplatform.com"
     ]
   },
   "cookies": [
@@ -62,5 +64,5 @@
     "https://cdn3.onceplatform.com/cal/embed.js",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-23"
+  "checked": "2026-12-30"
 }

@@ -1553,7 +1553,11 @@
     "purpose": "Chat dal vivo.",
     "country": "UE (Paesi Bassi, Germania); log di inoltro negli Stati Uniti, nel Regno Unito e a Singapore",
     "cookies": {
-      "crisp-client/*": "Conserva la cronologia della chat tra pagine e visite."
+      "crisp-client/*": "Conserva la cronologia della chat tra pagine e visite.",
+      "crisp-client%2Fsession%2F*": "Mantiene la sessione della chat tra pagine e visite.",
+      "crisp-client%2Fsocket%2F*": "Traccia lo stato del socket della chat.",
+      "crisp-client-session-*": "Mantiene la sessione della chat del visitatore sul sito.",
+      "crisp-client-*": "Gestisce lo stato della connessione WebSocket per il widget della chat."
     },
     "lifetimes": {
       "crisp-client/*": "6 mesi per impostazione predefinita"
@@ -2359,7 +2363,13 @@
     "purpose": "Misura il pubblico del sito.",
     "cookies": {
       "__gfp_64b": "Distingue i visitatori per misurare il pubblico.",
-      "__gfp_s_64b": "Distingue i visitatori per misurare il pubblico."
+      "__gfp_s_64b": "Distingue i visitatori per misurare il pubblico.",
+      "__gfp_cap": "Memorizza i dati di limitazione per la misurazione del pubblico.",
+      "__gfp_s_cap": "Memorizza i dati di limitazione per la misurazione del pubblico.",
+      "__gfp_ruid": "Memorizza un ID visitatore per la misurazione del pubblico.",
+      "__gfp_s_ruid": "Memorizza un ID visitatore per la misurazione del pubblico.",
+      "__gfp_ruid_pub": "Memorizza un ID visitatore dell'editore per la misurazione del pubblico.",
+      "__gfp_s_ruid_pub": "Memorizza un ID visitatore dell'editore per la misurazione del pubblico."
     },
     "machine": true
   },
@@ -3603,9 +3613,9 @@
       "lo-opt-out": "Ricorda che un visitatore ha rinunciato al tracciamento.",
       "_lo_uid": "Distingue i visitatori.",
       "_lo_v": "Conta le visite.",
-      "_lo_rid": "Unisce le visualizzazioni di pagina in un'unica registrazione.",
       "__lotl": "Memorizza la prima pagina di destinazione.",
-      "__lotr": "Memorizza la provenienza del visitatore."
+      "__lotr": "Memorizza la provenienza del visitatore.",
+      "_lorid": "Unisce le visualizzazioni di pagina in un'unica registrazione."
     },
     "machine": true
   },
@@ -3857,8 +3867,7 @@
     "purpose": "Mostra annunci in base al contenuto della pagina.",
     "country": "Stati Uniti e altri paesi",
     "cookies": {
-      "mnet_ad_pref_close": "Ricorda quali spazi pubblicitari sono stati chiusi.",
-      "mnet_session_depth": "Registra quante pagine sono state visitate."
+      "mnet_ad_pref_close": "Ricorda quali spazi pubblicitari sono stati chiusi."
     },
     "machine": true
   },
@@ -6260,11 +6269,12 @@
   },
   "tawk-to": {
     "purpose": "Chat dal vivo.",
-    "country": "Stati Uniti e altri paesi, tra cui Irlanda e Paesi Bassi",
+    "country": "Stati Uniti (EU-US Data Privacy Framework) e altri paesi",
     "cookies": {
-      "tawk_uuid_*": "Riconosce i visitatori di ritorno della chat.",
       "twk_idm_key": "Limita le richieste ripetute di connessione alla chat.",
-      "TawkConnectionTime": "Gestisce la connessione alla chat tra le schede."
+      "TawkConnectionTime": "Gestisce la connessione alla chat tra le schede.",
+      "twk_uuid_*": "Riconosce i visitatori di ritorno della chat.",
+      "Tawk_*": "Memorizza i dati della sessione della chat quando l'archiviazione locale è bloccata."
     },
     "machine": true
   },
@@ -6577,7 +6587,8 @@
     "purpose": "Mostra moduli e sondaggi incorporati.",
     "country": "Stati Uniti o UE in base all'account; altri paesi",
     "cookies": {
-      "tf_respondent_cc": "Mantiene il modulo funzionante."
+      "tf_respondent_cc": "Mantiene il modulo funzionante.",
+      "tf-*": "Ricorda che un modulo pop-up chiuso deve rimanere chiuso."
     },
     "machine": true
   },
@@ -7350,7 +7361,8 @@
       "zabUserId": "Distingue i visitatori nuovi da quelli di ritorno.",
       "zsc*": "Identifica la visita corrente.",
       "zft-sdc": "Memorizza come è iniziata la visita.",
-      "zps-tgr-dts": "Avvia azioni quando si verifica la loro condizione di attivazione."
+      "zps-tgr-dts": "Avvia azioni quando si verifica la loro condizione di attivazione.",
+      "zc_rid": "Memorizza l'ID della campagna di marketing."
     },
     "machine": true
   },

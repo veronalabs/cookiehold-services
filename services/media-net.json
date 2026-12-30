@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "media-net",
-  "version": 1,
+  "version": 2,
   "name": "Media.net",
   "provider": "Media.Net Advertising FZ-LLC",
   "category": "marketing",
@@ -24,14 +24,12 @@
       "name": "mnet_ad_pref_close",
       "lifetime": "30 days",
       "purpose": "Remembers which ad units were closed."
-    },
-    {
-      "name": "mnet_session_depth",
-      "lifetime": "Session",
-      "purpose": "Records browsing depth across pages."
     }
   ],
-  "storage": [],
+  "storage": [
+    "__lsct",
+    "__ssct"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -55,7 +53,8 @@
     "https://wordpress.org/plugins/media-net-ads-manager/",
     "https://plugins.svn.wordpress.org/media-net-ads-manager/trunk/",
     "https://plugins.svn.wordpress.org/media-net-ads-manager/trunk/index.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://contextual.media.net/inslmedianet.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

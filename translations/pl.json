@@ -1553,7 +1553,11 @@
     "purpose": "Czat na żywo.",
     "country": "UE (Holandia, Niemcy); logi przekaźników w USA, Wielkiej Brytanii i Singapurze",
     "cookies": {
-      "crisp-client/*": "Zachowuje historię czatu między stronami i wizytami."
+      "crisp-client/*": "Zachowuje historię czatu między stronami i wizytami.",
+      "crisp-client%2Fsession%2F*": "Zachowuje sesję czatu między stronami i wizytami.",
+      "crisp-client%2Fsocket%2F*": "Śledzi stan gniazda czatu.",
+      "crisp-client-session-*": "Utrzymuje sesję czatu odwiedzającego w całej witrynie.",
+      "crisp-client-*": "Zarządza stanem połączenia WebSocket widżetu czatu."
     },
     "lifetimes": {
       "crisp-client/*": "Domyślnie 6 miesięcy"
@@ -2359,7 +2363,13 @@
     "purpose": "Mierzy zasięg witryny.",
     "cookies": {
       "__gfp_64b": "Odróżnia odwiedzających na potrzeby pomiaru zasięgu.",
-      "__gfp_s_64b": "Odróżnia odwiedzających na potrzeby pomiaru zasięgu."
+      "__gfp_s_64b": "Odróżnia odwiedzających na potrzeby pomiaru zasięgu.",
+      "__gfp_cap": "Przechowuje dane o limitowaniu pomiaru zasięgu.",
+      "__gfp_s_cap": "Przechowuje dane o limitowaniu pomiaru zasięgu.",
+      "__gfp_ruid": "Przechowuje identyfikator odwiedzającego na potrzeby pomiaru zasięgu.",
+      "__gfp_s_ruid": "Przechowuje identyfikator odwiedzającego na potrzeby pomiaru zasięgu.",
+      "__gfp_ruid_pub": "Przechowuje identyfikator odwiedzającego wydawcy na potrzeby pomiaru zasięgu.",
+      "__gfp_s_ruid_pub": "Przechowuje identyfikator odwiedzającego wydawcy na potrzeby pomiaru zasięgu."
     },
     "machine": true
   },
@@ -3603,9 +3613,9 @@
       "lo-opt-out": "Zapamiętuje, że odwiedzający zrezygnował ze śledzenia.",
       "_lo_uid": "Odróżnia odwiedzających.",
       "_lo_v": "Zlicza wizyty.",
-      "_lo_rid": "Łączy odsłony stron w jedno nagranie.",
       "__lotl": "Zapisuje pierwszą stronę docelową.",
-      "__lotr": "Zapisuje, skąd przyszedł odwiedzający."
+      "__lotr": "Zapisuje, skąd przyszedł odwiedzający.",
+      "_lorid": "Łączy odsłony stron w jedno nagranie."
     },
     "machine": true
   },
@@ -3857,8 +3867,7 @@
     "purpose": "Wyświetla reklamy dopasowane do treści strony.",
     "country": "USA i inne kraje",
     "cookies": {
-      "mnet_ad_pref_close": "Zapamiętuje, które pola reklamowe zamknięto.",
-      "mnet_session_depth": "Rejestruje liczbę przeglądanych stron."
+      "mnet_ad_pref_close": "Zapamiętuje, które pola reklamowe zamknięto."
     },
     "machine": true
   },
@@ -6260,11 +6269,12 @@
   },
   "tawk-to": {
     "purpose": "Czat na żywo.",
-    "country": "USA i inne kraje, w tym Irlandia i Holandia",
+    "country": "USA (Ramy ochrony danych UE-USA) i inne kraje",
     "cookies": {
-      "tawk_uuid_*": "Rozpoznaje powracających odwiedzających czatu.",
       "twk_idm_key": "Ogranicza powtarzane żądania połączenia z czatem.",
-      "TawkConnectionTime": "Zarządza połączeniem z czatem w różnych kartach."
+      "TawkConnectionTime": "Zarządza połączeniem z czatem w różnych kartach.",
+      "twk_uuid_*": "Rozpoznaje powracających odwiedzających czatu.",
+      "Tawk_*": "Przechowuje dane sesji czatu, gdy pamięć lokalna jest zablokowana."
     },
     "machine": true
   },
@@ -6577,7 +6587,8 @@
     "purpose": "Wyświetla osadzone formularze i ankiety.",
     "country": "USA lub UE zależnie od konta; inne kraje",
     "cookies": {
-      "tf_respondent_cc": "Utrzymuje działanie formularza."
+      "tf_respondent_cc": "Utrzymuje działanie formularza.",
+      "tf-*": "Zapamiętuje, że zamknięty formularz w okienku pop-up powinien pozostać zamknięty."
     },
     "machine": true
   },
@@ -7350,7 +7361,8 @@
       "zabUserId": "Odróżnia nowych odwiedzających od powracających.",
       "zsc*": "Identyfikuje bieżącą wizytę.",
       "zft-sdc": "Zapisuje, jak rozpoczęła się wizyta.",
-      "zps-tgr-dts": "Uruchamia działania, gdy spełniony zostanie ich warunek."
+      "zps-tgr-dts": "Uruchamia działania, gdy spełniony zostanie ich warunek.",
+      "zc_rid": "Przechowuje identyfikator kampanii marketingowej."
     },
     "machine": true
   },

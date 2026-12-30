@@ -1553,7 +1553,11 @@
     "purpose": "Chat ao vivo.",
     "country": "UE (Países Baixos, Alemanha); logs de retransmissão nos EUA, Reino Unido e Singapura",
     "cookies": {
-      "crisp-client/*": "Mantém o histórico do chat entre páginas e visitas."
+      "crisp-client/*": "Mantém o histórico do chat entre páginas e visitas.",
+      "crisp-client%2Fsession%2F*": "Mantém a sessão do chat entre páginas e visitas.",
+      "crisp-client%2Fsocket%2F*": "Acompanha o estado do socket do chat.",
+      "crisp-client-session-*": "Mantém a sessão de chat do visitante em todo o site.",
+      "crisp-client-*": "Gere o estado da conexão WebSocket do widget de chat."
     },
     "lifetimes": {
       "crisp-client/*": "6 meses por padrão"
@@ -2359,7 +2363,13 @@
     "purpose": "Mede a audiência do site.",
     "cookies": {
       "__gfp_64b": "Distingue os visitantes para medir a audiência.",
-      "__gfp_s_64b": "Distingue os visitantes para medir a audiência."
+      "__gfp_s_64b": "Distingue os visitantes para medir a audiência.",
+      "__gfp_cap": "Guarda dados de limite da medição de audiência.",
+      "__gfp_s_cap": "Guarda dados de limite da medição de audiência.",
+      "__gfp_ruid": "Guarda um ID de visitante para medição de audiência.",
+      "__gfp_s_ruid": "Guarda um ID de visitante para medição de audiência.",
+      "__gfp_ruid_pub": "Guarda um ID de visitante do editor para medição de audiência.",
+      "__gfp_s_ruid_pub": "Guarda um ID de visitante do editor para medição de audiência."
     },
     "machine": true
   },
@@ -3603,9 +3613,9 @@
       "lo-opt-out": "Lembra que o visitante recusou o rastreio.",
       "_lo_uid": "Distingue os visitantes.",
       "_lo_v": "Conta visitas.",
-      "_lo_rid": "Une visualizações de página numa só gravação.",
       "__lotl": "Guarda a primeira página de destino.",
-      "__lotr": "Guarda a origem do visitante."
+      "__lotr": "Guarda a origem do visitante.",
+      "_lorid": "Une visualizações de página numa só gravação."
     },
     "machine": true
   },
@@ -3857,8 +3867,7 @@
     "purpose": "Mostra anúncios conforme o conteúdo da página.",
     "country": "EUA e outros países",
     "cookies": {
-      "mnet_ad_pref_close": "Lembra os espaços publicitários que foram fechados.",
-      "mnet_session_depth": "Regista quantas páginas foram consultadas."
+      "mnet_ad_pref_close": "Lembra os espaços publicitários que foram fechados."
     },
     "machine": true
   },
@@ -6260,11 +6269,12 @@
   },
   "tawk-to": {
     "purpose": "Chat ao vivo.",
-    "country": "EUA e outros países, incluindo Irlanda e Países Baixos",
+    "country": "EUA (Quadro de Privacidade de Dados UE-EUA) e outros países",
     "cookies": {
-      "tawk_uuid_*": "Reconhece visitantes recorrentes do chat.",
       "twk_idm_key": "Limita solicitações repetidas de conexão ao chat.",
-      "TawkConnectionTime": "Controla a conexão do chat entre abas."
+      "TawkConnectionTime": "Controla a conexão do chat entre abas.",
+      "twk_uuid_*": "Reconhece visitantes recorrentes do chat.",
+      "Tawk_*": "Guarda dados da sessão do chat quando o armazenamento local está bloqueado."
     },
     "machine": true
   },
@@ -6577,7 +6587,8 @@
     "purpose": "Mostra formulários e questionários incorporados.",
     "country": "EUA ou UE conforme a conta; outros países",
     "cookies": {
-      "tf_respondent_cc": "Mantém o formulário a funcionar."
+      "tf_respondent_cc": "Mantém o formulário a funcionar.",
+      "tf-*": "Lembra que um formulário pop-up fechado deve continuar fechado."
     },
     "machine": true
   },
@@ -7350,7 +7361,8 @@
       "zabUserId": "Distingue visitantes novos e recorrentes.",
       "zsc*": "Identifica a visita atual.",
       "zft-sdc": "Guarda como a visita começou.",
-      "zps-tgr-dts": "Inicia ações quando a respetiva condição é cumprida."
+      "zps-tgr-dts": "Inicia ações quando a respetiva condição é cumprida.",
+      "zc_rid": "Guarda o ID da campanha de marketing."
     },
     "machine": true
   },

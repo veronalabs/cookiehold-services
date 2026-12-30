@@ -1553,7 +1553,11 @@
     "purpose": "Discussion en direct.",
     "country": "UE (Pays-Bas, Allemagne) ; journaux de relais aux États-Unis, au Royaume-Uni et à Singapour",
     "cookies": {
-      "crisp-client/*": "Conserve l’historique de la discussion entre les pages et les visites."
+      "crisp-client/*": "Conserve l’historique de la discussion entre les pages et les visites.",
+      "crisp-client%2Fsession%2F*": "Conserve la session de discussion entre les pages et les visites.",
+      "crisp-client%2Fsocket%2F*": "Suit l’état du socket de discussion.",
+      "crisp-client-session-*": "Maintient la session de discussion du visiteur sur le site.",
+      "crisp-client-*": "Gère l’état de la connexion WebSocket du widget de discussion."
     },
     "lifetimes": {
       "crisp-client/*": "6 mois par défaut"
@@ -2359,7 +2363,13 @@
     "purpose": "Mesure l’audience du site.",
     "cookies": {
       "__gfp_64b": "Distingue les visiteurs pour mesurer l’audience.",
-      "__gfp_s_64b": "Distingue les visiteurs pour mesurer l’audience."
+      "__gfp_s_64b": "Distingue les visiteurs pour mesurer l’audience.",
+      "__gfp_cap": "Mémorise les données de plafonnement de la mesure d’audience.",
+      "__gfp_s_cap": "Mémorise les données de plafonnement de la mesure d’audience.",
+      "__gfp_ruid": "Mémorise un identifiant de visiteur pour la mesure d’audience.",
+      "__gfp_s_ruid": "Mémorise un identifiant de visiteur pour la mesure d’audience.",
+      "__gfp_ruid_pub": "Mémorise un identifiant de visiteur de l’éditeur pour la mesure d’audience.",
+      "__gfp_s_ruid_pub": "Mémorise un identifiant de visiteur de l’éditeur pour la mesure d’audience."
     },
     "machine": true
   },
@@ -3603,9 +3613,9 @@
       "lo-opt-out": "Mémorise le refus du suivi par un visiteur.",
       "_lo_uid": "Distingue les visiteurs.",
       "_lo_v": "Compte les visites.",
-      "_lo_rid": "Regroupe les pages vues en un seul enregistrement.",
       "__lotl": "Mémorise la première page d’arrivée.",
-      "__lotr": "Mémorise la provenance du visiteur."
+      "__lotr": "Mémorise la provenance du visiteur.",
+      "_lorid": "Regroupe les pages vues en un seul enregistrement."
     },
     "machine": true
   },
@@ -3857,8 +3867,7 @@
     "purpose": "Affiche des publicités selon le contenu de la page.",
     "country": "États-Unis et autres pays",
     "cookies": {
-      "mnet_ad_pref_close": "Mémorise les espaces publicitaires fermés.",
-      "mnet_session_depth": "Enregistre le nombre de pages consultées."
+      "mnet_ad_pref_close": "Mémorise les espaces publicitaires fermés."
     },
     "machine": true
   },
@@ -6260,11 +6269,12 @@
   },
   "tawk-to": {
     "purpose": "Discussion en direct.",
-    "country": "États-Unis et autres pays, y compris l’Irlande et les Pays-Bas",
+    "country": "États-Unis (Cadre de protection des données UE-États-Unis) et autres pays",
     "cookies": {
-      "tawk_uuid_*": "Reconnaît les visiteurs de la discussion qui reviennent.",
       "twk_idm_key": "Limite les demandes répétées de connexion à la discussion.",
-      "TawkConnectionTime": "Gère la connexion à la discussion entre les onglets."
+      "TawkConnectionTime": "Gère la connexion à la discussion entre les onglets.",
+      "twk_uuid_*": "Reconnaît les visiteurs de la discussion qui reviennent.",
+      "Tawk_*": "Mémorise les données de session de discussion si le stockage local est bloqué."
     },
     "machine": true
   },
@@ -6577,7 +6587,8 @@
     "purpose": "Affiche des formulaires et des enquêtes embarqués.",
     "country": "États-Unis ou UE selon le compte ; autres pays",
     "cookies": {
-      "tf_respondent_cc": "Assure le fonctionnement du formulaire."
+      "tf_respondent_cc": "Assure le fonctionnement du formulaire.",
+      "tf-*": "Mémorise qu’un formulaire contextuel fermé doit rester fermé."
     },
     "machine": true
   },
@@ -7350,7 +7361,8 @@
       "zabUserId": "Distingue les nouveaux visiteurs des visiteurs qui reviennent.",
       "zsc*": "Identifie la visite en cours.",
       "zft-sdc": "Mémorise la façon dont la visite a commencé.",
-      "zps-tgr-dts": "Déclenche des actions lorsque leur condition est remplie."
+      "zps-tgr-dts": "Déclenche des actions lorsque leur condition est remplie.",
+      "zc_rid": "Mémorise l’identifiant de campagne marketing."
     },
     "machine": true
   },

@@ -1553,7 +1553,11 @@
     "purpose": "Live-Chat.",
     "country": "EU (Niederlande, Deutschland); Relay-Protokolle in den USA, im Vereinigten Königreich und in Singapur",
     "cookies": {
-      "crisp-client/*": "Speichert den Chatverlauf über Seiten und Besuche hinweg."
+      "crisp-client/*": "Speichert den Chatverlauf über Seiten und Besuche hinweg.",
+      "crisp-client%2Fsession%2F*": "Behält die Chat-Sitzung über Seiten und Besuche hinweg bei.",
+      "crisp-client%2Fsocket%2F*": "Erfasst den Socket-Status des Chats.",
+      "crisp-client-session-*": "Behält die Chat-Sitzung des Besuchers auf der Website bei.",
+      "crisp-client-*": "Verwaltet den WebSocket-Verbindungsstatus für das Chat-Widget."
     },
     "lifetimes": {
       "crisp-client/*": "Standardmäßig 6 Monate"
@@ -2359,7 +2363,13 @@
     "purpose": "Misst die Reichweite der Website.",
     "cookies": {
       "__gfp_64b": "Unterscheidet Besucher zur Reichweitenmessung.",
-      "__gfp_s_64b": "Unterscheidet Besucher zur Reichweitenmessung."
+      "__gfp_s_64b": "Unterscheidet Besucher zur Reichweitenmessung.",
+      "__gfp_cap": "Speichert Capping-Daten zur Reichweitenmessung.",
+      "__gfp_s_cap": "Speichert Capping-Daten zur Reichweitenmessung.",
+      "__gfp_ruid": "Speichert eine Besucher-ID zur Reichweitenmessung.",
+      "__gfp_s_ruid": "Speichert eine Besucher-ID zur Reichweitenmessung.",
+      "__gfp_ruid_pub": "Speichert eine Publisher-Besucher-ID zur Reichweitenmessung.",
+      "__gfp_s_ruid_pub": "Speichert eine Publisher-Besucher-ID zur Reichweitenmessung."
     },
     "machine": true
   },
@@ -3603,9 +3613,9 @@
       "lo-opt-out": "Merkt sich, dass ein Besucher dem Tracking widersprochen hat.",
       "_lo_uid": "Unterscheidet Besucher.",
       "_lo_v": "Zählt Besuche.",
-      "_lo_rid": "Fasst Seitenaufrufe zu einer Aufzeichnung zusammen.",
       "__lotl": "Speichert die erste Einstiegsseite.",
-      "__lotr": "Speichert, woher der Besucher gekommen ist."
+      "__lotr": "Speichert, woher der Besucher gekommen ist.",
+      "_lorid": "Fasst Seitenaufrufe zu einer Aufzeichnung zusammen."
     },
     "machine": true
   },
@@ -3857,8 +3867,7 @@
     "purpose": "Zeigt Werbung passend zum Seiteninhalt an.",
     "country": "USA und weitere Länder",
     "cookies": {
-      "mnet_ad_pref_close": "Merkt sich, welche Werbeflächen geschlossen wurden.",
-      "mnet_session_depth": "Erfasst, wie viele Seiten angesehen wurden."
+      "mnet_ad_pref_close": "Merkt sich, welche Werbeflächen geschlossen wurden."
     },
     "machine": true
   },
@@ -6260,11 +6269,12 @@
   },
   "tawk-to": {
     "purpose": "Live-Chat.",
-    "country": "USA und weitere Länder, darunter Irland und die Niederlande",
+    "country": "USA (EU-US Data Privacy Framework) und weitere Länder",
     "cookies": {
-      "tawk_uuid_*": "Erkennt wiederkehrende Chat-Besucher.",
       "twk_idm_key": "Begrenzt wiederholte Chat-Verbindungsanfragen.",
-      "TawkConnectionTime": "Verwaltet die Chat-Verbindung über mehrere Tabs hinweg."
+      "TawkConnectionTime": "Verwaltet die Chat-Verbindung über mehrere Tabs hinweg.",
+      "twk_uuid_*": "Erkennt wiederkehrende Chat-Besucher.",
+      "Tawk_*": "Speichert Chat-Sitzungsdaten, wenn der lokale Speicher blockiert ist."
     },
     "machine": true
   },
@@ -6577,7 +6587,8 @@
     "purpose": "Zeigt eingebettete Formulare und Befragungen an.",
     "country": "USA oder EU je nach Konto; weitere Länder",
     "cookies": {
-      "tf_respondent_cc": "Hält das Formular funktionsfähig."
+      "tf_respondent_cc": "Hält das Formular funktionsfähig.",
+      "tf-*": "Merkt sich, dass ein geschlossenes Pop-up-Formular geschlossen bleiben soll."
     },
     "machine": true
   },
@@ -7350,7 +7361,8 @@
       "zabUserId": "Unterscheidet neue und wiederkehrende Besucher.",
       "zsc*": "Identifiziert den aktuellen Besuch.",
       "zft-sdc": "Speichert, wie der Besuch begonnen hat.",
-      "zps-tgr-dts": "Startet Aktionen, sobald ihr Auslöser eintritt."
+      "zps-tgr-dts": "Startet Aktionen, sobald ihr Auslöser eintritt.",
+      "zc_rid": "Speichert die ID der Marketingkampagne."
     },
     "machine": true
   },

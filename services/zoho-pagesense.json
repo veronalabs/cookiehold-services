@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "zoho-pagesense",
-  "version": 3,
+  "version": 4,
   "name": "Zoho PageSense",
   "provider": "Zoho Corporation B.V. or Zoho Corporation GmbH (depends on customer country)",
   "category": "statistics",
@@ -167,7 +167,8 @@
     "zab_g_*",
     "z_user_info*",
     "zps-ft-details",
-    "zps-ft-pghitType-details"
+    "zps-ft-pghitType-details",
+    "zpsITPSyncTs"
   ],
   "consentMode": {
     "google": false,
@@ -200,7 +201,8 @@
     "https://plugins.svn.wordpress.org/zoho-pagesense/trunk/index.php",
     "https://plugins.svn.wordpress.org/zoho-pagesense/trunk/includes/class.zpwc.php",
     "https://www.dataprivacyframework.gov/list",
-    "https://www.zoho.com/privacy/privacy-faq.html"
+    "https://www.zoho.com/privacy/privacy-faq.html",
+    "https://static.zohocdn.com/pagesense/tracking/sessionrecording-46952d8366_.js"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

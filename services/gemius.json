@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "gemius",
-  "version": 2,
+  "version": 3,
   "name": "Gemius",
   "provider": "Gemius S.A.",
   "category": "statistics",
@@ -13,11 +13,13 @@
     "hosts": [
       "pro.hit.gemius.pl",
       "spir.hit.gemius.pl/xgemius.",
-      "gapl.hit.gemius.pl/xgemius."
+      "gapl.hit.gemius.pl/xgemius.",
+      "hit.gemius.pl"
     ],
     "inline": [
       "function gemius_pending(i)",
-      "var gemius_identifier"
+      "var gemius_identifier",
+      "var pp_gemius_identifier"
     ]
   },
   "cookies": [
@@ -30,6 +32,36 @@
       "name": "__gfp_s_64b",
       "lifetime": "395 days",
       "purpose": "Tells visitors apart for audience measurement."
+    },
+    {
+      "name": "__gfp_cap",
+      "lifetime": "395 days",
+      "purpose": "Stores audience measurement capping data."
+    },
+    {
+      "name": "__gfp_s_cap",
+      "lifetime": "395 days",
+      "purpose": "Stores audience measurement capping data."
+    },
+    {
+      "name": "__gfp_ruid",
+      "lifetime": "395 days",
+      "purpose": "Stores a visitor ID for audience measurement."
+    },
+    {
+      "name": "__gfp_s_ruid",
+      "lifetime": "395 days",
+      "purpose": "Stores a visitor ID for audience measurement."
+    },
+    {
+      "name": "__gfp_ruid_pub",
+      "lifetime": "395 days",
+      "purpose": "Stores a publisher visitor ID for audience measurement."
+    },
+    {
+      "name": "__gfp_s_ruid_pub",
+      "lifetime": "395 days",
+      "purpose": "Stores a publisher visitor ID for audience measurement."
     }
   ],
   "storage": [
@@ -62,7 +94,8 @@
     "https://www.dataprivacyframework.gov/list",
     "https://wordpress.org/plugins/gemius-for-wordpress/",
     "https://plugins.svn.wordpress.org/gemius-for-wordpress/trunk/",
-    "https://plugins.svn.wordpress.org/gemius-for-wordpress/trunk/gemius.php"
+    "https://plugins.svn.wordpress.org/gemius-for-wordpress/trunk/gemius.php",
+    "https://gadk.hit.gemius.pl/xlgemius.js"
   ],
-  "checked": "2026-12-12"
+  "checked": "2026-12-30"
 }
