@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "laposta",
-  "version": 1,
+  "version": 2,
   "name": "Laposta",
   "provider": "Laposta B.V.",
   "category": "marketing",
@@ -36,7 +36,6 @@
     "https://www.laposta.nl/beveiliging-gegevens",
     "https://www.laposta.nl/subverwerkers",
     "https://docs.laposta.org/hoe-plaats-ik-het-ingebedde-aanmeldformulier",
-    "https://docs.laposta.org/_fern-files/_img/7d8c01d4b417a5e8934361ef17d60a1e8c22caf782ba70fa9d519fd68d9bf653.webp",
     "https://docs.laposta.org/installatie-en-configuratie-van-laposta-signup-embed-voor-wordpress",
     "https://docs.laposta.org/hoe-kan-ik-wordpress-koppelen-aan-laposta",
     "https://docs.laposta.org/kan-ik-helemaal-zelf-een-aanmeldformulier-vormgeven-optie-3",
@@ -55,5 +54,5 @@
     "https://plugins.svn.wordpress.org/laposta-signup-basic/trunk/laposta-signup-basic.php",
     "https://plugins.svn.wordpress.org/laposta-signup-basic/trunk/src/Controller/FormController.php"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

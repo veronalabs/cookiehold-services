@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "ko-fi",
-  "version": 2,
+  "version": 3,
   "name": "Ko-fi",
   "provider": "Ko-Fi Labs Limited",
   "category": "functional",
@@ -16,6 +16,9 @@
     "inline": [
       "kofiWidgetOverlay.draw(",
       "kofiwidget2.init("
+    ],
+    "frames": [
+      "ko-fi.com"
     ]
   },
   "cookies": [],
@@ -45,7 +48,9 @@
     "https://plugins.svn.wordpress.org/ko-fi-button/trunk/class-ko-fi.php",
     "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
     "https://www.dataprivacyframework.gov/list",
-    "https://plugins.svn.wordpress.org/ko-fi-button/trunk/js/widget.js"
+    "https://plugins.svn.wordpress.org/ko-fi-button/trunk/js/widget.js",
+    "https://plugins.svn.wordpress.org/ko-fi-button/trunk/blocks/kofi-panel/render.php",
+    "https://plugins.svn.wordpress.org/ko-fi-button/trunk/class-ko-fi-panel-widget.php"
   ],
-  "checked": "2026-12-23"
+  "checked": "2026-12-30"
 }

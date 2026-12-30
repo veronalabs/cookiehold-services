@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "liveperson",
-  "version": 1,
+  "version": 2,
   "name": "LivePerson",
   "provider": "LivePerson, Inc.",
   "category": "functional",
@@ -44,6 +44,11 @@
       "name": "lpTestCookie*",
       "lifetime": "Session",
       "purpose": "Checks whether the browser accepts cookies."
+    },
+    {
+      "name": "LPVID",
+      "lifetime": "1 year",
+      "purpose": "Identifies returning visitors."
     }
   ],
   "storage": [
@@ -79,7 +84,8 @@
     "https://wordpress.org/plugins/liveperson/",
     "https://plugins.svn.wordpress.org/liveperson/trunk/",
     "https://plugins.svn.wordpress.org/liveperson/trunk/liveperson.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://lptag.liveperson.net/lptag/api/account/5288836/configuration/applications/taglets/.jsonp?v=2.0"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

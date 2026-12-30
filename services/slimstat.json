@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "slimstat",
-  "version": 1,
+  "version": 2,
   "name": "SlimStat Analytics",
   "provider": "This website",
   "category": "statistics",
@@ -18,10 +18,17 @@
     {
       "name": "slimstat_tracking_code",
       "lifetime": "30 minutes",
-      "purpose": "Keeps the current visit."
+      "purpose": "Keeps the current visit.",
+      "httpOnly": true
     }
   ],
-  "storage": [],
+  "storage": [
+    "slimstat_offline_queue",
+    "slimstat_offline_replay",
+    "slimstat_pending_session",
+    "slimstat_transport_memory",
+    "slimstat_stale_id_guard"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -38,7 +45,8 @@
   "sources": [
     "https://wordpress.org/plugins/wp-slimstat/",
     "https://plugins.svn.wordpress.org/wp-slimstat/trunk/wp-slimstat.php",
-    "https://plugins.svn.wordpress.org/wp-slimstat/trunk/src/Tracker/Session.php"
+    "https://plugins.svn.wordpress.org/wp-slimstat/trunk/src/Tracker/Session.php",
+    "https://plugins.svn.wordpress.org/wp-slimstat/trunk/wp-slimstat.js"
   ],
-  "checked": "2026-11-07"
+  "checked": "2026-12-30"
 }

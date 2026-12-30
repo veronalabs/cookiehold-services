@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "powr",
-  "version": 1,
+  "version": 2,
   "name": "POWR",
   "provider": "POWR Inc.",
   "category": "media",
@@ -36,12 +36,18 @@
       "name": "powr_form_*",
       "lifetime": "14 days",
       "purpose": "Prevents repeat form submissions."
+    },
+    {
+      "name": "powr_modal_*",
+      "lifetime": "Up to 1 year",
+      "purpose": "Remembers popup display and form submission state."
     }
   ],
   "storage": [
     "powr_data_*",
     "powr_client_fingerprint_id",
-    "powr_consumer_session_id"
+    "powr_consumer_session_id",
+    "powr_thumbmark_*"
   ],
   "consentMode": {
     "google": false,
@@ -85,7 +91,10 @@
     "https://www.powr.io/powr_product_review_badge_installation.js",
     "https://www.powrcdn.com/loader/powr-loader.gif",
     "https://s3.us-west-1.amazonaws.com/www.powrcdn.com/powr_logos/powr-logo-icon.svg",
-    "https://plugins.svn.wordpress.org/powr-pack/trunk/src/pack.php"
+    "https://plugins.svn.wordpress.org/powr-pack/trunk/src/pack.php",
+    "https://public.powrcdn.com/latest/assets/packs/8a1998cc67b7a24ccd1c41b36a8be9c5601ee45b/apps-view-3ad50718b5801787.js",
+    "https://public.powrcdn.com/latest/assets/packs/8a1998cc67b7a24ccd1c41b36a8be9c5601ee45b/9840-99ce22af8fa5915f.js",
+    "https://public.powrcdn.com/latest/assets/packs/8a1998cc67b7a24ccd1c41b36a8be9c5601ee45b/apps/popup-6b57e1b22bfad4e1.js"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

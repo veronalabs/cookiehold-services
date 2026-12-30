@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "piano-composer",
-  "version": 1,
+  "version": 2,
   "name": "Piano Composer",
   "provider": "Piano Software Inc.",
   "category": "statistics",
@@ -97,6 +97,21 @@
       "name": "tpcc_*",
       "lifetime": "90 days",
       "purpose": "Tracks campaign codes for conversion attribution."
+    },
+    {
+      "name": "__tac",
+      "lifetime": "90 days",
+      "purpose": "Stores encrypted access entitlements for edge experiences."
+    },
+    {
+      "name": "__tae",
+      "lifetime": "2 years",
+      "purpose": "Stores the expiration timestamp for the access token cookie."
+    },
+    {
+      "name": "__adblocker",
+      "lifetime": "5 minutes",
+      "purpose": "Tracks whether an ad blocker is active in the browser."
     }
   ],
   "storage": [
@@ -133,7 +148,10 @@
     "https://plugins.svn.wordpress.org/piano/trunk/piano.php",
     "https://plugins.svn.wordpress.org/piano/trunk/include/constants.php",
     "https://plugins.svn.wordpress.org/piano/trunk/views/script.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://docs.piano.io/en/subscriptions/other-cookies",
+    "https://plugins.svn.wordpress.org/piano/trunk/views/adblock.php",
+    "https://plugins.svn.wordpress.org/piano/trunk/include/class-piano-settings.php"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

@@ -1,12 +1,12 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "jetpack-comments",
-  "version": 2,
+  "version": 3,
   "name": "Jetpack Comments",
   "provider": "Aut O'Mattic A8C Ireland Ltd.",
   "category": "functional",
   "purpose": "Shows the comment form with social sign-in.",
-  "privacyUrl": "https://automattic.com/privacy/",
+  "privacyUrl": "https://automattic.com/privacy-notice/",
   "dataCountry": "USA and other countries",
   "legalBasis": "consent",
   "match": {
@@ -14,8 +14,23 @@
       "jetpack.wordpress.com/jetpack-comment/"
     ]
   },
-  "cookies": [],
-  "storage": [],
+  "cookies": [
+    {
+      "name": "jetpack_comment_identity_display",
+      "lifetime": "30 days",
+      "purpose": "Shows the logged-in commenter's name and avatar."
+    },
+    {
+      "name": "jetpack_comment_identity",
+      "lifetime": "30 days",
+      "purpose": "Remembers a commenter signed in with WordPress.com.",
+      "httpOnly": true
+    }
+  ],
+  "storage": [
+    "jetpack-comments-draft-*",
+    "jetpack-comments-sent-*"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -25,7 +40,9 @@
     "plugins": [
       "jetpack/jetpack.php"
     ],
-    "handles": []
+    "handles": [
+      "jetpack-comments"
+    ]
   },
   "sources": [
     "https://jetpack.com/support/comments/",
@@ -37,7 +54,12 @@
     "https://plugins.svn.wordpress.org/jetpack/trunk/jetpack_vendor/automattic/jetpack-comments/CHANGELOG.md",
     "https://plugins.svn.wordpress.org/jetpack/trunk/jetpack.php",
     "https://wordpress.org/plugins/jetpack/",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://automattic.com/privacy-notice/",
+    "https://plugins.svn.wordpress.org/jetpack/trunk/modules/comments.php",
+    "https://plugins.svn.wordpress.org/jetpack/trunk/jetpack_vendor/automattic/jetpack-comments/src/identity/checkpoint/class-passport.php",
+    "https://plugins.svn.wordpress.org/jetpack/trunk/jetpack_vendor/automattic/jetpack-comments/src/form/class-comment-form.php",
+    "https://plugins.svn.wordpress.org/jetpack/trunk/jetpack_vendor/automattic/jetpack-comments/build/comments.js"
   ],
-  "checked": "2026-11-06"
+  "checked": "2026-12-30"
 }

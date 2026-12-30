@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "infolinks",
-  "version": 1,
+  "version": 2,
   "name": "Infolinks",
   "provider": "Infolinks Media, LLC",
   "category": "marketing",
@@ -17,9 +17,22 @@
       "infolinks_pid"
     ]
   },
-  "cookies": [],
+  "cookies": [
+    {
+      "name": "refc",
+      "lifetime": "60 seconds",
+      "purpose": "Stores the search referrer and query for ad targeting."
+    },
+    {
+      "name": "logglytrackingsession",
+      "lifetime": "Session",
+      "purpose": "Groups script error logs in the same visit."
+    }
+  ],
   "storage": [
-    "il_cuid"
+    "il_cuid",
+    "pitc",
+    "vpfc"
   ],
   "consentMode": {
     "google": false,
@@ -45,7 +58,9 @@
     "https://plugins.svn.wordpress.org/infolinks-officlial-plugin/trunk/",
     "https://plugins.svn.wordpress.org/infolinks-officlial-plugin/trunk/infolinksintextads.php",
     "https://www.dataprivacyframework.gov/list",
-    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv"
+    "https://raw.githubusercontent.com/jkwakman/Open-Cookie-Database/master/open-cookie-database.csv",
+    "https://resources.infolinks.com/js/2080.004-4.011/ice.js",
+    "https://resources.infolinks.com/js/2080.004-4.011/icemobile.js"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

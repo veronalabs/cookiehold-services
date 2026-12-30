@@ -1,13 +1,13 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "webpushr",
-  "version": 1,
+  "version": 2,
   "name": "Webpushr",
-  "provider": "",
+  "provider": "Webpushr Inc.",
   "category": "marketing",
   "purpose": "Sends web push notifications.",
   "privacyUrl": "https://www.webpushr.com/privacy-policy",
-  "dataCountry": "",
+  "dataCountry": "USA",
   "legalBasis": "consent",
   "match": {
     "hosts": [
@@ -37,6 +37,16 @@
       "name": "_webpushrLastVisit",
       "lifetime": "3 days",
       "purpose": "Remembers the subscriber's last visit."
+    },
+    {
+      "name": "_webpushrEmailAction",
+      "lifetime": "Up to 90 days",
+      "purpose": "Remembers whether the visitor interacted with or submitted the email opt-in prompt."
+    },
+    {
+      "name": "_webpushrTopicInterval",
+      "lifetime": "Set in site settings",
+      "purpose": "Limits how often the push topic preferences prompt is shown."
     }
   ],
   "storage": [
@@ -70,5 +80,5 @@
     "https://plugins.svn.wordpress.org/webpushr-web-push-notifications/trunk/include/webpushr_functions.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "stape",
-  "version": 1,
+  "version": 2,
   "name": "Stape",
   "provider": "Stape, Inc.",
   "category": "statistics",
@@ -58,6 +58,16 @@
       "name": "stape_klaviyo_email",
       "lifetime": "400 days",
       "purpose": "Stores the visitor email for server-side Klaviyo events."
+    },
+    {
+      "name": "gtm_server_side_add_to_cart",
+      "lifetime": "5 minutes",
+      "purpose": "Tracks pending add-to-cart events across page loads."
+    },
+    {
+      "name": "gtm_server_side_register",
+      "lifetime": "Session",
+      "purpose": "Tracks pending sign-up events after registration."
     }
   ],
   "storage": [],
@@ -88,7 +98,10 @@
     "https://plugins.svn.wordpress.org/gtm-server-side/trunk/bootstrap.php",
     "https://plugins.svn.wordpress.org/gtm-server-side/trunk/includes/class-gtm-server-side-tracking-code.php",
     "https://plugins.svn.wordpress.org/gtm-server-side/trunk/includes/class-gtm-server-side-frontend-assets.php",
-    "https://plugins.svn.wordpress.org/gtm-server-side/trunk/includes/class-gtm-server-side-helpers.php"
+    "https://plugins.svn.wordpress.org/gtm-server-side/trunk/includes/class-gtm-server-side-helpers.php",
+    "https://plugins.svn.wordpress.org/gtm-server-side/trunk/includes/class-gtm-server-side-event-addtocart.php",
+    "https://plugins.svn.wordpress.org/gtm-server-side/trunk/includes/class-gtm-server-side-event-register.php",
+    "https://plugins.svn.wordpress.org/gtm-server-side/trunk/assets/js/javascript.js"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-30"
 }

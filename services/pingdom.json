@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "pingdom",
-  "version": 1,
+  "version": 2,
   "name": "Pingdom",
   "provider": "",
   "category": "statistics",
@@ -23,11 +23,17 @@
       "name": "pa-l",
       "lifetime": "43 minutes 12 seconds",
       "purpose": "Groups page views and recognises returning visits."
+    },
+    {
+      "name": "pa",
+      "lifetime": "43 minutes 12 seconds",
+      "purpose": "Groups page views and recognises returning visits."
     }
   ],
   "storage": [
     "pa-l",
-    "pa-l_enabled"
+    "pa-l_enabled",
+    "pa_enabled"
   ],
   "consentMode": {
     "google": false,
@@ -52,5 +58,5 @@
     "https://wordpress.org/plugins/real-user-monitoring-by-pingdom/",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-30"
 }

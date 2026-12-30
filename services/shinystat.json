@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "shinystat",
-  "version": 1,
+  "version": 2,
   "name": "ShinyStat",
   "provider": "Sevendata S.p.A.",
   "category": "statistics",
@@ -48,10 +48,53 @@
       "name": "SSIDC_*",
       "lifetime": "6 days",
       "purpose": "Links conversions to a campaign."
+    },
+    {
+      "name": "SN_*",
+      "lifetime": "180 days",
+      "purpose": "Counts visit frequency and returning visitors."
+    },
+    {
+      "name": "SV_*",
+      "lifetime": "Session",
+      "purpose": "Identifies an anonymous visit."
+    },
+    {
+      "name": "TTR_*",
+      "lifetime": "Session",
+      "purpose": "Measures page refresh timing for analytics."
+    },
+    {
+      "name": "trgg_*",
+      "lifetime": "1 hour",
+      "purpose": "Stores current visit data for engagement triggers."
+    },
+    {
+      "name": "trggds_*",
+      "lifetime": "Up to 6 months",
+      "purpose": "Records engagement trigger dates."
+    },
+    {
+      "name": "trggpu_*",
+      "lifetime": "Up to 6 months",
+      "purpose": "Limits how often engagement prompts reappear."
+    },
+    {
+      "name": "trggvv_*",
+      "lifetime": "1 hour",
+      "purpose": "Counts engagement prompt views."
+    },
+    {
+      "name": "b2bma_*",
+      "lifetime": "1 hour",
+      "purpose": "Stores current visit data for B2B analytics."
     }
   ],
   "storage": [
-    "trgguid"
+    "trgguid",
+    "trgg_*",
+    "trggvv_*",
+    "b2bma_*"
   ],
   "consentMode": {
     "google": false,
@@ -78,5 +121,5 @@
     "https://plugins.svn.wordpress.org/shinystat-analytics/trunk/public/class-shinystat-analytics-public.php",
     "https://www.dataprivacyframework.gov/list"
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-30"
 }

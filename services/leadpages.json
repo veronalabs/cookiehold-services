@@ -1,7 +1,7 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/veronalabs/cookiehold-services@1/schema/service.json",
   "id": "leadpages",
-  "version": 1,
+  "version": 2,
   "name": "Leadpages",
   "provider": "Leadpages (US), Inc.",
   "category": "marketing",
@@ -21,8 +21,21 @@
       "LpLeadboxes.forceBodyWrap();"
     ]
   },
-  "cookies": [],
-  "storage": [],
+  "cookies": [
+    {
+      "name": "_hp_*",
+      "lifetime": "Set by the service",
+      "purpose": "Supports page experiments and personalization."
+    },
+    {
+      "name": "LB-*",
+      "lifetime": "2 years",
+      "purpose": "Remembers when a Leadbox pop-up was last shown."
+    }
+  ],
+  "storage": [
+    "LB-*"
+  ],
   "consentMode": {
     "google": false,
     "advanced": false
@@ -49,7 +62,9 @@
     "https://plugins.svn.wordpress.org/leadpages/trunk/includes/Popups.php",
     "https://plugins.svn.wordpress.org/leadpages/trunk/includes/PopupScope.php",
     "https://plugins.svn.wordpress.org/leadpages/trunk/includes/providers/config/production.config.php",
-    "https://www.dataprivacyframework.gov/list"
+    "https://www.dataprivacyframework.gov/list",
+    "https://plugins.svn.wordpress.org/leadpages/trunk/includes/Proxy.php",
+    "https://plugins.svn.wordpress.org/leadpages/trunk/includes/serving/NovaPageSource.php"
   ],
-  "checked": "2026-11-10"
+  "checked": "2026-12-30"
 }
